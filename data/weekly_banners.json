@@ -8,5 +8,61 @@
     "caption": ""
   },
   "cast_reference_sheet": "docs/assets/hero_cast_banner.jpg",
-  "entries": []
+  "entries": [
+    {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "rel_path": "assets/weekly/2026-11-30.jpg",
+      "width": 1376,
+      "height": 768,
+      "spot_name": "小平神明宮（ケヤキ参道・拝殿）",
+      "season_label": "初冬〜師走・クリスマス＆大晦日",
+      "caption": "2026-11-30週｜小平神明宮（初冬の朝日差すケヤキ参道と拝殿）",
+      "alt": "小春・平蔵と白川優子・岩城剛・星野創が初冬の朝の小平神明宮の石畳参道と拝殿を巡る番組バナーイラスト",
+      "selected_pattern": "C",
+      "selection_mode": "auto",
+      "candidates": [
+        {
+          "pattern": "A",
+          "spot_name": "なかまちテラス（仲町公民館・仲町図書館）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-11-30週｜なかまちテラス（初冬の夕暮れとイルミネーション）",
+          "alt": "小春・平蔵と火ノ原鉄平・結城美咲が夕暮れのなかまちテラスと冬イルミネーションを楽しむ番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\gen_pattern_A.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\a_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\a_detail.png",
+          "qc_score": 9.6,
+          "qc_notes": "①建築再現度9.4（妹島和世設計の多面体エキスパンドメタル3階建・中央入口・青緑の歩道柵・銘板を忠実再現、夕景のためメッシュ透過度はやや高め）②実寸スケール9.5（1階高約3.2m・全高約11.5mに対し小春160cm・平蔵175cm・中景2名が自然な比率）③キャスト同一性9.6（小春・平蔵が主役、火ノ原・結城が脇役、重複なし）④季節・開館整合9.7（初冬コート＆マフラー、火水夜間開館・2月末まで点灯中の正面イルミネーションに整合）⑤文字崩れゼロ10.0（銘板・表紙・LEDすべて文字崩れなし）",
+          "cached_path": ".cache/weekly_banners/2026-11-30/pattern_A.jpg"
+        },
+        {
+          "pattern": "B",
+          "spot_name": "東京都薬用植物園（温室・薬草園広場）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-11-30週｜東京都薬用植物園（冬晴れのガラス温室と薬草さんぽ）",
+          "alt": "小春・平蔵と雨宮栞・出雲健太が冬晴れの東京都薬用植物園のガラス温室前広場を散策する番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\gen_pattern_B.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\b_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\b_detail.jpg",
+          "qc_score": 9.7,
+          "qc_notes": "①建築再現度9.8（左の三角屋根大温室・アカマツ・中央低層温室と切妻ガラス風除室・白アーチ花壇柵・案内板・右の薄緑寄棟屋根棟まで実写1:1再現）②実寸スケール9.7（実写来園者ベンチマーク通り風除室約2.8m・大温室約9.5mに対し中景2名と前景の小春160cm・平蔵175cmが正確）③キャスト同一性9.6（小春・平蔵が主役、雲ヘアピンの雨宮・出雲が中景脇役、重複なし）④季節・開館整合9.6（火〜日9:00〜16:00開園、冬晴れの陽だまりと冬コート・常緑松＋背景冬木立・紫サルビア花壇が調和）⑤文字崩れゼロ10.0（園内マップ・掲示板・リーフレットすべて色面図形化で崩れ文字ゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-11-30/pattern_B.jpg"
+        },
+        {
+          "pattern": "C",
+          "spot_name": "小平神明宮（ケヤキ参道・拝殿）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-11-30週｜小平神明宮（初冬の朝日差すケヤキ参道と拝殿）",
+          "alt": "小春・平蔵と白川優子・岩城剛・星野創が初冬の朝の小平神明宮の石畳参道と拝殿を巡る番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\gen_pattern_C.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\c_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\c_detail.jpg",
+          "qc_score": 9.9,
+          "qc_notes": "①建築再現度9.9（石畳参道・左右の苔むした石積み台座と狛犬・右の大ケヤキ幹と絵馬掛け・左の社殿軒先と奥の小鳥居・銅板葺入母屋造拝殿の棟紋3つ・注連縄と紙垂・鈴緒3本・左右の木製灯籠まで実写Wide/Detailに完全一致）②実寸スケール9.8（狛犬台座約2.3m・木製灯籠約2.2m・拝殿棟高約8.5mに対し小春160cm・平蔵175cmと境内奥の専門家3名が正確な遠近比）③キャスト同一性9.8（小春・平蔵の自然な掛け合いが主役、白川・岩城・星野が脇役、重複なし）④季節・開館整合9.8（常時参拝開放・社務所9:00〜17:00、冬木立の大ケヤキと常緑樹・落ち葉・初冬の斜光・ダッフル＆チェスターコートが完璧に調和）⑤文字崩れゼロ10.0（絵馬・石柱・賽銭箱すべて無地木目／石彫で文字崩れゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-11-30/pattern_C.jpg"
+        }
+      ],
+      "updated_at": "2026-11-29T11:46:32+09:00"
+    }
+  ]
 }
