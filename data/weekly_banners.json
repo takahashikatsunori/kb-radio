@@ -20,21 +20,8 @@
       "caption": "2026-11-30週｜小平神明宮（初冬の朝日差すケヤキ参道と拝殿）",
       "alt": "小春・平蔵と白川優子・岩城剛・星野創が初冬の朝の小平神明宮の石畳参道と拝殿を巡る番組バナーイラスト",
       "selected_pattern": "C",
-      "selection_mode": "auto",
+      "selection_mode": "user",
       "candidates": [
-        {
-          "pattern": "A",
-          "spot_name": "なかまちテラス（仲町公民館・仲町図書館）",
-          "season_label": "初冬〜師走・クリスマス＆大晦日",
-          "caption": "2026-11-30週｜なかまちテラス（初冬の夕暮れとイルミネーション）",
-          "alt": "小春・平蔵と火ノ原鉄平・結城美咲が夕暮れのなかまちテラスと冬イルミネーションを楽しむ番組バナーイラスト",
-          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\gen_pattern_A.jpg",
-          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\a_wide.jpg",
-          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-11-30\\refs\\a_detail.png",
-          "qc_score": 9.6,
-          "qc_notes": "①建築再現度9.4（妹島和世設計の多面体エキスパンドメタル3階建・中央入口・青緑の歩道柵・銘板を忠実再現、夕景のためメッシュ透過度はやや高め）②実寸スケール9.5（1階高約3.2m・全高約11.5mに対し小春160cm・平蔵175cm・中景2名が自然な比率）③キャスト同一性9.6（小春・平蔵が主役、火ノ原・結城が脇役、重複なし）④季節・開館整合9.7（初冬コート＆マフラー、火水夜間開館・2月末まで点灯中の正面イルミネーションに整合）⑤文字崩れゼロ10.0（銘板・表紙・LEDすべて文字崩れなし）",
-          "cached_path": ".cache/weekly_banners/2026-11-30/pattern_A.jpg"
-        },
         {
           "pattern": "B",
           "spot_name": "東京都薬用植物園（温室・薬草園広場）",
@@ -62,7 +49,7 @@
           "cached_path": ".cache/weekly_banners/2026-11-30/pattern_C.jpg"
         }
       ],
-      "updated_at": "2026-11-29T11:46:32+09:00"
+      "updated_at": "2026-11-29T13:06:14+09:00"
     }
   ]
 }
