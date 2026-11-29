@@ -37,11 +37,25 @@ BGM_CACHE_DIR = ROOT_DIR / ".cache" / "bgm"
 DOCS_AUDIO_DIR = ROOT_DIR / "docs" / "audio"
 
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+DEFAULT_GEMINI_SERVICE_TIER = "flex"
+VALID_GEMINI_SERVICE_TIERS = ("flex", "standard")
 MAX_BLOCK_TURNS = 4
 MAX_BLOCK_CHARS = 420
 MAX_MULTI_TURN_LINE_CHARS = 200
 GEMINI_TTS_TIMEOUT_SEC = 65
 GEMINI_TTS_HARD_WATCHDOG_SEC = 80
+GEMINI_TTS_FLEX_TIMEOUT_SEC = 180
+GEMINI_TTS_FLEX_HARD_WATCHDOG_SEC = 210
+GEMINI_TTS_USD_PER_1M_INPUT = {"standard": 1.00, "flex": 0.50}
+GEMINI_TTS_USD_PER_1M_OUTPUT = {"standard": 18.00, "flex": 9.00}
+ESTIMATED_JPY_PER_USD = 158.0
+
+
+def _tier_timeouts(service_tier: str) -> tuple[float, float]:
+    """Return (socket_timeout_sec, hard_watchdog_sec) for the given Gemini service tier."""
+    if service_tier == "flex":
+        return float(GEMINI_TTS_FLEX_TIMEOUT_SEC), float(GEMINI_TTS_FLEX_HARD_WATCHDOG_SEC)
+    return float(GEMINI_TTS_TIMEOUT_SEC), float(GEMINI_TTS_HARD_WATCHDOG_SEC)
 
 
 def format_timestamp(seconds: float) -> str:
@@ -283,12 +297,57 @@ def _is_non_retryable_tts_error(exc: Exception) -> bool:
     return False
 
 
+def _is_flex_unsupported_error(exc: Exception) -> bool:
+    """Return True when the API rejects flex service_tier so standard fallback can run."""
+    err_lower = str(exc).lower()
+    return ("400" in err_lower or "invalid" in err_lower) and any(
+        tok in err_lower for tok in ("service_tier", "servicetier", "flex")
+    )
+
+
+def _extract_usage_from_generate_content(resp: Any, requested_tier: str) -> dict[str, Any]:
+    """Extract token counts and effective service tier from a generate_content response."""
+    um = getattr(resp, "usage_metadata", None)
+    actual_tier = requested_tier
+    sdk_resp = getattr(resp, "sdk_http_response", None)
+    headers = getattr(sdk_resp, "headers", None) if sdk_resp is not None else None
+    if headers is not None and hasattr(headers, "items"):
+        for k, v in headers.items():
+            if str(k).lower() == "x-gemini-service-tier" and str(v or "").strip():
+                actual_tier = str(v).strip().lower()
+                break
+    return {
+        "api": "generate_content",
+        "requested_tier": requested_tier,
+        "actual_tier": actual_tier,
+        "input_tokens": int(getattr(um, "prompt_token_count", None) or 0),
+        "output_tokens": int(getattr(um, "candidates_token_count", None) or 0),
+        "thought_tokens": int(getattr(um, "thoughts_token_count", None) or 0),
+    }
+
+
+def _extract_usage_from_interaction(interaction: Any, requested_tier: str) -> dict[str, Any]:
+    """Extract token counts and effective service tier from an Interactions API response."""
+    u = getattr(interaction, "usage", None)
+    raw_tier = getattr(interaction, "service_tier", None)
+    actual_tier = str(raw_tier).strip().lower() if raw_tier else requested_tier
+    return {
+        "api": "interactions.create",
+        "requested_tier": requested_tier,
+        "actual_tier": actual_tier,
+        "input_tokens": int(getattr(u, "total_input_tokens", None) or 0),
+        "output_tokens": int(getattr(u, "total_output_tokens", None) or 0),
+        "thought_tokens": int(getattr(u, "total_thought_tokens", None) or 0),
+    }
+
+
 def _synthesize_via_generate_content(
     client: genai.Client,
     block: list[dict[str, Any]],
     unique_speakers: list[str],
     voices_cfg: dict[str, Any],
-) -> bytes:
+    service_tier: str = DEFAULT_GEMINI_SERVICE_TIER,
+) -> tuple[bytes, dict[str, Any]]:
     """Synthesize a 1-or-2-speaker block directly via client.models.generate_content."""
     if len(unique_speakers) == 1:
         sp = unique_speakers[0]
@@ -325,16 +384,19 @@ def _synthesize_via_generate_content(
         }
         for l in block
     ]
+    tier_enum = types.ServiceTier.FLEX if service_tier == "flex" else types.ServiceTier.STANDARD
     resp = client.models.generate_content(
         model=GEMINI_TTS_MODEL,
         contents=[{"role": "user", "parts": parts_gc}],
         config=types.GenerateContentConfig(
             response_modalities=["AUDIO"],
             speech_config=speech_cfg,
+            service_tier=tier_enum,
         ),
     )
     inline_data = resp.candidates[0].content.parts[0].inline_data.data
-    return _decode_audio_field_to_bytes(inline_data)
+    wav_bytes = _decode_audio_field_to_bytes(inline_data)
+    return wav_bytes, _extract_usage_from_generate_content(resp, service_tier)
 
 
 def _call_gemini_tts_once(
@@ -346,16 +408,28 @@ def _call_gemini_tts_once(
     unique_speakers: list[str],
     voices_cfg: dict[str, Any],
     progress_label: str = "",
-    timeout_sec: float = GEMINI_TTS_TIMEOUT_SEC,
-    watchdog_sec: float = GEMINI_TTS_HARD_WATCHDOG_SEC,
-) -> bytes:
+    service_tier: str = DEFAULT_GEMINI_SERVICE_TIER,
+    timeout_sec: float | None = None,
+    watchdog_sec: float | None = None,
+) -> tuple[bytes, dict[str, Any]]:
     """Execute one Gemini TTS API call guarded by a daemon-thread hard wall-clock watchdog."""
+    default_timeout, default_watchdog = _tier_timeouts(service_tier)
+    resolved_timeout = float(default_timeout if timeout_sec is None else timeout_sec)
+    resolved_watchdog = float(default_watchdog if watchdog_sec is None else watchdog_sec)
+
     client = client_holder.get("client")
+    if client is not None and client_holder.get("timeout_sec") != resolved_timeout:
+        _close_gemini_client_quietly(client)
+        client = None
+        client_holder["client"] = None
+        client_holder["timeout_sec"] = None
+
     if client is None:
         if not api_key:
             raise RuntimeError("Missing Gemini API key to initialize TTS client")
-        client = _create_gemini_tts_client(api_key, timeout_sec=timeout_sec)
+        client = _create_gemini_tts_client(api_key, timeout_sec=resolved_timeout)
         client_holder["client"] = client
+        client_holder["timeout_sec"] = resolved_timeout
 
     result: dict[str, Any] = {}
 
@@ -363,7 +437,9 @@ def _call_gemini_tts_once(
         try:
             if len(unique_speakers) == 1:
                 # interactions.create speech_config.speakers requires 2..10 speakers; use single-speaker generate_content directly
-                wav_bytes = _synthesize_via_generate_content(client, block, unique_speakers, voices_cfg)
+                wav_bytes, usage_info = _synthesize_via_generate_content(
+                    client, block, unique_speakers, voices_cfg, service_tier=service_tier
+                )
             else:
                 try:
                     interaction = client.interactions.create(
@@ -373,10 +449,12 @@ def _call_gemini_tts_once(
                         generation_config={
                             "speech_config": {"speakers": speaker_configs},
                         },
-                        timeout=float(timeout_sec),
+                        service_tier=service_tier,
+                        timeout=resolved_timeout,
                         automatic_continuation=False,
                     )
                     wav_bytes = _extract_wav_from_interaction(interaction)
+                    usage_info = _extract_usage_from_interaction(interaction, service_tier)
                 except Exception as inter_exc:  # noqa: BLE001
                     if not _is_interactions_schema_error(inter_exc):
                         raise
@@ -385,34 +463,40 @@ def _call_gemini_tts_once(
                         f"({type(inter_exc).__name__}: {inter_exc}); trying generate_content fallback...",
                         flush=True,
                     )
-                    wav_bytes = _synthesize_via_generate_content(client, block, unique_speakers, voices_cfg)
+                    wav_bytes, usage_info = _synthesize_via_generate_content(
+                        client, block, unique_speakers, voices_cfg, service_tier=service_tier
+                    )
 
             if len(wav_bytes) < 512:
                 raise RuntimeError("Gemini TTS returned empty audio payload")
             result["wav_bytes"] = wav_bytes
+            result["usage"] = usage_info
         except Exception as exc:  # noqa: BLE001
             result["error"] = exc
 
     t = threading.Thread(target=_worker, daemon=True)
     t.start()
-    t.join(timeout=float(watchdog_sec))
+    t.join(timeout=resolved_watchdog)
 
     if t.is_alive():
         _close_gemini_client_quietly(client)
         client_holder["client"] = None
-        raise TimeoutError(f"Gemini TTS hard watchdog exceeded ({watchdog_sec:.0f}s)")
+        client_holder["timeout_sec"] = None
+        raise TimeoutError(f"Gemini TTS hard watchdog exceeded ({resolved_watchdog:.0f}s)")
 
     if "error" in result:
         _close_gemini_client_quietly(client)
         client_holder["client"] = None
+        client_holder["timeout_sec"] = None
         raise result["error"]
 
     if "wav_bytes" not in result:
         _close_gemini_client_quietly(client)
         client_holder["client"] = None
+        client_holder["timeout_sec"] = None
         raise RuntimeError("Gemini TTS worker finished without audio or error")
 
-    return result["wav_bytes"]
+    return result["wav_bytes"], result["usage"]
 
 
 def _resolve_client_holder(
@@ -444,8 +528,12 @@ def _synthesize_block_gemini(
     raw_wav_path: Path,
     progress_label: str = "",
     api_key: str = "",
+    service_tier: str = DEFAULT_GEMINI_SERVICE_TIER,
+    usage_tracker: dict[str, Any] | None = None,
 ) -> None:
     """Synthesize a 1-or-2-speaker dialogue block via Gemini 3.8 Flash TTS with caching and adaptive split."""
+    if service_tier not in VALID_GEMINI_SERVICE_TIERS:
+        raise ValueError(f"Unsupported Gemini service_tier: {service_tier!r}")
     client_holder, resolved_key = _resolve_client_holder(client, api_key)
 
     unique_speakers: list[str] = []
@@ -472,6 +560,8 @@ def _synthesize_block_gemini(
     ).hexdigest()[:24]
     cached_wav = GEMINI_CACHE_DIR / f"{key}.wav"
     if cached_wav.exists() and cached_wav.stat().st_size > 1000:
+        if usage_tracker is not None:
+            usage_tracker["cache_hits"] = int(usage_tracker.get("cache_hits", 0)) + 1
         if progress_label:
             print(f"[TTS {progress_label}] cache hit ({cached_wav.name})", flush=True)
         raw_wav_path.write_bytes(cached_wav.read_bytes())
@@ -503,16 +593,52 @@ def _synthesize_block_gemini(
 
     if progress_label:
         print(
-            f"[TTS {progress_label}] synthesizing {len(block)} turns ({', '.join(unique_speakers)})...",
+            f"[TTS {progress_label}] synthesizing {len(block)} turns ({', '.join(unique_speakers)}, tier={service_tier})...",
             flush=True,
         )
     t0 = time.monotonic()
 
-    max_attempts = 2 if len(block) > 1 else 4
+    def _record_usage(usage_info: dict[str, Any], effective_tier: str) -> None:
+        if usage_tracker is None:
+            return
+        tier_key = str(usage_info.get("actual_tier") or effective_tier).strip().lower()
+        if tier_key not in VALID_GEMINI_SERVICE_TIERS:
+            tier_key = effective_tier
+        in_tok = int(usage_info.get("input_tokens") or 0)
+        out_tok = int(usage_info.get("output_tokens") or 0)
+        th_tok = int(usage_info.get("thought_tokens") or 0)
+        usage_tracker["api_calls"] = int(usage_tracker.get("api_calls", 0)) + 1
+        if tier_key == "flex":
+            usage_tracker["flex_calls"] = int(usage_tracker.get("flex_calls", 0)) + 1
+            usage_tracker["flex_input_tokens"] = int(usage_tracker.get("flex_input_tokens", 0)) + in_tok
+            usage_tracker["flex_output_tokens"] = int(usage_tracker.get("flex_output_tokens", 0)) + out_tok
+        else:
+            usage_tracker["standard_calls"] = int(usage_tracker.get("standard_calls", 0)) + 1
+            usage_tracker["standard_input_tokens"] = int(usage_tracker.get("standard_input_tokens", 0)) + in_tok
+            usage_tracker["standard_output_tokens"] = int(usage_tracker.get("standard_output_tokens", 0)) + out_tok
+        usage_tracker["thought_tokens"] = int(usage_tracker.get("thought_tokens", 0)) + th_tok
+
+    def _save_and_record(wav_bytes: bytes, usage_info: dict[str, Any], effective_tier: str) -> None:
+        tmp = cached_wav.with_suffix(".wav.tmp")
+        tmp.write_bytes(wav_bytes)
+        tmp.replace(cached_wav)
+        raw_wav_path.write_bytes(wav_bytes)
+        _record_usage(usage_info, effective_tier)
+        if progress_label:
+            elapsed = time.monotonic() - t0
+            actual_tier = usage_info.get("actual_tier") or effective_tier
+            in_tok = int(usage_info.get("input_tokens") or 0)
+            out_tok = int(usage_info.get("output_tokens") or 0)
+            print(
+                f"[TTS {progress_label}] done ({elapsed:.1f}s, {len(wav_bytes) / 1024:.0f} KB, "
+                f"tier={actual_tier}, in={in_tok}/out={out_tok} tok)",
+                flush=True,
+            )
+
     last_err: Exception | None = None
-    for attempt in range(max_attempts):
+    if service_tier == "flex":
         try:
-            wav_bytes = _call_gemini_tts_once(
+            wav_bytes, usage_info = _call_gemini_tts_once(
                 api_key=resolved_key,
                 client_holder=client_holder,
                 content_parts=content_parts,
@@ -521,17 +647,44 @@ def _synthesize_block_gemini(
                 unique_speakers=unique_speakers,
                 voices_cfg=voices_cfg,
                 progress_label=progress_label or key,
+                service_tier="flex",
             )
-            tmp = cached_wav.with_suffix(".wav.tmp")
-            tmp.write_bytes(wav_bytes)
-            tmp.replace(cached_wav)
-            raw_wav_path.write_bytes(wav_bytes)
-            if progress_label:
-                elapsed = time.monotonic() - t0
+            _save_and_record(wav_bytes, usage_info, "flex")
+            return
+        except Exception as exc:  # noqa: BLE001
+            last_err = exc
+            elapsed = time.monotonic() - t0
+            if _is_non_retryable_tts_error(exc) and not _is_flex_unsupported_error(exc):
                 print(
-                    f"[TTS {progress_label}] done ({elapsed:.1f}s, {len(wav_bytes) / 1024:.0f} KB)",
+                    f"  [TTS {progress_label or key} non-retryable error after {elapsed:.1f}s] "
+                    f"{type(exc).__name__}: {exc}",
                     flush=True,
                 )
+                raise RuntimeError(f"Gemini TTS non-retryable error: {exc}") from exc
+            if usage_tracker is not None:
+                usage_tracker["flex_fallbacks"] = int(usage_tracker.get("flex_fallbacks", 0)) + 1
+            print(
+                f"  [TTS {progress_label or key} flex attempt failed after {elapsed:.1f}s] "
+                f"{type(exc).__name__}: {exc}; falling back to standard tier...",
+                flush=True,
+            )
+            time.sleep(3.0)
+
+    max_attempts = 2 if len(block) > 1 else 4
+    for attempt in range(max_attempts):
+        try:
+            wav_bytes, usage_info = _call_gemini_tts_once(
+                api_key=resolved_key,
+                client_holder=client_holder,
+                content_parts=content_parts,
+                speaker_configs=speaker_configs,
+                block=block,
+                unique_speakers=unique_speakers,
+                voices_cfg=voices_cfg,
+                progress_label=progress_label or key,
+                service_tier="standard",
+            )
+            _save_and_record(wav_bytes, usage_info, "standard")
             return
         except Exception as exc:  # noqa: BLE001
             last_err = exc
@@ -575,6 +728,8 @@ def _synthesize_block_gemini(
                 part_a_path,
                 progress_label=f"{progress_label}a" if progress_label else "",
                 api_key=resolved_key,
+                service_tier=service_tier,
+                usage_tracker=usage_tracker,
             )
             _synthesize_block_gemini(
                 client_holder,
@@ -583,6 +738,8 @@ def _synthesize_block_gemini(
                 part_b_path,
                 progress_label=f"{progress_label}b" if progress_label else "",
                 api_key=resolved_key,
+                service_tier=service_tier,
+                usage_tracker=usage_tracker,
             )
             merged_wav = _concat_wav_bytes([part_a_path.read_bytes(), part_b_path.read_bytes()])
             tmp = cached_wav.with_suffix(".wav.tmp")
@@ -800,13 +957,18 @@ def _probe_mp3_duration(ffmpeg_exe: str, mp3_path: Path) -> float | None:
     return None
 
 
-def _run_dry_run(episode: dict[str, Any], tts_engine: str) -> None:
+def _run_dry_run(
+    episode: dict[str, Any],
+    tts_engine: str,
+    service_tier: str = DEFAULT_GEMINI_SERVICE_TIER,
+) -> None:
     """Validate 2-speaker block chunking, voice mappings, and estimated API request count."""
     voices = episode["meta"]["voices"]
     total_blocks = 0
     total_lines = 0
     total_chars = 0
-    print(f"=== DRY RUN ({tts_engine.upper()}) : {episode['meta']['episode_date']} ===")
+    tier_desc = f", tier={service_tier}" if tts_engine == "gemini" else ""
+    print(f"=== DRY RUN ({tts_engine.upper()}{tier_desc}) : {episode['meta']['episode_date']} ===")
     for seg in episode["segments"]:
         lines = seg["lines"]
         blocks = _group_lines_into_blocks(lines) if tts_engine == "gemini" else [[l] for l in lines]
@@ -829,20 +991,43 @@ def _run_dry_run(episode: dict[str, Any], tts_engine: str) -> None:
     print(f"\nSummary: {total_lines} lines | {total_chars} display chars | {total_blocks} TTS requests (RPD-safe <= 100)")
 
 
+def _compute_usage_summary(usage_tracker: dict[str, Any]) -> dict[str, Any]:
+    """Summarize tracked Gemini TTS token usage and estimated post-promo list cost."""
+    total_in = int(usage_tracker.get("flex_input_tokens", 0)) + int(usage_tracker.get("standard_input_tokens", 0))
+    total_out = int(usage_tracker.get("flex_output_tokens", 0)) + int(usage_tracker.get("standard_output_tokens", 0))
+    est_usd = (
+        int(usage_tracker.get("flex_input_tokens", 0)) * GEMINI_TTS_USD_PER_1M_INPUT["flex"]
+        + int(usage_tracker.get("flex_output_tokens", 0)) * GEMINI_TTS_USD_PER_1M_OUTPUT["flex"]
+        + int(usage_tracker.get("standard_input_tokens", 0)) * GEMINI_TTS_USD_PER_1M_INPUT["standard"]
+        + int(usage_tracker.get("standard_output_tokens", 0)) * GEMINI_TTS_USD_PER_1M_OUTPUT["standard"]
+    ) / 1_000_000.0
+    est_jpy = est_usd * ESTIMATED_JPY_PER_USD
+    return {
+        **usage_tracker,
+        "total_input_tokens": total_in,
+        "total_output_tokens": total_out,
+        "estimated_list_usd": round(est_usd, 6),
+        "estimated_list_jpy": round(est_jpy, 2),
+    }
+
+
 def build_episode(
     episode_json_path: Path,
     tts_engine: str = "gemini",
     bitrate: str = "112k",
     dry_run: bool = False,
+    service_tier: str = DEFAULT_GEMINI_SERVICE_TIER,
 ) -> dict[str, Any] | None:
     """Build complete stereo MP3 in docs/audio/ and manifest.json beside episode.json."""
+    if tts_engine == "gemini" and service_tier not in VALID_GEMINI_SERVICE_TIERS:
+        raise ValueError(f"Unsupported --service-tier {service_tier!r}; choose from {VALID_GEMINI_SERVICE_TIERS}")
     load_dotenv(ROOT_DIR / ".env")
     episode = json.loads(episode_json_path.read_text(encoding="utf-8"))
     meta = episode["meta"]
     voices = meta["voices"]
 
     if dry_run:
-        _run_dry_run(episode, tts_engine)
+        _run_dry_run(episode, tts_engine, service_tier=service_tier)
         return None
 
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
@@ -859,6 +1044,19 @@ def build_episode(
     cursor_smp = 0
     global_idx = 0
     total_requests = 0
+    usage_tracker: dict[str, Any] = {
+        "requested_service_tier": service_tier,
+        "cache_hits": 0,
+        "api_calls": 0,
+        "flex_calls": 0,
+        "standard_calls": 0,
+        "flex_fallbacks": 0,
+        "flex_input_tokens": 0,
+        "flex_output_tokens": 0,
+        "standard_input_tokens": 0,
+        "standard_output_tokens": 0,
+        "thought_tokens": 0,
+    }
 
     if tts_engine == "gemini":
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -869,9 +1067,11 @@ def build_episode(
                 file=sys.stderr,
             )
             sys.exit(1)
+        init_timeout, _ = _tier_timeouts(service_tier)
         client_holder: dict[str, Any] | None = {
-            "client": _create_gemini_tts_client(api_key),
+            "client": _create_gemini_tts_client(api_key, timeout_sec=init_timeout),
             "api_key": api_key,
+            "timeout_sec": init_timeout,
         }
         GEMINI_CACHE_DIR.mkdir(parents=True, exist_ok=True)
     else:
@@ -927,6 +1127,8 @@ def build_episode(
                         raw_wav,
                         progress_label=f"{total_requests}/{total_blocks} {seg['id']}#{blk_idx + 1}",
                         api_key=api_key,
+                        service_tier=service_tier,
+                        usage_tracker=usage_tracker,
                     )
                     mono = _resample_and_normalize(ffmpeg_exe, raw_wav, wav_44k)
                     raw_wav.unlink(missing_ok=True)
@@ -1098,20 +1300,26 @@ def build_episode(
 
     total_sec = round(mp3_dur if mp3_dur is not None else expected_sec, 3)
 
+    usage_summary = _compute_usage_summary(usage_tracker) if tts_engine == "gemini" else None
+    manifest_meta: dict[str, Any] = {
+        "title": meta["title"],
+        "subtitle": meta["subtitle"],
+        "episode_date": meta["episode_date"],
+        "episode_number": meta["episode_number"],
+        "output_filename": meta["output_filename"],
+        "tts_engine": tts_engine,
+        "tts_model": GEMINI_TTS_MODEL if tts_engine == "gemini" else "edge-tts",
+        "tts_service_tier": service_tier if tts_engine == "gemini" else None,
+        "tts_requests": total_requests,
+        "total_duration_sec": total_sec,
+        "total_duration_formatted": format_timestamp(total_sec),
+        "line_count": global_idx,
+    }
+    if usage_summary is not None:
+        manifest_meta["tts_usage"] = usage_summary
+
     manifest = {
-        "meta": {
-            "title": meta["title"],
-            "subtitle": meta["subtitle"],
-            "episode_date": meta["episode_date"],
-            "episode_number": meta["episode_number"],
-            "output_filename": meta["output_filename"],
-            "tts_engine": tts_engine,
-            "tts_model": GEMINI_TTS_MODEL if tts_engine == "gemini" else "edge-tts",
-            "tts_requests": total_requests,
-            "total_duration_sec": total_sec,
-            "total_duration_formatted": format_timestamp(total_sec),
-            "line_count": global_idx,
-        },
+        "meta": manifest_meta,
         "segments": timeline_segments,
     }
     manifest_path = episode_json_path.parent / "manifest.json"
@@ -1120,6 +1328,15 @@ def build_episode(
     print(f"\n=== Build Complete ===")
     print(f"MP3      : {output_mp3} ({output_mp3.stat().st_size / (1024 * 1024):.2f} MB)")
     print(f"Duration : {format_timestamp(total_sec)} ({total_sec:.2f}s) | Requests: {total_requests}")
+    if usage_summary is not None:
+        print(
+            f"TTS Usage: tier={service_tier} | api_calls={usage_summary['api_calls']} "
+            f"(flex={usage_summary['flex_calls']}, standard={usage_summary['standard_calls']}, "
+            f"fallbacks={usage_summary['flex_fallbacks']}, cache_hits={usage_summary['cache_hits']}) | "
+            f"tokens in={usage_summary['total_input_tokens']:,} / out={usage_summary['total_output_tokens']:,} "
+            f"/ thought={usage_summary['thought_tokens']:,} | "
+            f"est=${usage_summary['estimated_list_usd']:.4f} (約{usage_summary['estimated_list_jpy']:.1f}円)"
+        )
     return manifest
 
 
@@ -1138,6 +1355,12 @@ def main() -> None:
     parser.add_argument("episode", nargs="?", help="Path to episode.json")
     parser.add_argument("--latest", action="store_true", help="Build the newest episode directory")
     parser.add_argument("--tts-engine", choices=["gemini", "edge"], default="gemini")
+    parser.add_argument(
+        "--service-tier",
+        choices=list(VALID_GEMINI_SERVICE_TIERS),
+        default=DEFAULT_GEMINI_SERVICE_TIER,
+        help="Gemini API service tier (default: flex)",
+    )
     parser.add_argument("--bitrate", default="112k")
     parser.add_argument("--dry-run", action="store_true", help="Verify chunking and request counts without calling TTS API")
     args = parser.parse_args()
@@ -1152,6 +1375,7 @@ def main() -> None:
         tts_engine=args.tts_engine,
         bitrate=args.bitrate,
         dry_run=args.dry_run,
+        service_tier=args.service_tier,
     )
 
 

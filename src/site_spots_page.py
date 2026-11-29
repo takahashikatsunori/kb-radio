@@ -729,14 +729,6 @@ SPOTS_CSS = """
   font-size: 0.83rem;
   color: var(--forest-dark);
 }
-.spot-map-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem 0.7rem;
-  font-size: 0.81rem;
-  color: var(--muted);
-}
 .spot-map-note {
   padding: 0.68rem 0.88rem;
   border-radius: 10px;
@@ -1440,7 +1432,7 @@ def render_spot_detail_page(
             '</div>'
         )
 
-    # Location maps (wide ~1/25,000 + detail ~1/5,000 from kbt-2608 tiles)
+    # Location maps (wide + detail from kbt-2608 tiles)
     loc = dossier.get("location") if isinstance(dossier.get("location"), dict) else {}
     loc_maps = loc.get("maps") if isinstance(loc.get("maps"), dict) else {}
     wide_info = loc_maps.get("wide") if isinstance(loc_maps.get("wide"), dict) else {}
@@ -1450,29 +1442,22 @@ def render_spot_detail_page(
         lat_val = float(loc["lat"])
         lon_val = float(loc["lon"])
         conf_code = str(loc.get("confidence") or "high").strip().lower()
-        conf_badge = {
-            "high": ("is-open", "✅ 位置検証済み（建物・施設特定）"),
-            "medium": ("is-seasonal", "⚠️ 位置精度の補足あり（区画・周辺基準）"),
-            "area": ("is-limited", "📍 代表地点表示（散策路・複数拠点エリア）"),
-        }.get(conf_code, ("is-seasonal", "⚠️ 位置精度の補足あり"))
-        v_addr = str(loc.get("verified_address") or address_hint or area).strip()
-        v_method = str(loc.get("verification_method") or "").strip()
         acc_note = str(loc.get("accuracy_note") or "").strip()
         map_cards: list[str] = []
         if wide_info.get("src"):
             w_src = html.escape(f"../../{wide_info['src']}", quote=True)
             map_cards.append(
                 f'<figure class="spot-map-card" style="margin:0;">'
-                f'<img src="{w_src}" alt="{html.escape(name)} 広域地図（約1/25,000）" loading="lazy" />'
-                f'<figcaption class="spot-map-card-cap"><strong>広域マップ（約1/25,000）</strong>最寄り駅・主要幹線道路・周辺エリアとの位置関係</figcaption>'
+                f'<img src="{w_src}" alt="{html.escape(name)} 広域マップ" loading="lazy" />'
+                f'<figcaption class="spot-map-card-cap"><strong>広域マップ</strong></figcaption>'
                 f'</figure>'
             )
         if detail_info.get("src"):
             d_src = html.escape(f"../../{detail_info['src']}", quote=True)
             map_cards.append(
                 f'<figure class="spot-map-card" style="margin:0;">'
-                f'<img src="{d_src}" alt="{html.escape(name)} 詳細地図（約1/5,000）" loading="lazy" />'
-                f'<figcaption class="spot-map-card-cap"><strong>詳細マップ（約1/5,000）</strong>建物形状・周辺施設・消火栓／防火水槽</figcaption>'
+                f'<img src="{d_src}" alt="{html.escape(name)} 詳細マップ" loading="lazy" />'
+                f'<figcaption class="spot-map-card-cap"><strong>詳細マップ</strong></figcaption>'
                 f'</figure>'
             )
         note_cls = "spot-map-note is-warn" if conf_code != "high" else "spot-map-note"
@@ -1480,20 +1465,13 @@ def render_spot_detail_page(
         note_html = f'<div class="{note_cls}">{note_prefix}{html.escape(acc_note)}</div>' if acc_note else ""
         gmaps_url = html.escape(f"https://www.google.com/maps/search/?api=1&query={lat_val:.6f},{lon_val:.6f}", quote=True)
         osm_url = html.escape(f"https://www.openstreetmap.org/?mlat={lat_val:.6f}&mlon={lon_val:.6f}#map=17/{lat_val:.6f}/{lon_val:.6f}", quote=True)
-        method_html = f'<span>検証方法: {html.escape(v_method)}</span>' if v_method else ""
         map_section_html = (
             '<div class="card">'
             '<div class="section-head">'
-            '<h2>🗺️ スポット所在地マップ（広域 約1/25,000 ＆ 詳細 約1/5,000）</h2>'
-            '<span class="hint">kbt-2608 小平市防災タウンマップタイル使用</span>'
+            '<h2>🗺️ スポット所在地マップ</h2>'
             '</div>'
             '<div class="spot-map-wrap">'
             f'<div class="spot-map-grid">{"".join(map_cards)}</div>'
-            '<div class="spot-map-meta">'
-            f'<span class="spot-badge {conf_badge[0]}">{conf_badge[1]}</span>'
-            f'<span>📍 {html.escape(v_addr)}（{lat_val:.5f}, {lon_val:.5f}）</span>'
-            f'{method_html}'
-            '</div>'
             f'{note_html}'
             '<div class="spot-map-links">'
             '<div style="display:flex; flex-wrap:wrap; gap:0.42rem;">'
