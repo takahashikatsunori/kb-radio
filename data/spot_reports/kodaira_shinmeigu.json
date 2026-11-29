@@ -1,0 +1,120 @@
+{
+  "spot_id": "kodaira_shinmeigu",
+  "spot_name": "小平神明宮（小川村の総鎮守・ケヤキ参道）",
+  "category": "shrine_temple",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-11-29",
+  "last_checked_at": "2026-11-29",
+  "last_check_note": "通常参拝可能・ご祈願は前日まで予約制を確認｜1月『どんど焼』に向けた古札案内も掲載",
+  "operating_status": "open",
+  "operating_status_note": "通常参拝可能（青梅街道沿い無料駐車場約30台）。各種ご祈願は前日までの事前予約制。1月の小正月行事『どんど焼』も開催",
+  "official_urls": [
+    "https://kodaira-shinmeigu.jp/"
+  ],
+  "curated_highlights": [
+    "寛文元年（1661年）に小川村の開拓に伴って創建された歴史ある総鎮守（小平市小川町1-2573）",
+    "青梅街道から真っ直ぐ続く石畳参道の両脇に大ケヤキ・エノキがそびえ、鎮守の森が四季を彩る",
+    "毎年1月の小正月行事『どんど焼』では、しめ縄・門松の焚き上げと参拝者への『まゆ玉餅』配布で親しまれる"
+  ],
+  "story_angles": [
+    "新年・どんど焼に向けて考える、地域の火の行事と火災予防・消火体制",
+    "江戸時代からの小川村開拓の歴史と、広い境内の鎮守の森がもたらす地域の安心感"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の新田鎮守をめぐる—小平神明宮と青梅街道の記憶",
+    "reason": "1月の初詣・どんど焼と組み合わせ、小川寺・熊野宮など江戸開拓の古社寺特集へ発展できる。"
+  },
+  "editorial_essay": {
+    "lead": "青梅街道沿いにまっすぐ伸びるケヤキの参道と、静かな鎮守の森。1661年（寛文元年）に小川村の開拓とともに生まれた「小平神明宮」は、360年以上このまちを見守り続けています。",
+    "paragraphs": [
+      "東京都小平市小川町1-2573に鎮座する小平神明宮は、天照皇大神（大日孁貴尊）を祀る小川村の総鎮守です。青梅街道に面した入り口から本殿へと続く石畳の参道は、樹齢を重ねた大きなケヤキやエノキに守られ、一歩足を踏み入れるだけで街の喧騒から離れた清々しい空気に包まれます。境内には神楽殿や絵馬掛け、木灯籠が調和し、駐車場も約30台分備えられています。",
+      "各種ご祈願（お宮参り・七五三・安産祈願・厄除けなど）は前日までの事前予約制となっており、年明け1月の小正月には毎年伝統の「どんど焼」が行われます。旧年のしめ縄や門松を集めて焚き上げ、参拝者にまゆ玉餅が配られる神事は、地域の人々が集い無病息災を祈る冬の風物詩。火を扱う行事だからこそ、安全な距離や消火の準備という防災の視点も忘れずに受け継がれています。"
+    ],
+    "editor_note": "青梅街道のすぐ脇にこれほど立派な鎮守の森とケヤキ並木が残っているのは小平の宝ですね。西の薬用植物園や東の小川寺・ふるさと村ともつながります。"
+  },
+  "connections": [
+    {
+      "spot_id": "yakuyo_botanical_garden",
+      "relation": "青梅街道・小平西部ライン",
+      "note": "東大和市駅近くの薬用植物園から青梅街道を東へ歩いて巡れる"
+    },
+    {
+      "spot_id": "ogawadera_temple",
+      "relation": "小川村開拓の歴史つながり",
+      "note": "小川九郎兵衛ゆかりの小川寺とともに小川新田の草創を物語る古刹・古社"
+    },
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "開拓の水と祈り",
+      "note": "玉川上水から分水を引き開拓を進めた先人たちの暮らしと鎮守"
+    }
+  ],
+  "next_research_leads": [
+    "2027年1月の初詣・古札納所設置期間および小正月『どんど焼』の公式開催日時発表"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-29",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "通常参拝可能・ご祈願は前日まで予約制を確認｜1月『どんど焼』に向けた古札案内も掲載",
+      "discoveries": [
+        "小平神明宮公式サイトおよび東京都神社庁案内にて、所在地（小平市小川町1-2573）、寛文元年（1661年）創建の由緒、通常参拝可能・無料駐車場約30台を確認。",
+        "安産・お宮参り・七五三・厄除け等のご祈願は前日までの事前予約制で受付中。",
+        "正月過ぎには仮設の『古札納所』が設けられ、1月の小正月行事として『どんど焼』（しめ縄・門松の焚き上げ、まゆ玉餅配布）を実施している旨が公式案内されている。"
+      ],
+      "seasonal_note": "晩秋のケヤキの落葉と冬の清冽な参道が美しく、これから師走・初詣・どんど焼へ向かう節目の季節。",
+      "disaster_tie_in": "冬の空気乾燥期における神事の火の取扱い・延焼防止意識と、地域の広い境内が持つコミュニティ拠点としての価値。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-29",
+        "method": "Antigravity search_web 一次情報二段階照合（小平神明宮公式サイト・東京都神社庁）",
+        "notes": "kodaira-shinmeigu.jp公式ページで所在地・ご祈願予約制・どんど焼・古札納所案内を確認し、東京都神社庁情報で由緒を照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平神明宮 公式ホームページ",
+          "url": "https://kodaira-shinmeigu.jp/"
+        }
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ケヤキの参道と小川村の総鎮守・小平神明宮",
+      "caption": "青梅街道から続く石畳の参道と一対の狛犬、色づく大ケヤキに包まれた拝殿。1661年創建の小川村の総鎮守が静かに地域を見守ります。",
+      "src": "assets/spots/kodaira_shinmeigu/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Kodaira Sinmeigu-1.jpg / Sinmeigu-3.jpg / Sinmeigu-9.jpg)",
+      "added_at": "2026-11-29"
+    }
+  ],
+  "location": {
+    "lat": 35.732564,
+    "lon": 139.449029,
+    "verified_address": "東京都小平市小川町1-2573",
+    "confidence": "high",
+    "verification_method": "OSM神社ノード(node/6135577812 小平神明宮) + 神社公式住所照合",
+    "accuracy_note": "青梅街道沿い・ケヤキ参道を持つ小平神明宮の境内付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_shinmeigu/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_shinmeigu/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  }
+}

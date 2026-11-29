@@ -1,0 +1,126 @@
+{
+  "spot_id": "yakuyo_botanical_garden",
+  "spot_name": "東京都薬用植物園",
+  "category": "museum_garden",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-11-29",
+  "last_checked_at": "2026-11-29",
+  "last_check_note": "冬期開園時間（10〜3月は9:00〜16:00）で通常開園中｜月曜休園・入園無料",
+  "operating_status": "open",
+  "operating_status_note": "10月〜3月は9:00〜16:00開園（4月〜9月は16:30まで）。毎週月曜（祝休日の場合は翌日／4・5月月曜は開園）および年末年始（12/29〜1/3）休園、入園無料",
+  "official_urls": [
+    "https://www.tmiph.metro.tokyo.lg.jp/lb_iyaku/plant/",
+    "https://www.city.kodaira.tokyo.jp/"
+  ],
+  "curated_highlights": [
+    "東京都健康安全研究センターが運営する入園無料の都立植物園で、小平市中島町21-1（東大和市駅近く）に所在",
+    "約1,600種の薬用・有用植物や漢方原料、温室の熱帯植物を観察でき、冬期（10〜3月）は9:00〜16:00の開園時間に切り替わる",
+    "12月29日〜1月3日の年末年始休園前、晩秋から初冬の実りや温室の植物を静かに楽しめる穴場"
+  ],
+  "story_angles": [
+    "冬の感染症シーズンに、生薬や植物の知恵と日頃の手洗い・健康備えを重ねて紹介",
+    "ガラス温室・高木を多く抱える植物園の安全管理と、隣接する玉川上水・小平監視所エリアの散策"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平で出会う1,600種の薬草と四季の温室",
+    "reason": "春のケシ開花期や夏のハーブ・漢方観察、冬の温室など季節ごとの植物トピックを追うと充実した年間企画になる。"
+  },
+  "editorial_essay": {
+    "lead": "東大和市駅のすぐそば、実は住所が小平市中島町にある「東京都薬用植物園」。入園無料で約1,600種もの薬草や熱帯植物に出会える、知られざる都立の緑の学び場です。",
+    "paragraphs": [
+      "青梅街道沿い、小平市の西端・中島町21-1に広がる東京都薬用植物園は、東京都健康安全研究センターが管理する都立の植物園です。園内には古くから漢方や民間薬に使われてきた薬用植物から、身近なハーブ、そして三角屋根が印象的な温室内の熱帯植物まで多彩な植物が整然と育てられています。入園無料ながら専門性の高い解説板が並び、歩くだけで植物の不思議に触れられます。",
+      "10月から3月までの冬期は開園時間が9:00〜16:00と30分短くなり、休園日は毎週月曜日（祝休日の場合は翌日）および12月29日〜1月3日です。冬の空気の中で温かな温室を覗いたり、古くから人々の暮らしと健康を支えてきた生薬の姿を見つめたりする時間は、体調を崩しやすい季節の養生や常備薬の見直しを考えるよいきっかけにもなります。"
+    ],
+    "editor_note": "駅名が「東大和市駅」なので市外と思われがちですが、正真正銘の小平市中島町。すぐ西隣の東京都水道局・小平監視所（立川市）との市境対比も面白いポイントです。"
+  },
+  "connections": [
+    {
+      "spot_id": "kodaira_kanshisyo",
+      "relation": "市境ご近所・西端ライン",
+      "note": "中島町のすぐ西隣（立川市幸町）にある水道施設で、市境の地理を学びながら巡れる"
+    },
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "玉川上水・自然散策",
+      "note": "中島町・小川町1丁目方面から玉川上水沿いへつながる緑の散策ルート"
+    },
+    {
+      "spot_id": "kodaira_shinmeigu",
+      "relation": "東大和市駅〜青梅街道ライン",
+      "note": "青梅街道沿いに東へ進めば小川村の総鎮守・小平神明宮へ至る"
+    }
+  ],
+  "next_research_leads": [
+    "年末年始休園（12/29〜1/3）明け・1月以降の冬咲きの花や温室植物トピック",
+    "春の園内特別公開やケシ開花期（4〜5月）の最新案内"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-29",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "冬期開園時間（10〜3月は9:00〜16:00）で通常開園中｜月曜休園・入園無料",
+      "discoveries": [
+        "東京都健康安全研究センターおよび小平市公式案内にて、小平市中島町21-1の東京都薬用植物園が通常開園中であることを確認（入園無料）。",
+        "10月〜3月の開園時間は9:00〜16:00（4月〜9月は9:00〜16:30）。休園日は毎週月曜日（祝休日の場合は翌日、ただし4月・5月の月曜は開園）と年末年始（12月29日〜1月3日）。",
+        "屋外の薬用植物区画とガラス温室が一体となっており、晩秋から初冬にかけても温室内で熱帯・亜熱帯植物を観察できる。"
+      ],
+      "seasonal_note": "11月末現在は冬期開園時間帯（〜16:00）。夕暮れが早いため午後早めの来園がおすすめ。",
+      "disaster_tie_in": "冬の健康管理や常備薬の期限チェックとあわせ、ガラス温室・樹木が多い施設ならではの強風・地震時安全意識を共有。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-29",
+        "method": "Antigravity search_web 一次情報二段階照合（東京都健康安全研究センター公式・小平市公式）",
+        "notes": "東京都健康安全研究センター公式植物園ページおよび小平市公式案内で開園時間（10〜3月は9:00〜16:00）・休園日・住所（小平市中島町21-1）・入園無料を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "東京都健康安全研究センター 公式（東京都薬用植物園）",
+          "url": "https://www.tmiph.metro.tokyo.lg.jp/lb_iyaku/plant/"
+        },
+        {
+          "title": "小平市公式ホームページ（東京都薬用植物園案内）",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "薬用植物が並ぶ花壇と三角屋根の温室",
+      "caption": "中島町の緑に囲まれた三角屋根のガラス温室と淡い緑色の屋根の展示棟。季節の薬草・ハーブの花壇沿いを歩きながら、入園無料で植物の知恵に出会えます。",
+      "src": "assets/spots/yakuyo_botanical_garden/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Tokyo Metropolitan Medicinal Plants Garden.JPG) ＋ 東京都健康安全研究センター公式写真 (echinacea06070411.jpg)",
+      "added_at": "2026-11-29"
+    }
+  ],
+  "location": {
+    "lat": 35.731873,
+    "lon": 139.434372,
+    "verified_address": "東京都小平市中島町21-1",
+    "confidence": "high",
+    "verification_method": "GSI住所検索(小平市中島町21番) + 東京都公式案内照合",
+    "accuracy_note": "東京都薬用植物園（小平市中島町21-1）の街区基準位置を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/yakuyo_botanical_garden/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/yakuyo_botanical_garden/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  }
+}

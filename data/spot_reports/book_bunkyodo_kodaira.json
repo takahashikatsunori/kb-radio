@@ -1,0 +1,110 @@
+{
+  "spot_id": "book_bunkyodo_kodaira",
+  "spot_name": "文教堂 小平店",
+  "category": "pet_book_zakka",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-11-29",
+  "last_checked_at": "2026-11-29",
+  "last_check_note": "文教堂 小平店（公式住所：仲町439）の営業を確認｜紙の地図や年末年始の手帳選びに活躍",
+  "operating_status": "open",
+  "operating_status_note": "年中無休・10:00〜22:00（※時短営業により10:00〜21:00の場合あり）。公式所在地は小平市仲町439（あかしあ通り沿い）",
+  "official_urls": [
+    "https://www.bunkyodo.co.jp/"
+  ],
+  "curated_highlights": [
+    "旧オリオン書房小平店が2024年に閉店したあとも、小平駅〜青梅街道駅圏で書籍・児童書・地図・文具を届ける貴重な大型書店",
+    "公式登録住所は東京都小平市仲町439（あかしあ通り沿い、小平駅・青梅街道駅圏・駐車場あり）",
+    "紙の地図や防災実用書、子どもたちの冬の読み物や来年の手帳・カレンダー選びに頼れる"
+  ],
+  "story_angles": [
+    "停電時にも読める紙の地図・防災ハンドブックの家庭備蓄と、本棚の転倒防止対策",
+    "地域の街の本屋さんが子どもや高齢者の居場所・情報接点になる価値"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の『本屋さん』めぐり（文教堂・リブロ・草舟あんとす号・BOOKOFF）",
+    "reason": "市内の個性ある書店・古書店をまとめて紹介すると、読書と防災の知識をつなぐ良い特集になる。"
+  },
+  "editorial_essay": {
+    "lead": "あかしあ通り近くの「文教堂 小平店」は、小平駅・青梅街道駅エリアで本から文房具、地図、児童書まで幅広く揃う、地域の心強い大型書店です。",
+    "paragraphs": [
+      "小平市仲町439に構える文教堂 小平店は、小平駅周辺の大型書店の閉店があった後も変わらず明かりを灯し続け、毎日の読書や調べものを支えています。公式サイト上では年中無休・10:00〜22:00（店舗運用により10:00〜21:00の時短営業の場合あり）として案内されており、仕事帰りや週末の家族連れにも立ち寄りやすい存在です。",
+      "スマートフォンが当たり前の時代ですが、災害で停電や通信障害が起きたとき、電源なしで開ける「紙の道路地図」や家庭向け防災マニュアル・応急手当の本は大きな安心材料になります。手帳やカレンダーが並ぶこの季節、家族で読みたい1冊と一緒に地域の紙の地図を見直したり、自宅の本棚に転倒防止の突っ張り棒や滑り止めを点検したりするきっかけにもぴったりです。"
+    ],
+    "editor_note": "基本データの地番メモ（仲町502）と異なり、文教堂公式の店舗登録住所は『小平市仲町439』でした。一次情報どおり正確に記録します。"
+  },
+  "connections": [
+    {
+      "spot_id": "nakamachi_terrace",
+      "relation": "仲町エリアの本と文化",
+      "note": "同じ仲町エリアにある図書館（仲町テラス）と町の本屋（文教堂）の素敵な組み合わせ"
+    },
+    {
+      "spot_id": "book_libro_hanakoganei",
+      "relation": "市内の書店仲間",
+      "note": "花小金井のリブロとともに市内の新刊書店文化を支える"
+    },
+    {
+      "spot_id": "book_kusabune_antosu",
+      "relation": "小平の個性派書店ネットワーク",
+      "note": "総合書店の文教堂と植物専門古書店・草舟あんとす号それぞれの魅力"
+    }
+  ],
+  "next_research_leads": [
+    "年末年始の文教堂 小平店の短縮営業・営業時間（10:00〜21:00固定か22:00かの最新確認）"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-29",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "文教堂 小平店（公式住所：仲町439）の営業を確認｜紙の地図や年末年始の手帳選びに活躍",
+      "discoveries": [
+        "文教堂公式サイトおよびhonto店舗案内にて、所在地が東京都小平市仲町439（TEL 042-343-9229）、年中無休・基本営業時間10:00〜22:00（短縮営業時10:00〜21:00）であることを確認。",
+        "書籍・コミック・児童書・地図・文具を取り扱う地域の総合書店として営業を継続している。"
+      ],
+      "seasonal_note": "11月末〜12月は来年の手帳・カレンダー・クリスマス絵本や冬の読書本選びで賑わう時期。",
+      "disaster_tie_in": "停電時に頼れる紙の地図・防災実用書の備えと、自宅本棚の転倒防止・落下対策の意識づけ。",
+      "excluded_unverified_claims": [
+        "企画上のメモ地番『仲町502』ではなく、文教堂公式サイト記載の『仲町439』を一次情報として採用。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-29",
+        "method": "Antigravity search_web 一次情報二段階照合（文教堂公式サイト・honto公式店舗情報）",
+        "notes": "bunkyodo.co.jp および honto.jp 店舗情報で正確な地番（仲町439）・電話番号・営業時間を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "株式会社文教堂 公式サイト",
+          "url": "https://www.bunkyodo.co.jp/"
+        }
+      ]
+    }
+  ],
+  "location": {
+    "lat": 35.729912,
+    "lon": 139.48735,
+    "verified_address": "東京都小平市仲町439",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(仲町439番地) + 文教堂公式店舗住所照合",
+    "accuracy_note": "あかしあ通り付近・仲町439番地の店舗所在地を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/book_bunkyodo_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/book_bunkyodo_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  }
+}

@@ -92,14 +92,14 @@
         "zoom": 14,
         "width": 768,
         "height": 512,
-        "scale_label": "広域 約1/25,000"
+        "scale_label": "広域"
       },
       "detail": {
         "src": "assets/spots/asupia_citizen_center/map_detail.png",
         "zoom": 17,
         "width": 864,
         "height": 576,
-        "scale_label": "詳細 約1/5,000"
+        "scale_label": "詳細"
       }
     }
   }

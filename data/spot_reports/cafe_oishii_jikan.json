@@ -1,0 +1,109 @@
+{
+  "spot_id": "cafe_oishii_jikan",
+  "spot_name": "Cafe おいしい時間（グリーンロード沿い・花と雑貨）",
+  "category": "gourmet_cafe",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-11-29",
+  "last_checked_at": "2026-11-29",
+  "last_check_note": "花小金井6丁目のグリーンロード沿いで営業中（10:00〜16:00／月・火・水定休※月祝営業）",
+  "operating_status": "open",
+  "operating_status_note": "営業時間10:00〜16:00、定休日：月・火・水（月曜祝日の場合は営業／木〜日中心の営業、最新営業日は公式HP・Instagramで確認）",
+  "official_urls": [
+    "https://hanakoganeicafe.info/"
+  ],
+  "curated_highlights": [
+    "小平グリーンロード沿い（小平市花小金井6-45-25、花小金井駅南口徒歩約7〜8分）に佇む小さな一軒家カフェ",
+    "ハンドドリップ珈琲や自家製スイーツ・スープおにぎりランチに加え、ドライフラワー販売や愛犬同伴OKのテラス席も人気",
+    "木・金・土・日（10:00〜16:00、月祝は営業）を基本に営業し、2階レンタルスペースやレッスンも実施"
+  ],
+  "story_angles": [
+    "小平グリーンロード約21kmの散歩途中にほっと一息つける地域コミュニティの居場所",
+    "ペット同伴可能テラスをきっかけにした散歩マナーや災害時ペット同行の話題"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平グリーンロード沿い『立ち寄りカフェ』散歩案内",
+    "reason": "グリーンロード周辺の個性豊かなカフェ・雑貨店とつなぐことで、四季のまち歩きガイドになる。"
+  },
+  "editorial_essay": {
+    "lead": "小平グリーンロードの緑を抜けた先、花小金井6丁目の住宅街にそっと寄り添う「Cafe おいしい時間」。珈琲の香りと季節のドライフラワーに包まれる小さなお店です。",
+    "paragraphs": [
+      "花小金井駅南口から歩いて約7〜8分、小平市花小金井6-45-25にある「Cafe おいしい時間」は、その名の通りゆったりとした時間の流れを楽しめるカフェです。丁寧なハンドドリップ珈琲や手作りスイーツ、スープおにぎりランチなどが味わえるほか、店内の色とりどりのドライフラワー雑貨やフラワーレッスン、2階のレンタルスペースなど、地域の暮らしに彩りを添える工夫が詰まっています。",
+      "営業時間は10:00〜16:00で、基本的には木・金・土・日曜日（月曜が祝日の場合は営業、火・水定休）に開かれています。テラス席では愛犬との同伴もできるため、グリーンロード散歩の合間の休憩場所としても親しまれています。普段から地域の人と顔なじみになれる小さなカフェは、街の安心感や日常の元気をそっと支えてくれる存在です。"
+    ],
+    "editor_note": "月・火・水が定休（月曜祝日は営業）で10〜16時の日中営業なので、公式HPやInstagramで月の営業カレンダーを確認してから散歩に組み込むのがおすすめです。"
+  },
+  "connections": [
+    {
+      "spot_id": "kodaira_green_road",
+      "relation": "グリーンロード沿い",
+      "note": "全周約21kmの散歩道の花小金井区間に沿って位置する休憩スポット"
+    },
+    {
+      "spot_id": "koganei_park_kodaira_side",
+      "relation": "花小金井南エリア散歩",
+      "note": "花小金井6丁目から玉川上水・小金井公園方面へとつながる緑のウォーキングコース"
+    },
+    {
+      "spot_id": "station_hanakoganei",
+      "relation": "花小金井駅南口徒歩圏",
+      "note": "花小金井駅南口からグリーンロードへ入る散策の入り口"
+    }
+  ],
+  "next_research_leads": [
+    "12月〜年末年始の営業カレンダー・冬季限定スイーツやクリスマスリース企画（公式HP・Instagram）"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-29",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "花小金井6丁目のグリーンロード沿いで営業中（10:00〜16:00／月・火・水定休※月祝営業）",
+      "discoveries": [
+        "Cafe おいしい時間 公式ホームページにて、所在地（小平市花小金井6-45-25）、営業時間10:00〜16:00、定休日（月・火・水／月曜祝日は営業）を確認。",
+        "ハンドドリップ珈琲や自家製スイーツ・ランチのほか、ドライフラワー販売・レッスン、2階レンタルスペース、愛犬同伴可能なテラス席を案内している。",
+        "臨時休業やイベント出店は公式HPおよび公式Instagram（@cafe_driedflower_oishiizikan）で告知されている。"
+      ],
+      "seasonal_note": "秋から冬にかけては店内のドライフラワー作品や温かいスープ・珈琲が心地よい季節。",
+      "disaster_tie_in": "グリーンロードの避難・散策動線上にある馴染みの居場所が、日頃の健康づくりと地域交流につながる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-29",
+        "method": "Antigravity search_web 一次情報二段階照合（Cafe おいしい時間 公式HP・こだいら観光地域情報）",
+        "notes": "公式ホームページ（hanakoganeicafe.info）で住所・営業時間・定休日・テラス席・ドライフラワー等の一次情報を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "Cafe おいしい時間 公式ホームページ",
+          "url": "https://hanakoganeicafe.info/"
+        }
+      ]
+    }
+  ],
+  "location": {
+    "lat": 35.727993,
+    "lon": 139.506851,
+    "verified_address": "東京都小平市花小金井6-45-25",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(花小金井6-45-25) + 公式HP住所照合",
+    "accuracy_note": "グリーンロード沿い花小金井6丁目の店舗所在番地を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/cafe_oishii_jikan/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/cafe_oishii_jikan/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  }
+}

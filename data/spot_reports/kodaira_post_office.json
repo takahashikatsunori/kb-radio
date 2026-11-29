@@ -1,0 +1,108 @@
+{
+  "spot_id": "kodaira_post_office",
+  "spot_name": "小平郵便局（ゆうゆう窓口・本局）",
+  "category": "public_institution",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-11-29",
+  "last_checked_at": "2026-11-29",
+  "last_check_note": "ゆうゆう窓口（平日7〜19時・土日祝7〜18時）および各窓口の通常営業を日本郵便公式で確認",
+  "operating_status": "open",
+  "operating_status_note": "ゆうゆう窓口は平日7:00〜19:00、土日祝7:00〜18:00。郵便窓口は平日9:00〜19:00（土曜9:00〜15:00、日祝休）、貯金・保険窓口は平日9:00〜16:00",
+  "official_urls": [
+    "https://www.post.japanpost.jp/cgi-shiten_search/shiten_view.php?id=499"
+  ],
+  "curated_highlights": [
+    "小平市小川東町5-16-1にある市内郵便ネットワークの中核本局",
+    "ゆうゆう窓口が平日7:00〜19:00・土日祝7:00〜18:00まで開いており、不在票の受取や急ぎの発送に便利",
+    "都内トップクラスの数を誇る『丸ポストのまち小平』の集配・郵便文化を支える存在"
+  ],
+  "story_angles": [
+    "災害発生時の郵便物取扱特例・避難先への郵便転送など、生活再建に欠かせない郵便インフラ",
+    "年賀状受付が始まる12月に向けて、地域の丸ポストをめぐる楽しみ"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "丸ポストと小平郵便局—暮らしを運ぶ赤いネットワーク",
+    "reason": "ルネこだいら前の日本一大きい丸ポストや市内の丸ポストめぐりと連動して紹介できる。"
+  },
+  "editorial_essay": {
+    "lead": "新小平駅と萩山駅のあいだ、小川東町5丁目の「小平郵便局」は、たくさんの丸い郵便ポストが現役で働く「丸ポストのまち小平」の心臓部です。",
+    "paragraphs": [
+      "〒187-8799 東京都小平市小川東町5-16-1に位置する小平郵便局は、市内全域の集配拠点であると同時に、朝早くや週末にも利用できる「ゆうゆう窓口」を備えた頼もしい本局です。日本郵便の公式案内によると、ゆうゆう窓口の営業時間は平日が7:00〜19:00、土曜日・日曜休日が7:00〜18:00。郵便窓口（平日9:00〜19:00／土曜9:00〜15:00）や貯金・保険窓口（平日9:00〜16:00）、ATM（平日・土曜8:00〜21:00／日祝8:00〜20:00）とともに、暮らしのインフラを支えています。",
+      "普段は荷物の受け取りや年賀状の準備で利用する郵便局ですが、実は災害時にも避難先への郵便物転送や非常時の各種特例対応など、生活と連絡を守る大切なライフラインになります。12月の慌ただしい季節を前に、営業時間を確認しつつ街角の丸ポストにも目を向けてみたくなります。"
+    ],
+    "editor_note": "『ゆうゆう窓口が土日祝も朝7時から夕方6時まで開いている』と知っておくと、平日の受け取りが難しいリスナーさんにとても役立ちます。"
+  },
+  "connections": [
+    {
+      "spot_id": "giant_round_post",
+      "relation": "丸ポスト文化の本局と象徴",
+      "note": "ルネこだいら前の日本一大きい丸ポストをはじめ市内の丸ポスト網とつながる本局"
+    },
+    {
+      "spot_id": "station_ogawa_shinkodaira_ome",
+      "relation": "新小平駅・萩山駅エリア",
+      "note": "小川東町の鉄道結節点エリアから歩いて立ち寄りやすい立地"
+    },
+    {
+      "spot_id": "daiichipan_if_outlet",
+      "relation": "小川東町3〜5丁目ご近所",
+      "note": "第一屋製パン小平工場と近接する小川東町の生活・産業エリア"
+    }
+  ],
+  "next_research_leads": [
+    "12月中旬からの年賀状受付開始・年末年始のゆうゆう窓口およびATM稼働時間（日本郵便公式確認）"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-29",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "ゆうゆう窓口（平日7〜19時・土日祝7〜18時）および各窓口の通常営業を日本郵便公式で確認",
+      "discoveries": [
+        "日本郵便公式サイト（小平郵便局案内ページ id=499）にて、所在地（小平市小川東町5-16-1）とゆうゆう窓口営業時間（平日7:00〜19:00／土日祝7:00〜18:00）を確認。",
+        "郵便窓口は平日9:00〜19:00・土曜9:00〜15:00（日祝休）、貯金・保険窓口は平日9:00〜16:00、ATMは平日・土曜8:00〜21:00／日祝8:00〜20:00で運用中。"
+      ],
+      "seasonal_note": "12月の歳暮配送や年賀状シーズンに向けて窓口・ゆうゆう窓口の活用が増える時期。",
+      "disaster_tie_in": "災害時の避難先への郵便物転送届や為替・通帳の非常時取扱いなど、郵便局が担う暮らしのライフライン機能を確認。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-29",
+        "method": "Antigravity search_web 一次情報二段階照合（日本郵便公式店舗検索）",
+        "notes": "post.japanpost.jp の小平郵便局公式ページ（id=499）で所在地・ゆうゆう窓口ほか各窓口の営業時間を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "日本郵便公式（小平郵便局）",
+          "url": "https://www.post.japanpost.jp/cgi-shiten_search/shiten_view.php?id=499"
+        }
+      ]
+    }
+  ],
+  "location": {
+    "lat": 35.733373,
+    "lon": 139.47214,
+    "verified_address": "東京都小平市小川東町5-16-1",
+    "confidence": "high",
+    "verification_method": "OSM施設建物(way/1426821267 小平郵便局) + 日本郵便公式住所照合",
+    "accuracy_note": "小川東町5丁目の小平郵便局本局建物を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_post_office/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_post_office/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  }
+}
