@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第9回・2026-11-30（月曜日）朝7時号 ― 小川東町ブリヂストン免震ゴム＆小平警察署から学ぶ！耐震等級1・2・3と筋交い・ホールダウン金物、自宅の耐震診断ガイド",
+    "episode_date": "2026-11-30",
+    "episode_number": 9,
+    "output_filename": "kodaira_radio_20261130.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 17,
+    "total_duration_sec": 656.78,
+    "total_duration_formatted": "10:57",
+    "line_count": 39,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 17,
+      "flex_calls": 17,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2510,
+      "flex_output_tokens": 15845,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2510,
+      "total_output_tokens": 15845,
+      "estimated_list_usd": 0.14386,
+      "estimated_list_jpy": 22.73
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "11月最終日の朝7時＆小平のお天気・地震情報",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 93.77,
+      "duration_sec": 93.77,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年11月30日、月曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第9回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 16.159,
+          "duration_sec": 11.159
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。11月最終日、今朝の小平は真っ青な快晴ですが、放射冷却できりっと冷えましたね。",
+          "start_sec": 16.159,
+          "end_sec": 26.548,
+          "duration_sec": 10.389
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ベランダに出たら寒くて思わず肩がすくんじゃいました！今朝のお天気と全国の地震情報をお願いします！",
+          "start_sec": 26.548,
+          "end_sec": 35.782,
+          "duration_sec": 9.234
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は快晴、気温3.1度、湿度68パーセント。今日は一日快晴で最高13.3度、最低2.3度、降水確率0パーセントです。寒暖差が約11度あるので重ね着でお出かけを。明日12月1日は快晴で18.5度まで上がる予報です。",
+          "start_sec": 35.782,
+          "end_sec": 57.715,
+          "duration_sec": 21.933
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "地震は11月19日に最大震度5弱だった熊本県天草・芦北地方周辺で揺れが続き、昨夜21時50分頃に天草灘で震度3、今朝3時28分も熊本地方で震度1。昨日は沖縄本島近海でも震度3がありました。いずれも津波の心配はありません。",
+          "start_sec": 58.055,
+          "end_sec": 79.769,
+          "duration_sec": 21.714
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "九州方面の方はまだ心配が続きますね。月曜の今日は約10分のレギュラー版！小川東町と小川町2丁目から、地震に強い建物のヒミツを学びましょう！",
+          "start_sec": 79.769,
+          "end_sec": 93.39,
+          "duration_sec": 13.621
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川東町「ブリヂストン」免震ゴム＆青梅街道沿い「小平警察署」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 93.77,
+      "speech_start_sec": 95.97,
+      "end_sec": 233.315,
+      "duration_sec": 139.545,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "平蔵さん、月曜日ってお休みの博物館が多いですけど、今日は月曜も開いているワクワクの企業ミュージアムに行くんですよね！",
+          "start_sec": 95.97,
+          "end_sec": 106.441,
+          "duration_sec": 10.471
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！小川東町3丁目、小川駅東口から徒歩約5分の「Bridgestone Innovation Gallery」です。月〜土曜の10時から16時、最終入館15時30分で、なんと入館無料・個人予約不要！日曜・祝日や年末年始、臨時休館日があるので、来館前に公式カレンダーをご確認ください。",
+          "start_sec": 106.441,
+          "end_sec": 132.077,
+          "duration_sec": 25.636
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "無料・予約不要で月曜も開いてるなんて最高！鉱山用の巨大なタイヤとか、今年の最新展示も見られるんでしたよね？",
+          "start_sec": 132.077,
+          "end_sec": 141.645,
+          "duration_sec": 9.568
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直径4メートル超クラスの巨大タイヤは圧巻ですよ。2024年新設の「Motorsport Gallery」に加え、今年8月に常設展の一部が刷新され、10月からは企画展「Formula E展」も開催中です。そしてタイヤ技術を応用した「免震ゴム」の展示も見どころなんですよ。",
+          "start_sec": 141.905,
+          "end_sec": 165.377,
+          "duration_sec": 23.472
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あれ、でもゴムって消しゴムみたいに柔らかいのに、巨大なビルを乗せたらぺちゃんこに潰れちゃいませんか？",
+          "start_sec": 165.377,
+          "end_sec": 174.136,
+          "duration_sec": 8.759
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "あはは、いい疑問ですね！実はゴムの塊ではなく、薄い天然ゴムと硬い鉄板を何層も交互に重ねた「積層ゴム」なんです。だから縦の重さにはびくともせず、横揺れだけを柔らかく受け流せます。館内ではその仕組みや建物を支える様子も学べるんですよ。",
+          "start_sec": 174.136,
+          "end_sec": 194.28,
+          "duration_sec": 20.144
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ゴムと鉄板のミルフィーユ！小平の技術が世界の建物を守ってて誇らしいです！ご近所の防災拠点も教えてください！",
+          "start_sec": 194.62,
+          "end_sec": 205.971,
+          "duration_sec": 11.351
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "青梅街道沿いの小川町2丁目、新小平駅徒歩約6分・青梅街道駅徒歩約8分の警視庁「小平警察署」です。小平全域の救出救助や交通規制の要で、震度6弱以上の大震災では青梅・新青梅街道も「緊急交通路」の指定予定路線になり一般車は通行不可に。避難は徒歩が基本ですね。",
+          "start_sec": 205.971,
+          "end_sec": 232.955,
+          "duration_sec": 26.984
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "岩城剛先生と学ぶ「耐震等級1・2・3」＆「筋交いとホールダウン金物」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 233.315,
+      "speech_start_sec": 235.815,
+      "end_sec": 417.39,
+      "duration_sec": 184.075,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは月曜テーマ「地震・建築・地盤」！耐震構造・地盤工学研究家の岩城剛先生です！おはようございます！",
+          "start_sec": 235.815,
+          "end_sec": 246.34,
+          "duration_sec": 10.525
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おはようございます、岩城です。先週ぶりですね！積層ゴムと小平警察署のお話、まさに今日のテーマに直結しますよ。",
+          "start_sec": 246.34,
+          "end_sec": 257.27,
+          "duration_sec": 10.93
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "前回の地盤や耐震・制震・免震から一歩進め、今日は「耐震等級1・2・3」と「筋交いとホールダウン金物」、自宅の耐震診断とリフォーム時強化を伺います。",
+          "start_sec": 257.57,
+          "end_sec": 271.932,
+          "duration_sec": 14.362
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "住宅性能表示制度の耐震等級は、建築基準法レベルの等級1が基準。数百年に一度の震度6強から7で倒壊しない水準です。等級2はその1.25倍で学校や病院など避難所クラス。最高ランクの等級3は1.5倍で、小平警察署のような防災拠点と同等クラスの強さなんです。",
+          "start_sec": 271.932,
+          "end_sec": 296.525,
+          "duration_sec": 24.593
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、等級3は警察署クラス！でも等級1でも建築基準法クリアなら、震度7が来てもそのまま住み続けられるんですよね？",
+          "start_sec": 296.865,
+          "end_sec": 307.799,
+          "duration_sec": 10.934
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "小春さん、そこが一番大事なポイント！等級1は「まず命を守るため1回の大地震で倒壊しない」最低限の基準なので、大きく損傷して住めなくなる場合もあります。2016年の熊本地震では震度7が2度連続しましたが、等級3の住宅の多くは大きな被害を免れて住み続けられたんです。",
+          "start_sec": 307.799,
+          "end_sec": 333.378,
+          "duration_sec": 25.579
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "「命を守る1」と「住み続けられる3」なんですね！では木造住宅の「筋交いとホールダウン金物」ってどんな役割ですか？",
+          "start_sec": 333.378,
+          "end_sec": 344.312,
+          "duration_sec": 10.934
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "割り箸の四角い枠は横から押すとぺしゃんこですが、斜めに1本「筋交い」を入れると三角形になり横揺れに踏ん張れます。ただ、踏ん張るほど端の柱を土台から上に引き抜く力が働くんです。",
+          "start_sec": 344.312,
+          "end_sec": 361.3,
+          "duration_sec": 16.988
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ！頑張って踏ん張ったせいで、柱がスポッと抜けちゃうんですか！？",
+          "start_sec": 361.6,
+          "end_sec": 367.635,
+          "duration_sec": 6.035
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "そう！そこで基礎と柱を長いボルトと金物でガッチリつなぐのが「ホールダウン金物」。2000年の法改正で明確に義務化され、熊本地震でも2000年基準を満たした木造は被害がぐっと少なかったんですよ。",
+          "start_sec": 367.635,
+          "end_sec": 384.675,
+          "duration_sec": 17.04
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今住んでいる木造住宅の診断や、リフォーム時の耐震強化のコツも教えてください。",
+          "start_sec": 384.995,
+          "end_sec": 391.991,
+          "duration_sec": 6.996
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "まず「耐震診断」で上部構造評点を知りましょう。1.0以上で一応倒壊しない、1.5以上で等級3相当です。リフォーム時は筋交いや構造用合板の壁をバランスよく増やし、金物補強や基礎補修、重い瓦屋根の軽量化を組み合わせるのが有効。外壁や水回り工事と同時なら足場代も抑えられますよ。",
+          "start_sec": 391.991,
+          "end_sec": 417.03,
+          "duration_sec": 25.039
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小平市の木造住宅耐震補助制度＆「かたり調査」にご注意",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 417.39,
+      "speech_start_sec": 419.59,
+      "end_sec": 531.37,
+      "duration_sec": 113.98,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "自宅や実家の耐震診断、受けたくなりました！平蔵さん、小平市の補助制度はどんな仕組みですか？",
+          "start_sec": 419.59,
+          "end_sec": 427.095,
+          "duration_sec": 7.505
+        },
+        {
+          "index": 1,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市の木造住宅耐震診断補助は、昭和56年5月31日以前着工の旧耐震だけでなく、平成12年5月31日以前の2階建て以下・在来軸組工法も対象で、費用の4分の3、上限15万円を補助します。さらに10月2日に受付再開した耐震改修補助も、評点1.0未満を1.0以上にする工事なら同じく平成12年5月以前まで対象で費用の2分の1、上限120万円、旧耐震の除却は上限50万円です。",
+          "start_sec": 427.375,
+          "end_sec": 465.55,
+          "duration_sec": 38.175
+        },
+        {
+          "index": 2,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "2000年5月以前の木造なら診断も改修も対象なんですね！じゃあ急いで業者さんに診断を申し込んで、領収書を出せばもらえますよね？",
+          "start_sec": 465.89,
+          "end_sec": 477.51,
+          "duration_sec": 11.62
+        },
+        {
+          "index": 3,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、ストップ！診断も改修も、必ず契約や着工の前に市へ相談・申請して交付決定を受けることが必須です。契約後は対象外！今年度の改修補助は完了報告が令和9年2月15日まで、予算到達次第終了なので、まず小平市 建築指導課 042-312-1145 へお電話ください。",
+          "start_sec": 477.51,
+          "end_sec": 502.411,
+          "duration_sec": 24.901
+        },
+        {
+          "index": 4,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "必ず契約前に建築指導課へ相談ですね！そういえば、耐震にまつわる詐欺への注意喚起も出ていますよね？",
+          "start_sec": 502.411,
+          "end_sec": 511.265,
+          "duration_sec": 8.854
+        },
+        {
+          "index": 5,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、「かたり調査」にご注意ください。国土交通省や東京都、小平市が一般家庭を戸別訪問して耐震アンケートを行うことはありません。不審な訪問があれば個人情報を答えず、建築指導課や小平警察署・代表 042-343-0110 へご相談を。",
+          "start_sec": 511.545,
+          "end_sec": 531.01,
+          "duration_sec": 19.465
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月1日（火）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 531.37,
+      "speech_start_sec": 533.57,
+      "end_sec": 656.285,
+      "duration_sec": 124.915,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！岩城先生、警察署クラスの耐震等級3やホールダウン金物のお話、本当に分かりやすかったです！ありがとうございました！",
+          "start_sec": 533.57,
+          "end_sec": 545.357,
+          "duration_sec": 11.787
+        },
+        {
+          "index": 1,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "こちらこそ！まずはご自宅の築年数チェック、そしてブリヂストンの免震ゴムもぜひ間近で見てみてくださいね。",
+          "start_sec": 545.357,
+          "end_sec": 554.605,
+          "duration_sec": 9.248
+        },
+        {
+          "index": 2,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①小川東町ブリヂストンの免震ゴムと青梅街道の緊急交通路。②耐震等級1・2・3の違いと、筋交い・ホールダウン金物の連携。③小平市の耐震補助は2000年5月以前の木造も対象で契約前申請必須、戸別訪問のかたり調査に注意。",
+          "start_sec": 554.905,
+          "end_sec": 578.727,
+          "duration_sec": 23.822
+        },
+        {
+          "index": 3,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月1日火曜の予告です！朝7時の平日10分レギュラー版、テーマは「気象・水害・都市河川」、ゲストは雨宮栞さん！「湿度・実効湿度と乾燥注意報」と「気象庁キキクル（危険度分布）」を学びますよ！",
+          "start_sec": 578.727,
+          "end_sec": 598.31,
+          "duration_sec": 19.583
+        },
+        {
+          "index": 4,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは火曜開館の市内最西部・中島町めぐり！入園無料の「東京都薬用植物園」（9時〜16時・月曜休園）で冬の薬草・温室植物に親しみ、清掃工場の余熱で温まる無料のエコ温浴「こもれびの足湯」（9時30分〜16時・木曜定休）でぽかぽか温まる初冬さんぽをお届けします。",
+          "start_sec": 598.59,
+          "end_sec": 628.482,
+          "duration_sec": 29.892
+        },
+        {
+          "index": 5,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "薬用植物園にぽかぽか足湯、明日も楽しみー！まずは今日11月最終日、寒暖差に負けず元気に駆け抜けましょー！",
+          "start_sec": 628.482,
+          "end_sec": 640.169,
+          "duration_sec": 11.687
+        },
+        {
+          "index": 6,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "暖かい上着を羽織って、新しい一週間も笑顔でいってらっしゃい！お気をつけて！",
+          "start_sec": 640.169,
+          "end_sec": 648.485,
+          "duration_sec": 8.316
+        }
+      ]
+    }
+  ]
+}
