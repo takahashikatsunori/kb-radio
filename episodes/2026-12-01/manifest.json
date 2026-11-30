@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第10回・2026-12-01（火曜日）朝7時号 ― 中島町の薬用植物園＆こもれびの足湯めぐり！実効湿度と乾燥注意報、警戒レベル×キキクル色分け",
+    "episode_date": "2026-12-01",
+    "episode_number": 10,
+    "output_filename": "kodaira_radio_20261201.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 17,
+    "total_duration_sec": 702.88,
+    "total_duration_formatted": "11:43",
+    "line_count": 36,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 17,
+      "flex_calls": 17,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2655,
+      "flex_output_tokens": 16999,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2655,
+      "total_output_tokens": 16999,
+      "estimated_list_usd": 0.154318,
+      "estimated_list_jpy": 24.38
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "12月スタート＆第10回の朝7時・小平のお天気と最新地震情報",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 99.59,
+      "duration_sec": 99.59,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月1日、火曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第10回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 16.371,
+          "duration_sec": 11.371
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。今日から師走・12月、そして番組も第10回！今朝も真っ青な快晴ですね。",
+          "start_sec": 16.371,
+          "end_sec": 26.173,
+          "duration_sec": 9.802
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "2ケタ突入うれしいー！今朝の小平のお天気と、最新の地震情報をお願いします！",
+          "start_sec": 26.173,
+          "end_sec": 33.427,
+          "duration_sec": 7.254
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は快晴、気温4.9度、湿度80パーセント。今日は一日快晴で最高18.4度、最低4.5度、降水確率0パーセントです。寒暖差が約14度あるので重ね着でお出かけを。明日2日水曜は晴れ時々曇り・最高16.9度で降水確率43パーセントの予報です。",
+          "start_sec": 33.427,
+          "end_sec": 58.325,
+          "duration_sec": 24.898
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "地震は昨日30日昼12時8分頃、アリューシャン列島ラット諸島でマグニチュード7.5があり、日本沿岸に「津波予報・若干の海面変動」が出ましたが国内被害の心配はありませんでした。国内では昨夜19時10分頃に茨城県北部で震度2、29日夜に天草灘で震度3があり、いずれも津波の心配なしです。",
+          "start_sec": 58.665,
+          "end_sec": 86.689,
+          "duration_sec": 28.024
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "遠い海の大地震でも津波予報が届くんですね。火曜の今日は約10分レギュラー版！中島町さんぽと雨宮栞さんの気象防災をお届けします！",
+          "start_sec": 86.689,
+          "end_sec": 99.21,
+          "duration_sec": 12.521
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "中島町初冬さんぽ！「東京都薬用植物園」＆余熱でぽかぽか「こもれびの足湯」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 99.59,
+      "speech_start_sec": 101.79,
+      "end_sec": 265.17,
+      "duration_sec": 165.58,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "平蔵さん！小平最西部の中島町めぐり、まずは「東京都薬用植物園」ですね！あれっ、東大和市駅のすぐそばですけど、東大和市じゃなくて小平市なんですか？",
+          "start_sec": 101.79,
+          "end_sec": 117.628,
+          "duration_sec": 15.838
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "あはは、実は住所が小平市中島町21-1、西武拝島線・東大和市駅から徒歩約2分の立派な小平市内スポットなんです！東京都健康安全研究センターが運営する都立植物園で、入園は無料ですよ。",
+          "start_sec": 117.628,
+          "end_sec": 137.206,
+          "duration_sec": 19.578
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "駅前で入園無料はうれしい！火曜の今日は開園してますよね？12月の見どころも教えてください！",
+          "start_sec": 137.206,
+          "end_sec": 147.105,
+          "duration_sec": 9.899
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、休園日は毎週月曜（祝日の場合は翌平日）と12月29日から1月3日なので今日は開園中！10月から3月は9時から16時です。約1,600種の薬用植物を育てていて、12月は屋外のサザンカやマンリョウの実のほか、三角屋根の温室でアロエやカカオ、バナナなどの熱帯植物、冷房室で寒冷地の薬草も楽しめます。薬事資料館の生薬標本や有毒植物の展示も必見ですよ。",
+          "start_sec": 147.385,
+          "end_sec": 182.93,
+          "duration_sec": 35.545
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬のぽかぽか温室、最高！そして歩いて行けるもう1つの楽しみが「こもれびの足湯」ですよね！",
+          "start_sec": 183.25,
+          "end_sec": 191.922,
+          "duration_sec": 8.672
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！中島町3-5、東大和市駅徒歩約10分の「小平・村山・大和衛生組合」にある無料足湯です。深さ250メートルの井戸水を隣のごみ焼却施設の余熱で温め、舗装も雨水を地下に浸透させるエコ仕様！六角形やS字型の足湯に手湯・足つぼもあり、武蔵野美術大学の学生がデザインした300円の手ぬぐいも販売しています。",
+          "start_sec": 191.922,
+          "end_sec": 221.487,
+          "duration_sec": 29.565
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "焼却余熱に雨水浸透まで、街に優しいですね！営業時間と休場日、それになにか冬のイベントもありますか？",
+          "start_sec": 221.487,
+          "end_sec": 231.145,
+          "duration_sec": 9.658
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "10月から2月は9時30分から16時、休場日は毎週木曜（祝日の場合は翌平日）と12月29日から1月3日、焼却施設点検日です。一般駐車場はないので徒歩や電車で、タオル持参＆念のためHP確認を。さらに昨日発表された最新情報ですが、冬至にあわせ12月20日から22日の3日間、無料の「ゆず湯」も開催予定ですよ！",
+          "start_sec": 231.425,
+          "end_sec": 264.81,
+          "duration_sec": 33.385
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "雨宮栞さんと学ぶ「湿度・実効湿度と乾燥注意報」＆「警戒レベル×キキクル色分け」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 265.17,
+      "speech_start_sec": 267.67,
+      "end_sec": 470.575,
+      "duration_sec": 205.405,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは火曜テーマ「気象・水害・都市河川」！気象防災アドバイザーの雨宮栞さんです！おはようございます！",
+          "start_sec": 267.67,
+          "end_sec": 277.652,
+          "duration_sec": 9.982
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "おはようございます、雨宮栞です。先週ぶりですね！温室の湿度管理や足湯の雨水浸透舗装、今日の気象防災にぴったりなお話でした。",
+          "start_sec": 277.652,
+          "end_sec": 289.362,
+          "duration_sec": 11.71
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "雨宮さん、12月は乾燥シーズンですけど、今朝の小平は湿度80パーセントもありましたよね！じゃあ今日は一日中潤ってて乾燥の心配なしですか？",
+          "start_sec": 289.362,
+          "end_sec": 302.415,
+          "duration_sec": 13.053
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "小春さん、そこが冬の落とし穴なんです！普段の「相対湿度」は空気が含める水蒸気の最大量「飽和水蒸気量」に対する割合。朝4.9度の冷たい空気は「器」が小さいので80パーセントでも、晴れて日中18.4度まで上がると器が一気に広がり、水蒸気量が変わらなくても湿度は急降下してカラカラになるんですよ。",
+          "start_sec": 302.695,
+          "end_sec": 332.167,
+          "duration_sec": 29.472
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ、器が広がるだけで乾燥するんですね！では気象庁の「乾燥注意報」も昼間の最低湿度だけで決めるんですか？",
+          "start_sec": 332.167,
+          "end_sec": 342.94,
+          "duration_sec": 10.773
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "そこで使うのが「実効湿度」です！1日の「最小湿度」に加え、当日と前日以前の数日間の湿度を重み付けして木材の乾き具合を評価する指標なんです。晴れが続いた後に少し雨が降っても、木材の芯が乾いていれば火は燃え広がりやすい。小平を含む東京地方（多摩北部）では、最小湿度25パーセント以下・実効湿度50パーセント以下が乾燥注意報の大きな目安です。",
+          "start_sec": 343.22,
+          "end_sec": 374.415,
+          "duration_sec": 31.195
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お肌だけでなく家の木材の乾き具合まで見ているんですね！さらに先週名前が出た気象庁「キキクル（危険度分布）」と「5段階の警戒レベル」の関係も、晴れの今のうちにぜひ教えてください。",
+          "start_sec": 374.415,
+          "end_sec": 390.755,
+          "duration_sec": 16.34
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "はい！実は今年2026年5月29日から気象庁の防災気象情報が刷新され、警報の名前に「レベル3大雨警報」のように数字が付き、警戒レベル4相当の「危険警報」も新設されました。地図上で土砂・浸水・洪水の危険度を10分ごとに示すキキクルも、この5段階と連動しているんです。",
+          "start_sec": 391.035,
+          "end_sec": 418.121,
+          "duration_sec": 27.086
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "色の目安は、黄色「注意」がレベル2相当で避難行動の確認。赤「警戒」がレベル3相当で高齢者などの避難開始。紫「危険」がレベル4相当で、危険な場所から全員避難！そして一番上の黒が「災害切迫」のレベル5相当です。",
+          "start_sec": 418.121,
+          "end_sec": 439.257,
+          "duration_sec": 21.136
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "黄・赤・紫・黒！じゃあ一番ピンチな「黒」が出てから急いで外へ逃げればいいんですか？",
+          "start_sec": 439.257,
+          "end_sec": 447.67,
+          "duration_sec": 8.413
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "小春さん、それが一番危ないんです！「黒」はすでに災害が起きている可能性が極めて高く、外へ出る方が命に関わります。絶対に黒を待たず、遅くとも「紫・レベル4」で避難完了を！すでに外が危険なら2階など少しでも安全な場所へ移る判断も大切ですよ。",
+          "start_sec": 447.95,
+          "end_sec": 470.215,
+          "duration_sec": 22.265
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "12月の小平防災お知らせ！12月19日締切の無料市民講座＆冬の備え",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 470.575,
+      "speech_start_sec": 472.775,
+      "end_sec": 565.915,
+      "duration_sec": 95.34,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "「黒を待たず紫で全員避難」、絶対忘れません！平蔵さん、12月に申し込める小平市の無料防災講座も教えてください！",
+          "start_sec": 472.775,
+          "end_sec": 483.022,
+          "duration_sec": 10.247
+        },
+        {
+          "index": 1,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！中島町のお隣、小川町1丁目の「上宿公民館」で、来年1月15日・22日・28日に全3回の無料講座「整理収納の基本を学んで、安心安全な我が家を！」が開かれます。講師は住宅収納スペシャリストの伊藤美佳代さんで、第3回は在宅避難を見据えた備蓄品の整理収納！会場参加のほかZoom受講も選べて定員20人・多数抽選です。",
+          "start_sec": 483.022,
+          "end_sec": 512.273,
+          "duration_sec": 29.251
+        },
+        {
+          "index": 2,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ズーム受講もできて無料はありがたい！締切と申込方法はどうなっていますか？",
+          "start_sec": 512.273,
+          "end_sec": 518.98,
+          "duration_sec": 6.707
+        },
+        {
+          "index": 3,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "市内在住・在勤・在学の方が対象で、締切は12月19日土曜日。小平市ホームページの専用フォームか、上宿公民館 042-345-1164 へ（日・月・祝除く9時〜17時）。同じく12月19日締切で、気象防災アドバイザーの大野治夫さんによる無料講座「お天気からまなぶ！防災力向上講座」（来年1月20日・27日、窓口 042-341-0861）も受付中です。海沿い外出時の津波予報や冬の乾燥注意報とあわせ、平時の学びにぜひご活用を！",
+          "start_sec": 519.24,
+          "end_sec": 565.555,
+          "duration_sec": 46.315
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月2日（水）約13分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 565.915,
+      "speech_start_sec": 568.115,
+      "end_sec": 702.38,
+      "duration_sec": 136.465,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！雨宮さん、実効湿度と乾燥注意報、警戒レベル×キキクル色分けのお話、本当に分かりやすかったです！ありがとうございました！",
+          "start_sec": 568.115,
+          "end_sec": 579.415,
+          "duration_sec": 11.3
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "こちらこそ楽しかったです！12月の晴れ間は薬用植物園と足湯で温まりつつ、スマホにキキクルをブックマークしてくださいね。",
+          "start_sec": 579.415,
+          "end_sec": 589.22,
+          "duration_sec": 9.805
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①中島町の薬用植物園とこもれびの足湯（12月20〜22日はゆず湯！）で冬のエコさんぽ。②気温上昇で下がる相対湿度と実効湿度、東京地方の乾燥注意報基準（最小25パーセント・実効50パーセント以下）。③レベル4危険警報とキキクル色分けは「黒を待たず紫で全員避難」。12月19日締切の無料講座もチェックを。",
+          "start_sec": 589.52,
+          "end_sec": 625.885,
+          "duration_sec": 36.365
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月2日水曜の予告です！テーマは「火災・電気・特殊消防機材」、ゲストは火ノ原鉄平さん！さらにワクワク特集「イルミネーション輝く仲町から！冬の本屋さんぽ＆わが家の『火の用心』大掃除チェック」を追加した約13分拡大版でお届けしますよー！",
+          "start_sec": 626.225,
+          "end_sec": 647.814,
+          "duration_sec": 21.589
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "10月末から2月末まで正面入口にイルミネーションが灯る「なかまちテラス（仲町公民館・図書館）」と、あかしあ通り近くの大型書店「文教堂 小平店」（10時〜21時）を巡る読書＆大掃除じたく特集！火ノ原さんと「トラッキング現象（コンセントのホコリ火災）」と「冬の暖房器具（電気ストーブ・こたつ）安全ルール」を深掘りします。",
+          "start_sec": 647.814,
+          "end_sec": 676.478,
+          "duration_sec": 28.664
+        },
+        {
+          "index": 5,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "イルミネーションに本屋さんぽ、年末チェックまで楽しみー！まずは今日12月1日、寒暖差に気をつけて元気にスタートしましょー！",
+          "start_sec": 676.478,
+          "end_sec": 687.545,
+          "duration_sec": 11.067
+        },
+        {
+          "index": 6,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "師走の始まりも笑顔と安全で！今日も元気にいってらっしゃい！お気をつけて！",
+          "start_sec": 687.805,
+          "end_sec": 694.58,
+          "duration_sec": 6.775
+        }
+      ]
+    }
+  ]
+}
