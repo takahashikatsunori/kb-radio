@@ -1,0 +1,120 @@
+{
+  "spot_id": "bens_farm_kodaira",
+  "spot_name": "ベンズファーム（観光農園・収穫体験＆喫茶室）",
+  "category": "orchard_farm",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-11-30",
+  "last_checked_at": "2026-11-30",
+  "last_check_note": "季節の直売・収穫体験とトレーラー喫茶室（10〜16時・月曜雨天定休）を運営中",
+  "operating_status": "open",
+  "operating_status_note": "喫茶室は10:00〜16:00営業（月曜・雨天定休、畑や天候により臨時休園あり）。店頭のノボリ旗が営業の目印。季節作物の直売・収穫体験を実施（最新状況は公式HP・Instagram要確認）。",
+  "official_urls": [
+    "https://bensfarm.wixsite.com/bens-farm",
+    "https://www.tokyogrown.jp/",
+    "https://www.jatm.or.jp/"
+  ],
+  "curated_highlights": [
+    "鈴木町1-464に位置し、春〜初夏の花摘み・夏のブルーベリーやトウモロコシ・秋のサツマイモ掘りなど季節の収穫体験と直売を行う都市観光農園",
+    "農園内にはトレーラーを活用した喫茶室（10:00〜16:00・月曜と雨天定休）を併設し、自家製ブルーベリージュースなどを味わえる",
+    "店頭に立つノボリ旗が営業日の目印で、畑の生育・天候に合わせた丁寧な農園運営を続けている"
+  ],
+  "story_angles": [
+    "秋から冬に旬を迎えるサツマイモや根菜の保存性・蒸し料理など、災害時にも役立つ「土の恵みの備蓄力」",
+    "都市の農地が親子にもたらす体験の場と、地域に開かれたグリーンインフラの役割"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "鈴木町の畑とトレーラー喫茶室をめぐる四季の収穫暦",
+    "reason": "春の花摘み、夏のブルーベリー、秋のサツマイモ、冬の休息と季節の推移を連続記録することで年間農園特集になる。"
+  },
+  "editorial_essay": {
+    "lead": "小平市鈴木町の街並みの中に、季節ごとに彩りを変える畑と可愛らしいトレーラーの喫茶室があります。体験型の観光農園「ベンズファーム」は、土とふれあう楽しさを身近に届けてくれる場所です。",
+    "paragraphs": [
+      "小平市鈴木町1-464に広がるベンズファームでは、春から初夏にかけてキンギョソウやヒマワリの花摘み、夏にはブルーベリー摘み取りやとうもろこし、秋にはサツマイモ掘りなど、季節の巡りに合わせた収穫体験や野菜・果物の直売が行われてきました。農園に併設されたトレーラー利用の喫茶室は10:00〜16:00の営業で、月曜日および雨天の日がお休み（畑の状況により臨時休園あり）。店頭にノボリ旗が立っているのが営業のサインです。",
+      "収穫体験を通して出会うサツマイモなどの根菜類は、常温で日持ちがしやすく、災害時にもカセットコンロの蒸し料理や汁物で心強い食材になります。すぐ近くにはeggg Parkや小平の直売所も並んでいるため、晩秋の散歩では営業案内を公式ホームページやSNSで確認しながら立ち寄ってみるのがおすすめです。"
+    ],
+    "editor_note": "天候や作物の実りによって開園が変わる「自然のリズム」そのものが観光農園の魅力。ノボリ旗を見かけたときの嬉しさもひとしおです。"
+  },
+  "connections": [
+    {
+      "spot_id": "eggg_park_suzukicho",
+      "relation": "鈴木町1丁目・徒歩すぐの隣接地",
+      "note": "鈴木町1-464と1-466-23でごく至近距離にあり、セットで巡りやすい鈴木町の人気スポット"
+    },
+    {
+      "spot_id": "kodaira_roadside_stands",
+      "relation": "小平の直売・地場農産物ネットワーク",
+      "note": "市内各地の農家庭先直売所と同じく、小平の都市農業と季節の旬を伝える拠点"
+    },
+    {
+      "spot_id": "shimamura_blueberry_farm",
+      "relation": "小平のブルーベリー・観光農園仲間",
+      "note": "夏のブルーベリー摘み取り文化を支える市内の観光農園つながり"
+    }
+  ],
+  "next_research_leads": [
+    "冬期（12月〜2月）の喫茶室営業日程と冬野菜直売の有無",
+    "来春（3月〜5月）の春の花摘みや夏野菜植え付けに向けたイベント情報"
+  ],
+  "entries": [
+    {
+      "researched_at": "2026-11-30",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "季節の直売・収穫体験とトレーラー喫茶室（10〜16時・月曜雨天定休）を運営中",
+      "discoveries": [
+        "所在地は東京都小平市鈴木町1-464。JA東京むさしやTOKYO GROWNでも紹介される体験型観光農園。",
+        "併設のトレーラー喫茶室は10:00〜16:00営業、定休日は月曜日および雨天の日（畑の状況により臨時休園あり）。店頭のノボリ旗が営業日の目印。",
+        "春のキンギョソウ・初夏のヒマワリ花摘み、夏のブルーベリー（主に水・土・日午前など）、トウモロコシやサツマイモなど季節ごとの収穫体験・直売を展開している。"
+      ],
+      "seasonal_note": "晩秋から冬にかけては作物の端境期・冬野菜シーズンに移行するため、営業日や販売内容は公式HP・Instagramと店頭ノボリの確認が確実。",
+      "disaster_tie_in": "日持ちするサツマイモ・根菜の常温ストックや、親子で地域の農家・畑と顔なじみになっておく日常のつながり。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-30",
+        "method": "Antigravity search_web ＋ 公式サイト・JA/都農業サイト照合",
+        "notes": "ベンズファーム公式サイト（bensfarm.wixsite.com/bens-farm）、TOKYO GROWN、JA東京むさし（jatm.or.jp）にて所在地・喫茶室時間（10:00〜16:00）・定休日（月曜・雨天）・収穫品目を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "ベンズファーム 公式サイト",
+          "url": "https://bensfarm.wixsite.com/bens-farm"
+        },
+        {
+          "title": "JA東京むさし 公式ホームページ",
+          "url": "https://www.jatm.or.jp/"
+        },
+        {
+          "title": "TOKYO GROWN（東京都農林水産振興財団）",
+          "url": "https://www.tokyogrown.jp/"
+        }
+      ]
+    }
+  ],
+  "location": {
+    "lat": 35.72139,
+    "lon": 139.497726,
+    "verified_address": "東京都小平市鈴木町1-464",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(鈴木町1-464) + 公式サイト住所照合",
+    "accuracy_note": "鈴木町1-464の観光農園・喫茶室付近を示しています（天候・作柄により営業日のためノボリ旗をご確認ください）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/bens_farm_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/bens_farm_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  }
+}
