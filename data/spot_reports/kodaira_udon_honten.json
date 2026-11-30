@@ -111,5 +111,16 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "menu",
+      "title": "地粉の極太麺とアツアツ肉汁の「武蔵野うどん」",
+      "caption": "小平産小麦も練り込んだコシの強い自家製極太麺と、豚肉・油揚げ・ねぎたっぷりの温かい肉汁の一杯です。",
+      "src": "assets/spots/kodaira_udon_honten/hero.jpg",
+      "based_on": "小平うどん 公式サイト写真（IMG_6880-1038x305.jpg）",
+      "added_at": "2026-11-30"
+    }
+  ]
 }

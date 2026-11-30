@@ -103,5 +103,16 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "天然温泉「王様の湯」の露天岩風呂",
+      "caption": "花小金井の木立に囲まれた露天岩風呂と黒褐色の天然温泉。夕暮れの温かな湯けむりが旅情を誘います。",
+      "src": "assets/spots/osama_hanakoganei/hero.jpg",
+      "based_on": "おふろの王様 花小金井店 公式HP写真（img_bat1.webp）",
+      "added_at": "2026-11-30"
+    }
+  ]
 }

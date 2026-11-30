@@ -106,5 +106,16 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ハーツホン・ホール（本館）と中庭の芝生",
+      "caption": "登録有形文化財の本館（ハーツホン・ホール）と緑の芝生・花壇が調和する、小平の学びと緑のシンボルです。",
+      "src": "assets/spots/tsuda_university/hero.jpg",
+      "based_on": "津田塾大学公式キャンパス案内（honkan.jpg）＋ Wikimedia Commons: File:Tsudajukuuniv.JPG",
+      "added_at": "2026-11-30"
+    }
+  ]
 }

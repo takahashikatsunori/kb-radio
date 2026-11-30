@@ -118,5 +118,16 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "玉川上水と学園の玄関口・鷹の台駅",
+      "caption": "白い庇と温かい街灯が出迎える西武国分寺線・鷹の台駅。大学や公園へと続く穏やかな駅前の日常です。",
+      "src": "assets/spots/station_takanodai/hero.jpg",
+      "based_on": "Wikimedia Commons: File:Takanodai-STA Entrance.jpg (CC BY-SA 4.0)",
+      "added_at": "2026-11-30"
+    }
+  ]
 }

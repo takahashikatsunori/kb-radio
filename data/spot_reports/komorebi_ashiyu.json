@@ -106,5 +106,16 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "雑木林とゆずが香る「こもれびの足湯」",
+      "caption": "ごみ焼却の余熱を利用した曲線水路の足湯と木造東屋。冬はゆずが浮かぶ市民の憩いの場です。",
+      "src": "assets/spots/komorebi_ashiyu/hero.jpg",
+      "based_on": "小平・村山・大和衛生組合公式HP写真（komorebi_ashiyu.jpg）",
+      "added_at": "2026-11-30"
+    }
+  ]
 }

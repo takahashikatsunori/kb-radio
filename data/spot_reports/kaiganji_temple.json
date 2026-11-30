@@ -102,5 +102,16 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "木立の参道と小平市指定有形文化財・茅葺き山門",
+      "caption": "石畳の参道の先に静かに佇む海岸寺の茅葺き山門。木立と生垣に包まれた武蔵野の祈りの風景です。",
+      "src": "assets/spots/kaiganji_temple/hero.jpg",
+      "based_on": "Wikimedia Commons: File:Approach to the gate of Kaiganji temple, Kodaira, Tokyo, Japan.jpg (CC0)",
+      "added_at": "2026-11-30"
+    }
+  ]
 }
