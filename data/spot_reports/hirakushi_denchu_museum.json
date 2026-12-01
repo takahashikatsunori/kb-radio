@@ -1,0 +1,121 @@
+{
+  "spot_id": "hirakushi_denchu_museum",
+  "spot_name": "小平市平櫛田中彫刻美術館",
+  "category": "museum_garden",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "last_check_note": "企画展『福来（きた）る』（2026/11/27〜2027/2/14）を開催中！年末年始休館は12/27〜1/5",
+  "operating_status": "open",
+  "operating_status_note": "開館時間：10:00〜16:00（入館15:30まで）／入館料：一般300円・小中学生150円／休館日：火曜日（祝日の場合翌日）・年末年始（2026年12月27日〜2027年1月5日）・展示替え期間",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/kurashi/061/061404.html"
+  ],
+  "curated_highlights": [
+    "近代日本木彫の巨匠・平櫛田中が晩年を過ごした旧宅とアトリエ跡を公開する美術館",
+    "2026年11月27日(金)〜2027年2月14日(日)まで企画展『福来（きた）る』を開催中",
+    "耐震改修が行われた歴史的木造旧宅と緑豊かな日本庭園、一橋学園駅からの静かな散歩道が魅力"
+  ],
+  "story_angles": [
+    "冬から新春を寿ぐ企画展『福来る』の見どころと、12月26日までの年内開館案内",
+    "伝統的な木造住宅の耐震改修例から学ぶ、住まいと文化財の地震対策"
+  ],
+  "special_feature_potential": {
+    "ready": true,
+    "theme_idea": "木彫の巨匠・平櫛田中の旧宅と新春企画展『福来る』＆木造耐震の知恵",
+    "reason": "2026年11月27日開幕の企画展『福来る』が2月まで続き、年末年始〜新春にかけての目玉スポットとなるため。"
+  },
+  "editorial_essay": {
+    "lead": "一橋学園の静かな住宅街に佇む瓦屋根の木門と白壁。近代日本木彫の巨匠・平櫛田中（ひらくしでんちゅう）が107歳で没するまで暮らした旧宅・アトリエを受け継ぐ美術館です。",
+    "paragraphs": [
+      "学園西町1-7-5にある小平市平櫛田中彫刻美術館では、現在2026年11月27日（金）〜2027年2月14日（日）の会期で企画展『福来（きた）る』が開催されています。田中の彫刻や書、収集した美術コレクションから大黒・恵比寿や松などの縁起の良い図像が集まり、年末から新しい年へと向かう季節にぴったりの温かな展示が楽しめます（開館10:00〜16:00・入館15:30まで／一般300円・小中学生150円）。",
+      "美しい庭園に面した旧宅の木造建築は耐震改修が施されており、歴史的な木造建築の趣を残しながら安全に公開する工夫も見学の隠れた見どころです。休館日は火曜日と年末年始（2026年12月27日〜2027年1月5日）。お正月の福をひと足早く受け取りに、冬の木漏れ日の庭を訪れてみてはいかがでしょうか。"
+    ],
+    "editor_note": "瓦屋根の門をくぐると、学園都市のすぐそばとは思えないほど澄んだ静けさが広がります。縁側の向こうの庭と『福来る』展の縁起物で、心まで整うようです。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "平櫛田中彫刻美術館の瓦屋根門と旧宅の庭",
+      "caption": "白壁と黒木風の瓦屋根門の奥に、緑深い庭園と耐震改修された歴史的木造旧宅の縁側がのぞく穏やかな佇まいです。",
+      "src": "assets/spots/hirakushi_denchu_museum/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Kodaira Hirakushi Denchu Art Museum front.jpg / File:Kodaira hirakushi denchu art museum garden.JPG)",
+      "added_at": "2026-12-01"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "hitotsubashi_kodaira_campus",
+      "relation": "一橋学園西町の文化圏",
+      "note": "一橋大学小平国際キャンパスに隣接し、緑と歴史の落ち着いた散歩ルートで結ばれる"
+    },
+    {
+      "spot_id": "hitotsubashi_gakuenzaka_street",
+      "relation": "最寄り駅商店街",
+      "note": "一橋学園駅から学園坂商店会・南口商店会を抜けて美術館へ向かうまち歩きが楽しい"
+    },
+    {
+      "spot_id": "giant_round_post",
+      "relation": "小平の丸ポスト文化",
+      "note": "美術館入口付近にも小平名物の丸型ポストがあり、まちのアイコンとして親しまれる"
+    }
+  ],
+  "next_research_leads": [
+    "企画展『福来る』（〜2027年2月14日）の正月開館（1月6日〜）と冬イベント・ギャラリートーク有無",
+    "春先の庭園のしだれ梅（2〜3月）開花状況"
+  ],
+  "location": {
+    "lat": 35.717894,
+    "lon": 139.475469,
+    "verified_address": "東京都小平市学園西町1-7-5",
+    "confidence": "high",
+    "verification_method": "OSM施設POI(平櫛田中彫刻美術館) + GSI住所(学園西町1-7-5)照合",
+    "accuracy_note": "一橋大南通り沿いの小平市平櫛田中彫刻美術館（旧宅・展示館）を指しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/hirakushi_denchu_museum/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/hirakushi_denchu_museum/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-01"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-01",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "企画展『福来（きた）る』（2026/11/27〜2027/2/14）を開催中！年末年始休館は12/27〜1/5",
+      "discoveries": [
+        "企画展「福来（きた）る」が2026年11月27日（金）〜2027年2月14日（日）まで開催中。平櫛田中の彫刻・書や収集コレクションから大黒・恵比寿・松など「福」にまつわる作品を紹介。",
+        "開館時間は10:00〜16:00（入館は15:30まで）、入館料は一般300円・小中学生150円。",
+        "休館日は毎週火曜日（祝日の場合は翌日）、年末年始（2026年12月27日〜2027年1月5日）、展示替え期間。"
+      ],
+      "seasonal_note": "12月は『福来る』展の鑑賞に最適な季節。年内は12月26日（土）まで開館し、12月27日〜1月5日は休館。",
+      "disaster_tie_in": "旧宅の木造建築が耐震改修を経て保存・公開されており、古い木造住宅の耐震化や美術品・家財の転倒防止対策を考えるきっかけになる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-01",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市公式ホームページ）",
+        "notes": "小平市公式HP（061404.html）にて企画展「福来る」会期（11/27〜2/14）・開館時間・入館料・年末年始休館日を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市公式ホームページ（平櫛田中彫刻美術館・企画展「福来る」案内）",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/061/061404.html"
+        }
+      ]
+    }
+  ]
+}

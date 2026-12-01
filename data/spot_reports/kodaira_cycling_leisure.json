@@ -1,0 +1,125 @@
+{
+  "spot_id": "kodaira_cycling_leisure",
+  "spot_name": "グリーンロード・多摩湖サイクリング＆小平まち歩きレンタル周遊",
+  "category": "leisure",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "last_check_note": "2026年11月21日〜12月20日『ライドアラウンド in 多摩湖』（4市連携）開催中！シェアサイクルも活用可",
+  "operating_status": "open",
+  "operating_status_note": "狭山・境緑道（多摩湖自転車歩行者道）は通年24時間通行無料／2026年11月21日〜12月20日は北多摩4市連携『ライドアラウンド in 多摩湖』開催中／HELLO CYCLINGポート市内各所で利用可",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/kurashi/060/060905.html",
+    "https://www.city.nishitokyo.lg.jp/enjoy/sports/ivent/ivent_kaisai_tyushi/ridetour3.html",
+    "https://prtimes.jp/main/html/rd/p/000000022.000173839.html"
+  ],
+  "curated_highlights": [
+    "西東京市境〜小平市内を貫き東大和市（多摩湖）へ真っすぐ延びるフラットな『狭山・境緑道（多摩湖自転車歩行者道）』",
+    "2026年11月21日(土)〜12月20日(日)まで小平・東大和・東村山・西東京4市連携『ライドアラウンド in 多摩湖』を開催中",
+    "小平駅・花小金井駅・市役所・小平ふるさと村等のシェアサイクル「HELLO CYCLING」で気軽なまち歩き周遊が可能"
+  ],
+  "story_angles": [
+    "12月20日まで開催中の4市合同サイクリング企画『ライドアラウンド in 多摩湖』の楽しみ方",
+    "歩行者優先のマナーとヘルメット着用、災害時の自転車移動におけるパンク・段差リスクへの注意"
+  ],
+  "special_feature_potential": {
+    "ready": true,
+    "theme_idea": "4市連携『ライドアラウンド in 多摩湖』＆グリーンロード冬のお出かけ特集",
+    "reason": "まさに2026年11月21日〜12月20日の開催期間中であり、小平から多摩湖へ抜ける旬の周遊企画としてタイムリー。"
+  },
+  "editorial_essay": {
+    "lead": "小平を東西に貫く一直線の緑道『狭山・境緑道（多摩湖自転車歩行者道）』。起伏の少ない武蔵野台地を爽快に走れる、都内屈指のサイクリング＆お散歩ルートです。",
+    "paragraphs": [
+      "小平グリーンロードの北半分を形づくる狭山・境緑道は、かつて村山貯水池（多摩湖）から境浄水場へ水を送る導水管の上を整備した道だからこそ、信号交差点を除けば驚くほど平坦でまっすぐ。小平駅や花小金井駅、市役所、小平ふるさと村などに設置されたシェアサイクル『HELLO CYCLING』の電動アシスト自転車を使えば、手ぶらで気軽に片道・周遊サイクリングが楽しめます。",
+      "さらに今まさに2026年11月21日（土）〜12月20日（日）まで、小平・東大和・東村山・西東京の4市が初連携した周遊イベント『ライドアラウンド in 多摩湖』（参加費無料・専用アプリ「TraVelo」使用）が開催中！約100か所のスポットを巡って貯めたポイントを地域のお店で特典と交換できます。緑道は歩行者も多いため『歩行者優先・徐行』を守り、ヘルメット着用や防寒手袋で冬風を楽しみましょう。"
+    ],
+    "editor_note": "12月20日まで開催中の『ライドアラウンド in 多摩湖』は決まったコースがない自由さが魅力。冬の澄んだ空気のなか、多摩湖の堤防から富士山が見える日もありますよ。"
+  },
+  "connections": [
+    {
+      "spot_id": "sayama_sakai_greenway",
+      "relation": "サイクリングの主軸緑道",
+      "note": "狭山・境緑道の小平区間そのものを歩行・サイクリングで縦断する中核ルート"
+    },
+    {
+      "spot_id": "kodaira_green_road",
+      "relation": "全周約21kmの環状ネットワーク",
+      "note": "玉川上水や野火止用水と接続し小平市内をぐるりと一周できる散歩・周遊網"
+    },
+    {
+      "spot_id": "kodaira_furusato_mura",
+      "relation": "シェアサイクル立ち寄り拠点",
+      "note": "HELLO CYCLINGのポートも置かれ、休憩や糧うどんランチの立ち寄りに最適"
+    },
+    {
+      "spot_id": "koganei_park_kodaira_side",
+      "relation": "緑道接続の大型公園",
+      "note": "花小金井南町側で緑道とつながり、園内サイクリングコースも楽しめる"
+    }
+  ],
+  "next_research_leads": [
+    "12月20日終了後の『ライドアラウンド in 多摩湖』開催結果・来季継続予定",
+    "春（3〜4月）の小平グリーンロード桜並木・花小金井〜萩山サイクリング状況"
+  ],
+  "location": {
+    "lat": 35.725931,
+    "lon": 139.51209,
+    "verified_address": "狭山・境緑道（多摩湖自転車歩行者道）小平市内区間",
+    "confidence": "area",
+    "verification_method": "OSM道路ポリライン(多摩湖自転車歩行者道・花小金井南町区間)照合",
+    "accuracy_note": "小平市を横断する狭山・境緑道（多摩湖自転車歩行者道）の代表地点（花小金井南町付近）を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_cycling_leisure/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_cycling_leisure/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-01"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-01",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2026年11月21日〜12月20日『ライドアラウンド in 多摩湖』（4市連携）開催中！シェアサイクルも活用可",
+      "discoveries": [
+        "狭山・境緑道（多摩湖自転車歩行者道）は小平グリーンロードの一部として通年無料で通行・サイクリングが可能（歩行者優先）。",
+        "2026年11月21日（土）〜12月20日（日）に、小平市・東大和市・東村山市・西東京市の北多摩4市初連携イベント「ライドアラウンド in 多摩湖」（参加無料・アプリ「TraVelo」利用、約100スポット対象）が開催中。",
+        "小平駅・花小金井駅・小平市役所・小平ふるさと村等にシェアサイクル「HELLO CYCLING」のポートがあり、乗り捨てや気軽な周遊が可能。"
+      ],
+      "seasonal_note": "12月20日（日）まで4市周遊イベントが開催中。冬は手が冷えやすいため防寒手袋と早めのライト点灯が安心。",
+      "disaster_tie_in": "災害時に幹線道路が渋滞・寸断された場合、自転車は有力な移動手段になる一方、ガラス片によるパンクや路面段差・暗闇での転倒リスクがあるためヘルメット着用と日頃のルール遵守が重要。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-01",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市公式・西東京市公式・多摩湖ライドツアー公式リリース）",
+        "notes": "小平市公式グリーンロード案内（060905.html）、西東京市公式（ridetour3.html）、多摩湖ライドツアー実行委員会公式PR TIMESリリースにて2026年11/21〜12/20の開催概要・利用ルールを照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市公式ホームページ（小平グリーンロード案内）",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/060/060905.html"
+        },
+        {
+          "title": "西東京市公式ホームページ（ライドアラウンド in 多摩湖）",
+          "url": "https://www.city.nishitokyo.lg.jp/enjoy/sports/ivent/ivent_kaisai_tyushi/ridetour3.html"
+        },
+        {
+          "title": "PR TIMES 公式リリース（多摩湖ライドツアー事業実行委員会・4市連携イベント）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000022.000173839.html"
+        }
+      ]
+    }
+  ]
+}

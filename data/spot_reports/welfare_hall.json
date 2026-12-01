@@ -1,0 +1,115 @@
+{
+  "spot_id": "welfare_hall",
+  "spot_name": "小平市福祉会館・小平市社会福祉協議会",
+  "category": "public_institution",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "last_check_note": "通常開館中・災害ボランティアセンター拠点として機能、12/19にはKIFA日本語発表会会場に",
+  "operating_status": "open",
+  "operating_status_note": "通常開館中（市民ホール・集会室・老人福祉センター・社会福祉協議会・ボランティアセンターが稼働／大規模災害時は災害ボランティアセンター拠点となる）",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html",
+    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
+  ],
+  "curated_highlights": [
+    "学園東町1-19-13にあり、小平市社会福祉協議会やこだいらボランティアセンター、老人福祉センターが入る福祉の中枢",
+    "5階市民ホールや各種集会室を備え、12月19日にはKIFAの第12回日本語発表会も開催予定",
+    "大規模災害時には小平市災害対策本部や都社協と連携して『災害ボランティアセンター』を開設する要の施設"
+  ],
+  "story_angles": [
+    "発災後に復旧支援をつなぐ「災害ボランティアセンター」の役割と平時からのボランティア登録",
+    "フードドライブや生活相談、中央エリア公共施設再編で今後の動きが注目される福祉拠点"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "災害ボランティアセンターと福祉防災—社協・福祉会館の受援力特集",
+    "reason": "健康センター隣接の福祉・医療・ボランティア連携を掘り下げる企画として重要。"
+  },
+  "editorial_essay": {
+    "lead": "学園東町1丁目の健康センター隣に立つ「小平市福祉会館」。市社会福祉協議会やボランティアセンターが集まり、平時の支え合いと発災時の災害ボランティア拠点の両面を担います。",
+    "paragraphs": [
+      "小平市福祉会館（学園東町1-19-13）は、5階の市民ホールや和室ホール、複数の集会室に加え、地下1階に老人福祉センター、4階などに小平市社会福祉協議会・こだいら生活相談支援センター・こだいらボランティアセンターが入る地域の福祉センターです。生活福祉資金の相談やフードドライブ受付など、日々の暮らしに寄り添う活動が絶えず行われています。",
+      "防災の観点で特に知っておきたいのが、大規模災害発生時にこの福祉会館を拠点として「災害ボランティアセンター」が設置されること。市災害対策本部と連携して被災したお宅の片付けや支援ニーズを調整する心臓部となります。老朽化に伴う中央エリア施設との複合化・建て替え検討も進められており、福祉と防災をつなぐ要として今後も見守り続けたい拠点です。"
+    ],
+    "editor_note": "12月19日には5階市民ホールでKIFAの日本語発表会も開かれます。普段の行事やボランティア窓口で館内の雰囲気を知っておくことが、災害時の心強い備えになりますね。"
+  },
+  "connections": [
+    {
+      "spot_id": "health_center_clinic",
+      "relation": "隣接の医療・保健拠点",
+      "note": "学園東町1-19-12の健康センター・応急診療所と隣り合い、福祉と医療の防災ゾーンを形成"
+    },
+    {
+      "spot_id": "kifa_kodaira_intl",
+      "relation": "館内ホール催事連携",
+      "note": "2026年12月19日に福祉会館5階市民ホールでKIFA第12回日本語発表会を開催"
+    },
+    {
+      "spot_id": "chuo_kominkan_library",
+      "relation": "中央エリア更新計画連携",
+      "note": "中央公民館等とともに市の中央エリア再編・複合化の検討対象エリアに含まれる"
+    }
+  ],
+  "next_research_leads": [
+    "小平市社会福祉協議会の年末年始業務・フードドライブ受付日程",
+    "中央エリア公共施設再編における福祉会館建て替え検討の続報"
+  ],
+  "location": {
+    "lat": 35.726604,
+    "lon": 139.478183,
+    "verified_address": "東京都小平市学園東町1-19-13",
+    "confidence": "high",
+    "verification_method": "OSM施設POI(小平市福祉会館) + GSI住所(学園東町1-19-13)照合",
+    "accuracy_note": "健康センター南隣のあかしあ通り沿い・小平市福祉会館を指しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/welfare_hall/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/welfare_hall/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-01"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-01",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "通常開館中・災害ボランティアセンター拠点として機能、12/19にはKIFA日本語発表会会場に",
+      "discoveries": [
+        "小平市福祉会館（小平市学園東町1-19-13）は市民ホール・和室ホール・集会室・地下1階老人福祉センター等を備え、館内に小平市社会福祉協議会（TEL 042-344-1217）やこだいらボランティアセンター（TEL 042-346-1424）、こだいら生活相談支援センターが入居。",
+        "小平市社会福祉協議会公式案内により、大規模災害時には市災害対策本部・都災害ボランティアセンター等と連携して災害ボランティアセンターが設置される拠点であることを確認。",
+        "老朽化に伴い、中央公民館や健康福祉事務センターとの複合化・建て替えに向けた中央エリア整備の検討が進められている。"
+      ],
+      "seasonal_note": "12月はフードドライブや福祉相談、12月19日のKIFA日本語発表会など年内行事が行われる。",
+      "disaster_tie_in": "大規模災害時の「災害ボランティアセンター」開設拠点であり、平時からボランティア情報や要配慮者支援の仕組みを知っておくことが地域の受援力を高める。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-01",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市公式・小平市社会福祉協議会公式）",
+        "notes": "小平市公式HP（001344.html）および小平市社会福祉協議会公式（volunteer_emergency.html）にて施設構成・連絡先・災害ボランティアセンター役割を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市公式ホームページ（福祉会館案内）",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html"
+        },
+        {
+          "title": "社会福祉法人 小平市社会福祉協議会 公式（災害ボランティアセンター）",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
+        }
+      ]
+    }
+  ]
+}

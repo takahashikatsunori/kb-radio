@@ -1,0 +1,120 @@
+{
+  "spot_id": "kifa_kodaira_intl",
+  "spot_name": "小平市国際交流協会（KIFA）＆ 日本語・多文化サークル",
+  "category": "community_circle",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "last_check_note": "2026年12月19日(土)に福祉会館で『第12回 小平市日本語発表会』開催（入場無料・申込不要）",
+  "operating_status": "open",
+  "operating_status_note": "事務局（学園西町地域センター3F）：月・水・木・金・土曜 9:00〜17:00（定休日：火曜・日曜・祝日）／2026年12月19日に第12回小平市日本語発表会を開催予定",
+  "official_urls": [
+    "https://www.kifa-tokyo.jp/",
+    "https://www.kifa-tokyo.jp/news/event/7998.html",
+    "https://www.city.kodaira.tokyo.jp/event/131/131233.html"
+  ],
+  "curated_highlights": [
+    "学園西町地域センター3階に拠点を置く一般社団法人 小平市国際交流協会（KIFA）",
+    "大人向け日本語教室や外国につながる子ども日本語教室、生活相談や多文化交流イベントを展開",
+    "2026年12月19日（土）13:30〜小平市福祉会館で『第12回 小平市日本語発表会』（入場無料・申込不要）を開催"
+  ],
+  "story_angles": [
+    "12月19日「日本語発表会」を通じて広がる市民と外国人住民の顔の見える関係",
+    "災害時の「やさしい日本語」情報伝達と平時からの多文化共助の大切さ"
+  ],
+  "special_feature_potential": {
+    "ready": true,
+    "theme_idea": "言葉の壁を越えて支え合う小平—KIFA『第12回日本語発表会』と多文化防災特集",
+    "reason": "2026年12月19日の第12回日本語発表会が直近トピックとして明確で、福祉会館ややさしい日本語防災とも直結するため。"
+  },
+  "editorial_essay": {
+    "lead": "小平で暮らす外国籍の住民と地域をつなぐ「一般社団法人 小平市国際交流協会（KIFA）」。日本語教室や交流イベントを通じて、災害時にも頼り合える多文化共生の輪を広げています。",
+    "paragraphs": [
+      "学園西町2-12-22（学園西町地域センター3階）に事務局を置くKIFAは、レベル別の大人向け日本語教室や、外国につながる子どもたちへの学習支援、暮らしの相談や国際交流事業を担う小平の多文化拠点です（開館9:00〜17:00／火・日・祝定休）。",
+      "この冬、特に注目したいのが2026年12月19日（土）に小平市福祉会館5階市民ホールで開催される『第12回 小平市日本語発表会』（13:30〜15:00発表／15:15〜16:00交流会、入場無料・事前申込不要）。日頃日本語を学ぶ方々のリアルな声に耳を傾けられる貴重な機会です。平時から互いの顔や言葉を知り、「やさしい日本語」で伝え合う工夫を重ねておくことが、いざという時の確実な避難支援につながります。"
+    ],
+    "editor_note": "12月19日の発表会では後半に交流会もあるそうです。言葉が少しずつ通じ合う喜びを分かち合う場こそ、小平の温かい防災力そのものですね。"
+  },
+  "connections": [
+    {
+      "spot_id": "welfare_hall",
+      "relation": "12月19日発表会会場",
+      "note": "2026年12月19日の「第12回 小平市日本語発表会」が小平市福祉会館5階市民ホールで開催"
+    },
+    {
+      "spot_id": "asupia_citizen_center",
+      "relation": "市民活動・多文化支援連携",
+      "note": "市内ボランティア・NPOネットワークの中で地域共助を支えるパートナー拠点"
+    },
+    {
+      "spot_id": "kodaira_weekend_marches",
+      "relation": "多文化交流イベント",
+      "note": "市内各所で開かれる国際交流フェスタや多文化マルシェとの連動"
+    }
+  ],
+  "next_research_leads": [
+    "2026年12月19日『第12回 小平市日本語発表会』開催後の様子と2027年1〜3月の冬期日本語教室日程",
+    "KIFAが発行する多言語・やさしい日本語の災害時情報ツール"
+  ],
+  "location": {
+    "lat": 35.722706,
+    "lon": 139.475672,
+    "verified_address": "東京都小平市学園西町2-12-22（学園西町地域センター3階）",
+    "confidence": "high",
+    "verification_method": "OSM施設POI(学園西町地域センター) + GSI住所照合",
+    "accuracy_note": "KIFA事務局が入る学園西町地域センター（3階）の位置を指しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kifa_kodaira_intl/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kifa_kodaira_intl/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-01"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-01",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2026年12月19日(土)に福祉会館で『第12回 小平市日本語発表会』開催（入場無料・申込不要）",
+      "discoveries": [
+        "一般社団法人 小平市国際交流協会（KIFA）事務局は小平市学園西町2-12-22（学園西町地域センター3階）、TEL 042-342-4488、開館時間 9:00〜17:00（定休日：火曜・日曜・祝日）。",
+        "2026年12月19日（土）13:30〜16:00（発表13:30〜15:00、交流会15:15〜16:00）、小平市福祉会館5階市民ホールで「第12回 小平市日本語発表会」を開催。入場無料・事前申込不要。",
+        "大人の日本語教室（レベル別）や外国につながる子ども日本語教室を継続運営。"
+      ],
+      "seasonal_note": "2026年12月19日（土）の日本語発表会は誰でも事前申込なしで参加・応援できる冬の注目行事。",
+      "disaster_tie_in": "外国人住民への災害情報伝達では「やさしい日本語」と平時のコミュニティ接続が不可欠であり、KIFAの日本語教室・交流会は地域の防災インフラの一部。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-01",
+        "method": "Antigravity search_web 一次情報二段階照合（KIFA公式サイト・小平市公式イベントページ）",
+        "notes": "KIFA公式（kifa-tokyo.jp、news/event/7998.html）および小平市公式イベントページ（131233.html）にて第12回日本語発表会の日時・会場・事務局住所・定休・連絡先を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "一般社団法人 小平市国際交流協会（KIFA）公式サイト",
+          "url": "https://www.kifa-tokyo.jp/"
+        },
+        {
+          "title": "KIFA公式 第12回 小平市日本語発表会 開催案内",
+          "url": "https://www.kifa-tokyo.jp/news/event/7998.html"
+        },
+        {
+          "title": "小平市公式ホームページ（第12回 小平市日本語発表会）",
+          "url": "https://www.city.kodaira.tokyo.jp/event/131/131233.html"
+        }
+      ]
+    }
+  ]
+}
