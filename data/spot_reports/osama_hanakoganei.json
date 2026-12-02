@@ -2,24 +2,97 @@
   "spot_id": "osama_hanakoganei",
   "spot_name": "おふろの王様 花小金井店",
   "category": "sento_spa",
-  "last_researched_at": "2026-11-28",
+  "patrol_tier": "high",
+  "last_researched_at": "2026-12-02",
+  "last_checked_at": "2026-12-02",
+  "last_check_note": "12月9日リニューアルオープン1週間前：改定料金・新施設名（うるおいサウナ・温癒 Onyu Lounge・王寿庵）を公式確認",
   "operating_status": "renovation",
-  "operating_status_note": "約20年ぶりの大型リニューアル（2026年12月9日水曜オープン予定／9:00〜24:00・最終入館23:00）",
+  "operating_status_note": "改装休館最終週（〜2026年12月8日）、2026年12月9日(水)9:00リニューアルオープン予定（営業時間9:00〜24:00・最終受付23:00／年中無休）。",
   "official_urls": [
-    "https://www.ousama2603.com/"
+    "https://www.ousama2603.com/",
+    "https://www.ousama2603.com/hanakoganei/"
   ],
   "curated_highlights": [
     "無料新設ラウンジ『The Woodland Lounge（帰らずの森）』（約1万冊のコミック・Wi-Fi・電源完備）",
-    "キングスサウナに天井ファン導入、男湯・オートロウリュ第2サウナ／女湯・過熱水蒸気サウナ新設"
+    "キングスサウナに天井ファン導入、男湯・オートロウリュ第2サウナ／女湯・過熱水蒸気サウナ新設",
+    "2026年12月9日オープン後の入館料・岩盤浴料金および施設名称（うるおいサウナ・ロウリュサウナ・温癒 Onyu Lounge・王寿庵刷新）が公式発表済み"
   ],
   "story_angles": [
     "12月9日の大型リニューアルオープン速報と冬の温浴・ヒートショック対策",
-    "電源・Wi-Fi設備や防寒拠点としての地域温浴施設の注目ポイント"
+    "電源・Wi-Fi設備や防寒拠点としての地域温浴施設の注目ポイント",
+    "いよいよ来週12月9日オープン直前！8か月間の改装を経て生まれ変わる黒湯とサウナ・ラウンジの最新情報とヒートショック予防"
   ],
   "special_feature_potential": {
     "ready": true,
     "theme_idea": "おふろの王様 花小金井店 約20年ぶり大型リニューアル＆冬の温浴防災特集",
     "reason": "2026年12月9日の大型リニューアルオープンという明確な節目があり、地域の楽しみと冬の健康防災を合わせて特集化できる。"
+  },
+  "editorial_essay": {
+    "lead": "地下1,500mから湧き出る「黒湯」と約20年ぶりの大刷新——約8か月の改装休館を経て、おふろの王様 花小金井店がいよいよ2026年12月9日（水）にリニューアルオープンを迎えます。",
+    "paragraphs": [
+      "花小金井南町3丁目の大型温浴施設は、今年4月からの長いお休みを経て、サウナから休憩処・食事処までまるごと進化を遂げます。12月9日からの営業時間は9時〜24時（最終受付23時）。入浴料金は会員が平日1,100円・土日祝1,250円（一般は平日1,200円・土日祝1,320円）、中学生以上の岩盤浴は平日750円・土日祝800円と案内されています。",
+      "メインの「キングスサウナ」は30分ごとのオートロウリュを備え、男性露天には「ロウリュサウナ」、女性側には香りと蒸気の「うるおいサウナ」が新設。約1万冊のコミックやWi-Fi・電源を備える無料休憩エリア「The Woodland Lounge（帰らずの森）」や、フリードリンク付きの岩盤浴ラウンジ「温癒 Onyu Lounge」、自然光が入る食事処「王寿庵」など、寒い冬に一日ゆっくり温まりたくなる仕掛けが満載です。"
+    ],
+    "editor_note": "オープン1週間前（12/2）の巡回で、リニューアル後の料金表や女性側「うるおいサウナ」・岩盤浴「温癒 Onyu Lounge」・食事処「王寿庵」などの詳細を確認しました（12/8までは休館中のためお気をつけください）。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "天然温泉「王様の湯」の露天岩風呂",
+      "caption": "花小金井の木立に囲まれた露天岩風呂と黒褐色の天然温泉。夕暮れの温かな湯けむりが旅情を誘います。",
+      "src": "assets/spots/osama_hanakoganei/hero.jpg",
+      "based_on": "おふろの王様 花小金井店 公式HP写真（img_bat1.webp）",
+      "added_at": "2026-11-30"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "terme_ogawa",
+      "relation": "市内の大型温浴",
+      "note": "西部のテルメ小川に対し東部の大型スーパー銭湯として市民の温活を二分する存在"
+    },
+    {
+      "spot_id": "komorebi_ashiyu",
+      "relation": "足湯・湯めぐり",
+      "note": "気軽に立ち寄れる無料の足湯と1日ゆっくり過ごせる王様で楽しみ方を比較"
+    },
+    {
+      "spot_id": "shimamura_blueberry_farm",
+      "relation": "花小金井南町エリア",
+      "note": "同じ花小金井南町1丁目・3丁目エリアの地域スポット同士"
+    }
+  ],
+  "next_research_leads": [
+    "2026年12月9日(水)リニューアルオープン当日の公式レポート・入場状況・追加イベント",
+    "新設『The Woodland Lounge（帰らずの森）』および新サウナの稼働後公式案内",
+    "2026年12月9日(水)リニューアルオープン当日の公式レポート・営業時間・混雑や記念イベント有無",
+    "年末年始（2026年末〜2027年始）の特別営業時間・特定日料金案内"
+  ],
+  "location": {
+    "lat": 35.721476,
+    "lon": 139.521408,
+    "verified_address": "東京都小平市花小金井南町3-9-10",
+    "confidence": "high",
+    "verification_method": "OSM建物ポリゴン(way/292494494 おふろの王様花小金井店) + GSI住所照合",
+    "accuracy_note": "温浴施設棟の中心位置を指しています。",
+    "verified_at": "2026-11-28",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/osama_hanakoganei/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/osama_hanakoganei/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    }
   },
   "entries": [
     {
@@ -48,71 +121,36 @@
           "url": "https://www.ousama2603.com/"
         }
       ]
-    }
-  ],
-  "editorial_essay": {
-    "lead": "花小金井南町の人気温浴施設が開業約20年目で初の大型リニューアル。2026年12月9日(水)に無料新設ラウンジや強化サウナが誕生予定です。",
-    "paragraphs": [
-      "小平市花小金井南町3-9-10にある「おふろの王様 花小金井店」は、営業時間9:00〜24:00（最終入館23:00）で深夜まで頼れる東部の温浴拠点です。2026年12月9日(水)には開業約20年目で初となる大規模リニューアルオープンが予定されており、地元でも大きな話題になっています。",
-      "公式発表や一次リリースによると、最大の目玉は無料でくつろげる新設ラウンジ「The Woodland Lounge（帰らずの森）」。約1万冊のコミックに加えWi-Fiと電源も完備される予定で、湯上がりに思い思いの時間を過ごせます。温浴側でもキングスサウナへの天井ファン導入、男湯・オートロウリュ第2サウナ、女湯・過熱水蒸気サウナの導入が計画されており、冬の温活とヒートショック予防を語る特集にもぴったりです。"
-    ],
-    "editor_note": "約20年ぶりの大変身！新ラウンジやサウナのオープン直後・年末の様子は、12月の注目ニュースとして継続的に追いかけていきたいですね。"
-  },
-  "connections": [
-    {
-      "spot_id": "terme_ogawa",
-      "relation": "市内の大型温浴",
-      "note": "西部のテルメ小川に対し東部の大型スーパー銭湯として市民の温活を二分する存在"
     },
     {
-      "spot_id": "komorebi_ashiyu",
-      "relation": "足湯・湯めぐり",
-      "note": "気軽に立ち寄れる無料の足湯と1日ゆっくり過ごせる王様で楽しみ方を比較"
-    },
-    {
-      "spot_id": "shimamura_blueberry_farm",
-      "relation": "花小金井南町エリア",
-      "note": "同じ花小金井南町1丁目・3丁目エリアの地域スポット同士"
-    }
-  ],
-  "next_research_leads": [
-    "2026年12月9日(水)リニューアルオープン当日の公式レポート・入場状況・追加イベント",
-    "新設『The Woodland Lounge（帰らずの森）』および新サウナの稼働後公式案内"
-  ],
-  "location": {
-    "lat": 35.721476,
-    "lon": 139.521408,
-    "verified_address": "東京都小平市花小金井南町3-9-10",
-    "confidence": "high",
-    "verification_method": "OSM建物ポリゴン(way/292494494 おふろの王様花小金井店) + GSI住所照合",
-    "accuracy_note": "温浴施設棟の中心位置を指しています。",
-    "verified_at": "2026-11-28",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/osama_hanakoganei/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-02",
+      "researcher": "local_patrol_verified",
+      "operating_status": "renovation",
+      "headline": "12月9日リニューアルオープン1週間前：改定料金・新施設名（うるおいサウナ・温癒 Onyu Lounge・王寿庵）を公式確認",
+      "discoveries": [
+        "2026年12月9日(水)のリニューアルオープンに向け、営業時間9:00〜24:00（最終受付23:00・年中無休※メンテナンス休館等除く）が公式案内されている（12月8日までは改装休館中）。",
+        "リニューアル後の料金体系を確認：入浴料は会員大人平日1,100円・土日祝1,250円（一般大人平日1,200円・土日祝1,320円）、岩盤浴（中学生以上）平日750円・土日祝800円。",
+        "新設・刷新エリアの正式案内を確認：メイン『キングスサウナ』（30分ごとオートロウリュ）、男性露天『ロウリュサウナ』、女性『うるおいサウナ』、無料休憩エリア『The Woodland Lounge（帰らずの森）』、岩盤浴ラウンジ『温癒 Onyu Lounge』、石臼挽き十割蕎麦等の食事処『王寿庵』。"
+      ],
+      "seasonal_note": "オープンまで残り1週間（12/8までは休館中）。12/9以降は冬本番の湯めぐり・サ活の注目スポットになる見込み。",
+      "disaster_tie_in": "冬のヒートショックを防ぐかけ湯・段階的入浴の習慣化と、大規模災害・断水時における地域の入浴支援拠点のイメージ共有。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-02",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "おふろの王様 花小金井店公式ページ（ousama2603.com/hanakoganei/）および公式プレスリリースにて12/9オープン・改定料金・各新施設名称を照合。"
       },
-      "detail": {
-        "src": "assets/spots/osama_hanakoganei/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    }
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "天然温泉「王様の湯」の露天岩風呂",
-      "caption": "花小金井の木立に囲まれた露天岩風呂と黒褐色の天然温泉。夕暮れの温かな湯けむりが旅情を誘います。",
-      "src": "assets/spots/osama_hanakoganei/hero.jpg",
-      "based_on": "おふろの王様 花小金井店 公式HP写真（img_bat1.webp）",
-      "added_at": "2026-11-30"
+      "primary_sources": [
+        {
+          "title": "おふろの王様 花小金井店 公式ホームページ",
+          "url": "https://www.ousama2603.com/hanakoganei/"
+        },
+        {
+          "title": "おふろの王様 公式トップ",
+          "url": "https://www.ousama2603.com/"
+        }
+      ]
     }
   ]
 }

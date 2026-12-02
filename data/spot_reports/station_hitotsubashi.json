@@ -1,0 +1,120 @@
+{
+  "spot_id": "station_hitotsubashi",
+  "spot_name": "一橋学園駅（西武多摩湖線・学園商店街）",
+  "category": "station",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-02",
+  "last_checked_at": "2026-12-02",
+  "last_check_note": "西武多摩湖線（ST02・学園西町2-1-1）の通常運行と南北両端改札・周辺商店街の現況を公式確認",
+  "operating_status": "open",
+  "operating_status_note": "西武多摩湖線（駅番号ST02）通常運行中（ホーム南北両端に北口・南口の2改札口を設置／小平市学園西町2-1-1）。",
+  "official_urls": [
+    "https://www.seiburailway.jp/railway/station/hitotsubashi-gakuen/",
+    "https://www.seiburailway.jp/"
+  ],
+  "curated_highlights": [
+    "西武多摩湖線（駅番号ST02）で1面2線の島式ホームの南北両端（北口・南口）にそれぞれ改札口がある珍しい構造の駅",
+    "1966年（昭和41年）に旧「小平学園駅」と旧「一橋大学駅」を統合して現在地に開業した歴史を持つ",
+    "北口には学園一番街商店会・学園坂商店会・西/東中央通り、南口には一橋学園南口商店会が広がる小平随一の商店街エリア"
+  ],
+  "story_angles": [
+    "北口と南口の両方に改札があり、すぐそばに踏切と個人商店が軒を連ねる街ならではの地震時安全・迂回導線",
+    "昭和の面影と新しいシェアキッチンやカフェが共存する一橋学園まち歩きの魅力"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "西武線小平市内全駅＆駅前商店街の安全と魅力ガイド",
+    "reason": "鷹の台駅・一橋学園駅・花小金井駅・小平駅とそれぞれの商店街をつなぐことで、通勤・通学時の帰宅困難対策と街歩きの両方を届けられる。"
+  },
+  "editorial_essay": {
+    "lead": "改札を北に出ても、南に出ても、昔ながらの商店街と温かい人情が迎えてくれる——西武多摩湖線の「一橋学園駅（ST02）」は、小平の個人商店文化がぎゅっと詰まった活気ある駅前です。",
+    "paragraphs": [
+      "東京都小平市学園西町2-1-1に位置する一橋学園駅は、1966年（昭和41年）に「小平学園駅」と「一橋大学駅」を統合して誕生しました。西武線のなかでも珍しく、1面2線の島式ホームの南北両端に北口・南口それぞれの改札口があり、単線区間での列車交換（すれ違い）が見られるのも鉄道ファンに親しまれています。",
+      "北口を出ると学園一番街商店会や「学園坂」の商店街、南口を出るとレトロな横丁や飲食店が集まる一橋学園南口商店会が広がり、学生や地域の人々が毎日行き交います。一方で駅の両側に踏切と商店街が密集しているため、強い揺れや停電で踏切が鳴り続けた場合の安全な迂回ルートや、商店会の防火・頭上落下物への注意を日頃から意識しておくと安心です。"
+    ],
+    "editor_note": "西武鉄道公式駅ページで所在地（学園西町二丁目1番1号）・駅番号（ST02）と運行・設備情報を確認し、南北両端改札と周辺商店街の成り立ちをまとめました。"
+  },
+  "connections": [
+    {
+      "spot_id": "hitotsubashi_gakuenzaka_street",
+      "relation": "駅直結の商店街",
+      "note": "北口の学園坂商店会・一番街と南口商店会が織りなす一橋学園駅前のまち歩きエリア"
+    },
+    {
+      "spot_id": "hitotsubashi_kodaira_campus",
+      "relation": "南口徒歩圏の大学拠点",
+      "note": "南口から歩いてすぐの一橋大学小平国際キャンパス（国際学生宿舎一橋寮）"
+    },
+    {
+      "spot_id": "across_plaza_kodaira",
+      "relation": "買い物・日常買い連携",
+      "note": "一橋学園の個人商店とあわせて利用される上水本町4丁目の商業施設"
+    },
+    {
+      "spot_id": "station_kodaira",
+      "relation": "隣の主要乗換駅",
+      "note": "西武多摩湖線で北隣の萩山・西武新宿線小平駅方面へつながる鉄道網"
+    }
+  ],
+  "next_research_leads": [
+    "西武鉄道の年末年始ダイヤ案内および一橋学園駅周辺の冬の商店街イベント・歳末セール情報",
+    "駅バリアフリー・踏切安全対策に関する最新案内"
+  ],
+  "location": {
+    "lat": 35.722142,
+    "lon": 139.48008,
+    "verified_address": "東京都小平市学園西町2-1-1",
+    "confidence": "high",
+    "verification_method": "西武鉄道公式住所(学園西町2-1-1) + 座標照合 + kbt-2608地図目視確認",
+    "accuracy_note": "西武多摩湖線・一橋学園駅（ホーム南北両端に北口・南口改札）の駅舎付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/station_hitotsubashi/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/station_hitotsubashi/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-02"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-02",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "西武多摩湖線（ST02・学園西町2-1-1）の通常運行と南北両端改札・周辺商店街の現況を公式確認",
+      "discoveries": [
+        "西武鉄道公式「一橋学園駅」ページにて、駅番号ST02・所在地は〒187-0045 東京都小平市学園西町二丁目1番1号と一次確認。",
+        "1面2線の島式ホームの南北両端（北口・南口）に改札口を備え、1966年（昭和41年）に旧・小平学園駅と旧・一橋大学駅を統合して開業した歴史を持つ。",
+        "北口側に学園一番街商店会・学園坂商店会・西/東中央通り商店街、南口側に一橋学園南口商店会が密集し、市内有数の商店街エリアを形成している。"
+      ],
+      "seasonal_note": "年末の買い出しや忘年会シーズンに向けて駅南北の商店街が賑わう季節。",
+      "disaster_tie_in": "踏切と商店街が密集する駅前での発災時安全確保、停電・遮断時における北口・南口間の迂回導線確認、および木密・商店街エリアの防火意識。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-02",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "西武鉄道公式駅ページ（seiburailway.jp/railway/station/hitotsubashi-gakuen/）および地域史資料にて所在地・駅構造・周辺商店会を照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "一橋学園駅 ：西武鉄道Webサイト（公式）",
+          "url": "https://www.seiburailway.jp/railway/station/hitotsubashi-gakuen/"
+        },
+        {
+          "title": "西武鉄道Webサイト 公式トップ",
+          "url": "https://www.seiburailway.jp/"
+        }
+      ]
+    }
+  ]
+}

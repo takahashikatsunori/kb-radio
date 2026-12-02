@@ -1,0 +1,120 @@
+{
+  "spot_id": "hitotsubashi_kodaira_campus",
+  "spot_name": "一橋大学 小平国際キャンパス",
+  "category": "university_school",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-02",
+  "last_checked_at": "2026-12-02",
+  "last_check_note": "国立4大学合同『国際学生宿舎一橋寮』や運動施設の運用状況と一般行事（KODAIRA祭は国立開催）を公式確認",
+  "operating_status": "limited",
+  "operating_status_note": "研究・宿舎・スポーツ拠点として運用中（一橋大学ほか国立4大学合同の国際学生宿舎・運動施設中心のため、一般向け常時開放やKODAIRA祭等の会場は国立キャンパス側）。",
+  "official_urls": [
+    "https://www.hit-u.ac.jp/guide/campus/kodaira.html",
+    "https://www.hit-u.ac.jp/"
+  ],
+  "curated_highlights": [
+    "「一橋学園」の地名・駅名の由来にもなった名門大学のルーツ（1933年予科設置以来の歴史ある学園西町1-29-1のキャンパス）",
+    "一橋大学のほか東京学芸大学・東京農工大学・電気通信大学の留学生と日本人学生が共に暮らす国内最大規模の国立4大学合同『国際学生宿舎（一橋寮）』と国際交流プラザを擁する",
+    "如水スポーツプラザ・体育館・グラウンド等の運動拠点として機能する一方、学園祭『KODAIRA祭』『一橋祭』は現在国立キャンパスで開催されている"
+  ],
+  "story_angles": [
+    "多国籍の留学生が暮らす街・学園西町だからこそ大切にしたい「やさしい日本語」と多文化共助の防災",
+    "「一橋学園」の歴史と、小平から世界へ広がる学生コミュニティの今"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "学園都市・小平の国際交流と多文化防災ネットワーク",
+    "reason": "一橋大学小平国際キャンパスとKIFA（小平市国際交流協会）、朝鮮大学校・津田塾大・ムサビ等を結ぶと、多様な学生が暮らす街ならではの防災視点が深まる。"
+  },
+  "editorial_essay": {
+    "lead": "一橋学園駅の南口から緑道を歩いて約7分——学園西町1丁目の「一橋大学 小平国際キャンパス」は、この街の名前のもとになった大学であり、いまは世界中から集う学生たちが暮らす多文化のふるさとです。",
+    "paragraphs": [
+      "現在の通常講義や「KODAIRA祭」「一橋祭」などの大型学園祭は国立キャンパスで行われていますが、ここ小平国際キャンパスには一橋大学に加えて東京学芸大学・東京農工大学・電気通信大学の4国立大学が共同で利用する国内最大規模の「国際学生宿舎（一橋寮）」や、国際交流プラザ、小平国際ゲストハウス、如水スポーツプラザ・体育館・グラウンドなどが置かれています。宿舎では入居者による自治組織「ISDAK」の交流イベントも行われています。",
+      "一般向けの観光キャンパスというよりは学生たちの日常と研究・スポーツの場ですが、商店街や駅前を歩くといろいろな国の言葉が聞こえてくる温かさは、まさにこのキャンパスがあってこそ。地震や台風のときには、日本語がまだ十分でない留学生にも安心が届くよう、街のみんなで「やさしい日本語」や身振りで避難情報を伝え合える地域でありたいですね。"
+    ],
+    "editor_note": "一橋大学公式キャンパス案内・国際学生宿舎ページで住所（学園西町1-29-1）や国立4大学合同宿舎の役割、およびKODAIRA祭が国立キャンパス開催である点を正確に確認しました。"
+  },
+  "connections": [
+    {
+      "spot_id": "station_hitotsubashi",
+      "relation": "最寄り駅・地名の由来",
+      "note": "南口から徒歩約7分で結ばれ、歴史的に駅名のもとにもなった一橋大学小平キャンパス"
+    },
+    {
+      "spot_id": "kifa_kodaira_intl",
+      "relation": "多文化共生の仲間",
+      "note": "留学生と地域の橋渡しややさしい日本語の防災支援でつながる小平市国際交流協会"
+    },
+    {
+      "spot_id": "hitotsubashi_gakuenzaka_street",
+      "relation": "学生が通う商店街",
+      "note": "寮生や市民の日常の食卓・暮らしを支える一橋学園駅周辺の商店街"
+    },
+    {
+      "spot_id": "josuiminami_kominkan",
+      "relation": "上水南〜学園西町の地域圏",
+      "note": "近隣の公民館・図書館分室とも近い南部の学びと暮らしのエリア"
+    }
+  ],
+  "next_research_leads": [
+    "一橋大学小平国際キャンパス・国際学生宿舎（ISDAK）と地域・KIFAとの交流行事や防災訓練情報",
+    "公開講座や地域連携イベントでの小平関連プログラムの有無"
+  ],
+  "location": {
+    "lat": 35.72063,
+    "lon": 139.47428,
+    "verified_address": "東京都小平市学園西町1-29-1",
+    "confidence": "high",
+    "verification_method": "一橋大学公式住所(学園西町1-29-1) + 座標照合 + kbt-2608地図目視確認",
+    "accuracy_note": "学園西町1丁目の一橋大学 小平国際キャンパス敷地付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/hitotsubashi_kodaira_campus/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/hitotsubashi_kodaira_campus/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-02"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-02",
+      "researcher": "local_patrol_verified",
+      "operating_status": "limited",
+      "headline": "国立4大学合同『国際学生宿舎一橋寮』や運動施設の運用状況と一般行事（KODAIRA祭は国立開催）を公式確認",
+      "discoveries": [
+        "一橋大学公式案内にて、小平国際キャンパスの所在地は〒187-0045 東京都小平市学園西町1-29-1（西武多摩湖線・一橋学園駅南口より徒歩約7分）と確認。",
+        "現在は通常の学部講義や大型学園祭（KODAIRA祭・一橋祭）は国立キャンパスで実施されており、小平国際キャンパスは国際学生宿舎（一橋寮：一橋大・東京学芸大・東京農工大・電通大の国立4大学合同宿舎）、国際交流プラザ、小平国際ゲストハウス、如水スポーツプラザ・体育館・グラウンド等の宿舎・スポーツ・研究拠点として運用されている。",
+        "学生の居住・課外活動空間のため常時一般開放型ではないが、自治組織ISDAKやKIFA・地域との国際交流の要となっている。"
+      ],
+      "seasonal_note": "冬休みや年度末の帰省・入退寮シーズンに向け、寮周辺・商店街での多文化交流や年末年始のごみ・防災ルール共有が大切な時期。",
+      "disaster_tie_in": "多国籍の留学生が多く暮らす地域特性を踏まえた「やさしい日本語」での防災案内・多文化共助の備え。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-02",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "一橋大学公式サイト（hit-u.ac.jp/guide/campus/kodaira.html および国際学生宿舎案内）にて所在地・施設機能・学園祭開催地を照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "一橋大学 小平国際キャンパス 交通案内・施設紹介（公式）",
+          "url": "https://www.hit-u.ac.jp/guide/campus/kodaira.html"
+        },
+        {
+          "title": "一橋大学 公式ホームページ",
+          "url": "https://www.hit-u.ac.jp/"
+        }
+      ]
+    }
+  ]
+}
