@@ -116,6 +116,15 @@
       "src": "assets/spots/tsuda_university/hero.jpg",
       "based_on": "津田塾大学公式キャンパス案内（honkan.jpg）＋ Wikimedia Commons: File:Tsudajukuuniv.JPG",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_campus_gate",
+      "kind": "feature",
+      "title": "緑に包まれた正門とキャンパスの木立",
+      "caption": "玉川上水沿いの豊かな緑に囲まれた正門。木立の奥に歴史あるハーツホン・ホールを望みます。",
+      "src": "assets/spots/tsuda_university/feature_campus_gate.jpg",
+      "based_on": "Wikimedia Commons tsuda_commons.jpg (Tsuda University Kodaira Campus main gate)",
+      "added_at": "2026-12-03"
     }
   ]
 }

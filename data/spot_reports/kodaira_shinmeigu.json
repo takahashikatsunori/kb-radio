@@ -90,6 +90,15 @@
       "src": "assets/spots/kodaira_shinmeigu/hero.jpg",
       "based_on": "Wikimedia Commons (File:Kodaira Sinmeigu-1.jpg / Sinmeigu-3.jpg / Sinmeigu-9.jpg)",
       "added_at": "2026-11-29"
+    },
+    {
+      "id": "feature_torii_zelkova_approach",
+      "kind": "feature",
+      "title": "石鳥居としめ縄、まっすぐ続くケヤキ参道",
+      "caption": "青梅街道側から境内へと続く石畳の参道。堂々たる石鳥居と大ケヤキの木立が参拝者を迎えます。",
+      "src": "assets/spots/kodaira_shinmeigu/feature_torii_zelkova_approach.jpg",
+      "based_on": "Wikimedia Commons shinmei_2.jpg (Kodaira Shinmeigu torii & zelkova approach)",
+      "added_at": "2026-12-03"
     }
   ],
   "location": {

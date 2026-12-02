@@ -112,6 +112,15 @@
       "src": "assets/spots/kaiganji_temple/hero.jpg",
       "based_on": "Wikimedia Commons: File:Approach to the gate of Kaiganji temple, Kodaira, Tokyo, Japan.jpg (CC0)",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_thatched_sanmon_closeup",
+      "kind": "feature",
+      "title": "茅葺き屋根の曲線が美しい山門近景",
+      "caption": "市指定有形文化財の鎌倉様式・四脚門。重厚な茅葺き屋根と木組みの風格を間近に感じられます。",
+      "src": "assets/spots/kaiganji_temple/feature_thatched_sanmon_closeup.jpg",
+      "based_on": "Wikimedia Commons kaiganji_gate.jpg (Kaiganji thatched sanmon gate)",
+      "added_at": "2026-12-03"
     }
   ]
 }

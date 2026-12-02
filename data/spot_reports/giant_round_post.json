@@ -101,6 +101,15 @@
       "src": "assets/spots/giant_round_post/hero.jpg",
       "based_on": "Wikimedia Commons: File:Runekodaira.jpg (CC BY-SA 4.0)",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "item_giant_post_closeup",
+      "kind": "item",
+      "title": "上下2つの投函口を持つ巨大丸ポスト",
+      "caption": "高さ約2.8メートルの現役丸型ポスト。高い位置の投函口と通常高さの投函口が並ぶユニークな姿です。",
+      "src": "assets/spots/giant_round_post/item_giant_post_closeup.jpg",
+      "based_on": "Wikimedia Commons / official reference photo (rune02.jpg)",
+      "added_at": "2026-12-03"
     }
   ],
   "location": {

@@ -112,6 +112,15 @@
       "src": "assets/spots/kodaira_kanshisyo/hero.jpg",
       "based_on": "Wikimedia Commons: File:TamagawaJosui KodairaStation 3.JPG",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_restored_clear_stream",
+      "kind": "feature",
+      "title": "清流復活の起点・玉川上水への放流滝",
+      "caption": "岩場を伝って玉川上水へ注ぐ高度処理水。かつて途絶えた清流をよみがえらせる水の玄関口です。",
+      "src": "assets/spots/kodaira_kanshisyo/feature_restored_clear_stream.jpg",
+      "based_on": "Wikimedia Commons kanshi02.jpg (Tamagawa Josui restored stream cascade at Kodaira Monitoring Station)",
+      "added_at": "2026-12-03"
     }
   ]
 }

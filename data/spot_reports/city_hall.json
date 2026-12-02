@@ -112,5 +112,16 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "けやき並木に寄り添う小平市役所本庁舎",
+      "caption": "小川町2丁目に立つ小平市役所。平常時の暮らしの窓口であり、災害時には防災の司令塔となります。",
+      "src": "assets/spots/city_hall/hero.jpg",
+      "based_on": "Wikimedia Commons File:Kodaira City Hall 2019.jpg (city_hall_2019.jpg)",
+      "added_at": "2026-12-03"
+    }
   ]
 }

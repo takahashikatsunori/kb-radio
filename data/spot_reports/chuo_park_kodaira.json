@@ -44,6 +44,15 @@
       "src": "assets/spots/chuo_park_kodaira/hero.jpg",
       "based_on": "Wikimedia Commons: File:Kodaira-Chuo-Koen.jpg",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_winter_star_gathering",
+      "kind": "feature",
+      "title": "木立の園路に灯る冬の星飾り",
+      "caption": "公園の広場や園路で開かれる季節の地域交流行事。冬の夕暮れに星形の灯りが温かくともります。",
+      "src": "assets/spots/chuo_park_kodaira/feature_winter_star_gathering.jpg",
+      "based_on": "ukrainehouse.jp official event visual (ukrainian_christmas.png) & Wikimedia Commons Kodaira-Chuo-Koen.jpg (chuo01.jpg)",
+      "added_at": "2026-12-03"
     }
   ],
   "connections": [

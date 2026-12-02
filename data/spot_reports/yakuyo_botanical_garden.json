@@ -96,6 +96,15 @@
       "src": "assets/spots/yakuyo_botanical_garden/hero.jpg",
       "based_on": "Wikimedia Commons (File:Tokyo Metropolitan Medicinal Plants Garden.JPG) ＋ 東京都健康安全研究センター公式写真 (echinacea06070411.jpg)",
       "added_at": "2026-11-29"
+    },
+    {
+      "id": "feature_salvia_garden",
+      "kind": "feature",
+      "title": "薬草園のサルビアと季節の草花",
+      "caption": "見本園の花壇を彩る紫色の薬用サルビア。季節ごとに表情を変える多彩な薬草を間近に観察できます。",
+      "src": "assets/spots/yakuyo_botanical_garden/feature_salvia_garden.jpg",
+      "based_on": "Wikimedia Commons salvia.jpg (Salvia guaranitica at Tokyo Metropolitan Medicinal Plant Garden)",
+      "added_at": "2026-12-03"
     }
   ],
   "location": {
