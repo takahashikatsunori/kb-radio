@@ -128,6 +128,15 @@
       "src": "assets/spots/station_takanodai/hero.jpg",
       "based_on": "Wikimedia Commons: File:Takanodai-STA Entrance.jpg (CC BY-SA 4.0)",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_platform",
+      "kind": "feature",
+      "title": "鷹の台駅ホームと玉川上水の木立",
+      "caption": "複線の線路と開放的な地上ホームのすぐ背後に、玉川上水沿いの豊かな緑が広がります。",
+      "src": "assets/spots/station_takanodai/feature_platform.jpg",
+      "based_on": "Wikimedia Commons File:Takanodai-STA Platforms.jpg",
+      "added_at": "2026-12-03"
     }
   ]
 }

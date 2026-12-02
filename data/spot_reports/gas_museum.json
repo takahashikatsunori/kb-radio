@@ -96,6 +96,15 @@
       "src": "assets/spots/gas_museum/hero.jpg",
       "based_on": "Wikimedia Commons: File:GAS MUSEUM (Kodaira) 01.jpg / 02.jpg (CC BY-SA 4.0)",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_gallery_prints",
+      "kind": "feature",
+      "title": "明治の街を照らした錦絵ギャラリー",
+      "caption": "ガス灯館2階の展示ギャラリーでは、都市ガスの歴史を伝える明治期の錦絵や資料を間近に鑑賞できます。",
+      "src": "assets/spots/gas_museum/feature_gallery_prints.jpg",
+      "based_on": "GAS MUSEUM がす資料館公式サイト（館内錦絵ギャラリー展示）",
+      "added_at": "2026-12-03"
     }
   ],
   "location": {

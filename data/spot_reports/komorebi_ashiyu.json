@@ -116,6 +116,15 @@
       "src": "assets/spots/komorebi_ashiyu/hero.jpg",
       "based_on": "小平・村山・大和衛生組合公式HP写真（komorebi_ashiyu.jpg）",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_eco_facility",
+      "kind": "feature",
+      "title": "余熱を届ける衛生組合と緑化テラス",
+      "caption": "足湯の井戸水を温める焼却施設の余熱エネルギーと、玉川上水・野火止用水の緑に調和した散策スロープです。",
+      "src": "assets/spots/komorebi_ashiyu/feature_eco_facility.jpg",
+      "based_on": "小平・村山・大和衛生組合公式サイト（新ごみ焼却施設・緑化テラス）",
+      "added_at": "2026-12-03"
     }
   ]
 }

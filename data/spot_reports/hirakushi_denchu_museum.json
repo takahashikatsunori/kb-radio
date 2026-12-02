@@ -42,6 +42,15 @@
       "src": "assets/spots/hirakushi_denchu_museum/hero.jpg",
       "based_on": "Wikimedia Commons (File:Kodaira Hirakushi Denchu Art Museum front.jpg / File:Kodaira hirakushi denchu art museum garden.JPG)",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "feature_garden_engawa",
+      "kind": "feature",
+      "title": "旧宅縁側と庭園の枝垂れ梅",
+      "caption": "平櫛田中が晩年を過ごした木造旧宅の深い軒と縁側を、美しい庭園の枝垂れ梅越しに望む情景です。",
+      "src": "assets/spots/hirakushi_denchu_museum/feature_garden_engawa.jpg",
+      "based_on": "小平市平櫛田中彫刻美術館・地域アーカイブ参照写真（旧宅庭園）",
+      "added_at": "2026-12-03"
     }
   ],
   "connections": [

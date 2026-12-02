@@ -44,6 +44,15 @@
       "src": "assets/spots/osama_hanakoganei/hero.jpg",
       "based_on": "おふろの王様 花小金井店 公式HP写真（img_bat1.webp）",
       "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_tsuboyu",
+      "kind": "feature",
+      "title": "露天エリアの信楽焼風・壺湯",
+      "caption": "ひとり用サイズの陶器製壺湯に温かな湯が注がれ、植栽と和の灯りに包まれながらゆったりとくつろげます。",
+      "src": "assets/spots/osama_hanakoganei/feature_tsuboyu.jpg",
+      "based_on": "おふろの王様 花小金井店公式サイト（壺湯）",
+      "added_at": "2026-12-03"
     }
   ],
   "connections": [

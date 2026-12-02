@@ -46,6 +46,15 @@
       "src": "assets/spots/fureai_gesuidokan/hero.jpg",
       "based_on": "Wikimedia Commons (File:Fureai Sewerage Museum.jpg, CC BY-SA 4.0)",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "feature_underground_pipe",
+      "kind": "feature",
+      "title": "地下25mの本物の下水道管体験室",
+      "caption": "地下5階では、実際に使われている内径4.5mの巨大な下水道管の内部へ入り、流れを間近に見学できます。",
+      "src": "assets/spots/fureai_gesuidokan/feature_underground_pipe.jpg",
+      "based_on": "小平市公式ページ（小平市ふれあい下水道館・地下5階実物下水道管展示）",
+      "added_at": "2026-12-03"
     }
   ],
   "connections": [
