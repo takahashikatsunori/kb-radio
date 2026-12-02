@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第12回・2026-12-03（木曜日）朝7時号 ― 小川町1丁目『テルメ小川』＆『小平神明宮』さんぽ！白川優子と学ぶ冬のヒートショック予防・#7119/#8000・低体温症を防ぐアルミブランケット＆新聞紙ワザ",
+    "episode_date": "2026-12-03",
+    "episode_number": 12,
+    "output_filename": "kodaira_radio_20261203.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 21,
+    "total_duration_sec": 695.93,
+    "total_duration_formatted": "11:36",
+    "line_count": 37,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 21,
+      "flex_calls": 21,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2660,
+      "flex_output_tokens": 16835,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2660,
+      "total_output_tokens": 16835,
+      "estimated_list_usd": 0.152845,
+      "estimated_list_jpy": 24.15
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "おはようございます！12月3日木曜・冬の健康守りラジオスタート",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 67.46,
+      "duration_sec": 67.46,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月3日木曜、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第12回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.295,
+          "duration_sec": 12.295
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。今朝5時台の小平市は9.4度、日中は曇りで最高19.5度・最低8.9度、降水確率10パーセント。警報等はありませんが、明日は14.8度まで下がるので寒暖差に注意です。",
+          "start_sec": 17.295,
+          "end_sec": 37.047,
+          "duration_sec": 19.752
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "木曜テーマは「災害医療・応急手当・こころのケア」！ゲストは看護師でDMAT経験者の白川優子さんです！",
+          "start_sec": 37.047,
+          "end_sec": 47.125,
+          "duration_sec": 10.078
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "おはようございます、白川優子です。冬本番に向けて、お風呂を安全に楽しむコツと、停電時でも命を守る温めワザを優しくお伝えしますね。",
+          "start_sec": 47.385,
+          "end_sec": 60.822,
+          "duration_sec": 13.437
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "心も体もポカポカになりそう！まずは小平のまちネタからどうぞ！",
+          "start_sec": 60.822,
+          "end_sec": 67.12,
+          "duration_sec": 6.298
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川町1丁目さんぽ！琥珀色の天然温泉『テルメ小川』＆古社『小平神明宮』",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 67.46,
+      "speech_start_sec": 69.66,
+      "end_sec": 223.395,
+      "duration_sec": 155.935,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の重点エリアは小川町1丁目！まず紹介するのは、地下1,600メートルから湧く琥珀色の日帰り温泉「小平天然温泉 テルメ小川」です。",
+          "start_sec": 69.66,
+          "end_sec": 82.977,
+          "duration_sec": 13.317
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わぁ、小平で地下1,600メートルの天然温泉！今日木曜は営業してますよね？青梅街道沿いなら車でそのまま駐車場へスッと入れますか？",
+          "start_sec": 82.977,
+          "end_sec": 95.891,
+          "duration_sec": 12.914
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そこが地元ポイント！今日木曜は10時〜23時（最終受付22時15分）で通常営業、今月の休館日は第2水曜の12月9日です。ただ無料150台・時間制限なしの駐車場は、青梅街道から直接入れず敷地東側の出入口から入るので要注意！",
+          "start_sec": 95.891,
+          "end_sec": 118.087,
+          "duration_sec": 22.196
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "事前に知っててよかった〜！どんなお湯や施設なんですか？",
+          "start_sec": 118.087,
+          "end_sec": 123.535,
+          "duration_sec": 5.448
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "加水なしの源泉100パーセント、弱アルカリ性の「美肌の湯」で、露天風呂や寝湯、炭酸泉、サウナに女性専用ミストサウナもあり、11月から冬限定の軽食メニューも登場！入浴料は平日大人920円・小人540円、土日祝や年末年始等は大人1,140円・小人650円（タオル別・レンタル250円）。小川駅からコミュニティタクシー「ぶるべー号」栄町ルートも便利で、都条例により混浴は6歳以下の未就学児までです。",
+          "start_sec": 123.775,
+          "end_sec": 159.61,
+          "duration_sec": 35.835
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "同じ小川町1丁目のすぐ近くには、歴史ある神社もありますよね！",
+          "start_sec": 159.93,
+          "end_sec": 166.095,
+          "duration_sec": 6.165
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、青梅街道沿いの「小平神明宮」！小川村開拓に合わせて寛文元年・1661年に創建された総鎮守で、約100メートルの参道と大ケヤキの鎮守の森が清々しい古社です。社務所は毎日9時〜17時、正月三が日を除くご祈願は前日までの予約制、正面左の道先に無料駐車場もあり、東大和市駅・新小平駅からバス約5分「小川寺」下車徒歩2分。",
+          "start_sec": 166.335,
+          "end_sec": 201.94,
+          "duration_sec": 35.605
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年末年始の男性助勤さんも12月6日まで募集中で、1月の小正月にはまゆ玉餅が配られる「どんど焼」もあるんですよね。冬の参道さんぽの後はあったかいお風呂…白川さん、冬の入浴と防寒のコツを教えてください！",
+          "start_sec": 202.26,
+          "end_sec": 223.035,
+          "duration_sec": 20.775
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "白川優子さんの医療防災塾：ヒートショック・#7119/#8000・低体温症対策",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 223.395,
+      "speech_start_sec": 225.595,
+      "end_sec": 475.355,
+      "duration_sec": 251.96,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 13,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "はい。12月から1月は冬の入浴事故がピークを迎えます。65歳以上の自宅浴槽での溺水死は年間6,000〜7,000人台にのぼり、同年代の交通事故死の約2〜3倍なんです。",
+          "start_sec": 225.595,
+          "end_sec": 242.92,
+          "duration_sec": 17.325
+        },
+        {
+          "index": 1,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "交通事故の2〜3倍も！？でも寒い日って、43度くらいの熱〜いお湯に20分どっぷり浸かるのが一番温まりませんか？",
+          "start_sec": 242.92,
+          "end_sec": 254.4,
+          "duration_sec": 11.48
+        },
+        {
+          "index": 2,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "ふふ、そこが落とし穴！暖かい部屋から寒い脱衣所へ移ると血圧が乱高下する「ヒートショック」が起き、さらに42度以上で10分浸かると体温が38度近くまで上がって意識がもうろうとしやすいんです。消費者庁の目安は①脱衣所と浴室を事前に暖める（シャワーの湯気やフタ開けも有効）、②湯温41度以下・10分まで、③かけ湯とゆっくり起立、④食後1時間以内・飲酒後・睡眠薬等服用後は避ける、⑤家族へ声かけと水分補給ですよ。",
+          "start_sec": 254.66,
+          "end_sec": 301.145,
+          "duration_sec": 46.485
+        },
+        {
+          "index": 3,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今夜からすぐ実践できますね！そして夜中などに急病で救急車を呼ぶか迷ったときの電話相談番号も確認しましょう。",
+          "start_sec": 301.485,
+          "end_sec": 313.626,
+          "duration_sec": 12.141
+        },
+        {
+          "index": 4,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "まず「#7119」の東京消防庁救急相談センターは、大人も子どもも24時間365日、医師や看護師らに相談できます。つながらない場合の多摩地区番号は「042-521-2323」、音声案内で医療機関案内は「1」、救急相談は「2」です。",
+          "start_sec": 313.626,
+          "end_sec": 339.74,
+          "duration_sec": 26.114
+        },
+        {
+          "index": 5,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "子どもの「#8000」もありますよね！平日の午前中に熱を出したときも、#8000なら24時間つながりますか？",
+          "start_sec": 340.06,
+          "end_sec": 349.955,
+          "duration_sec": 9.895
+        },
+        {
+          "index": 6,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "いい質問！東京都福祉局の「子供の健康相談室・#8000」（IP電話等は03-5285-8898）は、平日が夕方6時〜翌朝8時、土日祝と年末年始が朝8時〜翌朝8時なんです。平日昼間はかかりつけ医や市の窓口へ、迷ったら24時間の#7119やWebの「東京版救急受診ガイド」を。激しい胸痛や呼吸困難、意識障害は迷わず119番ですよ。",
+          "start_sec": 350.215,
+          "end_sec": 386.47,
+          "duration_sec": 36.255
+        },
+        {
+          "index": 7,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "もう1つ、冬の停電や避難所で怖いのが深部体温35度未満になる「低体温症」ですね。",
+          "start_sec": 386.81,
+          "end_sec": 395.058,
+          "duration_sec": 8.248
+        },
+        {
+          "index": 8,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "最初はガタガタ震えるけど、震えが止まって落ち着いたら一安心…で、アルミブランケットは肌に直接ピタッと巻けばポカポカ発熱するんですよね？",
+          "start_sec": 395.058,
+          "end_sec": 408.875,
+          "duration_sec": 13.817
+        },
+        {
+          "index": 9,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "小春さん、そこが2つとも超重要！まず「震えが止まった」のは回復ではなく体温調節が限界を超えた重症サインなので即119番！濡れた服は替えますが、冷えた手足を強く揉むと冷たい血が心臓に戻り危険なのでNG、意識低下時の飲水も厳禁です。またアルミブランケットは発熱せず体の輻射熱を反射する道具。基本は銀色を内側にし、汗の結露で冷えないよう毛布や服の上から包み、金銀タイプは金色を外側にすると太陽熱と発見目印になりますよ。",
+          "start_sec": 409.155,
+          "end_sec": 445.53,
+          "duration_sec": 36.375
+        },
+        {
+          "index": 10,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "身近な新聞紙も強い味方！空気層で断熱するので、お腹に巻く新聞紙腹巻き、靴下の上から巻いてもう一枚重ねる足元防寒、ポリ袋にくしゃくしゃの新聞紙を詰めて足を入れるワザ、段ボールと合わせた床敷きも効果抜群ですね。",
+          "start_sec": 445.87,
+          "end_sec": 466.277,
+          "duration_sec": 20.407
+        },
+        {
+          "index": 11,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "その通り！首・手首・足首の「3つの首」を温め、温かい食事や水分で熱を作ることも忘れずに。",
+          "start_sec": 466.277,
+          "end_sec": 474.995,
+          "duration_sec": 8.718
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "最新地震ニュース＆小平市の健康・福祉お知らせ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 475.355,
+      "speech_start_sec": 477.555,
+      "end_sec": 556.185,
+      "duration_sec": 80.83,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "最新地震情報です。今朝4時19分頃と4時34分頃に千葉県北東部で震度1と震度2、4時57分頃に岩手県沖で震度2、0時1分頃に伊勢湾で震度1がありましたが、いずれも津波はなく小平市内は落ち着いています。",
+          "start_sec": 477.555,
+          "end_sec": 498.493,
+          "duration_sec": 20.938
+        },
+        {
+          "index": 1,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "いざという時に備えて、冬は枕元に上着とスリッパを置いておきたいですね！",
+          "start_sec": 498.493,
+          "end_sec": 505.821,
+          "duration_sec": 7.328
+        },
+        {
+          "index": 2,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市のお知らせ2つ！1つ目、令和8年度インフルエンザ予防接種は令和9年1月31日まで実施中。65歳以上等の定期接種は自己負担2,500円、生後6か月〜12歳のお子さんは注射用HAワクチンが1回2,000円助成で2回まで、2歳以上の経鼻生ワクチンは4,000円助成で1回限り。予診票は市内指定医療機関にあり、予約等は事前確認を。",
+          "start_sec": 505.821,
+          "end_sec": 540.16,
+          "duration_sec": 34.339
+        },
+        {
+          "index": 3,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2つ目は「小平市第五期地域福祉計画（素案）」のパブリックコメント。12月15日火曜まで市ホームページ等で意見募集中です。災害時の見守りにも関わる計画なので、ぜひご覧ください。",
+          "start_sec": 540.48,
+          "end_sec": 555.845,
+          "duration_sec": 15.365
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "今日の防災ノート＆明日の金曜レギュラー版予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 556.185,
+      "speech_start_sec": 558.385,
+      "end_sec": 695.435,
+      "duration_sec": 139.25,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！白川さん、ヒートショックに#7119・#8000、低体温症対策まで本当にありがとうございました！",
+          "start_sec": 558.385,
+          "end_sec": 570.549,
+          "duration_sec": 12.164
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "こちらこそありがとうございました！冬の温もりを安全に楽しんで、元気に12月を過ごしましょうね。",
+          "start_sec": 570.549,
+          "end_sec": 580.58,
+          "duration_sec": 10.031
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノート！①入浴は脱衣所を暖め41度以下・10分まで・声かけと水分。②迷ったら24時間の#7119、夜間休日の子どもは#8000、緊急時は即119番。③低体温症は震え停止が重症サイン、アルミブランケットは毛布の上から銀色内側、新聞紙で断熱。",
+          "start_sec": 580.86,
+          "end_sec": 608.837,
+          "duration_sec": 27.977
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2026年12月4日金曜の予告です！朝7時からの「平日10分レギュラー版」、テーマは「食・備蓄・ライフライン」、ゲストは出雲健太さん！",
+          "start_sec": 608.837,
+          "end_sec": 624.405,
+          "duration_sec": 15.568
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、青梅街道駅徒歩2分でダイコン・コマツナ・ホウレンソウなど旬の冬野菜が並ぶ「JA東京むさし 小平ファーマーズ・マーケット（ムーちゃん広場）」が実はマンホールトイレ・防災井戸を備えた地域の防災拠点という魅力！さらに新小平駅徒歩約6分の第一屋製パン小平工場「ベーカリーアウトレット・イフ」（10時〜16時）で食品ロス削減×おトクな日常備蓄も。解説は「携帯トイレ・凝固剤（1人1日5〜7回×7日分）」と「下水道の被害と災害時トイレNG行動」です！",
+          "start_sec": 624.665,
+          "end_sec": 667.44,
+          "duration_sec": 42.775
+        },
+        {
+          "index": 5,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ムーちゃん広場の防災井戸にアウトレットパン、明日も楽しみ〜！",
+          "start_sec": 667.74,
+          "end_sec": 673.649,
+          "duration_sec": 5.909
+        },
+        {
+          "index": 6,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は木曜、テルメ小川も通常営業だよ。今夜のお風呂は41度以下でゆったり温まろうね。",
+          "start_sec": 673.649,
+          "end_sec": 681.922,
+          "duration_sec": 8.273
+        },
+        {
+          "index": 7,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "脱衣所もあったかくして、今日も笑顔で、いってらっしゃーい！",
+          "start_sec": 681.922,
+          "end_sec": 687.635,
+          "duration_sec": 5.713
+        }
+      ]
+    }
+  ]
+}
