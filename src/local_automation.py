@@ -87,6 +87,13 @@ STAGE_DIRECTION_PATTERNS = (
     re.compile(r"（[^）]*笑："),
     re.compile(r"【[^】]*】"),
 )
+ANTI_LIMIT_IMAGE_PROTOCOL_MD = """### 画像生成アクセス保護プロトコル（PRO枠 503/429 制限対策・厳守）
+1. **完全直列実行（並列呼び出し厳禁）**: `image-generator` は **必ず1件ずつ順番に呼び出し**、1件目の完了（＋検品）後に `schedule(DurationSeconds=18)` で **15〜20秒のインターバル** を空けてから次を呼び出す（シェル `sleep` は使わない）。
+2. **1-shot 生成指示（サブエージェント内リテイク禁止）**: 各 `image-generator` への指示文に「`generate_image` は1回のみ呼び出すこと（自動 `v2` リテイクを行わず、失敗時は正確な HTTP コード・reason・retryDelay/quotaResetDelay をそのまま返すこと）」を明記する。
+3. **エラー種別ごとの対処**:
+   - **`503 MODEL_CAPACITY_EXHAUSTED`（一時的なサーバー混雑）**: 制限枠は消費されていない。`schedule` で `max(30, retryDelay + 15)` 秒（2回目は 60秒）待機してから **最大2回まで再試行** する。
+   - **`429 QUOTA_EXHAUSTED`（5時間ローリング枠上限）**: 再試行せず即座に後続生成を打ち切り、`quotaResetTimeStamp` を記録した上で、そこまでに完了済みの画像を登録・公開して安全終了する。
+4. **事前正規化済み参照画像のみ使用**: 参照写真は `.jpg` / `.png`（320px未満の極小サムネイル除外）で `read_file` 目視確認済みのものだけを渡す。"""
 
 
 def _find_git_exe() -> str:
@@ -828,7 +835,9 @@ def _build_weekly_banner_guide_md(
   ```
 - **必須ゲート**: `extmetadata` で **東京都小平市**（他県・北海道等の同名施設でないこと）を確認し、さらに **取得した全画像を `read_file` で目視確認** してから次へ進む。
 
-### Rule 3: 厳密3枚参照（`image-generator`）によるA・B・C生成
+### Rule 3: 厳密3枚参照（`image-generator`）によるA・B・C生成（直列・負荷分散厳守）
+- 各パターン（A → B → C）は **必ず1枚ずつ完全直列で生成** し、並列起動しないこと。
+{ANTI_LIMIT_IMAGE_PROTOCOL_MD}
 - 各パターンにつき `image-generator` サブエージェントへ渡す参照画像は **必ず次の3枚ちょうど（上限厳守）**:
   1. `{CAST_REF_SHEET_PATH}`（9人基準キャラクター参照シート — 絶対に改変・上書きしない）
   2. `<pattern>_wide`（実写アンカー全景写真 — カメラアングル・屋根勾配・柱・外壁素材・周辺樹木を忠実に維持）
@@ -998,6 +1007,33 @@ def _search_commons_queries(searches: list[str]) -> dict[str, list[dict[str, Any
     return results
 
 
+def _normalize_ref_image_to_jpg(dest: Path) -> tuple[Path, tuple[int, int]]:
+    """Convert .webp or non-JPG/PNG reference images to RGB JPEG and validate dimensions."""
+    dims = read_image_dimensions(dest)
+    if not dims:
+        dest.unlink(missing_ok=True)
+        raise ValueError(f"Downloaded file is not a valid PNG/JPEG/WebP image: {dest.name}")
+    ext = dest.suffix.lower()
+    if ext not in (".jpg", ".jpeg", ".png"):
+        from PIL import Image
+
+        jpg_path = dest.with_suffix(".jpg")
+        with Image.open(dest) as im:
+            if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
+                rgba = im.convert("RGBA")
+                bg = Image.new("RGB", rgba.size, (255, 255, 255))
+                bg.paste(rgba, mask=rgba.split()[3])
+                rgb = bg
+            else:
+                rgb = im.convert("RGB")
+            rgb.save(jpg_path, format="JPEG", quality=92)
+        if jpg_path.resolve() != dest.resolve():
+            dest.unlink(missing_ok=True)
+        dims = read_image_dimensions(jpg_path) or dims
+        dest = jpg_path
+    return dest, dims
+
+
 def _download_image_specs(downloads: list[str], dest_dir: Path) -> list[dict[str, Any]]:
     downloaded: list[dict[str, Any]] = []
     if not downloads:
@@ -1016,16 +1052,17 @@ def _download_image_specs(downloads: list[str], dest_dir: Path) -> list[dict[str
         ext = _guess_image_ext(dl_url, ct)
         dest = dest_dir / f"{safe_label}{ext}"
         dest.write_bytes(raw_bytes)
-        dims = read_image_dimensions(dest)
-        if not dims:
-            dest.unlink(missing_ok=True)
-            raise ValueError(f"Downloaded file is not a valid PNG/JPEG/WebP image: {dl_url}")
+        try:
+            dest, dims = _normalize_ref_image_to_jpg(dest)
+        except ValueError:
+            raise ValueError(f"Downloaded file is not a valid PNG/JPEG/WebP image: {dl_url}") from None
         downloaded.append(
             {
                 "label": raw_label.strip(),
                 "saved_path": str(dest),
                 "width": dims[0],
                 "height": dims[1],
+                "low_res_warning": bool(dims[0] < 320 or dims[1] < 240),
                 "source_url": dl_url,
             }
         )
@@ -1992,7 +2029,9 @@ def _build_local_spot_patrol_prompt_md(
         f"- **低信頼ブログ等の禁止**: まとめサイト・アフィリエイト系個人ブログ（`{blocked_str}` 等）の記述だけで閉店・休業・移転・数値を断定しないこと。未確認の噂やブログ記述を見つけた場合は事実扱いせず `excluded_unverified_claims` へ分離すること。",
         "- **市境注意**: 小平監視所やNICT本部、多摩変電所など市境付近の施設は、正確な所在地自治体を混同しないこと。",
         "- **読み物ページ・つながり拡充**: 新規スポットや深掘り更新時には、`editorial_essay`（読み物記事）、`connections`（隣接・関連スポットや歴史のつながり）、`next_research_leads`（次に追いたい話題・季節行事）を充実させること。既に `next_research_leads` が登録されているスポットでは、その追跡結果も確認する。",
-        "- **【任意・1巡回あたり最大2スポットまで】写真ベース・デフォルメイラスト生成**: イラスト未登録スポットの中から最大2件を選び、`fetch-spot-refs` で公式ページや Wikimedia Commons の実写参照画像を取得・目視確認（`read_file`）した上で `image-generator` によりスポット風景や特徴（メニュー・看板・見どころ等）のデフォルメイラストを作成し、`finalize-spot-patrol` 実行後に `register-spot-art --push` で登録できる（文字化け看板は入れないこと）。",
+        "- **【任意・1巡回あたり最大2枚まで】写真ベース・デフォルメイラスト生成**: イラストが2枚未満のスポット（0枚優先、次いで1枚の2枚目補完）から1巡回あたり最大2枚までを選び、`fetch-spot-refs` で公式ページや Wikimedia Commons の実写参照画像を取得・目視確認（`read_file`）した上で `image-generator` によりスポット風景や特徴（メニュー・看板・見どころ等）のデフォルメイラストを作成し、`finalize-spot-patrol` 実行後に `register-spot-art --push` で登録できる（文字化け看板は入れないこと）。",
+        "",
+        ANTI_LIMIT_IMAGE_PROTOCOL_MD,
         "",
         f"## 本日の高頻度巡回ターゲット（{len(high_targets)}件 / 更新頻度高グループ）",
         *(_fmt_target_lines(high_targets) or ["（対象なし）"]),
@@ -2219,6 +2258,290 @@ def cmd_finalize_spot_patrol(args: argparse.Namespace) -> None:
     )
 
 
+def _list_valid_cached_refs(spot_id: str) -> list[dict[str, Any]]:
+    """Return metadata for valid cached reference images under .cache/spot_refs/<spot_id>."""
+    ref_dir = SPOT_REFS_CACHE_DIR / spot_id
+    if not ref_dir.is_dir():
+        return []
+    refs: list[dict[str, Any]] = []
+    for p in sorted(ref_dir.iterdir()):
+        if not p.is_file() or p.suffix.lower() not in IMAGE_EXTS:
+            continue
+        dims = read_image_dimensions(p)
+        if not dims:
+            continue
+        refs.append(
+            {
+                "path": str(p),
+                "name": p.name,
+                "width": dims[0],
+                "height": dims[1],
+                "low_res_warning": bool(dims[0] < 320 or dims[1] < 240),
+            }
+        )
+    return refs
+
+
+def _compute_spot_art_stats(
+    reports_map: dict[str, dict[str, Any]],
+    *,
+    target_per_spot: int = 2,
+) -> dict[str, int]:
+    """Summarize illustration coverage across existing non-empty spot dossiers."""
+    total_dossiers = 0
+    at_target = 0
+    under_target = 0
+    images_needed = 0
+    for dossier in reports_map.values():
+        if not isinstance(dossier, dict) or not (dossier.get("entries") or []):
+            continue
+        total_dossiers += 1
+        arts = [a for a in (dossier.get("illustrations") or []) if isinstance(a, dict) and a.get("src")]
+        if len(arts) >= target_per_spot:
+            at_target += 1
+        else:
+            under_target += 1
+            images_needed += max(0, target_per_spot - len(arts))
+    return {
+        "total_dossiers": total_dossiers,
+        "at_target": at_target,
+        "under_target": under_target,
+        "images_needed": images_needed,
+    }
+
+
+def _build_spot_art_batch_prompt_md(
+    *,
+    wave_targets: list[dict[str, Any]],
+    stats: dict[str, int],
+    target_per_spot: int,
+    effective_max: int,
+    sunday_banner_guard: bool,
+    briefing_path: Path,
+) -> str:
+    """Build actionable sequential instructions for a photo-anchored spot illustration wave."""
+    total_wave_images = sum(len(t["needed_slots"]) for t in wave_targets)
+    lines = [
+        "# 小平スポット イラスト網羅バッチ実行指示書（PRO枠安全制御）",
+        "",
+        "## 全体進捗サマリー",
+        f"- 対象目標: 各取材済みドシエ **最低 {target_per_spot}枚**",
+        f"- 既存ドシエ数: {stats['total_dossiers']}件（達成済み: {stats['at_target']}件 / 未達: {stats['under_target']}件 / 残り必要枚数: {stats['images_needed']}枚）",
+        f"- 今バッチ枠: 最大 **{effective_max}枚**（日曜バナー重複回避ガード: {'ON' if sunday_banner_guard else 'OFF'}）→ 今回生成予定: **{len(wave_targets)}スポット / {total_wave_images}枚**",
+        f"- 詳細JSON: `{briefing_path}`",
+        "",
+        ANTI_LIMIT_IMAGE_PROTOCOL_MD,
+        "",
+        "## 統一スタイル・品質基準（絶対厳守）",
+        "- **画風**: 日本の温かみのある手描き水彩画＋セピア・濃茶の細ペン線画（`docs/assets/spots/kodaira_furusato_mura/hero.jpg` 準拠）。",
+        "- **アスペクト比**: 16:9（横長）・JPEG保存・やわらかな自然光・親しみやすい地域風景/食べ物/設備描写。",
+        "- **実写アンカー厳守**: 必ず公式HPまたは Wikimedia Commons の実写写真（320px未満の極小サムネイル不可、`.webp` は自動変換済み `.jpg` を使用）を `read_file` で目視確認してから参照する。",
+        "- **文字化けゼロ（STRICT ZERO-TEXT）**: 日本語の看板文字・駅名標・扁額・英字ロゴ・数字は一切描かない（無地または簡素な色面にする）。",
+        "- **スロット別登録ルール**:",
+        "  - `hero`: `--art-id hero --kind scene`（スポット全景・代表的な風景）",
+        "  - `gallery`: 特徴・メニュー・設備に合わせ `--art-id item_<slug>` / `feature_<slug>` / `menu_<slug>` / `sign_<slug>` および `--kind feature|menu|sign|item` を設定する（既存イラストと構図・主題が重複しないこと）。",
+        "- **検品＆登録手順**: 生成画像を実写参照写真と並べて `read_file` で目視検品し、合格したら即座に `register-spot-art --no-build` を実行する（バッチ全体でリテイクは重大欠陥時のみ最大1回まで）。全件完了または `429` 停止後、最後に `publish-spot-art-batch --push` を実行してサイト再構築＆GitHubプッシュを行う。",
+        "",
+        "## 今バッチの生成対象リスト（優先順・完全直列で1枚ずつ実行）",
+    ]
+    for idx, t in enumerate(wave_targets, start=1):
+        slots_str = " + ".join(t["needed_slots"])
+        refs_str = ", ".join(
+            f"{r['name']} ({r['width']}x{r['height']}{' LOW_RES!' if r['low_res_warning'] else ''})"
+            for r in t["cached_refs"]
+        ) or "未取得（fetch-spot-refs で取得すること）"
+        urls_str = " / ".join(t["official_urls"]) or "なし"
+        lines.extend(
+            [
+                f"{idx}. **{t['spot_name']}** (`{t['spot_id']}`) ｜ {t['category_label']} ｜ 担当枠: `{slots_str}`",
+                f"   - 優先層: {t['tier_label']} ｜ エリア: {t['area']}（最寄: {t['station']}）",
+                f"   - 既存イラスト: {', '.join(t['existing_illustrations']) or 'なし'}",
+                f"   - キャッシュ済み参照画像: {refs_str}",
+                f"   - 公式URL: {urls_str}",
+                f"   - リード/見どころ: {t['essay_lead']}",
+            ]
+        )
+    lines.append("")
+    return "\n".join(lines)
+
+
+def cmd_prepare_spot_art_batch(args: argparse.Namespace) -> None:
+    if not args.no_pull:
+        _run_git(["pull", "--rebase"])
+
+    target_per_spot = max(1, int(args.target_per_spot))
+    requested_max = max(1, int(args.max_images))
+    now_jst = datetime.now(JST)
+    sunday_banner_guard = bool(
+        now_jst.weekday() == 6 and (11, 0) <= (now_jst.hour, now_jst.minute) <= (16, 30)
+    )
+    effective_max = min(requested_max, 5) if sunday_banner_guard else requested_max
+
+    spots_cfg = load_kodaira_spots()
+    spots_list = [s for s in (spots_cfg.get("spots") or []) if isinstance(s, dict) and s.get("id")]
+    spots_by_id = {str(s["id"]): s for s in spots_list}
+    catalog_index = {str(s["id"]): idx for idx, s in enumerate(spots_list)}
+    cat_labels = {
+        str(c["id"]): str(c.get("label") or c["id"])
+        for c in (spots_cfg.get("categories") or [])
+        if isinstance(c, dict) and c.get("id")
+    }
+    reports_map = load_spot_reports(SPOT_REPORTS_DIR)
+    stats = _compute_spot_art_stats(reports_map, target_per_spot=target_per_spot)
+
+    if stats["under_target"] == 0:
+        print(
+            f"STATUS: ALL_DOSSIERS_COVERED (target={target_per_spot}, total_dossiers={stats['total_dossiers']})"
+        )
+        return
+
+    tier1: list[tuple[tuple[Any, ...], dict[str, Any]]] = []
+    tier2: list[tuple[tuple[Any, ...], dict[str, Any]]] = []
+    tier3: list[tuple[tuple[Any, ...], dict[str, Any]]] = []
+
+    for sid, dossier in reports_map.items():
+        if not isinstance(dossier, dict) or not (dossier.get("entries") or []):
+            continue
+        arts = [a for a in (dossier.get("illustrations") or []) if isinstance(a, dict) and a.get("src")]
+        art_count = len(arts)
+        if art_count >= target_per_spot:
+            continue
+
+        sp = spots_by_id.get(sid) or {}
+        cat_id = str(dossier.get("category") or sp.get("category") or "")
+        patrol_tier = str(dossier.get("patrol_tier") or sp.get("patrol_tier") or "low")
+        cached_refs = _list_valid_cached_refs(sid)
+        has_usable_cache = any(not r["low_res_warning"] for r in cached_refs) or bool(cached_refs)
+        cat_idx = catalog_index.get(sid, 999999)
+        essay = dossier.get("editorial_essay") if isinstance(dossier.get("editorial_essay"), dict) else {}
+
+        cand = {
+            "spot_id": sid,
+            "spot_name": str(dossier.get("spot_name") or sp.get("name") or sid),
+            "category": cat_id,
+            "category_label": cat_labels.get(cat_id, cat_id),
+            "patrol_tier": patrol_tier,
+            "area": str(sp.get("area") or ""),
+            "station": str(sp.get("station") or ""),
+            "official_urls": list(dossier.get("official_urls") or []),
+            "curated_highlights": list(dossier.get("curated_highlights") or [])[:4],
+            "essay_lead": str(essay.get("lead") or sp.get("summary") or "").strip(),
+            "existing_illustrations": [str(a.get("id") or "") for a in arts],
+            "art_count": art_count,
+            "need": target_per_spot - art_count,
+            "cached_refs": cached_refs,
+        }
+
+        if art_count == 0 and has_usable_cache:
+            cand["tier_label"] = "Tier1(失敗救済・参照写真キャッシュ済)"
+            tier1.append(((cat_idx, sid), cand))
+        elif art_count >= 1:
+            cand["tier_label"] = "Tier2(1枚済み・2枚目補完)"
+            tier2.append(((cat_idx, sid), cand))
+        else:
+            cand["tier_label"] = f"Tier3(0枚新規・{patrol_tier})"
+            tier3.append(((0 if patrol_tier == "high" else 1, cat_idx, sid), cand))
+
+    tier1.sort(key=lambda pair: pair[0])
+    tier2.sort(key=lambda pair: pair[0])
+    tier3.sort(key=lambda pair: pair[0])
+    remaining = [c for _, c in (tier1 + tier2 + tier3)]
+
+    wave_targets: list[dict[str, Any]] = []
+    slots_left = effective_max
+    while remaining and slots_left > 0:
+        cand = remaining.pop(0)
+        need = int(cand["need"])
+        if need <= slots_left:
+            assigned_count = need
+            slots_left -= need
+        else:
+            single_idx = next((i for i, item in enumerate(remaining) if int(item["need"]) <= slots_left), None)
+            if single_idx is not None:
+                cand = remaining.pop(single_idx)
+                assigned_count = int(cand["need"])
+                slots_left -= assigned_count
+            else:
+                assigned_count = slots_left
+                slots_left = 0
+
+        existing_ids = set(cand["existing_illustrations"])
+        needed_slots: list[str] = []
+        if "hero" not in existing_ids and assigned_count >= 1:
+            needed_slots.append("hero")
+        while len(needed_slots) < assigned_count:
+            needed_slots.append("gallery")
+        cand_out = {k: v for k, v in cand.items() if k != "need"}
+        cand_out["needed_slots"] = needed_slots
+        wave_targets.append(cand_out)
+
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    briefing_path = CACHE_DIR / "local_spot_art_batch.json"
+    prompt_path = CACHE_DIR / "local_spot_art_batch_prompt.md"
+
+    briefing_payload = {
+        "generated_at": now_jst.isoformat(timespec="seconds"),
+        "target_per_spot": target_per_spot,
+        "requested_max_images": requested_max,
+        "effective_max_images": effective_max,
+        "sunday_banner_guard": sunday_banner_guard,
+        "total_dossiers": stats["total_dossiers"],
+        "dossiers_at_target": stats["at_target"],
+        "dossiers_under_target": stats["under_target"],
+        "total_images_needed": stats["images_needed"],
+        "wave_targets": wave_targets,
+    }
+    briefing_path.write_text(json.dumps(briefing_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    prompt_path.write_text(
+        _build_spot_art_batch_prompt_md(
+            wave_targets=wave_targets,
+            stats=stats,
+            target_per_spot=target_per_spot,
+            effective_max=effective_max,
+            sunday_banner_guard=sunday_banner_guard,
+            briefing_path=briefing_path,
+        ),
+        encoding="utf-8",
+    )
+
+    wave_images = sum(len(t["needed_slots"]) for t in wave_targets)
+    print("STATUS: READY_FOR_SPOT_ART_BATCH")
+    print(f"BRIEFING_JSON: {briefing_path}")
+    print(f"PROMPT_MD: {prompt_path}")
+    print(
+        f"SUMMARY: dossiers_under_{target_per_spot}={stats['under_target']} | "
+        f"images_needed_total={stats['images_needed']} | wave_spots={len(wave_targets)} | "
+        f"wave_images={wave_images} | sunday_banner_guard={sunday_banner_guard}"
+    )
+
+
+def cmd_publish_spot_art_batch(args: argparse.Namespace) -> None:
+    if not args.no_build:
+        _run_python_script("build_site.py", [])
+
+    reports_map = load_spot_reports(SPOT_REPORTS_DIR)
+    stats = _compute_spot_art_stats(reports_map, target_per_spot=2)
+    note = str(args.note or "").strip()
+    commit_suffix = note or f"{stats['at_target']}/{stats['total_dossiers']} dossiers at 2+ illustrations"
+
+    if args.push:
+        add_paths = [p for p in ("data/spot_reports", "docs/") if (ROOT_DIR / p).exists()]
+        _run_git(["add", *add_paths])
+        status = _run_git(["status", "--porcelain"])
+        if status.stdout.strip():
+            _run_git(["commit", "-m", f"spots(art): batch spot illustrations ({commit_suffix})"])
+            _run_git(["pull", "--rebase"])
+            _run_git(["push"])
+            print(f"Pushed batch spot illustrations ({commit_suffix}) to origin/main.")
+        else:
+            print("No spot_reports or docs changes to commit.")
+
+    print(
+        f"STATUS: SPOT_ART_BATCH_PUBLISHED | at_2plus={stats['at_target']}/{stats['total_dossiers']} | "
+        f"under_2={stats['under_target']} | images_needed={stats['images_needed']}"
+    )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Local Antigravity automation helper for kb-radio")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -2305,6 +2628,16 @@ def main() -> None:
     p_rsm.add_argument("--tiles-dir", default="", help="Optional custom kbt-2608 tiles directory")
     p_rsm.add_argument("--no-build", action="store_true", help="Skip build_site.py")
 
+    p_psab = sub.add_parser("prepare-spot-art-batch", help="Prepare prioritized backfill wave for dossiers with <2 illustrations")
+    p_psab.add_argument("--max-images", type=int, default=8, help="Max illustrations in this wave (default: 8)")
+    p_psab.add_argument("--target-per-spot", type=int, default=2, help="Target illustrations per dossier (default: 2)")
+    p_psab.add_argument("--no-pull", action="store_true", help="Skip git pull --rebase")
+
+    p_pubsab = sub.add_parser("publish-spot-art-batch", help="Rebuild site and optionally push completed spot illustration wave")
+    p_pubsab.add_argument("--note", default="", help="Optional commit message suffix")
+    p_pubsab.add_argument("--no-build", action="store_true", help="Skip build_site.py")
+    p_pubsab.add_argument("--push", action="store_true", help="Commit and push data/spot_reports and docs to origin/main")
+
     args = parser.parse_args()
     handlers = {
         "prepare-daily": cmd_prepare_daily,
@@ -2318,6 +2651,8 @@ def main() -> None:
         "fetch-spot-refs": cmd_fetch_spot_refs,
         "register-spot-art": cmd_register_spot_art,
         "render-spot-maps": cmd_render_spot_maps,
+        "prepare-spot-art-batch": cmd_prepare_spot_art_batch,
+        "publish-spot-art-batch": cmd_publish_spot_art_batch,
     }
     handlers[args.command](args)
 
