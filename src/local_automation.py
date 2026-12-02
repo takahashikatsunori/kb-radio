@@ -239,19 +239,20 @@ def _build_local_daily_prompt_md(
 
 ## ライブ気象・地震・検証済み基本リンク
 - 気象: {weather_json}
-- 地震: {quakes_json}
+- 地震（放送対象：小平市が揺れた地震＜震度不問＞ または 他地域の震度4以上／津波警報・注意報のみ抽出済み）: {quakes_json}
 - 公式リンク候補:
 {links_json}
 
 ## Web検索リサーチ＆ファクトチェックの厳守事項
 1. **開催年・休館日・一次ソースの厳密確認**: 必ず {year_num}年（令和{reiwa_num}年）の公式日程・開館状況を確認し、前年以前の予定を混ぜないこと。特に**「月曜祝日の翌日（振替休館）」や曜日定休日**を必ず確認する。店舗・施設の営業／閉店／休館／リニューアル情報は非公式まとめサイトや個人ブログを鵜呑みにせず、必ず公式サイト・自治体公式ページ・公式SNS等の一次ソースで確認すること。
-2. **事実厳守**: 小春が素朴に予想・疑問を投げた直後は、平蔵またはゲストが必ず優しく補足・訂正して誤認を残さない。数値・制度・電話番号・URLは裏取りしたものだけを使う。
-3. **`tts_text` ルール（超重要）**:
+2. **地震情報の放送基準（厳守・放送時間の有効活用）**: 放送で取り上げる地震は、**①小平市で揺れを観測した地震（震度1以上・震度に関係なく必ず小平市の震度とともに報告）**、および**②小平市に揺れがない場合は最大震度4以上の地震（または津波警報・注意報）**のみとする。小平市が関係しない震度3以下の地震はWeb検索で見つかっても放送で取り上げないこと。該当する地震が0件（`[]`）の日は、地震ニュースに尺を使わず（触れても一言のみ、または割愛し）、小平の話題や専門解説に放送時間を有効活用すること。
+3. **事実厳守**: 小春が素朴に予想・疑問を投げた直後は、平蔵またはゲストが必ず優しく補足・訂正して誤認を残さない。数値・制度・電話番号・URLは裏取りしたものだけを使う。
+4. **`tts_text` ルール（超重要）**:
    - **通常の漢字・カタカナはそのまま残すこと（全文をひらがなにしないこと）**。
    - 難読の小平地名（小平市=こだいら市（文頭等で「こだまし」と誤読されやすいため）、小川町=おがわちょう、上水本町=じょうすいほんちょう、津田町=つだまち、御幸町=みゆきちょう、大沼町=おおぬまちょう、鷹の台=たかのだい、狭山・境緑道=さやま・さかいりょくどう 等）や、読み間違いやすい人名・施設名・英略語（平櫛田中彫刻美術館=ひらくし・でんちゅう・ちょうこくびじゅつかん（半角スペース+漢字「彫刻」で「ひらくしちゅうぞう」と誤読されやすいため）、XRAIN=エックスレイン、GPS=ジーピーエス 等）だけをかな／カタカナに開く。
    - `text` には `<...>` タグを絶対に入れない。`tts_text` には `<laugh>`, `<chuckle>`, `<giggle>`, `<short pause>`, `<breath>`, `<sigh>` を会話に合わせて豊富に入れる（合計20個以上目安）。
    - ト書き（「明るく笑って：」や `【...】`）は `tts_text` に書かない。
-4. **出力先**:
+5. **出力先**:
    `.cache/local_daily_draft_{target_date}.json` に以下のJSONを書き出すこと。
    ```json
    {{
@@ -511,7 +512,12 @@ def cmd_prepare_daily(args: argparse.Namespace) -> None:
     print(f"CHAR_BOUNDS: {effective_plan['min_chars']}..{effective_plan['max_chars']} (target {effective_plan['target_chars']})")
     print(f"GUEST: {guest['name']} ({effective_plan['day_cfg']['theme_name']})")
     print(f"SPECIAL: {special_meta['title'] if special_meta else 'None'}")
-    print(f"WEATHER: {cur_w.get('weather')} / {cur_w.get('temperature_c')}C | QUAKES_48H: {len(live_bundle.get('earthquakes') or [])}")
+    quakes = live_bundle.get("earthquakes") or []
+    kodaira_quakes = sum(1 for q in quakes if q.get("kodaira_felt"))
+    print(
+        f"WEATHER: {cur_w.get('weather')} / {cur_w.get('temperature_c')}C | "
+        f"QUAKES_48H: {len(quakes)} (kodaira_felt={kodaira_quakes}, non_kodaira=shindo4+)"
+    )
 
 
 def cmd_finalize_daily(args: argparse.Namespace) -> None:

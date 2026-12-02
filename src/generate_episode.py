@@ -94,10 +94,11 @@ def _detect_live_quake_special(earthquakes: list[dict[str, Any]]) -> dict[str, A
     """Check if recent earthquakes warrant an automatic breaking-news special corner."""
     for q in earthquakes:
         scale_num = int(q.get("max_scale_num") or -1)
+        kodaira_scale_num = int(q.get("kodaira_scale_num") or -1)
         is_kanto = bool(q.get("is_kanto_or_tokyo"))
         tsunami = str(q.get("tsunami") or "")
         has_tsunami = tsunami in ("Watch", "Warning")
-        if (is_kanto and scale_num >= 40) or scale_num >= 50 or has_tsunami:
+        if kodaira_scale_num >= 40 or (is_kanto and scale_num >= 40) or scale_num >= 50 or has_tsunami:
             hypo = q.get("hypocenter", "国内")
             scale_ja = q.get("max_scale", "")
             return {
@@ -498,13 +499,13 @@ def build_research_prompt(
 参考ライブ気象（小平市）:
 {weather_json}
 
-参考直近地震（48時間以内）:
+参考直近地震（48時間以内・放送対象：小平市有感＜震度不問＞または他地域は震度4以上／津波警報・注意報のみ）:
 {quakes_json}
 
 Google検索を使って、以下4点を最新の公式情報・地域ニュースから調査し、日本語で簡潔なブリーフィングを作成してください。
 1. 【小平市のローカル話題・季節トピック】{target_date}前後の小平市内のイベント、公共機関・公民館・図書館・駅・スポーツ・植物園・美術館・温浴/足湯・工場・商業・カフェ/パン/小平うどん・書店/雑貨/ペット・公園/水辺・桜/紅葉・大学/専門学校・モニュメント/社寺・直売所・レジャーなど、直近と重複せず開館・営業中の「地元民も納得の小平ネタ」を2〜3個。
 2. 【東京都・小平市の防災・行政お知らせ】最近の市報・公式HP・防災訓練・補助金・ごみ出し注意・防災アプリ等の最新情報。
-3. 【全国の最新防災・気象トピック】直近1週間の地震・気象・防災庁や国の防災関連ニュース。
+3. 【全国の最新防災・気象トピック】直近1週間の気象・防災庁や国の防災関連ニュース、および放送対象の地震情報（※地震は「小平市が揺れたもの＜震度不問＞」と「小平市が関係しない場合は最大震度4以上・または津波警報/注意報」のみ対象とし、他地域の震度3以下の地震は取り上げないこと）。
 4. 【本日の専門テーマ掘り下げ資料】「{day_cfg['theme_name']}」に関して過去90日と被らない専門用語・技術・機材・制度で小平市民の暮らしに役立つ正確な豆知識。
 
 ※【開催年・事実・一次ソースの厳密確認】イベント日時・開催期間を挙げる際は必ず {target_date[:4]}年（令和{int(target_date[:4]) - 2018}年）の公式情報であることを確認し、前年以前の開催日を今年の日程として記載しないでください。店舗・施設の営業／閉店／休館／リニューアル情報は非公式まとめサイトや個人ブログを鵜呑みにせず、必ず公式サイト・自治体公式ページ等の一次ソースで確認すること。確認できない日時・営業情報は書かないでください。
@@ -552,7 +553,7 @@ def build_script_prompt(
 
     if special_meta:
         segment_rules = f"""## 7. セグメント構成（特別コーナー含む全6コーナー構成を厳守）
-1. `id: "opening"` / `intro_jingle: "opening_jingle"` / `bgm: "bgm_warm"` / `outro_jingle: null` — 朝7時の挨拶・小平市の今朝の天気＆直近地震・季節の小平トーク
+1. `id: "opening"` / `intro_jingle: "opening_jingle"` / `bgm: "bgm_warm"` / `outro_jingle: null` — 朝7時の挨拶・小平市の今朝の天気（該当地震がある場合のみ地震情報）・季節の小平トーク
 2. `id: "kodaira_life"` / `intro_jingle: "stinger"` / `bgm: "bgm_news"` / `outro_jingle: null` — 小平が好きになる今日のまち・生活・防災トピック
 3. `id: "guest_talk"` / `intro_jingle: "guest_jingle"` / `bgm: "{day_cfg['bgm_mood']}"` / `outro_jingle: null` — 本日のテーマ「{day_cfg['theme_name']}」専門家 {guest['name']} さんの深掘り解説＆3人の掛け合い
 4. `id: "special_feature"` / `intro_jingle: "stinger"` / `bgm: "bgm_feature"` / `outro_jingle: null` — **【特別拡大コーナー】{special_meta['title']}（{special_meta['phase_label']}）**：{special_meta['focus']} について小春・平蔵（必要に応じてゲストも参加）で分かりやすく特集！
@@ -560,7 +561,7 @@ def build_script_prompt(
 6. `id: "ending"` / `intro_jingle: "stinger"` / `bgm: "bgm_warm"` / `outro_jingle: "outro_jingle"` — 今日の「小春＆平蔵の防災ノート」まとめ＆【明日の予告】＆いってらっしゃい！"""
     else:
         segment_rules = f"""## 7. セグメント構成（全5コーナー構成を厳守）
-1. `id: "opening"` / `intro_jingle: "opening_jingle"` / `bgm: "bgm_warm"` / `outro_jingle: null` — 朝7時の挨拶・小平市の今朝の天気＆直近地震・季節の小平トーク
+1. `id: "opening"` / `intro_jingle: "opening_jingle"` / `bgm: "bgm_warm"` / `outro_jingle: null` — 朝7時の挨拶・小平市の今朝の天気（該当地震がある場合のみ地震情報）・季節の小平トーク
 2. `id: "kodaira_life"` / `intro_jingle: "stinger"` / `bgm: "bgm_news"` / `outro_jingle: null` — 小平が好きになる今日のまち・生活・防災トピック
 3. `id: "guest_talk"` / `intro_jingle: "guest_jingle"` / `bgm: "{day_cfg['bgm_mood']}"` / `outro_jingle: null` — 本日のテーマ「{day_cfg['theme_name']}」専門家 {guest['name']} さんの深掘り解説＆3人の質疑応答・掛け合い
 4. `id: "daily_bousai"` / `intro_jingle: "stinger"` / `bgm: "bgm_news"` / `outro_jingle: null` — 暮らしに直結する防災チェック・自治体サービスやイベント案内
@@ -610,7 +611,8 @@ def build_script_prompt(
 
 ## 5. ライブ気象・地震・調査ブリーフィング（事実厳守）
 小平市気象: {weather_json}
-直近地震: {quakes_json}
+直近地震（放送対象：小平市有感＜震度不問＞または他地域は震度4以上／津波警報・注意報のみ抽出済み）: {quakes_json}
+※ 地震情報の放送ルール（厳守）：小平市が揺れた地震（`kodaira_felt: true`）は震度1でも必ず小平市の震度とともに報告すること。小平市が関係しない地震は最大震度4以上（または津波警報・注意報）のみ報告し、他地域の震度3以下の地震は取り上げないこと。該当が0件（`[]`）の日は地震ニュースに尺を使わず、小平の話題や防災解説に放送時間を有効活用すること。
 調査ブリーフィング:
 {research_summary}
 
@@ -1002,6 +1004,7 @@ Google検索ツールを使って、以下の放送台本・防災メモ・関�
    - ただし、**誰も訂正しないまま放置された誤認識** や、**小春が根拠のない架空イベント日時・店名を言い切っている箇所** は `issues` として修正すること。
 4. **気象・地震・リンクの整合性**:
    - 下記の公式気象・地震データと矛盾する天気・気温・地震情報、または無効・誤った参照情報がないか確認すること。
+   - また放送基準に従い、小平市が揺れていない震度3以下の地震を不要に取り上げていないか、逆に小平市が揺れた地震（`kodaira_felt: true`）を報告漏れしていないかも確認すること。
    - 問題が見つからない項目まで無理に粗探しして書き換えないこと（キャラクターの口調・`<laugh>`等の感情タグ・かな読みはできるだけ維持する）。
 
 参考ライブ気象データ:

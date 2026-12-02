@@ -70,6 +70,17 @@ KANTO_KEYWORDS = (
     "多摩",
 )
 
+REPORTABLE_NON_KODAIRA_MIN_SCALE = 40  # 震度4以上
+KODAIRA_POINT_KEYWORD = "小平市"
+KODAIRA_AREA_KEYWORD = "多摩東部"
+ISSUE_TYPE_PRIORITY = {
+    "DetailScale": 4,
+    "ScaleAndDestination": 3,
+    "Foreign": 2,
+    "ScalePrompt": 1,
+    "Destination": 0,
+}
+
 
 def _weather_code_to_ja(code: Any) -> str:
     try:
@@ -160,8 +171,23 @@ def fetch_kodaira_weather(timeout: float = 10.0) -> dict[str, Any]:
         }
 
 
-def fetch_recent_earthquakes(limit: int = 10, hours: int = 48, timeout: float = 10.0) -> list[dict[str, Any]]:
-    """Fetch recent earthquakes from P2PQuake JSON API v2 (code 551)."""
+def fetch_recent_earthquakes(
+    limit: int = 50,
+    hours: int = 48,
+    timeout: float = 10.0,
+    broadcast_filter: bool = True,
+) -> list[dict[str, Any]]:
+    """Fetch recent earthquakes from P2PQuake JSON API v2 (code 551).
+
+    When ``broadcast_filter`` is True (default), applies the station's broadcast
+    policy to save airtime:
+      - Any earthquake felt in Kodaira City (any intensity, scale >= 10) is kept.
+      - Earthquakes NOT felt in Kodaira City are kept ONLY if max intensity is
+        Shindo 4 or higher (maxScale >= 40) or a domestic tsunami Watch/Warning
+        is issued.
+    Duplicate reports for the same earthquake event (e.g., ScalePrompt +
+    Destination + DetailScale) are collapsed to the most detailed report.
+    """
     url = "https://api.p2pquake.net/v2/history"
     params = {"codes": 551, "limit": limit}
     try:
@@ -175,17 +201,21 @@ def fetch_recent_earthquakes(limit: int = 10, hours: int = 48, timeout: float = 
 
         now_jst = datetime.now(JST)
         cutoff = now_jst - timedelta(hours=hours)
-        parsed: list[dict[str, Any]] = []
+        by_event: dict[str, dict[str, Any]] = {}
 
-        for item in items:
+        for idx, item in enumerate(items):
             eq = item.get("earthquake") or {}
             hypo = eq.get("hypocenter") or {}
-            time_str = eq.get("time") or item.get("time") or ""
-            hypo_name = hypo.get("name") or "調査中"
+            issue = item.get("issue") or {}
+            issue_type = str(issue.get("type") or "")
+            time_str = str(eq.get("time") or item.get("time") or "")
+            hypo_name = str(hypo.get("name") or "調査中")
             max_scale_num = eq.get("maxScale")
+            if not isinstance(max_scale_num, int):
+                max_scale_num = -1
             max_scale_ja = SCALE_MAP.get(max_scale_num, "震度情報なし")
             magnitude = hypo.get("magnitude")
-            tsunami = eq.get("domesticTsunami") or ""
+            tsunami = str(eq.get("domesticTsunami") or "")
 
             # Parse timestamp "YYYY/MM/DD HH:MM:SS" or ISO
             dt_jst: datetime | None = None
@@ -196,35 +226,123 @@ def fetch_recent_earthquakes(limit: int = 10, hours: int = 48, timeout: float = 
                 except ValueError:
                     continue
 
+            if dt_jst is not None and dt_jst < cutoff:
+                continue
+
             points = item.get("points") or []
             tokyo_points = [
                 f"{p.get('addr', '')}({SCALE_MAP.get(p.get('scale'), '')})"
                 for p in points
                 if "東京" in (p.get("pref") or "")
             ]
+
+            kodaira_raw = [
+                p
+                for p in points
+                if "東京" in (p.get("pref") or "")
+                and KODAIRA_POINT_KEYWORD in (p.get("addr") or "")
+                and isinstance(p.get("scale"), int)
+                and p.get("scale", -1) >= 10
+            ]
+            tama_east_area_raw = [
+                p
+                for p in points
+                if issue_type == "ScalePrompt"
+                and bool(p.get("isArea"))
+                and "東京" in (p.get("pref") or "")
+                and KODAIRA_AREA_KEYWORD in (p.get("addr") or "")
+                and isinstance(p.get("scale"), int)
+                and p.get("scale", -1) >= 10
+            ]
+
+            if kodaira_raw:
+                kodaira_felt = True
+                kodaira_scale_num = max(int(p["scale"]) for p in kodaira_raw)
+                kodaira_scale = SCALE_MAP.get(kodaira_scale_num, "")
+                kodaira_points = [
+                    f"{p.get('addr', '')}({SCALE_MAP.get(p.get('scale'), '')})"
+                    for p in kodaira_raw
+                ]
+            elif tama_east_area_raw:
+                # Only used if DetailScale for the same quake has not arrived yet
+                kodaira_felt = True
+                kodaira_scale_num = max(int(p["scale"]) for p in tama_east_area_raw)
+                kodaira_scale = SCALE_MAP.get(kodaira_scale_num, "")
+                kodaira_points = [
+                    f"{p.get('addr', '')}(速報・{SCALE_MAP.get(p.get('scale'), '')})"
+                    for p in tama_east_area_raw
+                ]
+            else:
+                kodaira_felt = False
+                kodaira_scale_num = -1
+                kodaira_scale = ""
+                kodaira_points = []
+
             is_kanto = bool(tokyo_points) or any(k in hypo_name for k in KANTO_KEYWORDS)
 
-            if dt_jst is not None and dt_jst < cutoff:
-                continue
+            record = {
+                "time": time_str,
+                "hypocenter": hypo_name,
+                "magnitude": magnitude,
+                "max_scale": max_scale_ja,
+                "max_scale_num": max_scale_num,
+                "tsunami": tsunami,
+                "is_kanto_or_tokyo": is_kanto,
+                "tokyo_points": tokyo_points[:5],
+                "kodaira_felt": kodaira_felt,
+                "kodaira_scale": kodaira_scale,
+                "kodaira_scale_num": kodaira_scale_num,
+                "kodaira_points": kodaira_points,
+                "issue_type": issue_type,
+                "_priority": (
+                    ISSUE_TYPE_PRIORITY.get(issue_type, 0),
+                    len(points),
+                    max_scale_num,
+                ),
+            }
 
-            parsed.append(
-                {
-                    "time": time_str,
-                    "hypocenter": hypo_name,
-                    "magnitude": magnitude,
-                    "max_scale": max_scale_ja,
-                    "max_scale_num": max_scale_num or -1,
-                    "tsunami": tsunami,
-                    "is_kanto_or_tokyo": is_kanto,
-                    "tokyo_points": tokyo_points[:5],
-                }
-            )
+            event_key = time_str[:19] if time_str else f"unknown-{idx}"
+            prev = by_event.get(event_key)
+            if prev is None:
+                by_event[event_key] = record
+            else:
+                if record["_priority"] > prev["_priority"]:
+                    # Preserve hypocenter/magnitude if the higher-priority record lacks it
+                    if record["hypocenter"] == "調査中" and prev["hypocenter"] != "調査中":
+                        record["hypocenter"] = prev["hypocenter"]
+                    if (record["magnitude"] is None or record["magnitude"] == -1) and (
+                        prev["magnitude"] is not None and prev["magnitude"] != -1
+                    ):
+                        record["magnitude"] = prev["magnitude"]
+                    by_event[event_key] = record
+                else:
+                    if prev["hypocenter"] == "調査中" and record["hypocenter"] != "調査中":
+                        prev["hypocenter"] = record["hypocenter"]
+                    if (prev["magnitude"] is None or prev["magnitude"] == -1) and (
+                        record["magnitude"] is not None and record["magnitude"] != -1
+                    ):
+                        prev["magnitude"] = record["magnitude"]
 
-        # Sort prioritizing Kanto/Tokyo and higher intensity, then newest
+        parsed: list[dict[str, Any]] = []
+        for rec in by_event.values():
+            rec.pop("_priority", None)
+            if broadcast_filter:
+                has_tsunami_alert = rec["tsunami"] in ("Watch", "Warning")
+                is_reportable = (
+                    rec["kodaira_felt"]
+                    or rec["max_scale_num"] >= REPORTABLE_NON_KODAIRA_MIN_SCALE
+                    or has_tsunami_alert
+                )
+                if not is_reportable:
+                    continue
+            parsed.append(rec)
+
+        # Sort prioritizing Kodaira-felt first, then higher intensity, Kanto/Tokyo, then newest
         parsed.sort(
             key=lambda q: (
-                1 if q["is_kanto_or_tokyo"] else 0,
+                1 if q["kodaira_felt"] else 0,
                 q["max_scale_num"],
+                1 if q["is_kanto_or_tokyo"] else 0,
                 q["time"],
             ),
             reverse=True,
