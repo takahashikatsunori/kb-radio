@@ -113,5 +113,25 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "建築家・原広司氏設計の陽光あふれる店内と中庭テラス",
+      "caption": "青空を思わせる高い天井と卵色の柱が印象的な店内。大きなガラス扉の先にはペット同伴もできる白砂利のテラスが広がります。",
+      "src": "assets/spots/eggg_park_suzukicho/hero.jpg",
+      "based_on": "eggg Park 公式HP写真（park_img01.jpg）",
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "item_pancake_omurice",
+      "kind": "menu",
+      "title": "幸せたまごのふわとろオムライス＆ブリュレパンケーキ",
+      "caption": "平飼い卵『幸せたまご』の濃厚なコクを味わえる定番のデミグラスオムライスと、香ばしいカラメルがとろける二段重ねのふわふわブリュレパンケーキ。",
+      "src": "assets/spots/eggg_park_suzukicho/item_pancake_omurice.jpg",
+      "based_on": "eggg Park 公式HP料理写真（gallery-5.jpg / main_img_02.jpg）",
+      "added_at": "2026-12-02"
+    }
+  ]
 }

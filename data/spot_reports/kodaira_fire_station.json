@@ -118,5 +118,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "あかしあ通り沿いの小平消防署本署",
+      "caption": "小平市仲町21番地に立つ本署庁舎。4つの車庫に赤い消防車両や救急車が並び、地域の防火・救急を24時間支えています。",
+      "src": "assets/spots/kodaira_fire_station/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Kodaira Fire station.jpg) 実写写真",
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "item_fire_engine",
+      "kind": "item",
+      "title": "地域を守る東京消防庁のポンプ消防車",
+      "caption": "春のガスミュージアム演習や秋の消防ふれあいまつりでも市民に親しまれる真っ赤なポンプ車。日常の点検と訓練が街の安心につながります。",
+      "src": "assets/spots/kodaira_fire_station/item_fire_engine.jpg",
+      "based_on": "Wikimedia Commons (File:TFD P18091 Ranger Fire Engine with Not in Service sign.jpg) 実写写真",
+      "added_at": "2026-12-02"
+    }
   ]
 }

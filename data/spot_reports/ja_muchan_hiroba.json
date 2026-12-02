@@ -106,5 +106,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "木格子と屋上庭園が迎えるムーちゃん広場",
+      "caption": "青梅街道駅そばに立つJA東京むさし小平ファーマーズ・マーケット。木製ルーバーの外観と緑のひさし、屋上庭園が地域の親しみある目印です。",
+      "src": "assets/spots/ja_muchan_hiroba/hero.jpg",
+      "based_on": "JA東京むさし公式HP写真（kodaira01_mainpic01.jpg）",
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "item_kodaira_produce",
+      "kind": "feature",
+      "title": "小平産とれたて野菜が並ぶ賑わいの直売所",
+      "caption": "朝採れの葉物野菜や里芋、季節の恵みがオレンジ色のカゴいっぱいに並ぶ明るい店内。地元の農と暮らしを身近に感じられます。",
+      "src": "assets/spots/ja_muchan_hiroba/item_kodaira_produce.jpg",
+      "based_on": "JA東京むさし公式HP写真（kodaira01_pic01.jpg）",
+      "added_at": "2026-12-02"
+    }
   ]
 }

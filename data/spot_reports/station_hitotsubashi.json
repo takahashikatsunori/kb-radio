@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "商店街へ続く一橋学園駅北口",
+      "caption": "学園一番街や学園坂商店街へと開かれた一橋学園駅北口。朝夕は学生や地域の買い物客が行き交う温かい駅前風景です。",
+      "src": "assets/spots/station_hitotsubashi/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Hitotsubashi Gakuen Station north.jpg) 実写写真",
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "item_island_platform",
+      "kind": "feature",
+      "title": "南北改札を結ぶ島式ホームと多摩湖線",
+      "caption": "1面2線の島式ホームの両端に北口・南口改札を備える珍しい構造。多摩湖線の電車が行き交い、街の暮らしを支えています。",
+      "src": "assets/spots/station_hitotsubashi/item_island_platform.jpg",
+      "based_on": "Wikimedia Commons (File:Hitotsubashi Gakuen Station platform.jpg) 実写写真",
+      "added_at": "2026-12-02"
+    }
   ]
 }
