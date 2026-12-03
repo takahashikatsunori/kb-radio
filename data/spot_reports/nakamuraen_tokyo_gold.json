@@ -43,6 +43,15 @@
       "src": "assets/spots/nakamuraen_tokyo_gold/hero.jpg",
       "based_on": "https://cdn.goope.jp/23034/170713225311uqtb_l.jpg",
       "added_at": "2026-12-03"
+    },
+    {
+      "id": "feature_stand",
+      "kind": "feature",
+      "title": "東京ゴールドと旬野菜の農園直売所",
+      "caption": "新小金井街道近く、のぼり旗が目印の直売所。旬の東京ゴールドと採れたての小平野菜が並ぶ",
+      "src": "assets/spots/nakamuraen_tokyo_gold/feature_stand.jpg",
+      "based_on": "https://goldkiwi.tokyo/ (veggies.jpg, shop_b.jpg)",
+      "added_at": "2026-12-04"
     }
   ],
   "connections": [

@@ -122,6 +122,15 @@
       "src": "assets/spots/city_hall/hero.jpg",
       "based_on": "Wikimedia Commons File:Kodaira City Hall 2019.jpg (city_hall_2019.jpg)",
       "added_at": "2026-12-03"
+    },
+    {
+      "id": "feature_plaza",
+      "kind": "feature",
+      "title": "正面玄関前広場とケヤキ並木・彫刻",
+      "caption": "平時は暮らしの手続きの窓口、有事には3階に災害対策本部が置かれる小平市役所の正面玄関前広場",
+      "src": "assets/spots/city_hall/feature_plaza.jpg",
+      "based_on": "Wikimedia Commons File:Kodaira City Hall.jpg (city_hall_alt.jpg)",
+      "added_at": "2026-12-04"
     }
   ]
 }

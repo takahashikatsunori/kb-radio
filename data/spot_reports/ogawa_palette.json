@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小川パレット（小川駅西口複合施設）",
+      "caption": "小川駅西口徒歩1分、再開発ビルの4〜5階に図書館や公民館が集う新しい西部の拠点",
+      "src": "assets/spots/ogawa_palette/hero.jpg",
+      "based_on": "https://ogawa-palette.jp/ (exterior1.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_freespace",
+      "kind": "feature",
+      "title": "吹き抜けの交流フリースペースと図書館",
+      "caption": "マガジンカフェや児童図書コーナー、多世代が本を広げ語らえる明るい館内空間",
+      "src": "assets/spots/ogawa_palette/feature_freespace.jpg",
+      "based_on": "https://ogawa-palette.jp/ (interior_atrium.jpg)",
+      "added_at": "2026-12-04"
+    }
   ]
 }

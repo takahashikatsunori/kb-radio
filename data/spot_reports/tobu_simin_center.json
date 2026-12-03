@@ -111,5 +111,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "東部市民センター・花小金井図書館",
+      "caption": "花小金井駅北口徒歩3分。大きな窓から自然光が差し込む花小金井図書館の閲覧室と書架",
+      "src": "assets/spots/tobu_simin_center/hero.jpg",
+      "based_on": "https://library.kodaira.ed.jp/viewer/info.html?id=108 (hanakoganei_lib.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_kids_corner",
+      "kind": "feature",
+      "title": "児童書・絵本展示コーナー",
+      "caption": "親子で季節の絵本やおすすめの本を手に取りやすい花小金井図書館の児童書コーナー",
+      "src": "assets/spots/tobu_simin_center/feature_kids_corner.jpg",
+      "based_on": "https://kodairasukusukumap.com/ (ext_scaled.jpg)",
+      "added_at": "2026-12-04"
+    }
   ]
 }

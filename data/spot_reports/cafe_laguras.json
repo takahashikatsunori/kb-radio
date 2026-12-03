@@ -106,5 +106,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "Cafe LAGURAS（カフェ・ラグラス）",
+      "caption": "小平グリーンロード沿い、あじさい公園隣に佇む1階の自然派カフェと花に囲まれたテラス席",
+      "src": "assets/spots/cafe_laguras/hero.jpg",
+      "based_on": "https://www.cafelaguras.jp/ (access1.jpg, garden_bg.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "menu_lunch",
+      "kind": "menu",
+      "title": "週替わりラグラスランチと有機珈琲",
+      "caption": "地元小平産の新鮮野菜や生活クラブ生協の食材を使った、緑道テラスで味わう手作りランチ",
+      "src": "assets/spots/cafe_laguras/menu_lunch.jpg",
+      "based_on": "https://www.cafelaguras.jp/ (slide3.jpg)",
+      "added_at": "2026-12-04"
+    }
   ]
 }
