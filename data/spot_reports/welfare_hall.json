@@ -111,5 +111,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市福祉会館・社会福祉協議会 外観",
+      "caption": "学園東町1丁目にある5階建ての福祉拠点。社会福祉協議会やボランティアセンターが入り、市民ホールや相談窓口を備える。",
+      "src": "assets/spots/welfare_hall/hero.jpg",
+      "based_on": "小平市福祉会館外観写真 (welfare_hall_exterior.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_volunteer_tent",
+      "kind": "feature",
+      "title": "災害ボランティアセンター設置訓練の風景",
+      "caption": "発災時には小平市災害対策本部や都社協と連携し、災害ボランティアセンターを開設・運営する拠点となる。",
+      "src": "assets/spots/welfare_hall/feature_volunteer_tent.jpg",
+      "based_on": "小平市災害ボランティアセンター設置訓練写真 (welfare_bousai.jpg)",
+      "added_at": "2026-12-04"
+    }
   ]
 }

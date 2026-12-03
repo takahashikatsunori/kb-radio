@@ -111,5 +111,25 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市健康センター・医師会応急診療所 外観",
+      "caption": "学園東町1丁目にある淡い茶色タイル張りの2棟建て。1階に休日・準夜の初期救急を担う医師会応急診療所が入る。",
+      "src": "assets/spots/health_center_clinic/hero.jpg",
+      "based_on": "小平市健康センター外観写真 (health_center_exterior.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_night_clinic_entrance",
+      "kind": "feature",
+      "title": "年中無休の準夜診療を迎える入口の灯り",
+      "caption": "夕方から夜にかけて明かりが灯る応急診療所の玄関まわり。現在は事前の電話予約なしで受付時間内の直接来所に対応している。",
+      "src": "assets/spots/health_center_clinic/feature_night_clinic_entrance.jpg",
+      "based_on": "小平市健康センター外観写真 (health_center_exterior.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ]
 }

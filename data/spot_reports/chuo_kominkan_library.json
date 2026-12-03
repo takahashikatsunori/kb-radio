@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市中央公民館・中央図書館 外観",
+      "caption": "市役所隣・小川町2丁目に並ぶ生涯学習と図書の中核拠点。大きな片流れ屋根と駐輪場が地域の日常に溶け込む。",
+      "src": "assets/spots/chuo_kominkan_library/hero.jpg",
+      "based_on": "小平市立中央図書館外観写真 (chuo_library.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_entrance_approach",
+      "kind": "feature",
+      "title": "木陰の正面ピロティと連絡通路",
+      "caption": "中央図書館と中央公民館を結ぶ屋根付きピロティと歩道アプローチ。学びや防災講座へ通う市民が行き交う。",
+      "src": "assets/spots/chuo_kominkan_library/feature_entrance_approach.jpg",
+      "based_on": "小平市立中央図書館外観写真 (chuo_library.jpg)",
+      "added_at": "2026-12-04"
+    }
   ]
 }

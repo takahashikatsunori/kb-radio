@@ -111,5 +111,25 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ルネこだいら（小平市民文化会館）正面広場",
+      "caption": "空を映す階段状の青いガラス壁面が印象的な文化会館。正面広場には日本一大きな丸ポストが立つ。",
+      "src": "assets/spots/rene_kodaira/hero.jpg",
+      "based_on": "ルネこだいら正面広場・外観写真 (rene_alt_exterior.jpg, rene_exterior.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_concert_hall",
+      "kind": "feature",
+      "title": "大ホールの舞台とグランドピアノ",
+      "caption": "合唱団やオーケストラ、吹奏楽など季節ごとに多彩な公演が開かれるホールのステージ風景。",
+      "src": "assets/spots/rene_kodaira/feature_concert_hall.jpg",
+      "based_on": "ルネこだいらホール内部写真 (rene_hall.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ]
 }
