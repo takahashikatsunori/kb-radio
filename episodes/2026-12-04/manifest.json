@@ -1,0 +1,510 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第13回・2026-12-04（金曜日）朝7時号 ― 青梅街道駅『JAムーちゃん広場』の防災設備＆第一屋製パン工場直売イフ！出雲健太と学ぶ携帯トイレ7日分の備え＆地震直後のトイレNG行動",
+    "episode_date": "2026-12-04",
+    "episode_number": 13,
+    "output_filename": "kodaira_radio_20261204.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 17,
+    "total_duration_sec": 624.22,
+    "total_duration_formatted": "10:24",
+    "line_count": 41,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 17,
+      "flex_calls": 17,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2361,
+      "flex_output_tokens": 15042,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2361,
+      "total_output_tokens": 15042,
+      "estimated_list_usd": 0.136558,
+      "estimated_list_jpy": 21.58
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "おはようございます！12月4日金曜・小平の食と防災ラジオスタート",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 72.66,
+      "duration_sec": 72.66,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月4日金曜、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第13回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 18.049,
+          "duration_sec": 13.049
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。今朝5時台の小平市は快晴、9.2度・湿度60パーセント。日中は最高14.5度・最低7.2度・降水確率0パーセント！明日は朝4.4度から16.7度、日曜は霧雨・降水確率59パーセントの予報です。",
+          "start_sec": 18.049,
+          "end_sec": 41.795,
+          "duration_sec": 23.746
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "金曜テーマは「食・備蓄・ライフライン」！ゲストは先週カセットボンベ7年の法則を教えてくださった出雲健太さんです！",
+          "start_sec": 41.795,
+          "end_sec": 53.775,
+          "duration_sec": 11.98
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "おはようございます、出雲健太です！快晴の金曜ですね。今日は小平のおいしい冬野菜とパンから、命を守る「災害時のトイレ備蓄」を楽しく学びましょう！",
+          "start_sec": 54.035,
+          "end_sec": 66.763,
+          "duration_sec": 12.728
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "食とトイレはセットですもんね！まずは小平のまちネタからどうぞ！",
+          "start_sec": 66.763,
+          "end_sec": 72.32,
+          "duration_sec": 5.557
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川町2丁目〜小川東町！『JAムーちゃん広場』の防災機能＆第一屋製パン工場直売『イフ』",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 72.66,
+      "speech_start_sec": 74.86,
+      "end_sec": 212.475,
+      "duration_sec": 139.815,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の重点エリアは小川町2丁目から小川東町！まずは青梅街道駅徒歩2分、「JA東京むさし 小平ファーマーズ・マーケット」、愛称「ムーちゃん広場」です。",
+          "start_sec": 74.86,
+          "end_sec": 89.054,
+          "duration_sec": 14.194
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ムーちゃん広場大好き！12月は小平産のダイコンやホウレンソウ、ネギに、甘い「東京スイーツキャベツ」まで旬の冬野菜が並ぶんですよね！",
+          "start_sec": 89.054,
+          "end_sec": 101.521,
+          "duration_sec": 12.467
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！小川町2-1827で9時〜16時営業、通常無休で今日金曜も開いています。お休みは3月・9月の最終平日と年末年始12月31日〜1月6日。駐車場も第2駐車場を含め30台ありますよ。",
+          "start_sec": 101.521,
+          "end_sec": 118.975,
+          "duration_sec": 17.454
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お鍋の野菜を買いに行こうっと！でも、おいしい直売所って防災とはあんまり関係ないですよね？",
+          "start_sec": 118.975,
+          "end_sec": 127.415,
+          "duration_sec": 8.44
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "実はそこが意外な魅力！ムーちゃん広場は、敷地内に災害用の「マンホールトイレ」と「防災井戸」を備えた地域の防災拠点でもあるんです。買い物ついでに場所を覚えておくと心強いですよ。",
+          "start_sec": 127.655,
+          "end_sec": 144.435,
+          "duration_sec": 16.78
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "へぇ〜！直売所にマンホールトイレと防災井戸まで！そして小川東町には、いい香りのする工場もありますよね！",
+          "start_sec": 144.435,
+          "end_sec": 154.272,
+          "duration_sec": 9.837
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小川東町3-6-1の「第一屋製パン」本社・小平工場！1947年創業でポケモンパン等でおなじみ。JR新小平駅徒歩約6〜7分、青梅街道駅からも約8〜12分で、敷地内に直売所「ベーカリーアウトレット・イフ」があります。",
+          "start_sec": 154.272,
+          "end_sec": 174.717,
+          "duration_sec": 20.445
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "規格外パンでお得に食品ロス削減なんて最高！夕方のお仕事帰りにのんびり寄っても大丈夫ですよね？",
+          "start_sec": 174.717,
+          "end_sec": 183.59,
+          "duration_sec": 8.873
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春ちゃん要注意！イフは専用公式Webページがなく、目安は10時〜16時頃・不定休・売切次第終了なんです。午前中に売り切れることも多いので、現地掲示も確認しつつ早めに行くのが安心だよ。",
+          "start_sec": 183.83,
+          "end_sec": 200.957,
+          "duration_sec": 17.127
+        },
+        {
+          "index": 9,
+          "global_index": 14,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "冬野菜や規格外パンで食を大切にしながら、ムーちゃん広場のマンホールトイレをヒントに、次は家庭のトイレ備蓄を深掘りしましょう！",
+          "start_sec": 200.957,
+          "end_sec": 212.135,
+          "duration_sec": 11.178
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "出雲健太のライフライン講座：携帯トイレ7日分の備え＆地震直後のトイレNG行動",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 212.475,
+      "speech_start_sec": 214.675,
+      "end_sec": 394.725,
+      "duration_sec": 182.25,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "出雲さん！もし断水しても、お風呂の残り湯をバケツでザーッと流せば家のトイレって使えませんか？",
+          "start_sec": 214.675,
+          "end_sec": 223.265,
+          "duration_sec": 8.59
+        },
+        {
+          "index": 1,
+          "global_index": 16,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "小春さん、そこが一番多い誤解なんです！大地震の直後は、断水していなくても、残り湯があっても、安全が確認できるまで水洗トイレを流してはいけません！",
+          "start_sec": 223.265,
+          "end_sec": 236.711,
+          "duration_sec": 13.446
+        },
+        {
+          "index": 2,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ！？水があるのに流しちゃダメなんですか？",
+          "start_sec": 236.711,
+          "end_sec": 241.007,
+          "duration_sec": 4.296
+        },
+        {
+          "index": 3,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "見た目は無事でも、地中や建物内の排水管・下水道管が破損している恐れがあるんです。気づかず流すと詰まって汚水が逆流します。特に集合住宅は縦に配管がつながるため、自分の部屋で流れても下の階のお宅から汚水が溢れ出す大トラブルになる危険があるんですよ。",
+          "start_sec": 241.007,
+          "end_sec": 263.79,
+          "duration_sec": 22.783
+        },
+        {
+          "index": 4,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "階下への逆流は絶対に避けたいですね。行政や管理組合で配管の無事が確認できるまで「まず流さない」が鉄則ですね。",
+          "start_sec": 264.11,
+          "end_sec": 274.107,
+          "duration_sec": 9.997
+        },
+        {
+          "index": 5,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "もう一つ、東京都下水道局も注意するNG行動が、道路のマンホールや公共汚水ますのフタを勝手に開けて使うこと。転落等の危険があり厳禁です。小平市の小中学校等にある専用マンホールトイレは、管理のもとプール水等をため1日1回ほど仕切り弁を上げて流す専用設備なので別物なんです。",
+          "start_sec": 274.107,
+          "end_sec": 298.915,
+          "duration_sec": 24.808
+        },
+        {
+          "index": 6,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "じゃあ流せない間は、なるべくトイレに行かないよう水分やごはんを我慢したほうがいいのかな…？",
+          "start_sec": 299.235,
+          "end_sec": 307.237,
+          "duration_sec": 8.002
+        },
+        {
+          "index": 7,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "小春さん、それも命に関わるNG行動！水分や食事を控えると脱水で血液がドロドロになり、エコノミークラス症候群や脳梗塞、尿路感染症など「災害関連死」のリスクが跳ね上がります。だからいつでも使える「携帯トイレ・凝固剤」の備蓄が命を守るんです！",
+          "start_sec": 307.237,
+          "end_sec": 328.22,
+          "duration_sec": 20.983
+        },
+        {
+          "index": 8,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "どのくらい備蓄しておけば安心ですか？",
+          "start_sec": 328.54,
+          "end_sec": 332.001,
+          "duration_sec": 3.461
+        },
+        {
+          "index": 9,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "内閣府や東京都、日本トイレ研究所の目安では1日平均5回、個人差も見込み「1人1日5〜7回」。最低3日分、復旧を考え「できれば7日分」＝1人約35〜50回分、4人家族なら140〜200回分が目標です！",
+          "start_sec": 332.001,
+          "end_sec": 351.035,
+          "duration_sec": 19.034
+        },
+        {
+          "index": 10,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "4人家族で140回分以上！使い方も簡単なんですか？",
+          "start_sec": 351.335,
+          "end_sec": 356.667,
+          "duration_sec": 5.332
+        },
+        {
+          "index": 11,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "便座を上げて便器に保護袋をかぶせ、便座を下ろして汚物袋をセット。凝固剤で固めて口を縛り、防臭袋やフタ付きバケツで一時保管し、収集再開後に自治体ルールで可燃ごみ等へ。10〜15年保存型も多いですが年1回は期限と袋を点検しましょう。",
+          "start_sec": 356.667,
+          "end_sec": 380.98,
+          "duration_sec": 24.313
+        },
+        {
+          "index": 12,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "家族分は東京都公式「東京備蓄ナビ」で人数や住まいを入れると一目で試算できますよ。",
+          "start_sec": 381.3,
+          "end_sec": 388.885,
+          "duration_sec": 7.585
+        },
+        {
+          "index": 13,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日帰ったら東京備蓄ナビで計算して、うちの棚も点検します！",
+          "start_sec": 388.885,
+          "end_sec": 394.385,
+          "duration_sec": 5.5
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "最新地震ニュース＆小平市の携帯トイレ・週末防災フェスタ情報",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 394.725,
+      "speech_start_sec": 396.925,
+      "end_sec": 490.065,
+      "duration_sec": 95.34,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "防災ニュースです。昨日12月3日午後1時1分頃、熊本県熊本地方でマグニチュード4.5・深さ約10キロの地震があり、八代市・宇城市・熊本美里町・西原村で最大震度4を観測しました。津波はなく、小平市の揺れもありませんでした。",
+          "start_sec": 396.925,
+          "end_sec": 417.086,
+          "duration_sec": 20.161
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "揺れた地域の皆さんが無事だといいですね。昨日は気象庁から1か月予報も出て寒暖差が大きいそうなので、体調管理も気をつけましょう！",
+          "start_sec": 417.086,
+          "end_sec": 428.633,
+          "duration_sec": 11.547
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市の関連情報2つ！まず市では令和8年度、10月のごみゼロフリーマーケットや11月の産業まつりのブースで市民へ1人15回分・3日分の携帯トイレを無償配布しました（窓口・郵送配布なし）。受け取った方は7日分へ買い足しを、今後の案内も市HPで確認を。",
+          "start_sec": 428.633,
+          "end_sec": 451.36,
+          "duration_sec": 22.727
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2つ目は12月6日日曜10時〜14時、都立小金井公園いこいの広場開催予定の「防災フェスタ2026」！入場無料で小平市役所や消防・警察・自衛隊・キッチンカーが出展し、防災トイレ組立やAED・消火器体験の「三助スタンプラリー」や新企画「インクルーシブウォークラリー」も！雨天中止で日曜は降水確率59パーセント予報のため、出発前に東京都公園協会公式HPで開催可否を確認してください。",
+          "start_sec": 451.68,
+          "end_sec": 489.725,
+          "duration_sec": 38.045
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "今日の防災ノート＆明日・土曜18分拡大スペシャル予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 490.065,
+      "speech_start_sec": 492.265,
+      "end_sec": 623.725,
+      "duration_sec": 133.66,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！出雲さん、携帯トイレ7日分と下水道NG行動、本当にありがとうございました！",
+          "start_sec": 492.265,
+          "end_sec": 500.538,
+          "duration_sec": 8.273
+        },
+        {
+          "index": 1,
+          "global_index": 34,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ありがとうございました！小平の冬野菜やパンを楽しみながら、おうちのトイレ備蓄も点検してみてくださいね！",
+          "start_sec": 500.538,
+          "end_sec": 509.71,
+          "duration_sec": 9.172
+        },
+        {
+          "index": 2,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノート！①地震直後は配管の無事を確認するまで水や残り湯で流さない、道路マンホール開放厳禁。②トイレ我慢は災害関連死のもと、携帯トイレ・凝固剤を1人1日5〜7回×7日分で備蓄し東京備蓄ナビも活用。③ムーちゃん広場のマンホールトイレ・防災井戸も覚えておこう。",
+          "start_sec": 509.99,
+          "end_sec": 536.956,
+          "duration_sec": 26.966
+        },
+        {
+          "index": 3,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2026年12月5日土曜の予告！明日は土曜15分特集版に、ワクワク特集「星をかかげてつながる冬！小平中央公園ウクライナのクリスマス＆多文化共助スペシャル」を加えた約18分拡大版です！",
+          "start_sec": 536.956,
+          "end_sec": 555.955,
+          "duration_sec": 18.999
+        },
+        {
+          "index": 4,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "テーマは「地域コミュニティ・避難所運営・ペット・福祉防災」、ゲストは結城美咲さん！明日当日開催「小平クリスマスマーケット2026／小平でのウクライナのクリスマス 2026」（小平市立中央公園、12時〜18時・ワークショップ10時〜）の伝統料理・切り絵「ヴィティナンカ」体験・夕方の星を掲げる行列と、「多文化共生・やさしい日本語による災害情報」「個別避難計画（要配慮者支援）」を特集します！",
+          "start_sec": 556.235,
+          "end_sec": 592.61,
+          "duration_sec": 36.375
+        },
+        {
+          "index": 5,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日の18分スペシャルも楽しみ〜！平蔵さん、今日はムーちゃん広場で冬野菜を買ってお鍋にしよっか！",
+          "start_sec": 592.91,
+          "end_sec": 602.193,
+          "duration_sec": 9.283
+        },
+        {
+          "index": 6,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いいね、青梅街道駅からすぐだからお散歩にもぴったりだよ。快晴の金曜日、安全第一で過ごそうね。",
+          "start_sec": 602.193,
+          "end_sec": 611.09,
+          "duration_sec": 8.897
+        },
+        {
+          "index": 7,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "それでは皆さん、今日も笑顔で、いってらっしゃーい！",
+          "start_sec": 611.09,
+          "end_sec": 615.925,
+          "duration_sec": 4.835
+        }
+      ]
+    }
+  ]
+}
