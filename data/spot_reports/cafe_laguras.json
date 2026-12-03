@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-11-28",
-  "last_check_note": "公式サイトで営業時間（10:30〜16:00）と水木定休（祝営業）・テラスペット同伴可を確認",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "Cafe LAGURAS公式サイトを再確認。営業時間10:30〜16:00、定休日 水曜・木曜（祝日は営業）、小平市美園町1-24-14 ヴァンベール1F（TEL 042-344-7199）に変更なし。",
   "operating_status": "open",
   "operating_status_note": "営業中（10:30〜16:00／水曜・木曜定休※祝日営業）",
   "official_urls": [
@@ -25,34 +25,6 @@
     "theme_idea": "あじさい公園〜グリーンロード沿いのカフェとペット防災さんぽ",
     "reason": "あじさい公園や市内カフェ他店と合わせて土曜・平日まち歩き企画に展開可能。"
   },
-  "entries": [
-    {
-      "researched_at": "2026-11-28",
-      "researcher": "local_patrol_verified",
-      "operating_status": "open",
-      "headline": "公式サイトで営業時間（10:30〜16:00）と水木定休（祝営業）・テラスペット同伴可を確認",
-      "discoveries": [
-        "営業時間は10:30〜16:00、定休日は水曜日・木曜日（祝日の場合は営業）。",
-        "西武新宿線 小平駅南口から徒歩約4〜5分、小平グリーンロード沿い・あじさい公園隣の好立地。",
-        "公式サイト（https://www.cafelaguras.jp/）および公式Instagram（@cafe_laguras_）で営業案内を発信している。"
-      ],
-      "seasonal_note": "天気の良い日のテラス席休憩とグリーンロード・あじさい公園散歩の組み合わせに好適。",
-      "disaster_tie_in": "テラス同伴可能なカフェを起点に、普段からペットの散歩ルートや近隣避難経路・同行避難備品を確認できる。",
-      "excluded_unverified_claims": [],
-      "fact_check": {
-        "status": "verified_primary",
-        "checked_at": "2026-11-28",
-        "method": "Antigravity search_web 一次情報照合（Cafe LAGURAS公式サイト）",
-        "notes": "cafelaguras.jp 公式ページで10:30〜16:00・水木定休（祝営業）を確認。"
-      },
-      "primary_sources": [
-        {
-          "title": "Cafe LAGURAS 公式ホームページ",
-          "url": "https://www.cafelaguras.jp/"
-        }
-      ]
-    }
-  ],
   "editorial_essay": {
     "lead": "あじさい公園の隣、緑道沿いに佇む癒やしのカフェ。有機珈琲と手作りスイーツ、テラス席でのペット同伴休憩も楽しめる小平駅南口のオアシスです。",
     "paragraphs": [
@@ -106,5 +78,33 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "entries": [
+    {
+      "researched_at": "2026-11-28",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "公式サイトで営業時間（10:30〜16:00）と水木定休（祝営業）・テラスペット同伴可を確認",
+      "discoveries": [
+        "営業時間は10:30〜16:00、定休日は水曜日・木曜日（祝日の場合は営業）。",
+        "西武新宿線 小平駅南口から徒歩約4〜5分、小平グリーンロード沿い・あじさい公園隣の好立地。",
+        "公式サイト（https://www.cafelaguras.jp/）および公式Instagram（@cafe_laguras_）で営業案内を発信している。"
+      ],
+      "seasonal_note": "天気の良い日のテラス席休憩とグリーンロード・あじさい公園散歩の組み合わせに好適。",
+      "disaster_tie_in": "テラス同伴可能なカフェを起点に、普段からペットの散歩ルートや近隣避難経路・同行避難備品を確認できる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-28",
+        "method": "Antigravity search_web 一次情報照合（Cafe LAGURAS公式サイト）",
+        "notes": "cafelaguras.jp 公式ページで10:30〜16:00・水木定休（祝営業）を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "Cafe LAGURAS 公式ホームページ",
+          "url": "https://www.cafelaguras.jp/"
+        }
+      ]
+    }
+  ]
 }

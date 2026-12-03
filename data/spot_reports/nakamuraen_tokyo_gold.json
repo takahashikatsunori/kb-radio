@@ -4,12 +4,13 @@
   "category": "orchard_farm",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "東京ゴールドの旬期（11月中旬〜12月下旬）到来｜所在地は小平市大沼町6-13-13先・雨天休業に注意",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "ファームショップ中村園公式サイトおよび小平市公式案内を再確認。東京ゴールド直売期間（11月中旬〜12月下旬頃、9:00〜16:00目安／不定休・雨天原則休業・通販や取り置き不可・TEL 090-1459-3925）に変更なし。",
   "operating_status": "seasonal",
   "operating_status_note": "『東京ゴールド』は11月中旬〜12月下旬頃が旬の直売期。固定の営業時間なし・不定休・雨天時は原則休業（9:00〜16:00目安／来園前に代表携帯へ要確認、通販・取り置きなし）",
   "official_urls": [
-    "https://goldkiwi.tokyo/"
+    "https://goldkiwi.tokyo/",
+    "https://www.city.kodaira.tokyo.jp/"
   ],
   "curated_highlights": [
     "切ると断面がハート形になり甘みの強い黄色いキウイフルーツ『東京ゴールド』を育成した発祥農園の直売所",
@@ -33,6 +34,17 @@
     ],
     "editor_note": "住所の細かい地番は「大沼町6-13-13先」。まさに11月末〜12月が旬ど真ん中なので、お天気と事前確認のポイントを添えて届けたいスポットです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "東京ゴールドが実る中村園のキウイ棚と直売かご",
+      "caption": "大きな葉のキウイ棚に鈴なりの東京ゴールドと、直売台に並ぶ収穫直後の果実・黄金色の半切り断面（公式実写写真ベースのデフォルメイラスト）",
+      "src": "assets/spots/nakamuraen_tokyo_gold/hero.jpg",
+      "based_on": "https://cdn.goope.jp/23034/170713225311uqtb_l.jpg",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "fctokyo_kodaira_ground",
@@ -53,6 +65,31 @@
   "next_research_leads": [
     "12月下旬頃の東京ゴールド終盤状況および年明け以降の冬野菜・春以降のぶどう等の直売スケジュール"
   ],
+  "location": {
+    "lat": 35.736645,
+    "lon": 139.501389,
+    "verified_address": "東京都小平市大沼町6-13-13先",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(大沼町6-13) + 中村園公式HP(東京街道沿い)照合",
+    "accuracy_note": "錦城高校南交差点の東側・東京街道沿いの大沼町6-13街区を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/nakamuraen_tokyo_gold/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/nakamuraen_tokyo_gold/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -82,30 +119,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.736645,
-    "lon": 139.501389,
-    "verified_address": "東京都小平市大沼町6-13-13先",
-    "confidence": "medium",
-    "verification_method": "GSI住所検索(大沼町6-13) + 中村園公式HP(東京街道沿い)照合",
-    "accuracy_note": "錦城高校南交差点の東側・東京街道沿いの大沼町6-13街区を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/nakamuraen_tokyo_gold/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/nakamuraen_tokyo_gold/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+  ]
 }

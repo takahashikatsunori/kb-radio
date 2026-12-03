@@ -4,8 +4,8 @@
   "category": "community_space",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "花小金井図書館は火・水20時開館・金曜休館を確認｜年末12/28〜1/4休館に留意",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "小平市立図書館・小平市公式ページを再確認。花小金井図書館（火・水10:00〜20:00／月・木・土日祝10:00〜17:00、金曜・第3木曜・12/28〜1/4休館）およびビジネス支援コーナー『ワクワクwork』、東部市民センターの通常運用に変更なし。",
   "operating_status": "open",
   "operating_status_note": "花小金井図書館は火・水10:00〜20:00／月・木・土・日・祝10:00〜17:00（金曜・第3木曜・12/28〜1/4休館）。東部市民センター・東部出張所は通常開館",
   "official_urls": [
@@ -55,6 +55,31 @@
     "花小金井図書館の冬季・年末年始特別整理や子ども向け行事・展示予定（12月〜1月）",
     "東部市民センターロビーでの防災・市政パネル展示テーマ"
   ],
+  "location": {
+    "lat": 35.727927,
+    "lon": 139.51408,
+    "verified_address": "東京都小平市花小金井1-8-1",
+    "confidence": "high",
+    "verification_method": "OSM施設建物(way/60052749 小平市東部市民センター) + 市公式住所照合",
+    "accuracy_note": "花小金井駅北口近くの東部市民センター・花小金井図書館の建物を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/tobu_simin_center/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/tobu_simin_center/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -86,30 +111,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.727927,
-    "lon": 139.51408,
-    "verified_address": "東京都小平市花小金井1-8-1",
-    "confidence": "high",
-    "verification_method": "OSM施設建物(way/60052749 小平市東部市民センター) + 市公式住所照合",
-    "accuracy_note": "花小金井駅北口近くの東部市民センター・花小金井図書館の建物を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/tobu_simin_center/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/tobu_simin_center/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+  ]
 }

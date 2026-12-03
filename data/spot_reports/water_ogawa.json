@@ -1,0 +1,122 @@
+{
+  "spot_id": "water_ogawa",
+  "spot_name": "小川浄水所（応急給水拠点）",
+  "category": "water_facility",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-03",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "東京都水道局の災害時給水ステーション『小川給水所（旧・小川浄水所）』の小川町1-847所在と給水ルールを確認",
+  "operating_status": "open",
+  "operating_status_note": "東京都水道局『小川給水所』（旧称・通称：小川浄水所／小平市小川町一丁目847番地）として稼働中・災害時給水ステーション（応急給水拠点）指定。",
+  "official_urls": [
+    "https://www.waterworks.metro.tokyo.lg.jp/suimai/kyoten_02.html",
+    "https://www.waterworks.metro.tokyo.lg.jp/saigai/sonae/kyusui_map.html",
+    "https://www.city.kodaira.tokyo.jp/"
+  ],
+  "curated_highlights": [
+    "東京都水道局公式の災害時給水ステーション（応急給水拠点）における正式表記は『小川給水所』（小川町一丁目847番地）",
+    "東村山浄水場系統の浄水に加え、市内深井戸からくみ上げた地下水を配水池へ貯留・調整して地域へ供給してきた歴史を持つ施設",
+    "断水時はポリタンクやペットボトルなど清潔な容器を持参することで飲料水の応急給水を受けられる"
+  ],
+  "story_angles": [
+    "市西部エリアの暮らしを支える『小川給水所（旧・小川浄水所）』と地下水の恵み",
+    "1人1日3リットル×最低3日分の飲料水備蓄と給水袋・容器の事前準備"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の水道インフラと災害時給水ステーション総点検",
+    "reason": "上水南給水所・小川給水所・東村山浄水場・小平監視所をつなぐ市内の水防災ネットワーク特集として発展可能。"
+  },
+  "editorial_essay": {
+    "lead": "小平市西部の小川町1丁目にある『小川浄水所』は、東京都水道局の最新の災害時給水ステーション一覧では『小川給水所』の名で登録されている、地域の暮らしと命を守る水インフラの拠点です。",
+    "paragraphs": [
+      "小平市の水道史のなかでも、東村山浄水場からの水とあわせて市内深井戸の地下水を貯留・調整しながら地域へ送り出してきた歴史を持ち、現在も小平市西部における大切な水道施設として稼働を続けています。",
+      "大地震などで広域断水が発生した際には、小川給水所が『災害時給水ステーション（応急給水拠点）』として開設されます。応急給水では水を入れる容器の持参が必要なため、ご家庭で『1人1日3リットル・最低3日分』の飲料水を備蓄しつつ、ウォーターバッグや清潔なポリタンクをすぐ取り出せる場所に備えておくと安心です。"
+    ],
+    "editor_note": "正式名称が『小川給水所』、地元での親しみある呼び名が『小川浄水所』と覚えておくと、東京都水道局の防災マップで探すときに迷わずに済みますね！（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "water_josuiminami",
+      "relation": "市内の災害時給水拠点仲間",
+      "note": "上水南町の給水拠点とともに小平市東西の応急給水体制を支える"
+    },
+    {
+      "spot_id": "yakuyo_botanical_garden",
+      "relation": "中島町・小川町1丁目近隣",
+      "note": "市西部の緑豊かなエリアで隣接する公共施設"
+    },
+    {
+      "spot_id": "kodaira_kanshisyo",
+      "relation": "水道施設ネットワーク",
+      "note": "多摩の原水・送水を監視する小平監視所ともつながる水のインフラ網"
+    }
+  ],
+  "next_research_leads": [
+    "東京都水道局の応急給水訓練・小平市総合防災訓練での給水拠点開設演習の実施情報",
+    "小平市内の小規模応急給水槽（津田公園等）との位置関係整理"
+  ],
+  "location": {
+    "lat": 35.72565,
+    "lon": 139.45275,
+    "verified_address": "東京都小平市小川町1-847",
+    "confidence": "high",
+    "verification_method": "東京都水道局公式住所＋kbt-2608防災マップ施設表示目視照合",
+    "accuracy_note": "小平市防災タウンマップ（kbt-2608）上の『小川給水所』アイコン位置（五中通り東側・創価中学校北側）を目視確認してピン配置。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/water_ogawa/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/water_ogawa/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-03"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-03",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "東京都水道局の災害時給水ステーション『小川給水所（旧・小川浄水所）』の小川町1-847所在と給水ルールを確認",
+      "discoveries": [
+        "東京都水道局『災害時給水ステーション（給水拠点）一覧（多摩地区）』および小平市案内にて、公式表記『小川給水所』（通称・旧称：小川浄水所／小川浄水場）、所在地『小平市小川町一丁目847番地（1-847-2）』として災害時給水拠点に指定されていることを確認。",
+        "東村山浄水場系統の浄水に加え、市内深井戸からくみ上げた地下水を配水池へ貯留・調整して給水する役割を担ってきた水道施設。",
+        "災害断水時に給水を受ける際は、ポリタンクやペットボトルなど清潔な容器を持参するルールとなっている。"
+      ],
+      "seasonal_note": "冬場は水道管の凍結や乾燥による火災時の消火栓・貯水確保にも留意したい季節。",
+      "disaster_tie_in": "家庭の飲料水備蓄（1人1日3L×3日以上）と合わせて、最寄りの『小川給水所』への徒歩ルートと給水用ウォーターバッグの用意を確認しておきましょう。",
+      "excluded_unverified_claims": [
+        "資料により番地が『小川町1-466』『小川町1-847』『小川町1-847-2』と記載される場合があるが、東京都水道局の公式給水拠点一覧の表記は『小平市小川町一丁目847番地』。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-03",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "東京都水道局公式『災害時給水ステーション（給水拠点）一覧（多摩地区）』『給水拠点マップ』および小平市公式防災情報を照合確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "災害時給水ステーション（給水拠点）一覧（多摩地区） | 東京都水道局",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/suimai/kyoten_02.html"
+        },
+        {
+          "title": "災害時給水ステーション（給水拠点）マップ | 東京都水道局",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/saigai/sonae/kyusui_map.html"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
+    }
+  ]
+}

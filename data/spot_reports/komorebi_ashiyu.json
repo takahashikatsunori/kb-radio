@@ -4,8 +4,8 @@
   "category": "sento_spa",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-11-28",
-  "last_check_note": "冬季営業（10〜2月 9:30〜16:00／木曜定休・12/29〜1/3休）の無料運営を衛生組合公式確認",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "小平・村山・大和衛生組合公式ページを再確認。12月も冬季営業時間（10〜2月 9:30〜16:00／無料、毎週木曜定休・12/29〜1/3休、焼却施設点検日臨時休場あり）で変更なく運営中。",
   "operating_status": "open",
   "operating_status_note": "冬季営業時間で無料営業中（10月〜2月 9:30〜16:00／毎週木曜定休（祝時は翌日以降直近平日）・12/29〜1/3休）",
   "official_urls": [
@@ -25,34 +25,6 @@
     "theme_idea": "ごみ余熱でぽかぽか！衛生組合『こもれびの足湯』＆冬のリラックスさんぽ",
     "reason": "既登録の『ごみ焼却施設発電所（6,000kW）』レポートと合わせると強力な循環エネルギー回が組める。"
   },
-  "entries": [
-    {
-      "researched_at": "2026-11-28",
-      "researcher": "local_patrol_verified",
-      "operating_status": "open",
-      "headline": "冬季営業（10〜2月 9:30〜16:00／木曜定休・12/29〜1/3休）の無料運営を衛生組合公式確認",
-      "discoveries": [
-        "10月〜2月の冬季営業時間は9:30〜16:00（3月〜9月は9:30〜16:30）、利用料金は無料。",
-        "休場日は毎週木曜日（祝日の場合は翌日以降の休日を除く直近平日）、年末年始（12月29日〜1月3日）、焼却施設点検日。",
-        "隣接するごみ焼却施設の余熱で井戸水を温めている（タオル持参推奨）。"
-      ],
-      "seasonal_note": "すでに10〜2月の冬季スケジュール（16:00閉場）に入っているため夕方早めの訪問が案内向き。",
-      "disaster_tie_in": "足元を温めて血流を保つ重要性（車中泊・避難所での深部静脈血栓症予防）やごみ分別の安全意識につながる。",
-      "excluded_unverified_claims": [],
-      "fact_check": {
-        "status": "verified_primary",
-        "checked_at": "2026-11-28",
-        "method": "Antigravity search_web 一次情報二段階照合（小平・村山・大和衛生組合公式HP）",
-        "notes": "小平・村山・大和衛生組合公式HPおよび小平市公式ページにて夏季・冬季営業時間・祝日振替定休日・年末年始休を確認。"
-      },
-      "primary_sources": [
-        {
-          "title": "小平・村山・大和衛生組合 公式ホームページ（こもれびの足湯）",
-          "url": "https://www.kmy-eiseikumiai.jp/soshiki/gyomu/1/2/316.html"
-        }
-      ]
-    }
-  ],
   "editorial_essay": {
     "lead": "清掃工場のごみ焼却余熱で井戸水を温める、環境配慮型の無料足湯。10月〜2月は冬季営業時間（9:30〜16:00）でぽかぽか開園中です。",
     "paragraphs": [
@@ -61,6 +33,26 @@
     ],
     "editor_note": "すぐ隣の『ごみ発電』の熱が足湯に変わっていると知ると、普段のゴミ分別への気持ちもちょっと温かくなります（タオル持参をお忘れなく！）。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "雑木林とゆずが香る「こもれびの足湯」",
+      "caption": "ごみ焼却の余熱を利用した曲線水路の足湯と木造東屋。冬はゆずが浮かぶ市民の憩いの場です。",
+      "src": "assets/spots/komorebi_ashiyu/hero.jpg",
+      "based_on": "小平・村山・大和衛生組合公式HP写真（komorebi_ashiyu.jpg）",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_eco_facility",
+      "kind": "feature",
+      "title": "余熱を届ける衛生組合と緑化テラス",
+      "caption": "足湯の井戸水を温める焼却施設の余熱エネルギーと、玉川上水・野火止用水の緑に調和した散策スロープです。",
+      "src": "assets/spots/komorebi_ashiyu/feature_eco_facility.jpg",
+      "based_on": "小平・村山・大和衛生組合公式サイト（新ごみ焼却施設・緑化テラス）",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_waste_power_plant",
@@ -107,24 +99,32 @@
       }
     }
   },
-  "illustrations": [
+  "entries": [
     {
-      "id": "hero",
-      "kind": "scene",
-      "title": "雑木林とゆずが香る「こもれびの足湯」",
-      "caption": "ごみ焼却の余熱を利用した曲線水路の足湯と木造東屋。冬はゆずが浮かぶ市民の憩いの場です。",
-      "src": "assets/spots/komorebi_ashiyu/hero.jpg",
-      "based_on": "小平・村山・大和衛生組合公式HP写真（komorebi_ashiyu.jpg）",
-      "added_at": "2026-11-30"
-    },
-    {
-      "id": "feature_eco_facility",
-      "kind": "feature",
-      "title": "余熱を届ける衛生組合と緑化テラス",
-      "caption": "足湯の井戸水を温める焼却施設の余熱エネルギーと、玉川上水・野火止用水の緑に調和した散策スロープです。",
-      "src": "assets/spots/komorebi_ashiyu/feature_eco_facility.jpg",
-      "based_on": "小平・村山・大和衛生組合公式サイト（新ごみ焼却施設・緑化テラス）",
-      "added_at": "2026-12-03"
+      "researched_at": "2026-11-28",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "冬季営業（10〜2月 9:30〜16:00／木曜定休・12/29〜1/3休）の無料運営を衛生組合公式確認",
+      "discoveries": [
+        "10月〜2月の冬季営業時間は9:30〜16:00（3月〜9月は9:30〜16:30）、利用料金は無料。",
+        "休場日は毎週木曜日（祝日の場合は翌日以降の休日を除く直近平日）、年末年始（12月29日〜1月3日）、焼却施設点検日。",
+        "隣接するごみ焼却施設の余熱で井戸水を温めている（タオル持参推奨）。"
+      ],
+      "seasonal_note": "すでに10〜2月の冬季スケジュール（16:00閉場）に入っているため夕方早めの訪問が案内向き。",
+      "disaster_tie_in": "足元を温めて血流を保つ重要性（車中泊・避難所での深部静脈血栓症予防）やごみ分別の安全意識につながる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-28",
+        "method": "Antigravity search_web 一次情報二段階照合（小平・村山・大和衛生組合公式HP）",
+        "notes": "小平・村山・大和衛生組合公式HPおよび小平市公式ページにて夏季・冬季営業時間・祝日振替定休日・年末年始休を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平・村山・大和衛生組合 公式ホームページ（こもれびの足湯）",
+          "url": "https://www.kmy-eiseikumiai.jp/soshiki/gyomu/1/2/316.html"
+        }
+      ]
     }
   ]
 }

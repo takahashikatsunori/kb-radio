@@ -3,11 +3,11 @@
   "spot_name": "東京都薬用植物園",
   "category": "museum_garden",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "冬期開園時間（10〜3月は9:00〜16:00）で通常開園中｜月曜休園・入園無料",
+  "last_researched_at": "2026-12-03",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "2026年12月休園カレンダー（月曜＆12/29〜1/3）と『草星舎』物販終了（令和8年3月〜）の最新案内を確認",
   "operating_status": "open",
-  "operating_status_note": "10月〜3月は9:00〜16:00開園（4月〜9月は16:30まで）。毎週月曜（祝休日の場合は翌日／4・5月月曜は開園）および年末年始（12/29〜1/3）休園、入園無料",
+  "operating_status_note": "10月〜3月は9:00〜16:00開園（入園無料）。2026年12月の休園日は12/7・14・21・28（月）および年末年始12/29〜1/3。園内『草星舎』の物品販売は2026年3月以降終了。",
   "official_urls": [
     "https://www.tmiph.metro.tokyo.lg.jp/lb_iyaku/plant/",
     "https://www.city.kodaira.tokyo.jp/"
@@ -15,25 +15,50 @@
   "curated_highlights": [
     "東京都健康安全研究センターが運営する入園無料の都立植物園で、小平市中島町21-1（東大和市駅近く）に所在",
     "約1,600種の薬用・有用植物や漢方原料、温室の熱帯植物を観察でき、冬期（10〜3月）は9:00〜16:00の開園時間に切り替わる",
-    "12月29日〜1月3日の年末年始休園前、晩秋から初冬の実りや温室の植物を静かに楽しめる穴場"
+    "12月29日〜1月3日の年末年始休園前、晩秋から初冬の実りや温室の植物を静かに楽しめる穴場",
+    "2026年12月の休園日カレンダーは12/7(月)・14(月)・21(月)・28(月)と年末年始12/29(火)〜1/3(日)",
+    "園内施設『草星舎』での物品販売は令和8年（2026年）3月以降行われていないため事前把握が安心",
+    "冬でも入園無料でガラス温室の熱帯・亜熱帯植物と屋外の薬用植物約1,600種を楽しめる都立の穴場"
   ],
   "story_angles": [
     "冬の感染症シーズンに、生薬や植物の知恵と日頃の手洗い・健康備えを重ねて紹介",
-    "ガラス温室・高木を多く抱える植物園の安全管理と、隣接する玉川上水・小平監視所エリアの散策"
+    "ガラス温室・高木を多く抱える植物園の安全管理と、隣接する玉川上水・小平監視所エリアの散策",
+    "冬こそ温かいガラス温室と冬の生薬の知恵にふれる休日散歩",
+    "中島町の都立施設と市境の生活インフラを結ぶ散策コース"
   ],
   "special_feature_potential": {
     "ready": false,
-    "theme_idea": "小平で出会う1,600種の薬草と四季の温室",
-    "reason": "春のケシ開花期や夏のハーブ・漢方観察、冬の温室など季節ごとの植物トピックを追うと充実した年間企画になる。"
+    "theme_idea": "薬用植物園の四季めぐり（冬の温室から春のケシ開花特別公開へ）",
+    "reason": "12月の休園カレンダーと草星舎の最新変更を確認できたため、年明け・春の特別公開と合わせて季節特集へ育てられる。"
   },
   "editorial_essay": {
-    "lead": "東大和市駅のすぐそば、実は住所が小平市中島町にある「東京都薬用植物園」。入園無料で約1,600種もの薬草や熱帯植物に出会える、知られざる都立の緑の学び場です。",
+    "lead": "小平市中島町に広がる『東京都薬用植物園』は、入園無料で約1,600種もの薬用・有用植物と出会える都立の植物園。10月から3月までは9:00〜16:00の冬期スケジュールで静かな散策を楽しめます。",
     "paragraphs": [
-      "青梅街道沿い、小平市の西端・中島町21-1に広がる東京都薬用植物園は、東京都健康安全研究センターが管理する都立の植物園です。園内には古くから漢方や民間薬に使われてきた薬用植物から、身近なハーブ、そして三角屋根が印象的な温室内の熱帯植物まで多彩な植物が整然と育てられています。入園無料ながら専門性の高い解説板が並び、歩くだけで植物の不思議に触れられます。",
-      "10月から3月までの冬期は開園時間が9:00〜16:00と30分短くなり、休園日は毎週月曜日（祝休日の場合は翌日）および12月29日〜1月3日です。冬の空気の中で温かな温室を覗いたり、古くから人々の暮らしと健康を支えてきた生薬の姿を見つめたりする時間は、体調を崩しやすい季節の養生や常備薬の見直しを考えるよいきっかけにもなります。"
+      "2026年12月の休園日は毎週月曜日（7日・14日・21日・28日）と、12月29日〜1月3日の年末年始休園となっています。また東京都健康安全研究センターの最新案内では、園内の『草星舎』での物品販売は令和8年（2026年）3月以降行われていない旨が明記されており、お出かけ前の大切な確認ポイントです。",
+      "冷たい風が吹く季節でも、ガラス温室に入れば南国の薬用・有用植物がいきいきと育つ姿にほっと一息つけます。古くから人々の暮らしや健康を支えてきた薬草の知恵を知ることは、冬の体調管理や非常時のセルフケア意識を高めるきっかけにもなります。"
     ],
-    "editor_note": "駅名が「東大和市駅」なので市外と思われがちですが、正真正銘の小平市中島町。すぐ西隣の東京都水道局・小平監視所（立川市）との市境対比も面白いポイントです。"
+    "editor_note": "『草星舎』の物販が2026年3月以降終了しているという最新案内は、実際に行く方にとても役立つ情報ですね。暖かい服装で冬の温室さんぽもおすすめです！（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "薬用植物が並ぶ花壇と三角屋根の温室",
+      "caption": "中島町の緑に囲まれた三角屋根のガラス温室と淡い緑色の屋根の展示棟。季節の薬草・ハーブの花壇沿いを歩きながら、入園無料で植物の知恵に出会えます。",
+      "src": "assets/spots/yakuyo_botanical_garden/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Tokyo Metropolitan Medicinal Plants Garden.JPG) ＋ 東京都健康安全研究センター公式写真 (echinacea06070411.jpg)",
+      "added_at": "2026-11-29"
+    },
+    {
+      "id": "feature_salvia_garden",
+      "kind": "feature",
+      "title": "薬草園のサルビアと季節の草花",
+      "caption": "見本園の花壇を彩る紫色の薬用サルビア。季節ごとに表情を変える多彩な薬草を間近に観察できます。",
+      "src": "assets/spots/yakuyo_botanical_garden/feature_salvia_garden.jpg",
+      "based_on": "Wikimedia Commons salvia.jpg (Salvia guaranitica at Tokyo Metropolitan Medicinal Plant Garden)",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_kanshisyo",
@@ -53,8 +78,35 @@
   ],
   "next_research_leads": [
     "年末年始休園（12/29〜1/3）明け・1月以降の冬咲きの花や温室植物トピック",
-    "春の園内特別公開やケシ開花期（4〜5月）の最新案内"
+    "春の園内特別公開やケシ開花期（4〜5月）の最新案内",
+    "2027年1月〜2月の冬咲きの花・温室植物見頃案内（TMIPH公式確認）",
+    "春（4〜5月）のケシ開花期特別公開および月曜開園スケジュール"
   ],
+  "location": {
+    "lat": 35.731873,
+    "lon": 139.434372,
+    "verified_address": "東京都小平市中島町21-1",
+    "confidence": "high",
+    "verification_method": "GSI住所検索(小平市中島町21番) + 東京都公式案内照合",
+    "accuracy_note": "東京都薬用植物園（小平市中島町21-1）の街区基準位置を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/yakuyo_botanical_garden/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/yakuyo_botanical_garden/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -85,51 +137,36 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "薬用植物が並ぶ花壇と三角屋根の温室",
-      "caption": "中島町の緑に囲まれた三角屋根のガラス温室と淡い緑色の屋根の展示棟。季節の薬草・ハーブの花壇沿いを歩きながら、入園無料で植物の知恵に出会えます。",
-      "src": "assets/spots/yakuyo_botanical_garden/hero.jpg",
-      "based_on": "Wikimedia Commons (File:Tokyo Metropolitan Medicinal Plants Garden.JPG) ＋ 東京都健康安全研究センター公式写真 (echinacea06070411.jpg)",
-      "added_at": "2026-11-29"
     },
     {
-      "id": "feature_salvia_garden",
-      "kind": "feature",
-      "title": "薬草園のサルビアと季節の草花",
-      "caption": "見本園の花壇を彩る紫色の薬用サルビア。季節ごとに表情を変える多彩な薬草を間近に観察できます。",
-      "src": "assets/spots/yakuyo_botanical_garden/feature_salvia_garden.jpg",
-      "based_on": "Wikimedia Commons salvia.jpg (Salvia guaranitica at Tokyo Metropolitan Medicinal Plant Garden)",
-      "added_at": "2026-12-03"
-    }
-  ],
-  "location": {
-    "lat": 35.731873,
-    "lon": 139.434372,
-    "verified_address": "東京都小平市中島町21-1",
-    "confidence": "high",
-    "verification_method": "GSI住所検索(小平市中島町21番) + 東京都公式案内照合",
-    "accuracy_note": "東京都薬用植物園（小平市中島町21-1）の街区基準位置を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/yakuyo_botanical_garden/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-03",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2026年12月休園カレンダー（月曜＆12/29〜1/3）と『草星舎』物販終了（令和8年3月〜）の最新案内を確認",
+      "discoveries": [
+        "東京都健康安全研究センター公式ページにて、2026年12月の休園日が12月7日・14日・21日・28日（月曜）および年末年始休園12月29日〜1月3日であることを確認。",
+        "冬期（10月〜3月）の開園時間は9:00〜16:00、入園料は無料。",
+        "園内施設『草星舎』における物品販売は、令和8年（2026年）3月以降行われていないことが公式ページに明記されている。"
+      ],
+      "seasonal_note": "12月の屋外は冬枯れの落ち着いた景観となる一方、ガラス温室内の熱帯・亜熱帯植物は通年で観察できる。",
+      "disaster_tie_in": "冬の乾燥・冷えに備えたうがい・手洗いや身近な植物・生薬の健康知恵は、冬の感染症対策や避難生活での体調管理にも役立ちます。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-03",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "東京都健康安全研究センター（TMIPH）公式ページで2026年12月の休園日および草星舎物販終了の注記を直接確認。"
       },
-      "detail": {
-        "src": "assets/spots/yakuyo_botanical_garden/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+      "primary_sources": [
+        {
+          "title": "東京都薬用植物園 | 東京都健康安全研究センター",
+          "url": "https://www.tmiph.metro.tokyo.lg.jp/lb_iyaku/plant/"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
+    }
+  ]
 }

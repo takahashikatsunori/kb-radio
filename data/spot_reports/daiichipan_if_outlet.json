@@ -4,8 +4,8 @@
   "category": "company_factory",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "第一屋製パン本社・小平工場は小川東町で稼働中｜直売所イフは公式個別ページなしのため時刻に余裕を",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "第一屋製パン公式サイトを再確認。本社・小平工場（小平市小川東町3-6-1）の稼働および敷地内直売所『ベーカリーアウトレット・イフ』（公式個別ページなし、10:00〜16:00目安・売切次第終了）の案内から変更なし。",
   "operating_status": "open",
   "operating_status_note": "小平工場（小川東町3-6-1）は稼働中。工場敷地内の直売所『ベーカリーアウトレット・イフ』は10:00〜16:00頃（不定休・売切次第終了、公式個別ページなしのため現地掲示確認推奨）",
   "official_urls": [
@@ -54,6 +54,31 @@
     "第一屋製パン公式IR・ニュースでの小平工場関連トピックや年末年始の稼働・直売所スケジュール",
     "冬〜春の季節限定パン商品や地域連携イベントの有無"
   ],
+  "location": {
+    "lat": 35.734818,
+    "lon": 139.472717,
+    "verified_address": "東京都小平市小川東町3-6-1",
+    "confidence": "high",
+    "verification_method": "GSI住所検索(小川東町3-6) + 第一屋製パン公式住所照合",
+    "accuracy_note": "第一屋製パン小平工場（小川東町3-6-1）街区の代表地点を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/daiichipan_if_outlet/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/daiichipan_if_outlet/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -82,30 +107,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.734818,
-    "lon": 139.472717,
-    "verified_address": "東京都小平市小川東町3-6-1",
-    "confidence": "high",
-    "verification_method": "GSI住所検索(小川東町3-6) + 第一屋製パン公式住所照合",
-    "accuracy_note": "第一屋製パン小平工場（小川東町3-6-1）街区の代表地点を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/daiichipan_if_outlet/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/daiichipan_if_outlet/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+  ]
 }

@@ -1,0 +1,125 @@
+{
+  "spot_id": "station_ogawa_shinkodaira_ome",
+  "spot_name": "小川駅・新小平駅・青梅街道駅（西武とJRが交差する街）",
+  "category": "station",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-03",
+  "last_checked_at": "2026-12-03",
+  "last_check_note": "JR新小平駅・西武小川駅・青梅街道駅の3駅連携と、掘り割り構造・1991年隆起災害の防災対策を確認",
+  "operating_status": "open",
+  "operating_status_note": "小川駅（西武国分寺線・拝島線）、新小平駅（JR武蔵野線）、青梅街道駅（西武多摩湖線）の3駅はいずれも通常運行中。",
+  "official_urls": [
+    "https://www.jreast.co.jp/estation/station/info.html?ecd=863",
+    "https://www.seiburailway.jp/railway/station/ogawa/",
+    "https://www.seiburailway.jp/railway/station/omekaido/"
+  ],
+  "curated_highlights": [
+    "西武線（国分寺線・拝島線・多摩湖線）とJR武蔵野線が近接する小平市西部の鉄道交通クロッシング",
+    "JR新小平駅と西武多摩湖線・青梅街道駅は青梅街道沿いに約600〜800m（徒歩約8〜10分）で、振替や乗り継ぎ散歩に便利",
+    "新小平駅はトンネルに挟まれた『掘り割り』構造で、1991年の地下水隆起水没災害後に深井戸排水・アンカー固定等の安全対策を実施"
+  ],
+  "story_angles": [
+    "JRと西武3路線が織りなす『徒歩連絡できる小平の鉄道トライアングル』",
+    "1991年新小平駅隆起災害の教訓と、大雪・豪雨時の振替徒歩ルート備え"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "鉄道7路線が走る街・小平の徒歩連絡＆防災乗り継ぎマップ",
+    "reason": "小川駅西口の小川パレット開業とも連動し、市内の駅ネットワーク特集の重要ピースになる。"
+  },
+  "editorial_essay": {
+    "lead": "小平市西部の小川町・小川東町・小川西町界隈には、西武国分寺線・拝島線の『小川駅』、西武多摩湖線の『青梅街道駅』、そしてJR武蔵野線の『新小平駅』という3つの駅がぎゅっと集まっています。",
+    "paragraphs": [
+      "とくに青梅街道沿いの『青梅街道駅』（1924年開業）と『新小平駅』（1973年開業）の間はわずか約600〜800m、歩いて8〜10分ほど。公式な連絡運輸の乗り換え駅ではないものの、JRと西武線を結ぶ便利な徒歩連絡ルートとして地元の人々に親しまれています。小川駅西口には2026年11月に『小川パレット』もオープンし、街歩きの拠点がいっそうにぎやかになりました。",
+      "また、小平トンネルと東村山トンネルに挟まれた『掘り割り（半地下U型擁壁）』構造のJR新小平駅には、1991年10月の長雨・台風による地下水位上昇でホーム構造が最大約1.3m隆起して冠水した歴史があります。その後の復旧工事では周囲に多数の深井戸（ディープウェル）を掘り、地盤アンカーや上部の補強梁で安全性を高める対策が施されました。万一の運転見合わせ時にも、近接する3駅の徒歩ルートを知っておくと帰宅困難対策として心強いですね。"
+    ],
+    "editor_note": "青梅街道駅〜新小平駅の徒歩連絡は、小平っ子ならではの便利な裏ワザ！新小平駅のホームを見上げると、1991年の災害後に設けられた補強の梁も観察できます。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "ogawa_palette",
+      "relation": "小川駅西口直結拠点",
+      "note": "2026年11月オープンの小川駅西口複合施設（市民活動支援センターあすぴあ等）"
+    },
+    {
+      "spot_id": "asupia_citizen_center",
+      "relation": "小川駅西口徒歩1分",
+      "note": "小川パレット4・5階で活動する市民活動・ボランティア支援の玄関口"
+    },
+    {
+      "spot_id": "bridgestone_gallery",
+      "relation": "小川駅・新小平駅徒歩圏",
+      "note": "小川駅東側・新小平駅北側から歩いて向かえる小川東町の企業ミュージアム"
+    },
+    {
+      "spot_id": "daiichipan_if_outlet",
+      "relation": "新小平駅徒歩5〜7分",
+      "note": "新小平駅から北西へ歩いて立ち寄れる工場・直売所"
+    }
+  ],
+  "next_research_leads": [
+    "小川駅西口再開発・小川パレット周辺歩行者動線の整備状況",
+    "西武鉄道・JR東日本のダイヤ改正や防災・帰宅困難者連携案内"
+  ],
+  "location": {
+    "lat": 35.730806,
+    "lon": 139.4705,
+    "verified_address": "東京都小平市小川町・小川東町（新小平駅・青梅街道駅・小川駅）",
+    "confidence": "medium",
+    "verification_method": "公式駅位置座標照合（3駅エリア代表点）",
+    "accuracy_note": "JR武蔵野線 新小平駅を中心に配置。東へ約600〜800mに西武多摩湖線 青梅街道駅、北西へ約1.4kmに西武拝島線・国分寺線 小川駅が所在。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/station_ogawa_shinkodaira_ome/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/station_ogawa_shinkodaira_ome/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-03"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-03",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "JR新小平駅・西武小川駅・青梅街道駅の3駅連携と、掘り割り構造・1991年隆起災害の防災対策を確認",
+      "discoveries": [
+        "西武国分寺線・拝島線『小川駅』（小平市小川東町）、西武多摩湖線『青梅街道駅』（小平市小川町・1924年開業）、JR武蔵野線『新小平駅』（小平市小川町・1973年開業）が近接し、とくに青梅街道駅〜新小平駅間は青梅街道沿いに約600〜800m（徒歩約8〜10分）の徒歩連絡ルートを形成している。",
+        "JR新小平駅は小平トンネルと東村山トンネルの間の『掘り割り（半地下U型擁壁）』構造として建設された。",
+        "1991年10月11日の長雨・台風による地下水位上昇で新小平駅の構造物が最大約1.3m隆起して冠水・約2か月不通となった災害後、駅周辺の深井戸（ディープウェル）排水、地盤アンカー打ち込み、側壁を繋ぐ上部梁の設置など抜本的な防災対策が施されている。"
+      ],
+      "seasonal_note": "冬場の積雪や強風でいずれかの路線が遅れた際も、青梅街道を軸に3駅間の徒歩連絡ルートを頭に入れておくと移動しやすい。",
+      "disaster_tie_in": "鉄道の運行停止時に西武線とJR武蔵野線を徒歩で乗り継ぐルート確認と、地下・掘り割り駅の浸水・停電時における落ち着きある地上避難の意識づくりに役立ちます。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-03",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "JR東日本駅情報(新小平駅)、西武鉄道駅情報(小川駅・青梅街道駅)、土木学会・地質関連資料を照合し各駅所在と1991年災害対策を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "駅の情報（新小平駅） | JR東日本",
+          "url": "https://www.jreast.co.jp/estation/station/info.html?ecd=863"
+        },
+        {
+          "title": "小川駅 駅情報 | 西武鉄道",
+          "url": "https://www.seiburailway.jp/railway/station/ogawa/"
+        },
+        {
+          "title": "青梅街道駅 駅情報 | 西武鉄道",
+          "url": "https://www.seiburailway.jp/railway/station/omekaido/"
+        }
+      ]
+    }
+  ]
+}
