@@ -3,24 +3,29 @@
   "spot_name": "小平市民総合体育館・室内温水プール",
   "category": "sports",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "2026年通常開館中（10/11「第37回市民スポーツまつり」実施・冬期中学生以下利用16:30まで）",
-  "operating_status": "open",
-  "operating_status_note": "9:00〜21:30開館（中学生以下のプール利用は10〜3月は16:30の愛のチャイムまで／成年同伴で延長可）。第1月曜（祝日の場合は翌日）、6・10月第1火曜、年末年始（12/29〜1/4）休館。",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "第2体育室の空調設備設置工事で2027年2月末まで一部利用制限・年末年始は12/29〜1/4休館",
+  "operating_status": "limited",
+  "operating_status_note": "8:30〜22:00開館（温水プール・個人利用は9:00〜21:30、利用料支払い21:00まで／10〜3月の中学生以下プール利用は16:30愛のチャイムまで、成年同伴で延長可）。第1月曜（祝日の場合は翌日）・年末年始（12/29〜1/4）休館。第2体育室は空調設備設置工事のため2026年11月1日〜2027年2月28日（予定）まで利用停止中。",
   "official_urls": [
     "https://sports-kodaira.jp/facility/gym",
     "https://sports-kodaira.jp/",
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://sports-kodaira.jp/gym",
+    "https://sports-kodaira.jp/wp-content/uploads/%E7%A9%BA%E8%AA%BF%E5%B7%A5%E4%BA%8B-%E5%B7%A5%E4%BA%8B%E6%9C%9F%E9%96%93%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
   ],
   "curated_highlights": [
     "25m温水プール（6コース・水温29〜30℃・水深1.0〜1.2m）を備え、大人1時間250円・中学生以下70円と通年通いやすい市民の運動拠点",
     "2026年10月11日（日）には中央公園と連動して「第37回 市民スポーツまつり」が開催され、プール・トレーニング室の無料開放やニュースポーツ体験で賑わった",
-    "トレーニング室・第1〜第3体育室・弓道場・卓球場・会議室まで揃う津田町1丁目の総合拠点"
+    "トレーニング室・第1〜第3体育室・弓道場・卓球場・会議室まで揃う津田町1丁目の総合拠点",
+    "2026年11月1日〜2027年2月28日（予定）に第2体育室の空調設備設置工事を実施中（工事期間中は第2体育室利用不可・抽選や個人利用制限あり）",
+    "2026年末〜2027年始は12月29日（火）〜1月4日（月）まで全館・窓口ともに休館"
   ],
   "story_angles": [
     "冬の運動不足解消と転倒予防の体づくりを、無理なく続けられる温水プール習慣から紹介",
-    "大規模体育館としての避難生活・安全確保や、地域スポーツイベントを通じた顔の見えるつながり"
+    "大規模体育館としての避難生活・安全確保や、地域スポーツイベントを通じた顔の見えるつながり",
+    "空調整備という将来の熱中症対策・避難環境向上につながる工事と、冬の温水プールでの健康づくり"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -35,6 +40,26 @@
     ],
     "editor_note": "中央公園と背中合わせに建っているので、公園側の改修工事情報とあわせて運動ついでの散歩コースもご案内していきたいです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市民総合体育館の正面エントランス",
+      "caption": "中央公園の隣に立つ明るいタイル張りの外壁と、丸屋根のガラス張り連絡通路が迎える小平市民総合体育館のエントランス。",
+      "src": "assets/spots/gym_indoor_pool/hero.jpg",
+      "based_on": "小平市体育施設公式サイト（sports-kodaira.jp/facility/gym）施設外観写真",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_heated_pool",
+      "kind": "feature",
+      "title": "一年中泳げる25m室内温水プール",
+      "caption": "水温29〜30℃に保たれた6コースの25m温水プール。青と黄色のコースロープが張られ、子どもから大人まで安心して泳げる市民の健康拠点です。",
+      "src": "assets/spots/gym_indoor_pool/feature_heated_pool.jpg",
+      "based_on": "小平市公式ホームページ 市民総合体育館・室内温水プール写真",
+      "added_at": "2026-12-04"
+    }
+  ],
   "connections": [
     {
       "spot_id": "chuo_park_kodaira",
@@ -54,8 +79,35 @@
   ],
   "next_research_leads": [
     "年末年始（12/29〜1/4）の休館スケジュールと新年1月のプール・トレーニング室開館予定",
-    "冬期のスタジオプログラムや市民向け健康教室・救命講習の開催案内"
+    "冬期のスタジオプログラムや市民向け健康教室・救命講習の開催案内",
+    "2027年1月5日（火）の年始開館後の混雑・スタジオ教室スケジュール",
+    "第2体育室 空調設備設置工事の進捗と2027年3月利用再開の公式案内"
   ],
+  "location": {
+    "lat": 35.722652,
+    "lon": 139.462666,
+    "verified_address": "東京都小平市津田町1-1-1",
+    "confidence": "high",
+    "verification_method": "OSM施設建物座標(小平市民総合体育館) + GSI住所(津田町1-1-1)照合",
+    "accuracy_note": "中央公園南西側の小平市民総合体育館建物付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/gym_indoor_pool/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/gym_indoor_pool/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -86,51 +138,40 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "location": {
-    "lat": 35.722652,
-    "lon": 139.462666,
-    "verified_address": "東京都小平市津田町1-1-1",
-    "confidence": "high",
-    "verification_method": "OSM施設建物座標(小平市民総合体育館) + GSI住所(津田町1-1-1)照合",
-    "accuracy_note": "中央公園南西側の小平市民総合体育館建物付近を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/gym_indoor_pool/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+    },
+    {
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "limited",
+      "headline": "第2体育室の空調設備設置工事で2027年2月末まで一部利用制限・年末年始は12/29〜1/4休館",
+      "discoveries": [
+        "小平市体育施設公式のお知らせ（空調工事・工事期間のお知らせPDF）にて、第2体育室は空調設備設置工事のため2026年（令和8年）11月1日〜2027年（令和9年）2月28日（予定）まで利用停止となっていることを確認。",
+        "定期教室（痛み予防改善ストレッチ・美ボディメソッド等）では11月休講分の振替として12月26日（土）実施などの調整が案内されている。",
+        "市民総合体育館公式案内（sports-kodaira.jp/gym）および小平市公式情報にて、年末年始の休館日は12月29日（火）〜1月4日（月）であり、温水プール・トレーニング室・窓口業務も休止となることを再確認。"
+      ],
+      "seasonal_note": "12月は温水プール（25m・水温29〜30℃）で寒さを気にせず運動できる一方、中学生以下の利用は16:30（愛のチャイム）まで（成年同伴で延長可）。第2体育室は空調工事中のため個人利用予定時は事前確認が安心。",
+      "disaster_tie_in": "体育館への空調設備の計画的な整備は、夏の猛暑対策だけでなく災害時に避難所・福祉的配慮スペースとして使われる際の安全性・快適性を高める大切な備えになる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + 公式PDF/ページ二段階照合",
+        "notes": "指定管理者（こだいらパークコネクトグループ）のsports-kodaira.jp/gymおよび空調工事案内PDF、小平市公式情報を確認。"
       },
-      "detail": {
-        "src": "assets/spots/gym_indoor_pool/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平市民総合体育館の正面エントランス",
-      "caption": "中央公園の隣に立つ明るいタイル張りの外壁と、丸屋根のガラス張り連絡通路が迎える小平市民総合体育館のエントランス。",
-      "src": "assets/spots/gym_indoor_pool/hero.jpg",
-      "based_on": "小平市体育施設公式サイト（sports-kodaira.jp/facility/gym）施設外観写真",
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "feature_heated_pool",
-      "kind": "feature",
-      "title": "一年中泳げる25m室内温水プール",
-      "caption": "水温29〜30℃に保たれた6コースの25m温水プール。青と黄色のコースロープが張られ、子どもから大人まで安心して泳げる市民の健康拠点です。",
-      "src": "assets/spots/gym_indoor_pool/feature_heated_pool.jpg",
-      "based_on": "小平市公式ホームページ 市民総合体育館・室内温水プール写真",
-      "added_at": "2026-12-04"
+      "primary_sources": [
+        {
+          "title": "小平市民総合体育館 施設案内（小平市体育施設公式）",
+          "url": "https://sports-kodaira.jp/gym"
+        },
+        {
+          "title": "第2体育室 空調設備設置工事 工事期間のお知らせ（小平市体育施設公式PDF）",
+          "url": "https://sports-kodaira.jp/wp-content/uploads/%E7%A9%BA%E8%AA%BF%E5%B7%A5%E4%BA%8B-%E5%B7%A5%E4%BA%8B%E6%9C%9F%E9%96%93%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
     }
   ]
 }

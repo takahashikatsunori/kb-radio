@@ -4,13 +4,15 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "11/27『フードスタイル小平店』転換オープン（12/1〜朝8時開館）＆12/5ドムドム復活を公式確認",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "イオンフードスタイル公式（aeonfoodstyle.com/stores/d0325/）およびドムドム公式（domdomhamburger.com/topics/7885.html）を再確認。12/1からの朝8:00〜22:00営業移行と、明日12/5(土)のドムドムハンバーガー イオン小平店オープン予定（10:00〜21:00）について前回調査から変更なし。",
   "operating_status": "open",
   "operating_status_note": "2026年11月27日に『フードスタイル小平店』へ転換オープン（11/27〜30は9:00〜22:00、12/1〜は8:00〜22:00）。12月5日には1Fに『ドムドムハンバーガー イオン小平店』（10:00〜21:00）が再オープン予定",
   "official_urls": [
     "https://www.aeonfoodstyle.com/stores/d0325/",
-    "https://www.domdomhamburger.com/"
+    "https://www.domdomhamburger.com/",
+    "https://aeonfoodstyle.com/stores/d0325/",
+    "https://domdomhamburger.com/topics/7885.html"
   ],
   "curated_highlights": [
     "2026年11月27日(金)、長年親しまれた店舗が新たなスーパー『フードスタイル小平店』として刷新オープン（12月1日以降は8:00〜22:00営業）",
@@ -55,6 +57,31 @@
     "2026年12月5日(土)『ドムドムハンバーガー イオン小平店』グランドオープン後の状況と12/1以降の朝8時営業定着",
     "年末年始の特別営業時間案内（フードスタイル小平店公式）"
   ],
+  "location": {
+    "lat": 35.743347,
+    "lon": 139.46756,
+    "verified_address": "東京都小平市小川東町2-12-1",
+    "confidence": "high",
+    "verification_method": "GSI住所検索(小川東町2-12) + 公式店舗住所照合",
+    "accuracy_note": "小川東町2-12のフードスタイル小平店（イオン小平）街区を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/aeon_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/aeon_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -86,30 +113,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.743347,
-    "lon": 139.46756,
-    "verified_address": "東京都小平市小川東町2-12-1",
-    "confidence": "high",
-    "verification_method": "GSI住所検索(小川東町2-12) + 公式店舗住所照合",
-    "accuracy_note": "小川東町2-12のフードスタイル小平店（イオン小平）街区を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/aeon_kodaira/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/aeon_kodaira/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+  ]
 }

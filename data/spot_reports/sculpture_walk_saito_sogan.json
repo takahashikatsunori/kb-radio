@@ -1,0 +1,117 @@
+{
+  "spot_id": "sculpture_walk_saito_sogan",
+  "spot_name": "彫刻の小径・小平市内ブロンズ像（齋藤素巖作品など）",
+  "category": "monument_art",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "狭山・境緑道（小平駅〜花小金井駅間）で16基17作品のブロンズ像を公開中・年2回市民とムサビ学生が保全",
+  "operating_status": "open",
+  "operating_status_note": "小平グリーンロード（狭山・境緑道）の小平駅〜花小金井駅間およびあじさい公園等に終日公開・鑑賞無料。市民ボランティアと武蔵野美術大学学生らの協力により春・秋の年2回洗浄とワックス保護を実施。",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/static/facility_map/00357.html",
+    "https://kodaira-tourism.com/greenroad/saitousogan/"
+  ],
+  "curated_highlights": [
+    "1943年から小平市（学園東町）に暮らした彫刻家・齋藤素巖（1889〜1974）のブロンズ像16基17作品が緑道沿いに並ぶ「散歩のできる美術館」",
+    "小平駅〜花小金井駅間の狭山・境緑道に設置され、市民ボランティアや武蔵野美術大学学生らの手で年2回（春・秋）丁寧にメンテナンスされている"
+  ],
+  "story_angles": [
+    "野外彫刻の年2回の点検・保守に学ぶ公共空間のメンテナンス意識と、彫刻を目印にした緑道の防災ウォーキング"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "彫刻の小径で歩く小平のアートと緑の回廊",
+    "reason": "平櫛田中彫刻美術館や武蔵野美術大学との連携を含め、小平の「彫刻のあるまち」特集へ発展できる。"
+  },
+  "editorial_essay": {
+    "lead": "小平駅から花小金井駅へと続く狭山・境緑道を歩いていると、木漏れ日の向こうに凛と佇むブロンズ像に出会います。小平ゆかりの彫刻家・齋藤素巖の作品が並ぶ「彫刻の小径」は、まち全体が美術館になる散歩道です。",
+    "paragraphs": [
+      "日彫会の創立にも関わり、1943年（昭和18年）から晩年を小平で過ごした彫刻家・齋藤素巖（そがん）氏。ご遺族から小平市へ寄贈された240点余りの石こう原型をもとに鋳造されたブロンズ作品のうち、16基17作品が小平グリーンロード（狭山・境緑道）の小平駅〜花小金井駅間やあじさい公園周辺に据えられ、市民に「散歩のできる美術館」として親しまれています。",
+      "このブロンズ像の美しさを支えているのが、市民ボランティアと武蔵野美術大学の学生たちの手による、春と秋の年2回の洗浄・ワックス塗布の保全活動です。地域の宝をみんなの手で手入れし見守り続ける姿勢は、まちの景観だけでなく防災や安全の目配りにも通じています。12月の落葉が進んだ冬の緑道では、彫像のシルエットもいっそうくっきりと浮かび上がります。"
+    ],
+    "editor_note": "ひとつひとつの彫刻をランドマークにしながら歩くと、「このあたりが何丁目かな」と自然に街の距離感もつかめますね。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "sayama_sakai_greenway",
+      "relation": "設置ルート（小平駅〜花小金井駅間）",
+      "note": "16基17作品のブロンズ像が点在する狭山・境緑道そのもの"
+    },
+    {
+      "spot_id": "ajisai_park",
+      "relation": "拠点公園（美園町1丁目）",
+      "note": "小平駅南口から緑道へ入ってすぐの公園で、周辺にも齋藤素巖作品が親しまれる"
+    },
+    {
+      "spot_id": "kodaira_green_road",
+      "relation": "グリーンロード周遊連携",
+      "note": "全周約21kmの小平グリーンロードの中でもアート色が豊かな人気区間"
+    },
+    {
+      "spot_id": "hirakushi_denchu_museum",
+      "relation": "小平の彫刻文化つながり",
+      "note": "小平のもう一人の巨匠・平櫛田中（学園西町）の作品とあわせて味わいたい小平彫刻めぐり"
+    }
+  ],
+  "next_research_leads": [
+    "小平市公式・観光協会が実施する「彫刻の小径」ガイドツアーや春の清掃・メンテナンス日程",
+    "16基17作品の主なタイトルと設置区間の整理"
+  ],
+  "location": {
+    "lat": 35.734329,
+    "lon": 139.49147,
+    "verified_address": "東京都小平市美園町1-25-23（あじさい公園）〜狭山・境緑道沿い",
+    "confidence": "area",
+    "verification_method": "小平市公式・観光協会＋GSI住所座標（代表拠点：あじさい公園）",
+    "accuracy_note": "小平駅〜花小金井駅間の狭山・境緑道に16基17作品が点在するため、代表拠点のあじさい公園付近にエリアピンを設定",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/sculpture_walk_saito_sogan/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/sculpture_walk_saito_sogan/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-04"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "狭山・境緑道（小平駅〜花小金井駅間）で16基17作品のブロンズ像を公開中・年2回市民とムサビ学生が保全",
+      "discoveries": [
+        "小平市公式施設マップおよびこだいら観光まちづくり協会公式ページ（kodaira-tourism.com/greenroad/saitousogan/）にて、小平駅〜花小金井駅間の狭山・境緑道に齋藤素巖のブロンズ作品16基17作品が設置・公開されていることを確認。",
+        "ご遺族から寄贈された240点余りの石こう原型をもとに鋳造され、市民ボランティアや武蔵野美術大学学生らの協力で春・秋の年2回、洗浄やワックス塗布のメンテナンスが行われている。"
+      ],
+      "seasonal_note": "木々の葉が落ちる12月は緑道の見通しが良くなり、ブロンズ像の繊細な造形や日差しの陰影をゆっくり鑑賞できる好季節。",
+      "disaster_tie_in": "緑道沿いに一定間隔で立つブロンズ像は、散策時だけでなく緊急時に自分の現在地を家族や同行者に伝える目印（ランドマーク）としても役立つ。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + 小平市公式・観光協会公式ページ照合",
+        "notes": "city.kodaira.tokyo.jp/static/facility_map/00357.html と kodaira-tourism.com/greenroad/saitousogan/ を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "齋藤素巖 彫刻の小径（小平市公式ホームページ）",
+          "url": "https://www.city.kodaira.tokyo.jp/static/facility_map/00357.html"
+        },
+        {
+          "title": "齋藤素巖 彫刻の小径（フラッとNAVI｜こだいら観光まちづくり協会公式）",
+          "url": "https://kodaira-tourism.com/greenroad/saitousogan/"
+        }
+      ]
+    }
+  ]
+}

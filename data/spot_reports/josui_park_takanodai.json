@@ -1,0 +1,124 @@
+{
+  "spot_id": "josui_park_takanodai",
+  "spot_name": "上水公園（たかの台・せせらぎの公園）",
+  "category": "park_water_walk",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "たかの台1-1で通常開園中（併設テニスコートは毎月第3月曜・12/28〜1/4休場）",
+  "operating_status": "open",
+  "operating_status_note": "小平市たかの台1-1にて通常開園中（自由散策）。園内の市営「上水公園テニスコート」は通常9:00〜21:00（冬期等日没に応じ照明時間変動）、毎月第3月曜（祝日の場合は翌日）および年末年始（12/28〜1/4）休場（要利用者登録・公共施設予約システム）。",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/kurashi/001/001378.html",
+    "https://sports-kodaira.jp/jousui",
+    "https://kodaira-parks.jp/"
+  ],
+  "curated_highlights": [
+    "玉川上水や小平グリーンロードに寄り添う小平市たかの台1-1の緑豊かな市立公園",
+    "園内に砂入り人工芝4面・ハード1面（計5面・ナイター完備）の市営テニスコートを併設（管理：こだいらパークコネクトグループ）",
+    "ウメやサルスベリ、イチョウの紅葉など季節の移ろいと広い空を味わえる地域住民の憩いの場"
+  ],
+  "story_angles": [
+    "鷹の台駅から玉川上水沿いを歩く散歩コースの拠点と、開けた公園が果たす一時避難・防災上の役割"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "玉川上水とたかの台エリアの公園・水辺ネットワーク",
+    "reason": "鷹の台駅〜中央公園〜玉川上水・小川水衛所跡をつなぐ散歩＆避難動線の一部として今後の継続取材で特集化しやすい。"
+  },
+  "editorial_essay": {
+    "lead": "鷹の台駅から玉川上水の木立を抜けると、空が大きく開ける「上水公園」が待っています。テニスコートの軽やかな球音と季節の木々に包まれる、たかの台エリアの心落ち着く緑の拠点です。",
+    "paragraphs": [
+      "小平市たかの台1丁目1番地に位置する上水公園は、すぐそばを流れる玉川上水や小平グリーンロードと響き合うように整備された市立公園です。園内には砂入り人工芝コート4面・ハードコート1面の市営テニスコート（上水公園テニスコート）が備えられ、早朝からのテニス愛好家や学生たちの活気ある声が響く一方、遊具やベンチのある園地では子ども連れの親子や散歩中のご近所さんが思い思いの時間を過ごしています。",
+      "秋から冬にかけてはイチョウの黄金色や澄んだ青空、春先には梅の花と四季折々の表情を見せてくれるのも魅力です。住宅街や学校が近いこのエリアで、上水公園のような見通しのよい開けた公園と身近な水道・ベンチの位置を日頃の散歩のついでに覚えておくことは、いざという時の一時的な集合場所や安心の目印にもつながります。"
+    ],
+    "editor_note": "鷹の台駅から少し足を伸ばして玉川上水のせせらぎとセットで歩くと、小平の「水と緑のゆとり」がいっそう感じられますよ。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "玉川上水沿い・すぐ近隣の緑道",
+      "note": "たかの台1丁目から玉川上水遊歩道・小川水衛所跡方面へそのままつなげて散策できる"
+    },
+    {
+      "spot_id": "station_takanodai",
+      "relation": "最寄り駅（徒歩約12分）",
+      "note": "西武国分寺線・鷹の台駅から津田町・たかの台エリアを結ぶ生活・通学動線"
+    },
+    {
+      "spot_id": "gym_indoor_pool",
+      "relation": "窓口連携（公園管理事務所・利用者登録）",
+      "note": "上水公園テニスコートの利用者登録や指定管理（こだいらパークコネクトグループ）の本部窓口が市民総合体育館内にある"
+    },
+    {
+      "spot_id": "kodaira_green_road",
+      "relation": "グリーンロード周遊コース",
+      "note": "全周約21kmの小平グリーンロードの南西部ルート上に寄り添う立ち寄り公園"
+    }
+  ],
+  "next_research_leads": [
+    "園内のベンチ・水飲み場・トイレ等の防災設備（かまどベンチ設置有無）と梅の開花シーズン（2〜3月）の様子",
+    "2027年年始（1月5日以降）の上水公園テニスコート再開状況と季節のイベント"
+  ],
+  "location": {
+    "lat": 35.723765,
+    "lon": 139.450883,
+    "verified_address": "東京都小平市たかの台1-1",
+    "confidence": "high",
+    "verification_method": "小平市公式・sports-kodaira.jp住所＋GSI/地図座標照合",
+    "accuracy_note": "上水公園・上水公園テニスコート敷地内にピン設定",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/josui_park_takanodai/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/josui_park_takanodai/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-04"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "たかの台1-1で通常開園中（併設テニスコートは毎月第3月曜・12/28〜1/4休場）",
+      "discoveries": [
+        "小平市公式ページおよび小平市体育施設公式（sports-kodaira.jp/jousui）にて、上水公園および上水公園テニスコートの所在地が小平市たかの台1-1であることを確認。",
+        "上水公園テニスコートは砂入り人工芝4面（A〜D）＋ハード1面（E）でナイター設備を備え、利用時間9:00〜21:00（使用料2時間：一般1,500円・中学生以下500円・照明料1時間200円、市外団体5割増）、毎月第3月曜（祝日の場合は翌日）および年末年始（12/28〜1/4）休場。",
+        "指定管理者はこだいらパークコネクトグループ（管理事務所窓口は小平市民総合体育館内・上水公園テニスコート管理事務所TEL 042-342-2294）。"
+      ],
+      "seasonal_note": "12月は冬の澄んだ空気の中でイチョウの落葉や玉川上水の冬の景色を楽しめる季節。テニスコートは年末年始（12/28〜1/4）休場となるため利用予約時は要注意。",
+      "disaster_tie_in": "学校や住宅地に囲まれた地域で、開けた広場や公園の正確な場所と最寄りの幹線道路・駅への抜け道を普段の散歩から把握しておくことが地震時の安全行動に役立つ。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + 小平市公式・sports-kodaira.jp 二段階照合",
+        "notes": "city.kodaira.tokyo.jp/kurashi/001/001378.html と sports-kodaira.jp/jousui を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "上水公園（小平市公式ホームページ）",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/001/001378.html"
+        },
+        {
+          "title": "上水公園テニスコート 施設案内（小平市体育施設公式）",
+          "url": "https://sports-kodaira.jp/jousui"
+        },
+        {
+          "title": "小平市立公園 公式サイト（指定管理者：こだいらパークコネクトグループ）",
+          "url": "https://kodaira-parks.jp/"
+        }
+      ]
+    }
+  ]
+}

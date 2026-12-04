@@ -3,22 +3,27 @@
   "spot_name": "Cafe おいしい時間（グリーンロード沿い・花と雑貨）",
   "category": "gourmet_cafe",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "花小金井6丁目のグリーンロード沿いで営業中（10:00〜16:00／月・火・水定休※月祝営業）",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "12月限定「国産和栗のマロンケーキ」開始＆12/21〜23「小さな和飾りワークショップ」開催発表",
   "operating_status": "open",
-  "operating_status_note": "営業時間10:00〜16:00、定休日：月・火・水（月曜祝日の場合は営業／木〜日中心の営業、最新営業日は公式HP・Instagramで確認）",
+  "operating_status_note": "営業時間10:00〜16:00、定休日：月・火・水（月曜祝日の場合は営業／テラス席ペット同伴可）。12月より期間限定「国産和栗のマロンケーキ」開始、12/21〜23にお正月飾りワークショップ開催予定。",
   "official_urls": [
-    "https://hanakoganeicafe.info/"
+    "https://hanakoganeicafe.info/",
+    "https://hanakoganeicafe.info/%E5%9B%BD%E7%94%A3%E5%92%8C%E6%A0%97%E3%81%AE%E3%83%9E%E3%83%AD%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%AD/",
+    "https://hanakoganeicafe.info/%e5%b0%8f%e3%81%95%e3%81%aa%e5%92%8c%e9%a3%be%e3%82%8a%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7%e3%83%a7%e3%83%83%e3%83%97/"
   ],
   "curated_highlights": [
     "小平グリーンロード沿い（小平市花小金井6-45-25、花小金井駅南口徒歩約7〜8分）に佇む小さな一軒家カフェ",
     "ハンドドリップ珈琲や自家製スイーツ・スープおにぎりランチに加え、ドライフラワー販売や愛犬同伴OKのテラス席も人気",
-    "木・金・土・日（10:00〜16:00、月祝は営業）を基本に営業し、2階レンタルスペースやレッスンも実施"
+    "木・金・土・日（10:00〜16:00、月祝は営業）を基本に営業し、2階レンタルスペースやレッスンも実施",
+    "2026年12月より期間限定「国産和栗のマロンケーキ」（ムース仕立て）を提供開始",
+    "2026年12月21日・22日・23日に木の実や水引を使った「小さな和飾りワークショップ（お正月飾り）」を開催予定"
   ],
   "story_angles": [
     "小平グリーンロード約21kmの散歩途中にほっと一息つける地域コミュニティの居場所",
-    "ペット同伴可能テラスをきっかけにした散歩マナーや災害時ペット同行の話題"
+    "ペット同伴可能テラスをきっかけにした散歩マナーや災害時ペット同行の話題",
+    "グリーンロード冬の散策で温かな珈琲と和栗スイーツを味わいながら、手作りの新年準備と街のゆるやかなつながりを楽しむ"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -51,8 +56,35 @@
     }
   ],
   "next_research_leads": [
-    "12月〜年末年始の営業カレンダー・冬季限定スイーツやクリスマスリース企画（公式HP・Instagram）"
+    "12月〜年末年始の営業カレンダー・冬季限定スイーツやクリスマスリース企画（公式HP・Instagram）",
+    "12月末〜年始（年明け営業開始日）の冬季休業スケジュール（公式HP・Instagram）",
+    "1月〜春先の2階レンタルスペース活用・季節のドライフラワー企画"
   ],
+  "location": {
+    "lat": 35.727993,
+    "lon": 139.506851,
+    "verified_address": "東京都小平市花小金井6-45-25",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(花小金井6-45-25) + 公式HP住所照合",
+    "accuracy_note": "グリーンロード沿い花小金井6丁目の店舗所在番地を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/cafe_oishii_jikan/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/cafe_oishii_jikan/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -79,31 +111,40 @@
           "url": "https://hanakoganeicafe.info/"
         }
       ]
-    }
-  ],
-  "location": {
-    "lat": 35.727993,
-    "lon": 139.506851,
-    "verified_address": "東京都小平市花小金井6-45-25",
-    "confidence": "medium",
-    "verification_method": "GSI住所検索(花小金井6-45-25) + 公式HP住所照合",
-    "accuracy_note": "グリーンロード沿い花小金井6丁目の店舗所在番地を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/cafe_oishii_jikan/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/cafe_oishii_jikan/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
     },
-    "verified_at": "2026-11-29"
-  }
+    {
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "12月限定「国産和栗のマロンケーキ」開始＆12/21〜23「小さな和飾りワークショップ」開催発表",
+      "discoveries": [
+        "公式HPの2026年12月2日付お知らせにて、12月からの期間限定スイーツとして、栗本来のやさしい甘みを活かしたムース仕立ての「国産和栗のマロンケーキ」の提供開始を確認。",
+        "同じく2026年12月2日付お知らせにて、12月21日（月）・22日（火）・23日（水）に木の実や水引・お正月ピックで作る「小さな和飾りワークショップ」（約1時間・初心者歓迎）の開催募集を確認。",
+        "通常営業（10:00〜16:00、月火水定休※月祝営業）および2階レンタルスペース、テラス席の愛犬同伴可の案内を継続確認。"
+      ],
+      "seasonal_note": "11月のクリスマス向けドライフラワー制作に続き、12月は国産和栗のマロンケーキと冬のお正月飾りワークショップへと季節が移り変わっている。",
+      "disaster_tie_in": "木・金・土・日の日中に歩いて立ち寄れるご近所カフェや2階の交流の場は、日頃から顔の見える関係（共助の輪）を育む地域の居場所になる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + 公式HP個別記事照合",
+        "notes": "hanakoganeicafe.info の2026年12月2日付2件の公式お知らせ記事を直接確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "国産和栗のマロンケーキ（Cafeおいしい時間 公式お知らせ・2026/12/02）",
+          "url": "https://hanakoganeicafe.info/%E5%9B%BD%E7%94%A3%E5%92%8C%E6%A0%97%E3%81%AE%E3%83%9E%E3%83%AD%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%AD/"
+        },
+        {
+          "title": "小さな和飾りワークショップ（Cafeおいしい時間 公式お知らせ・2026/12/02）",
+          "url": "https://hanakoganeicafe.info/%e5%b0%8f%e3%81%95%e3%81%aa%e5%92%8c%e9%a3%be%e3%82%8a%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7%e3%83%a7%e3%83%83%e3%83%97/"
+        },
+        {
+          "title": "花小金井 カフェ おいしい時間 公式サイト",
+          "url": "https://hanakoganeicafe.info/"
+        }
+      ]
+    }
+  ]
 }

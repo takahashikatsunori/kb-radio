@@ -3,23 +3,27 @@
   "spot_name": "こだいら観光まちづくり協会・市民ガイド ＆ 公民館学習サークル群",
   "category": "community_circle",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "こだいら観光まちづくり協会（学園東町1-16-1）と市内公民館サークルの日常活動を確認",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "12月19日「クリスマスマルシェ2026」（小平中央公園）開催＆冬野菜スタンプラリー・まち歩き展開",
   "operating_status": "open",
-  "operating_status_note": "一般社団法人こだいら観光まちづくり協会（学園東町1-16-1）および市内公民館の学習サークル群は通常活動中",
+  "operating_status_note": "こだいら観光まちづくり協会（学園東町1-16-1）および市内公民館サークル群は通常活動中。12月は「ガスミュージアム・クリスマスマルシェ」（12/5）や「クリスマスマルシェ2026」（12/19 小平中央公園）など冬イベントを展開。",
   "official_urls": [
     "https://kodaira-tourism.com/",
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://kodaira-tourism.com/event/23149/"
   ],
   "curated_highlights": [
     "一橋学園駅近くの学園東町1-16-1に拠点を置く『一般社団法人 こだいら観光まちづくり協会』が、市民ガイドによるまち歩きツアーや地域情報発信を展開",
     "市内の中央公民館・各地区分館では読書・郷土史・写真・園芸・防災など多様な市民学習サークルが通年活動",
-    "日常のまち歩きで培う土地勘と、公民館サークルの顔の見える関係が災害時の共助ネットワークになる"
+    "日常のまち歩きで培う土地勘と、公民館サークルの顔の見える関係が災害時の共助ネットワークになる",
+    "2026年12月19日（土）10:00〜15:00に小平中央公園で「クリスマスマルシェ2026」（小平産冬野菜・ハンドメイド雑貨・コダレンジャーショー等）開催予定",
+    "秋〜12月にかけて「グリーンロード彫刻巡り」等のまち巡りガイドツアーや農産物直売所デジタルスタンプラリーを実施"
   ],
   "story_angles": [
     "市民ガイドの知識から学ぶ『道のつながり・用水路・高低差』という地域の防災土地勘",
-    "公民館学習サークルを通じた多世代のつながりと災害時の安否確認"
+    "公民館学習サークルを通じた多世代のつながりと災害時の安否確認",
+    "冬のマルシェやまち歩きガイドを通じて小平の冬の味覚・歴史・市民活動の担い手がつながる魅力"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -53,8 +57,35 @@
   ],
   "next_research_leads": [
     "こだいら観光まちづくり協会の冬〜春のまち歩きガイドツアー募集予定",
-    "公民館フェスティバルや市民サークルの発表スケジュール"
+    "公民館フェスティバルや市民サークルの発表スケジュール",
+    "2027年新春〜早春のまち巡りガイドツアー（梅・用水路コース等）の募集開始案内",
+    "市内公民館の年末年始休館期間と冬の市民サークル発表会"
   ],
+  "location": {
+    "lat": 35.72596,
+    "lon": 139.47995,
+    "verified_address": "東京都小平市学園東町1-16-1（こだいら観光まちづくり協会）ほか市内公民館",
+    "confidence": "area",
+    "verification_method": "GSI住所検索(学園東町1-16-1) + 協会公式住所照合",
+    "accuracy_note": "代表拠点である学園東町の『一般社団法人こだいら観光まちづくり協会』所在地を示しています（活動は市内各公民館に広がります）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_guide_circles/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_guide_circles/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -84,31 +115,39 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "location": {
-    "lat": 35.72596,
-    "lon": 139.47995,
-    "verified_address": "東京都小平市学園東町1-16-1（こだいら観光まちづくり協会）ほか市内公民館",
-    "confidence": "area",
-    "verification_method": "GSI住所検索(学園東町1-16-1) + 協会公式住所照合",
-    "accuracy_note": "代表拠点である学園東町の『一般社団法人こだいら観光まちづくり協会』所在地を示しています（活動は市内各公民館に広がります）。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/kodaira_guide_circles/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/kodaira_guide_circles/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
     },
-    "verified_at": "2026-11-29"
-  }
+    {
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "12月19日「クリスマスマルシェ2026」（小平中央公園）開催＆冬野菜スタンプラリー・まち歩き展開",
+      "discoveries": [
+        "こだいら観光まちづくり協会公式サイト（フラッとNAVI）のイベント案内にて、2026年12月19日（土）10:00〜15:00に小平中央公園で「クリスマスマルシェ2026」が開催されることを確認（ハンドメイド雑貨、ワークショップ、小平産冬野菜、ブルーベリー商品、キッチンカー、コダレンジャーショー等）。",
+        "12月5日（土）のガスミュージアム・クリスマスマルシェの情報掲載や、グリーンロード彫刻巡り等のまち巡りガイド、農産物直売所デジタルスタンプラリーの連動発信も確認。"
+      ],
+      "seasonal_note": "12月は冬の地元野菜やクリスマス雑貨が一堂に会するマルシェ月間。屋外イベントは防寒対策をして歩くのがおすすめ。",
+      "disaster_tie_in": "まち歩きガイドで培う街の土地勘と、マルシェや公民館サークルで育まれる世代を超えた顔のつながりは、いざという時の助け合いの基盤になる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + こだいら観光まちづくり協会公式イベントページ照合",
+        "notes": "kodaira-tourism.com/event/23149/ 等の公式イベント案内を直接確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "クリスマスマルシェ2026（フラッとNAVI｜こだいら観光まちづくり協会公式）",
+          "url": "https://kodaira-tourism.com/event/23149/"
+        },
+        {
+          "title": "一般社団法人 こだいら観光まちづくり協会 公式サイト",
+          "url": "https://kodaira-tourism.com/"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
+    }
+  ]
 }

@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "2026年10月より木曜定休・11〜21時営業に改定、12/1から冬のマンスリーメニュー＆お節・大寒卵予約受付中",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "eggg公式サイト（eggg.jp / park_about.html）を再確認。11:00〜21:00（L.O. 20:00）・木曜定休、12/1からの期間限定マンスリーメニュー、お節（12/23まで）・クリスマス商品・大寒卵予約受付に前回から変更なし。",
   "operating_status": "open",
   "operating_status_note": "2026年10月1日より営業時間・定休日が変更：11:00〜21:00（L.O. 20:00）、毎週木曜定休。12月1日から期間限定マンスリーメニュー、お節・大寒卵・クリスマス商品予約受付中。",
   "official_urls": [
@@ -34,6 +34,26 @@
     ],
     "editor_note": "住所が資料上1-472-13と誤記されやすいですが、公式ページで確認した正確な所在地は「鈴木町1-466-23」（第2駐車場が1-475-1）です。木曜定休への変更とあわせてしっかりお伝えします。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "建築家・原広司氏設計の陽光あふれる店内と中庭テラス",
+      "caption": "青空を思わせる高い天井と卵色の柱が印象的な店内。大きなガラス扉の先にはペット同伴もできる白砂利のテラスが広がります。",
+      "src": "assets/spots/eggg_park_suzukicho/hero.jpg",
+      "based_on": "eggg Park 公式HP写真（park_img01.jpg）",
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "item_pancake_omurice",
+      "kind": "menu",
+      "title": "幸せたまごのふわとろオムライス＆ブリュレパンケーキ",
+      "caption": "平飼い卵『幸せたまご』の濃厚なコクを味わえる定番のデミグラスオムライスと、香ばしいカラメルがとろける二段重ねのふわふわブリュレパンケーキ。",
+      "src": "assets/spots/eggg_park_suzukicho/item_pancake_omurice.jpg",
+      "based_on": "eggg Park 公式HP料理写真（gallery-5.jpg / main_img_02.jpg）",
+      "added_at": "2026-12-02"
+    }
+  ],
   "connections": [
     {
       "spot_id": "bens_farm_kodaira",
@@ -55,6 +75,31 @@
     "12月1日開始のマンスリーメニュー詳細と、年末年始（大晦日・三が日）の特別営業時間",
     "1月の「大寒卵」受け渡し・販売時期と春限定メニューの展開"
   ],
+  "location": {
+    "lat": 35.721142,
+    "lon": 139.497253,
+    "verified_address": "東京都小平市鈴木町1-466-23",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(鈴木町1-466) + 公式HP(eggg.jp)住所照合",
+    "accuracy_note": "小平市鈴木町1-466-23付近の店舗所在地を示しています（第2駐車場は鈴木町1-475-1）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/eggg_park_suzukicho/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/eggg_park_suzukicho/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -87,51 +132,6 @@
           "url": "https://www.eggg.jp/"
         }
       ]
-    }
-  ],
-  "location": {
-    "lat": 35.721142,
-    "lon": 139.497253,
-    "verified_address": "東京都小平市鈴木町1-466-23",
-    "confidence": "medium",
-    "verification_method": "GSI住所検索(鈴木町1-466) + 公式HP(eggg.jp)住所照合",
-    "accuracy_note": "小平市鈴木町1-466-23付近の店舗所在地を示しています（第2駐車場は鈴木町1-475-1）。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/eggg_park_suzukicho/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/eggg_park_suzukicho/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "建築家・原広司氏設計の陽光あふれる店内と中庭テラス",
-      "caption": "青空を思わせる高い天井と卵色の柱が印象的な店内。大きなガラス扉の先にはペット同伴もできる白砂利のテラスが広がります。",
-      "src": "assets/spots/eggg_park_suzukicho/hero.jpg",
-      "based_on": "eggg Park 公式HP写真（park_img01.jpg）",
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "item_pancake_omurice",
-      "kind": "menu",
-      "title": "幸せたまごのふわとろオムライス＆ブリュレパンケーキ",
-      "caption": "平飼い卵『幸せたまご』の濃厚なコクを味わえる定番のデミグラスオムライスと、香ばしいカラメルがとろける二段重ねのふわふわブリュレパンケーキ。",
-      "src": "assets/spots/eggg_park_suzukicho/item_pancake_omurice.jpg",
-      "based_on": "eggg Park 公式HP料理写真（gallery-5.jpg / main_img_02.jpg）",
-      "added_at": "2026-12-02"
     }
   ]
 }

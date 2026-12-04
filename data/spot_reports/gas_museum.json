@@ -3,23 +3,27 @@
   "spot_name": "GAS MUSEUM がす資料館",
   "category": "museum_garden",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "企画展「時代を創るモダン・テクノロジー」12月25日（金）まで開催中（入館無料）",
+  "last_researched_at": "2026-12-04",
+  "last_checked_at": "2026-12-04",
+  "last_check_note": "12月5日（土）「クリスマスマルシェ」開催＆企画展「時代を創るモダン・テクノロジー」（〜12/25）実施中",
   "operating_status": "open",
-  "operating_status_note": "10:00〜17:00開館、入館無料。休館日は原則月曜（祝日の場合は翌火曜休館）。企画展「時代を創るモダン・テクノロジー」は2026年12月25日（金）まで開催中。",
+  "operating_status_note": "10:00〜17:00開館（月曜休館※祝日の場合は翌火曜休館・入館無料）。企画展「時代を創るモダン・テクノロジー」は2026年12月25日（金）まで開催中。12月5日（土）10:00〜15:30に「クリスマスマルシェ」開催予定。",
   "official_urls": [
     "https://www.gasmuseum.jp/",
-    "https://www.gasmuseum.jp/gallery/20261008k/"
+    "https://www.gasmuseum.jp/gallery/20261008k/",
+    "https://www.gasmuseum.jp/wp-content/uploads/a6564753ca17da6e95a95bacb198e054.pdf"
   ],
   "curated_highlights": [
     "2026年10月3日（土）〜12月25日（金）、企画展「～日本を動かす技術と思い～ 時代を創るモダン・テクノロジー」をガス灯館2階ギャラリーで開催中（入館無料）",
     "明治期の錦絵や東京ガス資料に加え、日清製粉グループ「製粉ミュージアム」協力による製粉の歴史や、文化庁「100年フード」の『武蔵野地域のうどん文化』と小平の小麦の関わりも紹介",
-    "明治時代の赤レンガ建築を移築復元した「ガス灯館」「くらし館」と、庭に並ぶガス灯の温かな光が晩秋の散策にぴったり"
+    "明治時代の赤レンガ建築を移築復元した「ガス灯館」「くらし館」と、庭に並ぶガス灯の温かな光が晩秋の散策にぴったり",
+    "2026年12月5日（土）10:00〜15:30にガスミュージアム主催「クリスマスマルシェ」（ハンドメイド雑貨・キッチンカー・ワークショップ等／雨天縮小館内開催）を開催",
+    "12月25日（金）まで企画展「時代を創るモダン・テクノロジー」開催中（入館無料）"
   ],
   "story_angles": [
     "明治の技術革新から現代の暮らしまで、エネルギーと「武蔵野うどん・小平の小麦」という意外な接点を紹介",
-    "地震時に自動遮断する都市ガスのマイコンメーターの復帰方法や、カセットコンロ・ガスボンベの安全備蓄"
+    "地震時に自動遮断する都市ガスのマイコンメーターの復帰方法や、カセットコンロ・ガスボンベの安全備蓄",
+    "赤レンガ洋館のクリスマスマルシェで小平の手づくり文化に触れつつ、冬の暖房・ガス機器の安全と防災を見直す週末散歩"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -34,6 +38,26 @@
     ],
     "editor_note": "今回の企画展で「武蔵野うどん」と小平の小麦の関わりまで触れられているとは嬉しい発見！小平うどんの名店巡りとセットで楽しめます。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "赤レンガのガス灯館・くらし館とガス灯庭園",
+      "caption": "明治期の赤レンガ洋館2棟と、庭園を優しく照らすクラシカルなガス灯。晩秋の空気に温かな灯りが映えます。",
+      "src": "assets/spots/gas_museum/hero.jpg",
+      "based_on": "Wikimedia Commons: File:GAS MUSEUM (Kodaira) 01.jpg / 02.jpg (CC BY-SA 4.0)",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_gallery_prints",
+      "kind": "feature",
+      "title": "明治の街を照らした錦絵ギャラリー",
+      "caption": "ガス灯館2階の展示ギャラリーでは、都市ガスの歴史を伝える明治期の錦絵や資料を間近に鑑賞できます。",
+      "src": "assets/spots/gas_museum/feature_gallery_prints.jpg",
+      "based_on": "GAS MUSEUM がす資料館公式サイト（館内錦絵ギャラリー展示）",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_udon_honten",
@@ -53,8 +77,34 @@
   ],
   "next_research_leads": [
     "12月25日企画展終了後の年末年始休館日程と、2027年新春・冬〜春の次回企画展案内",
-    "ガス灯点灯イベントや館内ガイドツアーの開催スケジュール"
+    "ガス灯点灯イベントや館内ガイドツアーの開催スケジュール",
+    "12月中旬頃に発表される2026-2027年末年始の休館期間と2027年新春企画展情報"
   ],
+  "location": {
+    "lat": 35.741918,
+    "lon": 139.500412,
+    "verified_address": "東京都小平市大沼町4-31-25",
+    "confidence": "high",
+    "verification_method": "OSM施設POI(ガスミュージアム) + GSI住所(大沼町4-31-25)照合",
+    "accuracy_note": "新青梅街道沿いのGAS MUSEUM がす資料館敷地内（赤レンガ洋館・庭園付近）を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/gas_museum/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/gas_museum/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -85,51 +135,39 @@
           "url": "https://www.gasmuseum.jp/gallery/20261008k/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "赤レンガのガス灯館・くらし館とガス灯庭園",
-      "caption": "明治期の赤レンガ洋館2棟と、庭園を優しく照らすクラシカルなガス灯。晩秋の空気に温かな灯りが映えます。",
-      "src": "assets/spots/gas_museum/hero.jpg",
-      "based_on": "Wikimedia Commons: File:GAS MUSEUM (Kodaira) 01.jpg / 02.jpg (CC BY-SA 4.0)",
-      "added_at": "2026-11-30"
     },
     {
-      "id": "feature_gallery_prints",
-      "kind": "feature",
-      "title": "明治の街を照らした錦絵ギャラリー",
-      "caption": "ガス灯館2階の展示ギャラリーでは、都市ガスの歴史を伝える明治期の錦絵や資料を間近に鑑賞できます。",
-      "src": "assets/spots/gas_museum/feature_gallery_prints.jpg",
-      "based_on": "GAS MUSEUM がす資料館公式サイト（館内錦絵ギャラリー展示）",
-      "added_at": "2026-12-03"
-    }
-  ],
-  "location": {
-    "lat": 35.741918,
-    "lon": 139.500412,
-    "verified_address": "東京都小平市大沼町4-31-25",
-    "confidence": "high",
-    "verification_method": "OSM施設POI(ガスミュージアム) + GSI住所(大沼町4-31-25)照合",
-    "accuracy_note": "新青梅街道沿いのGAS MUSEUM がす資料館敷地内（赤レンガ洋館・庭園付近）を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/gas_museum/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-04",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "12月5日（土）「クリスマスマルシェ」開催＆企画展「時代を創るモダン・テクノロジー」（〜12/25）実施中",
+      "discoveries": [
+        "GAS MUSEUM がす資料館公式トップおよび公式案内PDFにて、2026年12月5日（土）10:00〜15:30に「クリスマスマルシェ」（主催：ガスミュージアム、プロデュース：みんなデパート、協力：小平市ハンドメイド協会）が開催されることを確認（雨天時は縮小して館内開催、駐車場に限りがあるため公共交通機関利用を案内）。",
+        "リバティ生地のオーナメント作り（要予約・先着30個）やキッチンカー、館内パフォーマンスのほか、ガス灯館2階ギャラリーの企画展『時代を創るモダン・テクノロジー』（12月25日まで）も並行して楽しめる。"
+      ],
+      "seasonal_note": "明日12月5日（土）のクリスマスマルシェと、12月25日までの企画展で、冬の赤レンガ庭園が華やぐ時期。",
+      "disaster_tie_in": "冬の暖房やコンロ使用が増える12月、東京ガスの資料館に足を運ぶ機会に合わせて、自宅のガスマイコンメーターの復帰方法やカセットボンベの備蓄も確認したい。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-04",
+        "method": "Antigravity search_web + 公式トップ・案内PDF照合",
+        "notes": "gasmuseum.jp トップ新着情報（2026.11.18公開）および公式案内PDFを確認。"
       },
-      "detail": {
-        "src": "assets/spots/gas_museum/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+      "primary_sources": [
+        {
+          "title": "GAS MUSEUM がす資料館 公式サイト",
+          "url": "https://www.gasmuseum.jp/"
+        },
+        {
+          "title": "ガスミュージアム クリスマスマルシェ 公式案内PDF",
+          "url": "https://www.gasmuseum.jp/wp-content/uploads/a6564753ca17da6e95a95bacb198e054.pdf"
+        },
+        {
+          "title": "企画展「時代を創るモダン・テクノロジー」公式ページ",
+          "url": "https://www.gasmuseum.jp/gallery/20261008k/"
+        }
+      ]
+    }
+  ]
 }
