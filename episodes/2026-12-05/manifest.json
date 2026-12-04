@@ -1,0 +1,633 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第14回・2026-12-05（土曜日）朝7時号 ― 星をかかげてつながる冬！小平中央公園「ウクライナのクリスマス2026」とやさしい日本語・個別避難計画＆福祉避難所スペシャル",
+    "episode_date": "2026-12-05",
+    "episode_number": 14,
+    "output_filename": "kodaira_radio_20261205.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 26,
+    "total_duration_sec": 1097.84,
+    "total_duration_formatted": "18:18",
+    "line_count": 52,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 26,
+      "flex_calls": 26,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3858,
+      "flex_output_tokens": 26781,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3858,
+      "total_output_tokens": 26781,
+      "estimated_list_usd": 0.242958,
+      "estimated_list_jpy": 38.39
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "朝7時のごあいさつ＆今朝の小平の寒暖差・地震と防災庁1か月ニュース",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 130.4,
+      "duration_sec": 130.4,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月5日、土曜日、朝7時です！「毎朝7時！こだいら防災＆まちラジオ」第14回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 16.964,
+          "duration_sec": 11.964
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。12月最初の土曜日、澄んだ冬の空気が心地いい朝ですね。",
+          "start_sec": 16.964,
+          "end_sec": 25.339,
+          "duration_sec": 8.375
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今朝は青空スッキリで思わず背伸びしちゃいました！ただちょっとひんやりしますね。今日と明日の小平のお天気はどうなりますか？",
+          "start_sec": 25.339,
+          "end_sec": 37.304,
+          "duration_sec": 11.965
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は快晴、気温5.7度、湿度87パーセント、風は穏やかです。このあとは雲が広がりつつも降水確率は6パーセント、最高16.0度まで上がります。ただ最低4.5度からの寒暖差が大きく日没後は再び冷え込みますよ。明日日曜は弱い霧雨で最高15.0度・最低9.0度・降水確率65パーセント、月曜は雨で88パーセントと下り坂です。",
+          "start_sec": 37.304,
+          "end_sec": 70.405,
+          "duration_sec": 33.101
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日は絶好のお出かけ日和ですね！夕方の冷え込みに備えてマフラーを持って出かけようっと！地震や全国ニュースはいかがですか？",
+          "start_sec": 70.755,
+          "end_sec": 82.259,
+          "duration_sec": 11.504
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直近48時間の放送対象地震は12月3日13時1分の熊本県熊本地方マグニチュード4.5・最大震度4のみで、津波も小平の揺れもなし。その後は小平市の揺れや全国で新たな震度4以上・津波警報もなく穏やかです。全国では11月2日発足の「防災庁」が今月で1か月を迎え事前防災連携が進む中、気象庁は暖冬傾向でも急な寒気や乾燥への注意を促しています。",
+          "start_sec": 82.259,
+          "end_sec": 114.278,
+          "duration_sec": 32.019
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日は土曜15分特集版に「編集長ワクワク特集」を加えた約18分拡大版！中央公園のウクライナのクリスマスと、結城美咲さんとの多文化共助・福祉防災トークをお届けします！",
+          "start_sec": 114.278,
+          "end_sec": 130.0,
+          "duration_sec": 15.722
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "津田町・中央公園の当日大型イベントと学園西町KIFAで知る小平の多文化共助",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 130.4,
+      "speech_start_sec": 132.6,
+      "end_sec": 325.945,
+      "duration_sec": 195.545,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平が好きになる「まち＆暮らしトピック」！今日は津田町の小平市立中央公園が華やかににぎわう日なんですよね！",
+          "start_sec": 132.6,
+          "end_sec": 142.732,
+          "duration_sec": 10.132
+        },
+        {
+          "index": 1,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！本日12月5日土曜日、西武国分寺線の鷹の台駅から徒歩約1分の津田町1丁目、小平市立中央公園で「小平でのウクライナのクリスマス 2026」、小平クリスマスマーケットが開催されます！昼12時から夕方6時まで、一部ワークショップは午前10時開始。入場無料、飲食や物販・体験は別途費用です。",
+          "start_sec": 142.732,
+          "end_sec": 170.26,
+          "duration_sec": 27.528
+        },
+        {
+          "index": 2,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "鷹の台駅からすぐで入場無料！主催や後援にはどんな団体が関わっているんですか？",
+          "start_sec": 170.26,
+          "end_sec": 177.525,
+          "duration_sec": 7.265
+        },
+        {
+          "index": 3,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "主催はNPO法人ウクライナ文化センター、共催は一般社団法人Stand With Ukraine Japan、後援は小平市、在日ウクライナ大使館、一般社団法人小平市国際交流協会KIFA、一般社団法人こだいら観光まちづくり協会です。来園の注意点は2つ。市民総合体育館前の駐車場は昨年9月から有料化され混雑も予想されるため電車と徒歩が安心です。また中央公園グラウンドはPark-PFI事業「こだいらパークコネクトグループ」の改修工事で休止中、長雨や資材調達の影響で再開は来年2027年5月中予定ですが、公園広場や雑木林側は元気に開放中です。",
+          "start_sec": 177.805,
+          "end_sec": 227.31,
+          "duration_sec": 49.505
+        },
+        {
+          "index": 4,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "グラウンドは来年5月リニューアル予定なんですね！ところで後援の「KIFA」って普段はどこで活動されているんですか？",
+          "start_sec": 227.67,
+          "end_sec": 237.125,
+          "duration_sec": 9.455
+        },
+        {
+          "index": 5,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市国際交流協会「KIFA」の事務局は、一橋学園駅北口徒歩約5分の学園西町2丁目、学園西町地域センター3階にあります。開館は9時から17時、休館は火曜・日曜・祝日と年末年始12月29日〜1月3日なので、今日土曜日も開館中！電話は042-342-4488、駐車場はなく駐輪場あり。日本語教室のほか、公式サイトの「ぼうさい」ページで英語・中国語・韓国語等の多言語「小平防災」ガイドを案内し、災害時の外国人支援センター運営訓練も実施しています。",
+          "start_sec": 237.405,
+          "end_sec": 285.11,
+          "duration_sec": 47.705
+        },
+        {
+          "index": 6,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "防災訓練まで！小平市には外国籍の方ってどれくらい住んでいるんですか？災害時は英語で案内すれば伝わるのかな？",
+          "start_sec": 285.45,
+          "end_sec": 295.666,
+          "duration_sec": 10.216
+        },
+        {
+          "index": 7,
+          "global_index": 14,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2026年1月1日住民基本台帳ベースで6,877人、人口の約3.5パーセント、およそ30人に1人なんです。国籍も中国・韓国・ベトナム・ネパール・フィリピンなど多様で、英語だけでは伝わらない方も多いんですよ。だからこそ次のコーナーで、結城美咲さんに「やさしい日本語」と「誰ひとり取り残さない共助」を伺いましょう！",
+          "start_sec": 295.666,
+          "end_sec": 325.545,
+          "duration_sec": 29.879
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "土曜15分特集：結城美咲さんと学ぶ「やさしい日本語・個別避難計画・福祉避難所」",
+      "bgm": "bgm_feature",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 325.945,
+      "speech_start_sec": 328.445,
+      "end_sec": 643.325,
+      "duration_sec": 317.38,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "土曜専門コーナー「地域コミュニティ・避難所運営・ペット・福祉防災」！ゲストは地域防災コーディネーターの結城美咲さんです！おはようございます！",
+          "start_sec": 328.445,
+          "end_sec": 340.625,
+          "duration_sec": 12.18
+        },
+        {
+          "index": 1,
+          "global_index": 16,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小春さん、平蔵さん、小平のみなさん、おはようございます！結城美咲です！先週はペットの同行避難やご近所の共助をお話ししましたが、今朝も温かく深いテーマですね！",
+          "start_sec": 340.625,
+          "end_sec": 354.196,
+          "duration_sec": 13.571
+        },
+        {
+          "index": 2,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "先週の「自助と共助で約97〜98パーセント」のお話、すごく覚えています！まず「やさしい日本語」って、どうして生まれた言葉なんですか？",
+          "start_sec": 354.196,
+          "end_sec": 365.68,
+          "duration_sec": 11.484
+        },
+        {
+          "index": 3,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "契機は1995年の阪神・淡路大震災です。多くの外国人被災者が言葉の壁で災害情報を受け取れず大変苦労されました。急変する災害情報を全言語へ即座に訳すのは難しいけれど、日常会話レベルの日本語ならわかる在住外国人が多い。そこで弘前大学の佐藤和之教授らの研究グループが、命を守る「やさしい日本語」を広めたんです。実は子どもや高齢者、障がいのある方にも届くユニバーサルな言葉なんですよ。",
+          "start_sec": 365.96,
+          "end_sec": 405.385,
+          "duration_sec": 39.425
+        },
+        {
+          "index": 4,
+          "global_index": 19,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "みんなに届く防災の言葉なんですね！話し方に「ハサミの法則」があるとか！えっと、危ない言葉をチョキチョキ切る？あ、「ゆ〜っくり」大きな声で話すことですか？",
+          "start_sec": 405.745,
+          "end_sec": 422.75,
+          "duration_sec": 17.005
+        },
+        {
+          "index": 5,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "あはは、かわいい予想！でも実は「ゆっくり伸ばす」より大切な3つの頭文字なんです。東京外国語大学の荒川洋平教授が提唱した「ハサミの法則」は、ハっきり言う、サいごまで言う、ミじかく言う！特に一文を短く区切って語尾を濁さず言い切るのがコツです。たとえば「高台へ避難」「余震に警戒」は難しいので、「たかい ところへ にげてください」「あとから くる じしん に きをつけてください」。川なら「川の 水が たくさん 流れています。あぶないです。にげてください」。ぐっと伝わりますよね！",
+          "start_sec": 423.03,
+          "end_sec": 469.855,
+          "duration_sec": 46.825
+        },
+        {
+          "index": 6,
+          "global_index": 21,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ハっきり・サいごまで・ミじかく！つい「〜なので…」とぼかしがちですが、非常時ほど短い言い切りが命を救いますね。あわせて頼れる多言語アプリもありますよね？",
+          "start_sec": 470.215,
+          "end_sec": 483.8,
+          "duration_sec": 13.585
+        },
+        {
+          "index": 7,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "はい！観光庁監修の無料アプリ「Safety tips」は日本語を含む15言語に対応し、緊急地震速報や津波警報、気象特別警報、熱中症情報をプッシュ通知してくれます。小平市公式HPでも案内されていますし、KIFAの多言語「小平防災」や小平市防災マップアプリと一緒に、外国籍のご近所さんへ紹介するだけでも立派な多文化共助です。",
+          "start_sec": 483.8,
+          "end_sec": 512.402,
+          "duration_sec": 28.602
+        },
+        {
+          "index": 8,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして誰ひとり取り残さない防災のもう一つの柱が「個別避難計画」ですね。どんな仕組みか教えてください。",
+          "start_sec": 512.402,
+          "end_sec": 521.34,
+          "duration_sec": 8.938
+        },
+        {
+          "index": 9,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "高齢者、障がいのある方、乳幼児や妊産婦、外国人など特別な配慮が必要な「要配慮者」のうち、自力避難が難しい「避難行動要支援者」ひとりひとりについて、「誰が支援するか」「どこへ逃げるか」「いつ・どうやって逃げるか」、薬や医療機器まで事前に決めておくオーダーメイド計画です。2021年の災害対策基本法改正で市町村の努力義務になり、小平市でも地域や福祉関係者と連携して進めています。",
+          "start_sec": 521.62,
+          "end_sec": 558.842,
+          "duration_sec": 37.222
+        },
+        {
+          "index": 10,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "オーダーメイドで心強い！それで疑問なんですが、介護が必要な家族がいる場合、地震が起きたら最初から「福祉避難所」へ直接駆け込んでいいんですか？",
+          "start_sec": 558.842,
+          "end_sec": 572.775,
+          "duration_sec": 13.933
+        },
+        {
+          "index": 11,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小春さん、そこ誤解しやすい超重要ポイント！福祉避難所は一般避難所では生活が難しい方向けの二次的な避難所です。発災直後は安全確認や開設準備が必要なため、原則はいきなり直接行かず、まず一般避難所や安全な在宅から自治体等の調整を経て移動する仕組みなんです。",
+          "start_sec": 573.055,
+          "end_sec": 600.238,
+          "duration_sec": 27.183
+        },
+        {
+          "index": 12,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、知らなかったら真っ先に走っちゃうところでした！聞いておいてよかったです！",
+          "start_sec": 600.238,
+          "end_sec": 608.72,
+          "duration_sec": 8.482
+        },
+        {
+          "index": 13,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "ただ2021年の法改正や制度見直しで、個別避難計画で事前に受入先として指定・調整された方が直接避難できる体制づくりも全国や小平市で進んでいます。市内では小平福祉園、あおぞら福祉センター、たいよう福祉センター、地域センターや協定民間介護施設等で、市や社協・施設がパーテーションやベッド設営の設置訓練も行っています。まずはご家族で動き方を話し合ってみてくださいね！",
+          "start_sec": 609.0,
+          "end_sec": 642.925,
+          "duration_sec": 33.925
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "【編集長ワクワク特集】星をかかげてつながる冬！小平中央公園ウクライナのクリスマス＆多文化共助スペシャル",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 643.325,
+      "speech_start_sec": 645.525,
+      "end_sec": 805.05,
+      "duration_sec": 161.725,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは「編集長ワクワク特集」！「星をかかげてつながる冬！小平中央公園ウクライナのクリスマス＆多文化共助スペシャル」です！平蔵さん、今日の体験とグルメを教えてください！",
+          "start_sec": 645.525,
+          "end_sec": 660.654,
+          "duration_sec": 15.129
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まず伝統工芸ワークショップ！午前10時〜12時に「クリスマス刺繍」と繊細な伝統切り絵「ヴィティナンカ」、午後1時〜3時は山羊の「コザ」糸・モタンカ人形とクリスマス・スター「ズヴィズダ」づくり！たとえば刺繍は参加費1,500円・材料付きなど事前チケット案内があるので、空き状況はウクライナ文化センター公式サイトで確認してくださいね。",
+          "start_sec": 660.654,
+          "end_sec": 690.022,
+          "duration_sec": 29.368
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "切り絵のヴィティナンカに星づくり、ロマンチック！そしてお腹が鳴るあったかグルメは？",
+          "start_sec": 690.022,
+          "end_sec": 697.32,
+          "duration_sec": 7.298
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "12時のマーケット開始とともに並ぶのが、真っ赤なビーツの「ボルシチ」、ひき肉と米入りのトマト煮ロールキャベツ「ホルブツィ」、ガーリックソース添えのパン「パンプーシュカ」、小さなペイストリー「ピリジュキ」！さらにジンジャークッキー「プリアーニキ」、クルミ型クッキー「ホリシュキ」、ドライフルーツの温かい伝統飲料「ウズヴァル」や紅茶・ホットワインまでそろいます！",
+          "start_sec": 697.6,
+          "end_sec": 727.792,
+          "duration_sec": 30.192
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ボルシチにパンプーシュカにウズヴァル、聞いただけでポカポカ！ステージと夕方の行列もすごいんですよね？",
+          "start_sec": 727.792,
+          "end_sec": 736.225,
+          "duration_sec": 8.433
+        },
+        {
+          "index": 5,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "13時〜14時と16時〜17時に2回のクリスマス公演があり、17時〜18時には日本初の「クリスマス・スターベアラー（星を運ぶ人）の行進」と「日本一のスターベアラー」コンテストが開かれます！手作りの星を掲げて夕暮れの中央公園を歩く光景、胸が熱くなりますよね。",
+          "start_sec": 736.225,
+          "end_sec": 757.815,
+          "duration_sec": 21.59
+        },
+        {
+          "index": 6,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "本当に素敵！災害が起きてから急に多文化共助をしようと思っても緊張して声をかけにくいもの。でもお祭りで一緒にボルシチを笑い合って星を掲げて挨拶する楽しい出会いこそ、いざという時のやさしい声かけネットワークを育てるんです。",
+          "start_sec": 758.155,
+          "end_sec": 778.427,
+          "duration_sec": 20.272
+        },
+        {
+          "index": 7,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "楽しい交流がそのまま防災力になるんですね！17時は日没後だから防寒対策も大事ですよね？",
+          "start_sec": 778.427,
+          "end_sec": 786.424,
+          "duration_sec": 7.997
+        },
+        {
+          "index": 8,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "大正解！日中16度でも日没後はぐっと冷えますから、マフラー・手袋・カイロを忘れずに。お子さん連れは「はぐれたらこの看板の前ね」と集合場所を先に決め、暗い園路の足元にも気をつけて楽しんでくださいね！",
+          "start_sec": 786.424,
+          "end_sec": 804.65,
+          "duration_sec": 18.226
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "本日発行『市報こだいら』12月5日号＆避難行動要支援者登録名簿・救急医療情報キット",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 805.05,
+      "speech_start_sec": 807.25,
+      "end_sec": 934.485,
+      "duration_sec": 129.435,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "続いて「暮らしの防災チェック」！実は今日12月5日は「市報こだいら」の発行日。3面にまさに「避難行動要支援者登録名簿」の案内が載っていますよ。",
+          "start_sec": 807.25,
+          "end_sec": 819.303,
+          "duration_sec": 12.053
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日発行の市報こだいらとぴったりリンク！どんな方が登録の対象なんですか？",
+          "start_sec": 819.303,
+          "end_sec": 825.415,
+          "duration_sec": 6.112
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "長期入院・入所していない在宅の方で、要介護3〜5、身体障害者手帳1・2級、愛の手帳1・2度、精神障害者保健福祉手帳1級、75歳以上の単身・全員75歳以上・日中夜間独居世帯、小児慢性特定疾病の方、その他支援が必要な高齢者や軽度障がい者などが対象です。同意のうえ消防署・警察署・民生委員・社協・地域包括支援センター・協定自治会や自主防災組織等と共有され、平時の見守りと災害時支援につながります。",
+          "start_sec": 825.695,
+          "end_sec": 877.74,
+          "duration_sec": 52.045
+        },
+        {
+          "index": 3,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "登録すると「救急医療情報キット」が配付されるんですよね！かかりつけ医やお薬を書いたカードを専用容器に入れて……えっ、「冷蔵庫の中」に保管するんですか！？冷やしちゃっていいの？",
+          "start_sec": 878.1,
+          "end_sec": 893.711,
+          "duration_sec": 15.611
+        },
+        {
+          "index": 4,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "あはは、冷やすためじゃないんですよ！冷蔵庫ならどのおうちにもあって救急隊が迷わず見つけられ、頑丈で地震や火事でも中が守られやすいからなんです。お問い合わせは小平市 健康福祉部 福祉政策課 地域福祉担当、042-346-9537。ぜひ今日の市報こだいらをご家族で確認してみてくださいね。",
+          "start_sec": 893.711,
+          "end_sec": 919.191,
+          "duration_sec": 25.48
+        },
+        {
+          "index": 5,
+          "global_index": 43,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "納得です！あと明日は弱い霧雨・降水確率65パーセント予報なので、昨日ご紹介した小金井公園の「防災フェスタ2026」など屋外イベントは出発前に公式開催確認をお忘れなく！",
+          "start_sec": 919.191,
+          "end_sec": 934.085,
+          "duration_sec": 14.894
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "小春＆平蔵の防災ノート＆明日の日曜15分特集版予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 934.485,
+      "speech_start_sec": 936.685,
+      "end_sec": 1097.34,
+      "duration_sec": 162.855,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！結城さん、やさしい日本語から個別避難計画、中央公園の楽しみ方まで本当にありがとうございました！",
+          "start_sec": 936.685,
+          "end_sec": 946.969,
+          "duration_sec": 10.284
+        },
+        {
+          "index": 1,
+          "global_index": 45,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "こちらこそ最高でした！小平のみなさん、今日の中央公園の星も、ご近所への優しい一言も、笑顔で楽しんでくださいね！",
+          "start_sec": 946.969,
+          "end_sec": 957.07,
+          "duration_sec": 10.101
+        },
+        {
+          "index": 2,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①やさしい日本語は「ハサミの法則」、ハっきり・サいごまで・ミじかく！15言語アプリ「Safety tips」やKIFA防災ページも味方に。②「個別避難計画」と、原則は一般避難所等からの調整または事前指定で支える「福祉避難所」。③市報こだいら12月5日号3面の「避難行動要支援者登録名簿」と冷蔵庫保管「救急医療情報キット」、窓口は福祉政策課 地域福祉担当 042-346-9537です。",
+          "start_sec": 957.39,
+          "end_sec": 1001.595,
+          "duration_sec": 44.205
+        },
+        {
+          "index": 3,
+          "global_index": 47,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月6日・日曜日の予告です！明日は【日曜日の15分特集版】！テーマは「防災テック・ハザードマップ・衛星・最新情報」、ゲストは星野創さんです！",
+          "start_sec": 1001.955,
+          "end_sec": 1017.06,
+          "duration_sec": 15.105
+        },
+        {
+          "index": 4,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは日曜文化ルート！日曜営業（土日月火12時〜17時）の珍しい植物本専門の独立系書店、小川町2丁目ホーリーガーデン内「草舟あんとす号」の物語世界のような読書時間と、12月第1日曜11時15分から伝統「小平糧うどん」営業日を迎える天神町「小平ふるさと村」（開園10時〜16時）を巡り、旧小平小川郵便局舎の記憶から令和の宇宙・衛星通信へ広げます！",
+          "start_sec": 1017.36,
+          "end_sec": 1052.595,
+          "duration_sec": 35.235
+        },
+        {
+          "index": 5,
+          "global_index": 49,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星野さんの解説は「可搬型低軌道衛星通信（Starlink等）と移動基地局車」と「みちびき（準天頂衛星システム）の災害・危機管理通報サービス」！植物本に糧うどんに宇宙まで楽しみすぎます！",
+          "start_sec": 1052.935,
+          "end_sec": 1071.337,
+          "duration_sec": 18.402
+        },
+        {
+          "index": 6,
+          "global_index": 50,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それでは今日、中央公園の星とウクライナ料理をあったかい服装で楽しみつつ、素敵な土曜日をお過ごしください！",
+          "start_sec": 1071.337,
+          "end_sec": 1081.739,
+          "duration_sec": 10.402
+        },
+        {
+          "index": 7,
+          "global_index": 51,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星をかかげて、やさしい一言でつながる週末に！今日も元気に、いってらっしゃーい！",
+          "start_sec": 1081.739,
+          "end_sec": 1089.54,
+          "duration_sec": 7.801
+        }
+      ]
+    }
+  ]
+}
