@@ -106,5 +106,16 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "国指定史跡・鈴木遺跡資料館の外観",
+      "caption": "鈴木町の静かな住宅街に佇む資料館。石神井川の源流に近い台地で、旧石器時代からの歴史を無料で公開しています。",
+      "src": "assets/spots/suzuki_iseki_museum/hero.jpg",
+      "based_on": "Wikimedia Commons (museum_commons.jpg) + 小平市公式HP (exterior_city.jpg)",
+      "added_at": "2026-12-05"
+    }
   ]
 }
