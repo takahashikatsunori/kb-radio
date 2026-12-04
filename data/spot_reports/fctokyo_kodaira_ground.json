@@ -106,5 +106,25 @@
       }
     },
     "verified_at": "2026-11-29"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "天然芝ピッチと小平グラウンドのクラブハウス",
+      "caption": "大沼町の東京ガス武蔵野苑内に広がる緑の天然芝グラウンド。雑木林と澄んだ青空の下、選手たちが日々トレーニングに励む拠点の全景です。",
+      "src": "assets/spots/fctokyo_kodaira_ground/hero.jpg",
+      "based_on": "Wikimedia Commons「File:Kodairaground clubhouse.jpg」（小平グランドおよびクラブハウス遠景）",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_pitch_sideline",
+      "kind": "feature",
+      "title": "青赤の防球ネット支柱と公開練習の見学ベンチ",
+      "caption": "ピッチ脇に並ぶ青と赤の防球ネット支柱と、公開練習日にファンが腰掛けて練習を見守る見学用ベンチ。緑の木立とフラッグが小平の練習場らしい情景です。",
+      "src": "assets/spots/fctokyo_kodaira_ground/feature_pitch_sideline.jpg",
+      "based_on": "Wikimedia Commons「File:Kodaira-ground.JPG」（FC東京・小平グランド）",
+      "added_at": "2026-12-04"
+    }
+  ]
 }

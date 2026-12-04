@@ -112,5 +112,25 @@
       }
     },
     "verified_at": "2026-11-30"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市民総合体育館の正面エントランス",
+      "caption": "中央公園の隣に立つ明るいタイル張りの外壁と、丸屋根のガラス張り連絡通路が迎える小平市民総合体育館のエントランス。",
+      "src": "assets/spots/gym_indoor_pool/hero.jpg",
+      "based_on": "小平市体育施設公式サイト（sports-kodaira.jp/facility/gym）施設外観写真",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_heated_pool",
+      "kind": "feature",
+      "title": "一年中泳げる25m室内温水プール",
+      "caption": "水温29〜30℃に保たれた6コースの25m温水プール。青と黄色のコースロープが張られ、子どもから大人まで安心して泳げる市民の健康拠点です。",
+      "src": "assets/spots/gym_indoor_pool/feature_heated_pool.jpg",
+      "based_on": "小平市公式ホームページ 市民総合体育館・室内温水プール写真",
+      "added_at": "2026-12-04"
+    }
+  ]
 }
