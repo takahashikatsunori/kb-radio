@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第15回・2026-12-06（日曜日）朝7時号 ― 植物の本屋「草舟あんとす号」＆小平ふるさと村「糧うどん」・旧郵便局舎から宇宙へ！低軌道衛星Starlinkとみちびき災危通報＆防災DX",
+    "episode_date": "2026-12-06",
+    "episode_number": 15,
+    "output_filename": "kodaira_radio_20261206.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 25,
+    "total_duration_sec": 964.05,
+    "total_duration_formatted": "16:04",
+    "line_count": 51,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 25,
+      "flex_calls": 25,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3633,
+      "flex_output_tokens": 23493,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3633,
+      "total_output_tokens": 23493,
+      "estimated_list_usd": 0.213254,
+      "estimated_list_jpy": 33.69
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "おはよう小平！霧雨の日曜朝、天気・全国大雨警戒と今日の特集ラインナップ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 98.665,
+      "duration_sec": 98.665,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月6日、日曜日、朝7時です！「毎朝7時！こだいら防災＆まちラジオ」第15回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.263,
+          "duration_sec": 12.263
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。12月最初の日曜日、今朝はしっとりと曇り空で、ひんやり静かな朝になりましたね。",
+          "start_sec": 17.263,
+          "end_sec": 28.301,
+          "duration_sec": 11.038
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日の小平中央公園のウクライナのクリスマス、素敵でしたよね〜！今日は傘が必要ですか？",
+          "start_sec": 28.301,
+          "end_sec": 36.885,
+          "duration_sec": 8.584
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、折りたたみ傘があると安心です。今朝5時台の小平市は曇り、8.6度、湿度91パーセント。今日は霧雨予報で最高12.4度、最低8.3度、降水確率60パーセント。明日7日・明後日8日は降水確率90パーセント超えの雨予報です。全国でも今日から8日頃にかけ九州北部から北陸で警報級の大雨、総雨量200ミリ超の恐れがあり、土砂災害や浸水への警戒が呼びかけられています。",
+          "start_sec": 37.145,
+          "end_sec": 74.54,
+          "duration_sec": 37.395
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "雨具と暖かい上着で足元にも注意ですね！ここ48時間、小平市で揺れた地震や全国での大きな地震・津波警報もなかったんですよね？",
+          "start_sec": 74.88,
+          "end_sec": 85.778,
+          "duration_sec": 10.898
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、穏やかです。今日は日曜15分特集版をたっぷり使って、小平の「日曜文化ルート」と、星野創さんによる宇宙・衛星の防災テックをお届けします！",
+          "start_sec": 85.778,
+          "end_sec": 98.285,
+          "duration_sec": 12.507
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川町2丁目〜天神町！植物の本屋「草舟あんとす号」＆小平ふるさと村「糧うどん」と旧郵便局舎",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 98.665,
+      "speech_start_sec": 100.865,
+      "end_sec": 416.42,
+      "duration_sec": 317.755,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平が好きになる「まち＆暮らしトピック」！今日は小川町2丁目から天神町を結ぶ、雨の日曜も心ほぐれる文化さんぽルートです！",
+          "start_sec": 100.865,
+          "end_sec": 113.42,
+          "duration_sec": 12.555
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まずは小川町2丁目2051番地、新小平駅から徒歩約6〜8分、小川駅からも徒歩約8〜10分の「ホーリーガーデン」内にある独立系書店、「植物の本屋 草舟あんとす号」です！",
+          "start_sec": 113.42,
+          "end_sec": 130.789,
+          "duration_sec": 17.369
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "全国でも珍しい「植物にまつわる本」専門の本屋さんですよね！絵本みたいな店名、「草舟あんとす号」ってどういう由来なんですか？",
+          "start_sec": 130.789,
+          "end_sec": 143.554,
+          "duration_sec": 12.765
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「あんとす」はギリシャ語で「花」の意味。そこに小川町の「小川」に浮かぶ植物の「草舟」、営業日誌を航海日誌に見立てた船の名前と英語のゴーを掛けた「号」を合わせたそうなんです。",
+          "start_sec": 143.554,
+          "end_sec": 161.55,
+          "duration_sec": 17.996
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "花を積んだ草の舟が小川町を出航してるみたい！ホーリーガーデンには生花店「コトリ花店」さんや焼き菓子店「コナフェ」さんも並んで、まるで秘密の森ですよね！",
+          "start_sec": 161.89,
+          "end_sec": 178.75,
+          "duration_sec": 16.86
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "基本営業は12時〜17時、展示会時は18時までの場合もあり、水木定休。土日月火を中心に営業していますが、金曜や臨時休業もあるのでお出かけ前に公式エックスや公式ショップで確認が安心です。お気に入りの植物図鑑や絵本は、停電や在宅避難でも電気なしで心をそっと癒やしてくれますよ。",
+          "start_sec": 178.75,
+          "end_sec": 209.322,
+          "duration_sec": 30.572
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "紙の植物本は心の備蓄ですね！お次は天神町3丁目の「小平ふるさと村」！今日12月6日日曜日は待ちに待ったアレの日ですよね！？",
+          "start_sec": 209.322,
+          "end_sec": 223.035,
+          "duration_sec": 13.713
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！今日12月6日は2026年12月の伝統「小平糧うどん」営業日！武蔵野手打ちうどん保存普及会が小平産の地粉で打ったコシ満点のうどんに、茹で野菜「糧」と温かいつゆが添えられ、11時15分から1食500円、売り切れ次第終了です。12月は昨日5日と今日6日だけなので貴重ですよ！",
+          "start_sec": 223.315,
+          "end_sec": 249.59,
+          "duration_sec": 26.275
+        },
+        {
+          "index": 8,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "500円で地粉の手打ち糧うどん、早めに行かなきゃ！じゃあ今日食べたら、明日月曜にもう一回ゆっくり古民家を見に行こうかな〜！雨なら車で行けば楽ちんですね！",
+          "start_sec": 249.59,
+          "end_sec": 264.06,
+          "duration_sec": 14.47
+        },
+        {
+          "index": 9,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、ダブルでストップ！小平ふるさと村は入園無料・開園10時〜16時ですが、休園日が月曜・第3火曜・祝翌日（土日除く）・年末年始12月27日〜1月5日なので、明日7日月曜はお休み！12月は14・15・21日と27日〜31日が休園です。駐車場もないため、小平駅や花小金井駅から徒歩約20分、雨の日は花小金井駅北口から立川バス昭和病院行で「昭和病院」、または都営バス青梅車庫行で「天神町二丁目」下車徒歩約3分が便利ですよ。",
+          "start_sec": 264.34,
+          "end_sec": 313.905,
+          "duration_sec": 49.565
+        },
+        {
+          "index": 10,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "教えてもらって大助かり！しかも12月の小平ふるさと村、楽しい体験企画も続きますよね！",
+          "start_sec": 314.265,
+          "end_sec": 322.75,
+          "duration_sec": 8.485
+        },
+        {
+          "index": 11,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！12月12日・13日13時30分〜15時30分、俳優・勝又絢子さん案内のお芝居ワークショップ「ひみつきち」（小学生以上・定員10人・無料）は今週12月9日水曜申込締切！電話 042-345-8155 または専用フォームで、多数抽選です。12日土曜10時30分からは中学生以下先着50人・無料・申込不要の「もちつき体験」（雨天は旧神山家住宅主屋内土間・展示用鏡もちのため試食なし、お土産あり）。さらに12月16日〜26日と1月6日〜11日は「郷土かるたと懐かしいおもちゃの展示」、19日〜26日と1月6日〜11日10時30分〜14時は雨天中止の「遊びのひろば」も開催です。",
+          "start_sec": 323.01,
+          "end_sec": 375.945,
+          "duration_sec": 52.935
+        },
+        {
+          "index": 12,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ひみつきちは9日水曜締切ですね！そして園内・近代ゾーンで私が一番ときめくのが、赤い丸型ポストが前に立つ「旧小平小川郵便局舎」です！",
+          "start_sec": 376.305,
+          "end_sec": 388.776,
+          "duration_sec": 12.471
+        },
+        {
+          "index": 13,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明治41年・1908年竣工、昭和58年1月まで現役で使われた小平市指定有形文化財第1号ですね！赤茶色の屋根に「〒」マーク、鉄格子の窓口、そして郵便だけでなく昭和初期からは「電話交換業務」も担った小平の通信のふるさと。明治の郵便局舎から令和の宇宙・衛星通信へ、ゲストをお迎えしましょう！",
+          "start_sec": 388.776,
+          "end_sec": 416.02,
+          "duration_sec": 27.244
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "日曜15分特集：星野創さんと宇宙へ！「可搬型低軌道衛星通信Starlink・移動基地局車」＆「みちびき災危通報」",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 416.42,
+      "speech_start_sec": 418.62,
+      "end_sec": 700.185,
+      "duration_sec": 283.765,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さあ日曜15分特集のメインゲスト、防災テック＆GISエンジニアの星野創さんです！おはようございます！",
+          "start_sec": 418.62,
+          "end_sec": 427.713,
+          "duration_sec": 9.093
+        },
+        {
+          "index": 1,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "おはようございます！星野創です！旧小平小川郵便局舎の電話交換室、通信オタクとして胸が熱くなりました！手作業でつないだ明治・昭和から、今や宇宙の衛星が命をつなぐ時代ですからね！",
+          "start_sec": 427.713,
+          "end_sec": 443.535,
+          "duration_sec": 15.822
+        },
+        {
+          "index": 2,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星野さん目がキラキラしてる〜！先週のドローンオルソ画像も復習済みですよ！今日は「可搬型低軌道衛星通信（Starlink等）と移動基地局車」、そして「みちびきの災害・危機管理通報サービス」ですね！",
+          "start_sec": 443.855,
+          "end_sec": 460.791,
+          "duration_sec": 16.936
+        },
+        {
+          "index": 3,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "まず1つ目。大規模災害で停電や光ファイバー切断が起きると、地上の携帯基地局が止まり「圏外」になります。その切り札がStarlinkなどの「低軌道衛星通信」です！",
+          "start_sec": 460.791,
+          "end_sec": 474.76,
+          "duration_sec": 13.969
+        },
+        {
+          "index": 4,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "でも衛星通信って、昔のテレビ中継みたいに話してから1秒以上遅れるし、巨大なパラボラアンテナをクレーンで運ぶイメージがあります！",
+          "start_sec": 474.76,
+          "end_sec": 485.76,
+          "duration_sec": 11.0
+        },
+        {
+          "index": 5,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "あはは、そこが劇的に進化したんです！従来の「静止軌道衛星」は高度約3万6,000キロもあって往復約600ミリ秒の遅延が出ましたが、Starlinkなどの「低軌道衛星・LEO」は高度約550キロ！実に65分の1の近さを数千機が周回しているため、遅延は光回線並みの20〜40ミリ秒、アンテナもリュックやケースで運べる可搬サイズになったんです！",
+          "start_sec": 486.04,
+          "end_sec": 514.129,
+          "duration_sec": 28.089
+        },
+        {
+          "index": 6,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "携帯各社の「移動基地局車」にStarlinkをバックホール回線としてつなげば、被災地ですぐ携帯エリアを応急復旧できますね。能登半島地震で大型車が狭い道や土砂崩れで入れなかった教訓から、軽自動車ベースの小型移動基地局車も開発・配備されました。",
+          "start_sec": 514.129,
+          "end_sec": 534.075,
+          "duration_sec": 19.946
+        },
+        {
+          "index": 7,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "はい！東京都も能登の教訓を受け、小平市を含む都内全区市町村に可搬型Starlinkを配備済みです。さらに今年2026年は普通のスマホが衛星と直接つながる「Starlink Direct」も国内各社で本格展開し、空が見える圏外被災地でも緊急速報受信やテキスト連絡ができる時代に入りました！",
+          "start_sec": 534.425,
+          "end_sec": 562.518,
+          "duration_sec": 28.093
+        },
+        {
+          "index": 8,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "すごい〜！じゃあ避難所の体育館の中にアンテナを置いたまま、停電中でも電気なしでずっとワイファイが使えるんですね！",
+          "start_sec": 562.518,
+          "end_sec": 573.519,
+          "duration_sec": 11.001
+        },
+        {
+          "index": 9,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "おっと小春さん、大事な条件が2つ！①衛星電波は屋根や壁に遮られるので、空が広く開けた屋外に置いて見通しを確保すること。②アンテナとルーターを動かす電源が必須なので、ポータブル電源や発電機とセットで運用すること！これが非常回線を生かす鉄則です。",
+          "start_sec": 573.519,
+          "end_sec": 597.29,
+          "duration_sec": 23.771
+        },
+        {
+          "index": 10,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "「空の見通し」と「電源」、納得です！そして2つ目の宇宙の守り神が、日本の「みちびき」ですね！",
+          "start_sec": 597.65,
+          "end_sec": 605.957,
+          "duration_sec": 8.307
+        },
+        {
+          "index": 11,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "内閣府運用の準天頂衛星「みちびき」です！高度約3万2,000〜4万キロを南北非対称の「8の字」軌道で飛び、日本のほぼ真上・天頂付近に長時間とどまるため、ビル街や山間部でも電波が届きやすいんです。",
+          "start_sec": 605.957,
+          "end_sec": 623.475,
+          "duration_sec": 17.518
+        },
+        {
+          "index": 12,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2025年12月の5号機喪失を乗り越え、今年2026年8月11日にH3ロケット9号機で「みちびき7号機」の打上げに成功！現在6機体制で運用し、7機体制の早期確立から将来は11機体制を目指していますね。",
+          "start_sec": 623.825,
+          "end_sec": 643.988,
+          "duration_sec": 20.163
+        },
+        {
+          "index": 13,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "その通り！防災の要が「災害・危機管理通報サービス」、通称「災危通報」です。みちびきの「L1S信号」で4秒間隔で気象庁の緊急地震速報や津波警報、火山情報を宇宙から直接一斉配信！2024年4月からはJアラートや避難情報を伝えるLアラートも加わりました。",
+          "start_sec": 643.988,
+          "end_sec": 668.99,
+          "duration_sec": 25.002
+        },
+        {
+          "index": 14,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "4秒間隔で宇宙から直接！？地上の携帯が圏外でも届くなんてすごい！何で受け取るんですか？",
+          "start_sec": 669.35,
+          "end_sec": 676.501,
+          "duration_sec": 7.151
+        },
+        {
+          "index": 15,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "対応カーナビや防災専用受信機、デジタルサイネージなどが直接キャッチして知らせます。さらに「衛星安否確認サービス・Q-ANPI」なら、通信途絶時の避難所からみちびき経由で安否・避難所情報も送信可能。Starlinkの双方向ネットとみちびきの直接通報が二重三重に命を守っているんです！",
+          "start_sec": 676.501,
+          "end_sec": 699.785,
+          "duration_sec": 23.284
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "暮らしの防災チェック！小平市公式LINE・緊急メール登録＆防災DXの不審メール警戒",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 700.185,
+      "speech_start_sec": 702.385,
+      "end_sec": 834.495,
+      "duration_sec": 134.31,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "続いて「暮らしの防災チェック」！手元で備える「小平市の防災DX」と「不審メール警戒」を確認しましょう。",
+          "start_sec": 702.385,
+          "end_sec": 711.358,
+          "duration_sec": 8.973
+        },
+        {
+          "index": 1,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "オフラインGPSの「小平市防災マップ」アプリのほかに、平時から登録しておきたい市の公式ツールがありますよね！",
+          "start_sec": 711.358,
+          "end_sec": 720.86,
+          "duration_sec": 9.502
+        },
+        {
+          "index": 2,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！①「小平市 防災・防犯緊急メールマガジン（こだいらNEWS）」。被災や避難所、気象・ライフライン情報に加え毎月1日に備え情報も届き、市公式ホームページから登録できます。②「小平市LINE公式アカウント」、IDは「@kodairacity」。友だち追加後に「受信設定」で「防災・防犯」を選べば必要情報が届き、公園や道路の破損を写真と位置情報で知らせる不具合通報も便利です。",
+          "start_sec": 721.14,
+          "end_sec": 755.745,
+          "duration_sec": 34.605
+        },
+        {
+          "index": 3,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "便利ですね！じゃあ災害後、「緊急支援金のご案内・このSMSのURLから防災アプリを入れて口座登録を」って届いたらすぐタップしちゃいますよね？",
+          "start_sec": 756.105,
+          "end_sec": 768.013,
+          "duration_sec": 11.908
+        },
+        {
+          "index": 4,
+          "global_index": 40,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ストップ小春さん！それが災害便乗フィッシングや「スミッシング」というSMS詐欺の典型です！自治体や警察庁を装い偽サイトへ誘導し、偽アプリでスマホを乗っ取ったり口座・パスワード情報を盗む手口が警察庁やIPAからも強く警告されています。",
+          "start_sec": 768.013,
+          "end_sec": 787.746,
+          "duration_sec": 19.733
+        },
+        {
+          "index": 5,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "焦ってたら引っかかりそうで怖い〜！どう防げばいいですか？",
+          "start_sec": 787.746,
+          "end_sec": 792.51,
+          "duration_sec": 4.764
+        },
+        {
+          "index": 6,
+          "global_index": 42,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "鉄則は3つ！①自治体や警察がSMSでアプリ導入ファイルを直接送ることは絶対にない。②リンクやQRを安易に開かず、必ず公式サイトや正規アプリストアから確認する。③平時の今日、小平市公式LINEや緊急メールマガジン、防災行政無線テレホンサービス 042-341-0793 を正規登録しておくこと！不審な連絡は警察相談専用電話「#9110」へご相談を。",
+          "start_sec": 792.77,
+          "end_sec": 834.095,
+          "duration_sec": 41.325
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "小春＆平蔵の防災ノート＆明日の月曜レギュラー版予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 834.495,
+      "speech_start_sec": 836.695,
+      "end_sec": 963.555,
+      "duration_sec": 129.06,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 43,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！星野さん、明治の郵便局舎からStarlink、みちびき、防災DXの守り方まで、夢と安心をありがとうございました！",
+          "start_sec": 836.695,
+          "end_sec": 848.304,
+          "duration_sec": 11.609
+        },
+        {
+          "index": 1,
+          "global_index": 44,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "最高の日曜の朝でした！草舟あんとす号の植物本や小平ふるさと村の糧うどんを楽しみつつ、公式LINEとメール登録もチェックしてくださいね！",
+          "start_sec": 848.304,
+          "end_sec": 860.27,
+          "duration_sec": 11.966
+        },
+        {
+          "index": 2,
+          "global_index": 45,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①高度約550キロのStarlinkは低遅延で移動基地局車や東京都配備の可搬端末・スマホ直接通信で活躍、鍵は「空の見通し」と「電源」。②準天頂衛星「みちびき」は8の字軌道でL1S信号4秒間隔の災危通報やQ-ANPIを支える。③平時に小平市公式LINE（@kodairacity）や緊急メールを正規登録し、便乗SMSのリンクは開かず不審時は「#9110」へ相談です。",
+          "start_sec": 860.57,
+          "end_sec": 901.705,
+          "duration_sec": 41.135
+        },
+        {
+          "index": 3,
+          "global_index": 46,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2026年12月7日・月曜日の予告です！朝7時からの「平日10分レギュラー版」、テーマは「地震・建築・地盤」、ゲストは岩城剛さんです！",
+          "start_sec": 902.065,
+          "end_sec": 915.39,
+          "duration_sec": 13.325
+        },
+        {
+          "index": 4,
+          "global_index": 47,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日の解説予定キーワードは「筋交いとホールダウン金物」、そして「ピロティ構造と直下率」！揺れに踏ん張る住まいの急所を岩城さんに教わりますよ。",
+          "start_sec": 915.39,
+          "end_sec": 928.908,
+          "duration_sec": 13.518
+        },
+        {
+          "index": 5,
+          "global_index": 48,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ピロティに直下率、明日もメモ必須！今日は霧雨模様なので折りたたみ傘と暖かい上着で、ふるさと村「ひみつきち」の9日締切もチェックしてね！",
+          "start_sec": 928.908,
+          "end_sec": 941.847,
+          "duration_sec": 12.939
+        },
+        {
+          "index": 6,
+          "global_index": 49,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平の文化と宇宙の安心を感じながら、心穏やかな日曜日をお過ごしください！",
+          "start_sec": 941.847,
+          "end_sec": 948.8,
+          "duration_sec": 6.953
+        },
+        {
+          "index": 7,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "草の舟と空の衛星に守られて、今日も笑顔で、いってらっしゃーい！",
+          "start_sec": 949.06,
+          "end_sec": 955.755,
+          "duration_sec": 6.695
+        }
+      ]
+    }
+  ]
+}
