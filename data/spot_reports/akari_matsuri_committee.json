@@ -4,8 +4,8 @@
   "category": "community_circle",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "「第21回 小平グリーンロード灯りまつり」は2026年8月1日に全16会場で開催済み（現在は次回準備期）",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "小平市公式・こだいら観光まちづくり協会を再確認。2026年8月1日（第21回）開催後の次回準備期であり、冬期の新規発表・変更なし。",
   "operating_status": "seasonal",
   "operating_status_note": "夏季限定の市民行事「第21回 小平グリーンロード灯りまつり」は2026年8月1日（土）18:30〜20:30に全16会場で無事開催終了。現在は実行委員会・連携団体が次年度や地域行事に向けて活動。",
   "official_urls": [
@@ -56,6 +56,31 @@
     "2027年夏（第22回）に向けた実行委員会の募集・スケジュール公開（例年春〜初夏）",
     "小平ふるさと村や各公民館で行われる冬のあかり・伝統行事との連携企画"
   ],
+  "location": {
+    "lat": 35.731361,
+    "lon": 139.500457,
+    "verified_address": "東京都小平市天神町3-9-1 ほか（小平グリーンロード沿い全16会場）",
+    "confidence": "area",
+    "verification_method": "OSM園内ポリゴン(小平ふるさと村) + 小平市公式灯りまつり会場一覧照合",
+    "accuracy_note": "市内全16会場で実施されるため、伝統的会場の一つ『小平ふるさと村』付近を代表地点として示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/akari_matsuri_committee/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/akari_matsuri_committee/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -91,30 +116,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.731361,
-    "lon": 139.500457,
-    "verified_address": "東京都小平市天神町3-9-1 ほか（小平グリーンロード沿い全16会場）",
-    "confidence": "area",
-    "verification_method": "OSM園内ポリゴン(小平ふるさと村) + 小平市公式灯りまつり会場一覧照合",
-    "accuracy_note": "市内全16会場で実施されるため、伝統的会場の一つ『小平ふるさと村』付近を代表地点として示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/akari_matsuri_committee/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/akari_matsuri_committee/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }

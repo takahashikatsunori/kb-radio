@@ -4,14 +4,15 @@
   "category": "orchard_farm",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-01",
-  "last_check_note": "2026年夏の摘み取り・第19回まつりは終了、冬期は次季準備とジャム等の加工品販売が中心",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "東京都公式観光情報・こだいら観光まちづくり協会・JA東京むさしを再確認。生果摘み取りの冬期休業と、島村ブルーベリー園の無添加ジャムやJAムーちゃん広場等での加工品通年販売に変化なし。",
   "operating_status": "seasonal",
   "operating_status_note": "生果実の摘み取り体験は夏期（例年6月下旬〜8月頃）限定。12月の冬期は多くの観光農園で摘み取り休業中だが、ジャム・冷凍品等の加工品直売やJA直売所等での関連商品販売は通年展開。",
   "official_urls": [
     "https://www.kodaira-kanko.com/",
     "https://kodaira-tourism.com/",
-    "https://www.city.kodaira.tokyo.jp/shihou/131/131096.html"
+    "https://www.city.kodaira.tokyo.jp/shihou/131/131096.html",
+    "https://www.jatm.or.jp/"
   ],
   "curated_highlights": [
     "日本におけるブルーベリー商業栽培発祥の地・小平に点在する観光農園ネットワーク",

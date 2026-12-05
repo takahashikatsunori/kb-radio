@@ -4,8 +4,8 @@
   "category": "farm_direct",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "農産物直売所デジタルスタンプラリー秋期（〜11/22）に続き「小平くだもの野菜スタンプラリー」12/7まで実施中",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "小平市公式・こだいら産直ドットコム・観光協会を再確認。約36店舗参加の「小平くだもの野菜スタンプラリー」（12月7日まで）は予定通り終盤を迎えており、前回から変更なし。",
   "operating_status": "open",
   "operating_status_note": "市内60か所以上の庭先直売所が農家ごとの収穫・時間帯に合わせて営業。農商連携「小平くだもの野菜スタンプラリー」が2026年10月30日〜12月7日（月）まで開催中（直売所デジタルスタンプラリー秋期は11/22終了）。",
   "official_urls": [
@@ -56,6 +56,31 @@
     "12月7日終了後の「小平くだもの野菜スタンプラリー」結果・反響",
     "1月〜3月の冬〜早春に出回る「小平の東京うど」直売・むろ見学等の情報"
   ],
+  "location": {
+    "lat": 35.730742,
+    "lon": 139.477488,
+    "verified_address": "東京都小平市小川町2-1827 ほか（市内60か所以上の庭先直売所）",
+    "confidence": "area",
+    "verification_method": "OSM直売所POI(JA東京むさしムーちゃん広場) + スタンプラリー会場照合",
+    "accuracy_note": "市内60か所以上に点在する直売所の代表拠点として『JA東京むさし 小平ファーマーズ・マーケット』付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_roadside_stands/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_roadside_stands/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -93,30 +118,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.730742,
-    "lon": 139.477488,
-    "verified_address": "東京都小平市小川町2-1827 ほか（市内60か所以上の庭先直売所）",
-    "confidence": "area",
-    "verification_method": "OSM直売所POI(JA東京むさしムーちゃん広場) + スタンプラリー会場照合",
-    "accuracy_note": "市内60か所以上に点在する直売所の代表拠点として『JA東京むさし 小平ファーマーズ・マーケット』付近を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/kodaira_roadside_stands/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/kodaira_roadside_stands/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }

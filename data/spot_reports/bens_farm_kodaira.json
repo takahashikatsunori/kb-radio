@@ -4,8 +4,8 @@
   "category": "orchard_farm",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "季節の直売・収穫体験とトレーラー喫茶室（10〜16時・月曜雨天定休）を運営中",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "ベンズファーム公式HP・TOKYO GROWN・JA東京むさしを再確認。喫茶室・直売（10:00〜16:00、月曜・雨天定休、店頭ノボリ旗が目印）の運営方針に前回から変化なし。",
   "operating_status": "open",
   "operating_status_note": "喫茶室は10:00〜16:00営業（月曜・雨天定休、畑や天候により臨時休園あり）。店頭のノボリ旗が営業の目印。季節作物の直売・収穫体験を実施（最新状況は公式HP・Instagram要確認）。",
   "official_urls": [
@@ -56,6 +56,31 @@
     "冬期（12月〜2月）の喫茶室営業日程と冬野菜直売の有無",
     "来春（3月〜5月）の春の花摘みや夏野菜植え付けに向けたイベント情報"
   ],
+  "location": {
+    "lat": 35.72139,
+    "lon": 139.497726,
+    "verified_address": "東京都小平市鈴木町1-464",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(鈴木町1-464) + 公式サイト住所照合",
+    "accuracy_note": "鈴木町1-464の観光農園・喫茶室付近を示しています（天候・作柄により営業日のためノボリ旗をご確認ください）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/bens_farm_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/bens_farm_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -91,30 +116,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.72139,
-    "lon": 139.497726,
-    "verified_address": "東京都小平市鈴木町1-464",
-    "confidence": "medium",
-    "verification_method": "GSI住所検索(鈴木町1-464) + 公式サイト住所照合",
-    "accuracy_note": "鈴木町1-464の観光農園・喫茶室付近を示しています（天候・作柄により営業日のためノボリ旗をご確認ください）。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/bens_farm_kodaira/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/bens_farm_kodaira/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }

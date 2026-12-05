@@ -3,11 +3,11 @@
   "spot_name": "ルネこだいら（小平市民文化会館）",
   "category": "community_space",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "12月公演（多摩六都フェアこだいら合唱団等）予定通り開催へ、年末年始休館は12/28〜1/4",
+  "last_researched_at": "2026-12-05",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "情報紙12・1月号を発行し、年明け1月の新年公演とガスミュージアム出前コンサートを案内中",
   "operating_status": "open",
-  "operating_status_note": "通常開館・公演実施中。休館日は原則第4月曜とその翌日だが、年末年始（12月28日〜1月4日）は長期休館。",
+  "operating_status_note": "通常開館・公演実施中。休館日は原則第4月曜とその翌日および年末年始（2026年12月28日〜2027年1月4日）。12月27日（日）8:50〜9:00に2028年1月使用分の市内初日受付を実施。",
   "official_urls": [
     "https://www.runekodaira.jp/",
     "https://www.city.kodaira.tokyo.jp/"
@@ -15,16 +15,20 @@
   "curated_highlights": [
     "12月も大中小ホールで公演が目白押し（12/7 細川たかし・長山洋子、12/13 吹奏楽、12/19 多摩六都フェア「2026こだいら合唱団×西東京フィルハーモニーオーケストラ演奏会」、12/21 0才からの音楽会クリスマスコンサート、12/25 AIMI公演など）",
     "西武新宿線・拝島線「小平駅」南口徒歩約3分の美園町1-8-5にあり、正面広場には日本一大きい丸ポストが立つ小平の文化的シンボル",
-    "年末の休館は12月28日〜1月4日（通常は第4月曜とその翌日休館）"
+    "年末の休館は12月28日〜1月4日（通常は第4月曜とその翌日休館）",
+    "『ルネこだいら情報紙 2026年12月・2027年1月号』が発行され、年明け1月の多彩な主催公演を案内中",
+    "2027年1月31日には大沼町のガスミュージアムへ出張する『ルネこだいら出前コンサート in ガスミュージアム』を開催予定"
   ],
   "story_angles": [
     "大ホール等での鑑賞中に地震が起きた際の避難誘導や、小平駅南口のランドマークとしての集合目印",
-    "クリスマス・年末コンサートシーズンに、駅近の文化施設と帰宅困難時の安全行動を思い浮かべる"
+    "クリスマス・年末コンサートシーズンに、駅近の文化施設と帰宅困難時の安全行動を思い浮かべる",
+    "年末年始休館明けの1月公演（石田組、さくらジュニアオーケストラ、春風亭小朝独演会）とガスミュージアム連携の出前コンサート",
+    "館外へ音楽を届ける出前企画が結ぶ小平市内の文化施設ネットワーク"
   ],
   "special_feature_potential": {
-    "ready": false,
-    "theme_idea": "小平駅南口のガラスの殿堂・ルネこだいらと地域の音楽歳時記",
-    "reason": "年末の多摩六都フェア・こだいら合唱団、春のニューイヤー・市民芸術祭など年間公演を追うと地域文化特集になる。"
+    "ready": true,
+    "theme_idea": "小平の冬〜新春を彩るルネこだいら公演＆市内出前コンサート特集",
+    "reason": "12月の合唱団公演から年明けの石田組・ニューイヤーコンサート・寄席・ガスミュージアム出前公演まで継続的な催事情報が揃ったため。"
   },
   "editorial_essay": {
     "lead": "小平駅南口から歩いて約3分、空を映す階段状の青いガラス壁面が目を引く「ルネこだいら（小平市民文化会館）」。正面広場の日本一大きな丸ポストとともに、まちの顔として親しまれています。",
@@ -34,6 +38,26 @@
     ],
     "editor_note": "12月19日の多摩六都フェア・こだいら合唱団と西東京フィルの共演は、地域ならではの年末の名物ですね。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ルネこだいら（小平市民文化会館）正面広場",
+      "caption": "空を映す階段状の青いガラス壁面が印象的な文化会館。正面広場には日本一大きな丸ポストが立つ。",
+      "src": "assets/spots/rene_kodaira/hero.jpg",
+      "based_on": "ルネこだいら正面広場・外観写真 (rene_alt_exterior.jpg, rene_exterior.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_concert_hall",
+      "kind": "feature",
+      "title": "大ホールの舞台とグランドピアノ",
+      "caption": "合唱団やオーケストラ、吹奏楽など季節ごとに多彩な公演が開かれるホールのステージ風景。",
+      "src": "assets/spots/rene_kodaira/feature_concert_hall.jpg",
+      "based_on": "ルネこだいらホール内部写真 (rene_hall.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ],
   "connections": [
     {
       "spot_id": "giant_round_post",
@@ -49,12 +73,44 @@
       "spot_id": "kodaira_furusato_mura",
       "relation": "同一運営財団・姉妹文化施設",
       "note": "公益財団法人小平市文化振興財団が管理運営する小平の代表的な文化施設同士"
+    },
+    {
+      "spot_id": "gas_museum",
+      "relation": "出前コンサートの連携会場",
+      "note": "2027年1月31日（日）に『ルネこだいら出前コンサート in ガスミュージアム（ウインターコンサート）』を開催予定（要事前申込・12/13締切）"
     }
   ],
   "next_research_leads": [
     "12月19日・20日の多摩六都フェア・こだいら合唱団公演や2027年1〜3月の主催公演情報",
-    "年末年始休館（12/28〜1/4）明けのニューイヤー関連イベント"
+    "年末年始休館（12/28〜1/4）明けのニューイヤー関連イベント",
+    "12月19日「多摩六都フェア 2026こだいら合唱団」公演および12月28日〜1月4日年末年始休館の確認",
+    "2027年1月17日「石田組」「さくらジュニアオーケストラ」、1月23日「春風亭小朝独演会」、1月31日「出前コンサート in ガスミュージアム」の開催結果と2〜3月公演案内"
   ],
+  "location": {
+    "lat": 35.734576,
+    "lon": 139.487435,
+    "verified_address": "東京都小平市美園町1-8-5",
+    "confidence": "high",
+    "verification_method": "OSM施設POI(ルネこだいら) + 公式住所(美園町1-8-5)照合",
+    "accuracy_note": "小平駅南口徒歩約3分のルネこだいら（小平市民文化会館）建物付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/rene_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/rene_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -85,51 +141,37 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "location": {
-    "lat": 35.734576,
-    "lon": 139.487435,
-    "verified_address": "東京都小平市美園町1-8-5",
-    "confidence": "high",
-    "verification_method": "OSM施設POI(ルネこだいら) + 公式住所(美園町1-8-5)照合",
-    "accuracy_note": "小平駅南口徒歩約3分のルネこだいら（小平市民文化会館）建物付近を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/rene_kodaira/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+    },
+    {
+      "researched_at": "2026-12-05",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "情報紙12・1月号を発行し、年明け1月の新年公演とガスミュージアム出前コンサートを案内中",
+      "discoveries": [
+        "『ルネこだいら情報紙 2026年12月・2027年1月号』が発行され、館内や市内公共施設等で配布中。",
+        "2026年12月27日（日）8:50〜9:00（9:00までに要来館）に、令和10年（2028年）1月使用分の施設使用市内初日受付を1階情報ロビーで実施。",
+        "2027年1月の主催公演として、1月17日（日）大ホール「石田組コンサートツアー2027」・中ホール「さくらジュニアオーケストラ・ニューイヤーコンサート2027」、1月23日（土）「ルネこだいら寄席 春風亭小朝独演会」、1月31日（日）「ルネこだいら出前コンサート in ガスミュージアム（ウインターコンサート）」（要事前申込・締切12月13日）を公開。",
+        "年末年始休館は12月28日〜1月4日（2027年1月1日休館）として案内されている。"
+      ],
+      "seasonal_note": "12月19日の多摩六都フェア・こだいら合唱団公演や21日のクリスマスコンサートに加え、年明け1月31日のガスミュージアム出前コンサート（申込締切12月13日）の申込時期にあたる。",
+      "disaster_tie_in": "年末年始休館前後のスケジュールや大規模ホールの避難誘導・帰宅困難時の一時滞在体制を意識しつつ、地域各地への出前文化企画で市民のつながりを保っている。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-05",
+        "method": "Antigravity search_web 一次情報二段階照合（ルネこだいら公式サイト）",
+        "notes": "ルネこだいら公式サイト（runekodaira.jp）のお知らせ・公演案内・情報紙告知にて、12月〜1月の公演日程・受付日時・休館日を確認。"
       },
-      "detail": {
-        "src": "assets/spots/rene_kodaira/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "ルネこだいら（小平市民文化会館）正面広場",
-      "caption": "空を映す階段状の青いガラス壁面が印象的な文化会館。正面広場には日本一大きな丸ポストが立つ。",
-      "src": "assets/spots/rene_kodaira/hero.jpg",
-      "based_on": "ルネこだいら正面広場・外観写真 (rene_alt_exterior.jpg, rene_exterior.jpg)",
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "feature_concert_hall",
-      "kind": "feature",
-      "title": "大ホールの舞台とグランドピアノ",
-      "caption": "合唱団やオーケストラ、吹奏楽など季節ごとに多彩な公演が開かれるホールのステージ風景。",
-      "src": "assets/spots/rene_kodaira/feature_concert_hall.jpg",
-      "based_on": "ルネこだいらホール内部写真 (rene_hall.jpg)",
-      "added_at": "2026-12-04"
+      "primary_sources": [
+        {
+          "title": "ルネこだいら（小平市民文化会館）公式サイト",
+          "url": "https://www.runekodaira.jp/"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
     }
   ]
 }

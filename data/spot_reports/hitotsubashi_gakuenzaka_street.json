@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "11月14日「どんどん市」等2026年イベント盛況、年末年始の商店会通常営業中",
+  "last_checked_at": "2026-12-05",
+  "last_check_note": "小平市公式・こだいら観光まちづくり協会情報を再確認。11月14日の「どんどん市」以降、12月の歳末特設催事の追加告知はなく、商店会各店舗は通常営業中（前回から変化なし）。",
   "operating_status": "open",
   "operating_status_note": "一橋学園駅南北の商店街各店舗が営業中。学園坂商店会では7月に「学園坂七夕まつり」、11月14日に「どんどん市（ハロウィン変身ストリート）」を実施。南口商店会では8月に「第58回市民ふれあい納涼盆踊り大会」を開催。",
   "official_urls": [
@@ -55,6 +55,31 @@
     "12月の歳末企画や年明け2027年1月・3月の隔月「どんどん市」開催予定",
     "南口商店会・学園坂商店会の新規出店・季節イベント情報（小平市・観光協会発表）"
   ],
+  "location": {
+    "lat": 35.723858,
+    "lon": 139.480087,
+    "verified_address": "東京都小平市学園東町・学園西町（一橋学園駅南北商店会）",
+    "confidence": "area",
+    "verification_method": "GSI住所検索(学園東町1-7-1) + OSM一橋学園駅周辺商店街照合",
+    "accuracy_note": "一橋学園駅北口の学園坂商店会・南口商店会エリアの代表地点（駅北口側）を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/hitotsubashi_gakuenzaka_street/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/hitotsubashi_gakuenzaka_street/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -86,30 +111,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.723858,
-    "lon": 139.480087,
-    "verified_address": "東京都小平市学園東町・学園西町（一橋学園駅南北商店会）",
-    "confidence": "area",
-    "verification_method": "GSI住所検索(学園東町1-7-1) + OSM一橋学園駅周辺商店街照合",
-    "accuracy_note": "一橋学園駅北口の学園坂商店会・南口商店会エリアの代表地点（駅北口側）を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/hitotsubashi_gakuenzaka_street/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/hitotsubashi_gakuenzaka_street/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }
