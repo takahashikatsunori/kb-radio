@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第16回・2026-12-07（月曜日）朝7時号 ― 津田塾大イルミ＆上水公園から学ぶ！ピロティ構造・直下率と耐力壁バランス、小平の耐震減税・リフォーム窓口",
+    "episode_date": "2026-12-07",
+    "episode_number": 16,
+    "output_filename": "kodaira_radio_20261207.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 18,
+    "total_duration_sec": 668.9,
+    "total_duration_formatted": "11:09",
+    "line_count": 38,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 18,
+      "flex_calls": 17,
+      "standard_calls": 1,
+      "flex_fallbacks": 1,
+      "flex_input_tokens": 2304,
+      "flex_output_tokens": 14737,
+      "standard_input_tokens": 259,
+      "standard_output_tokens": 1418,
+      "thought_tokens": 0,
+      "total_input_tokens": 2563,
+      "total_output_tokens": 16155,
+      "estimated_list_usd": 0.159568,
+      "estimated_list_jpy": 25.21
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "大雪の朝7時＆雨の小平・全国の気象と12月7日の教訓",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 100.765,
+      "duration_sec": 100.765,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月7日、月曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第16回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 16.894,
+          "duration_sec": 11.894
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。今日は二十四節気の「大雪」、暦の上では本格的な冬入りですが、今朝の小平はしっとり雨ですね。",
+          "start_sec": 16.894,
+          "end_sec": 29.198,
+          "duration_sec": 12.304
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日ぽかぽか暖かかったのに今朝はひんやり雨模様！お天気と地震の最新情報をお願いします！",
+          "start_sec": 29.198,
+          "end_sec": 38.016,
+          "duration_sec": 8.818
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は弱い霧雨、気温11.4度、湿度96パーセント。今日は一日小雨で最高12.3度、最低11.2度、降水確率100パーセントです。西日本を中心に12月としては異例の記録的大雨で土砂災害や増水に警戒中。明日8日の小平も雨で最高20.8度予想なので寒暖差と気圧変化にご注意を。",
+          "start_sec": 38.016,
+          "end_sec": 67.34,
+          "duration_sec": 29.324
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "なお小平市で揺れた地震や全国震度4以上の地震は直近48時間なく穏やかですが、82年前の今日、1944年12月7日はマグニチュード7.9の昭和東南海地震の日。月曜の今朝は住まいの強さを学びましょう。",
+          "start_sec": 67.68,
+          "end_sec": 87.712,
+          "duration_sec": 20.032
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今週は「師走の小平めぐり＆年末あんしん支度ウィーク」！約10分のレギュラー版、津田町・たかの台の学園さんぽからスタートです！",
+          "start_sec": 87.712,
+          "end_sec": 100.385,
+          "duration_sec": 12.673
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "津田塾大『ハーツホン・ホール』イルミ＆たかの台『上水公園』",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 100.765,
+      "speech_start_sec": 102.965,
+      "end_sec": 252.915,
+      "duration_sec": 152.15,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "平蔵さん！この時期、鷹の台駅から歩くと夕方にきらきら輝くクリスマスツリーが見られるんですよね？",
+          "start_sec": 102.965,
+          "end_sec": 111.464,
+          "duration_sec": 8.499
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！津田町2丁目、鷹の台駅徒歩約8分の「津田塾大学 小平キャンパス」です。12月1日から25日まで、本館『ハーツホン・ホール』前のヒマラヤ杉に30年以上親しまれるクリスマスイルミネーションが灯っていますよ。",
+          "start_sec": 111.464,
+          "end_sec": 130.271,
+          "duration_sec": 18.807
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ロマンチック！しかも本館の『ハーツホン・ホール』って、すごく風格のある歴史的な建物ですよね？",
+          "start_sec": 130.271,
+          "end_sec": 138.59,
+          "duration_sec": 8.319
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "防災とも深い縁があるんです。前身の女子英学塾が1923年の関東大震災で麹町の校舎を全焼した際、津田梅子さんの親友アナ・コープ・ハーツホンさんが米国で寄付を募り再建を支援。佐藤功一氏設計で1931年に小平へ竣工した鉄筋コンクリート造・赤瓦の帝冠様式で、2001年に東京都選定歴史的建造物に指定されています。",
+          "start_sec": 138.87,
+          "end_sec": 169.317,
+          "duration_sec": 30.447
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "関東大震災の復興から生まれた学び舎なんですね！夕方、車でサッと乗り付けて本館の中まで探検してきてもいいんですよね？",
+          "start_sec": 169.317,
+          "end_sec": 180.735,
+          "duration_sec": 11.418
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、ストップ！点灯は16時〜21時30分、一般観覧は17時〜20時に正門付近から。車での来校、飲食物の持ち込み、指定外や建物内への立ち入りは固く禁止なんです。ぜひ徒歩でルールを守って楽しんでください。なお12月9日水曜16時20分からは岡島記念チャペルで予約不要のクリスマス礼拝も予定されていますよ。",
+          "start_sec": 180.995,
+          "end_sec": 211.967,
+          "duration_sec": 30.972
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "危ない危ない、歩いて正門付近から静かに眺めます！晴れた日にあわせて歩きたい、たかの台の公園もありますよね？",
+          "start_sec": 211.967,
+          "end_sec": 222.49,
+          "duration_sec": 10.523
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、たかの台1丁目・鷹の台駅徒歩約12〜15分の「上水公園」です。玉川上水や小平グリーンロード沿いで飛行機型ジャングルジムや市営テニスコート5面を併設。第3月曜と年末年始が休場なので第1月曜の今日は通常営業ですが雨天時は管理事務所へご確認を。空が開けた公園は地震時の一時避難にも心強いですよ。",
+          "start_sec": 222.77,
+          "end_sec": 252.555,
+          "duration_sec": 29.785
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "岩城剛先生と学ぶ「耐力壁バランス」＆「ピロティ構造と直下率」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 252.915,
+      "speech_start_sec": 255.415,
+      "end_sec": 441.755,
+      "duration_sec": 188.84,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは月曜テーマ「地震・建築・地盤」！耐震構造・地盤工学研究家の岩城剛先生です！おはようございます！",
+          "start_sec": 255.415,
+          "end_sec": 264.79,
+          "duration_sec": 9.375
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おはようございます、岩城です！関東大震災の教訓が息づくハーツホン・ホール、名建築ですね。今日は先週の「筋交い」と「ホールダウン金物」から一歩進め、家の「バランス」と「上下の揃い方」を学びましょう！",
+          "start_sec": 264.79,
+          "end_sec": 282.46,
+          "duration_sec": 17.67
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "先週は斜め材の筋交いと、柱の引き抜けを防ぐホールダウン金物の連携を教わりました。今日は「耐力壁の配置バランス」と「ピロティ構造・直下率」を伺います。",
+          "start_sec": 282.78,
+          "end_sec": 295.383,
+          "duration_sec": 12.603
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "壁は「量」だけでなく「配置バランス」が命です。日当たり重視で南側を大窓にし北側ばかり筋交いを入れると、重さの中心「重心」と強さの中心「剛心」がズレて、地震時に建物がコマのようにねじれて壊れやすくなるんですよ。",
+          "start_sec": 295.383,
+          "end_sec": 313.095,
+          "duration_sec": 17.712
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、筋交いと金物を増やしても片側に偏ってたらねじれちゃうんですね！どうやって防ぐんですか？",
+          "start_sec": 313.435,
+          "end_sec": 321.538,
+          "duration_sec": 8.103
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "1995年阪神・淡路大震災の教訓からできた2000年基準では、ホールダウン金物の強化に加え、ズレ具合を示す「偏心率」を0.3以下に抑えること、または両端4分の1ずつに壁がバランスよく入っているか見る「四分割法」が導入されました。",
+          "start_sec": 321.538,
+          "end_sec": 341.62,
+          "duration_sec": 20.082
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして1階が車庫や店舗の「ピロティ構造」と「直下率」も気になりますね。",
+          "start_sec": 341.94,
+          "end_sec": 348.654,
+          "duration_sec": 6.714
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "「ピロティ構造」は1階に壁が少なく柱だけで支える形。頭が重く足元が柔らかいため地震の力が1階に集中し、押しつぶされやすい弱点があります。「直下率」とは2階の柱や壁の真下・1階にも柱や壁が揃っている割合ですよ。",
+          "start_sec": 348.654,
+          "end_sec": 368.605,
+          "duration_sec": 19.951
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "でも先生、耐震等級2や3の新しい家なら、1階を広い車庫やリビングにして2階と壁がズレていても絶対大丈夫ですよね？",
+          "start_sec": 368.945,
+          "end_sec": 379.737,
+          "duration_sec": 10.792
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "小春さん、そこが落とし穴！直下率は建築基準法の法定基準ではないため、低くても等級を取れてしまうケースがあるんです。2016年熊本地震では耐震等級2の住宅が倒壊した事例もあり、調査で直下率が極端に低かったと判明しました。積み木も真下に柱が揃えば強いですが、ずらすと途中の梁に力が集中して折れやすいんですね。",
+          "start_sec": 379.737,
+          "end_sec": 409.029,
+          "duration_sec": 29.292
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "積み木の例え、一発で分かりました！どれくらい揃っていれば安心の目安ですか？",
+          "start_sec": 409.029,
+          "end_sec": 416.16,
+          "duration_sec": 7.131
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "実務目安は柱直下率・壁直下率とも50〜60パーセント以上です。すでにピロティや広い1階の家でも、間取り図を見比べて心配なら耐震診断や1階の壁・金物補強を検討できますし、新築や大改修では厳密な「許容応力度計算」を相談すると安心ですよ。",
+          "start_sec": 416.42,
+          "end_sec": 441.395,
+          "duration_sec": 24.975
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "今夜できる10問チェック＆市報こだいら12月5日号・耐震減税と業者相談",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 441.755,
+      "speech_start_sec": 443.955,
+      "end_sec": 543.865,
+      "duration_sec": 102.11,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今夜さっそく自宅の間取り図を見てみたくなりました！自分でできるチェック方法はありますか？",
+          "start_sec": 443.955,
+          "end_sec": 452.287,
+          "duration_sec": 8.332
+        },
+        {
+          "index": 1,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "日本建築防災協会の「誰でもできるわが家の耐震診断」がおすすめです。外壁の壁バランスやピロティ、上下階の揃い方など10の質問で弱点の目安が分かり、「東京都耐震ポータルサイト」からも利用できますよ。",
+          "start_sec": 452.287,
+          "end_sec": 470.656,
+          "duration_sec": 18.369
+        },
+        {
+          "index": 2,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さらに「市報こだいら 12月5日号」2面に大切なお知らせが2つ！まず「耐震改修をした住宅の固定資産税の減額」。昭和57年1月1日以前建築の住宅で50万円超の現行基準適合改修を行うと、翌年度分から最長2年間、120平米相当分まで原則2分の1減額されます。",
+          "start_sec": 470.656,
+          "end_sec": 494.517,
+          "duration_sec": 23.861
+        },
+        {
+          "index": 3,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おおっ、固定資産税が半額に！耐震工事が終われば、市役所が自動で安くしてくれるんですよね？",
+          "start_sec": 494.517,
+          "end_sec": 502.85,
+          "duration_sec": 8.333
+        },
+        {
+          "index": 4,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、要注意！自動ではなく原則、工事完了から3か月以内に申告が必要です。詳細は税務課、042-346-9525 へ。もう1つは「住まいのリフォーム市内業者のあっせん制度」。協定を結ぶ小平市住宅リフォーム斡旋協会から信頼できる市内業者を小工事でも紹介してもらえます。窓口は市民協働・男女参画推進課、042-346-9809。市の耐震補助金を使う場合は必ず契約前に建築指導課へご相談くださいね。",
+          "start_sec": 503.11,
+          "end_sec": 543.505,
+          "duration_sec": 40.395
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月8日（火）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 543.865,
+      "speech_start_sec": 546.065,
+      "end_sec": 668.405,
+      "duration_sec": 124.54,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！岩城先生、積み木の例えで直下率と壁バランスがすっきり分かりました！ありがとうございました！",
+          "start_sec": 546.065,
+          "end_sec": 555.217,
+          "duration_sec": 9.152
+        },
+        {
+          "index": 1,
+          "global_index": 32,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "こちらこそ！今夜ぜひ10問の簡易診断を試して、晴れた夕方は津田塾大のイルミネーションも楽しんでくださいね。",
+          "start_sec": 555.217,
+          "end_sec": 564.2,
+          "duration_sec": 8.983
+        },
+        {
+          "index": 2,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①津田塾大のイルミは徒歩・正門付近17時〜20時、上水公園の広場も把握。②筋交い・金物は四分割法などバランスが要、ピロティや広い1階は直下率50〜60％以上を意識。③10問簡易診断と、市報12月5日号の耐震減税・市内リフォーム業者あっせん窓口を活用。",
+          "start_sec": 564.5,
+          "end_sec": 595.245,
+          "duration_sec": 30.745
+        },
+        {
+          "index": 3,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月8日火曜の予告です！朝7時の平日10分レギュラー版、テーマは「気象・水害・都市河川」、ゲストは雨宮栞さん！「マイ・タイムライン（自分の避難行動計画）」と「5段階の警戒レベル（レベル3・4・5）」を学びますよ！",
+          "start_sec": 595.585,
+          "end_sec": 615.796,
+          "duration_sec": 20.211
+        },
+        {
+          "index": 4,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、江戸時代1655年開削の歴史を伝える「野火止用水緑道」の澄んだ冬木立さんぽと、かつて鎌倉街道や江戸街道など9本の道が交差した「九道の辻・九道の辻公園」（小川東町2丁目・八坂駅徒歩約3分）をめぐり、散歩コースから微地形や避難ルートを意識する楽しみをお届けします。",
+          "start_sec": 615.796,
+          "end_sec": 641.57,
+          "duration_sec": 25.774
+        },
+        {
+          "index": 5,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "9本の道が交差する九道の辻に、冬木立の野火止用水！明日も楽しみー！今日は雨で滑りやすいから足元に気をつけましょー！",
+          "start_sec": 641.57,
+          "end_sec": 652.14,
+          "duration_sec": 10.57
+        },
+        {
+          "index": 6,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "傘と暖かい上着を忘れずに、月曜日の新しい一週間も笑顔でいってらっしゃい！お気をつけて！",
+          "start_sec": 652.4,
+          "end_sec": 660.605,
+          "duration_sec": 8.205
+        }
+      ]
+    }
+  ]
+}
