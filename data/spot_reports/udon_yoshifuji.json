@@ -1,0 +1,118 @@
+{
+  "spot_id": "udon_yoshifuji",
+  "spot_name": "手打ちうどん よしふじ",
+  "category": "gourmet_cafe",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-06",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "大沼町7-6-6の『手打ちうどん よしふじ』公式Instagramと基本営業情報（11:00〜14:30・木曜定休）を確認",
+  "operating_status": "open",
+  "operating_status_note": "通常営業中（11:00〜14:30 L.O.14:00・麺切れ終了の場合あり／定休日：木曜日／駐車場あり）",
+  "official_urls": [
+    "https://www.instagram.com/udon_yoshifuji/",
+    "https://tabelog.com/tokyo/A1328/A132804/13042308/"
+  ],
+  "curated_highlights": [
+    "小平市大沼町7-6-6の住宅街と畑の景観に佇む武蔵野・小平うどんの名店（百名店選出実績）",
+    "強いゴワゴワ感とは一線を画す、滑らかな喉ごしとコシを両立した地粉風手打ちうどんと肉汁・きのこつけ汁・野菜天ぷらが人気"
+  ],
+  "story_angles": [
+    "同じ『小平のうどん』でもお店ごとに麺の個性がある――よしふじの上品な喉ごし",
+    "FC東京小平グラウンド近くの大沼町さんぽと冬の温かいうどん"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "",
+    "reason": ""
+  },
+  "editorial_essay": {
+    "lead": "小平駅北口からあじさい公園や大沼町の畑を眺めながら歩くこと約15分、FC東京小平グラウンドにも近い静かな一角に「手打ちうどん よしふじ」の暖簾がかかります。小平のうどんファンなら一度は訪れたい、地元密着の実力店です。",
+    "paragraphs": [
+      "武蔵野うどんというと、力強く武骨な噛みごたえを思い浮かべる方が多いかもしれませんが、よしふじの麺はひと味違います。ほのかに地粉の色味を帯びた麺は、しっかりとしたコシを残しつつも驚くほど滑らかで軽やかな舌触り。温かな「肉汁うどん」や「きのこつけ汁うどん」にサックリと揚がった季節の野菜天ぷらを添えれば、寒い冬の日でも体の芯からじんわり温まります。",
+      "営業時間は昼の11時〜14時30分（L.O.14時頃、麺がなくなり次第終了）で木曜定休。店内には近隣のFC東京選手のサインも飾られ、家族連れからサイクリスト、遠方のうどん好きまでが和やかにテーブルを囲みます。小平の農業と麦の恵みが育んだ手打ちうどん文化の奥深さを、今日も静かに伝えてくれる一軒です。"
+    ],
+    "editor_note": "麺切れで早仕舞いすることもあるので、お出かけ前は公式Instagram（@udon_yoshifuji）をチェックして早めのお昼がおすすめです！（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "fctokyo_kodaira_ground",
+      "relation": "大沼町近接スポット",
+      "note": "FC東京小平グラウンドから徒歩圏内にあり、観戦や練習見学帰りの立ち寄り客も多い"
+    },
+    {
+      "spot_id": "kodaira_udon_honten",
+      "relation": "市内の小平うどん食べ比べ",
+      "note": "回田町の小平うどん本店とともに、小平の手打ちうどん文化の多様さを楽しめる"
+    },
+    {
+      "spot_id": "udon_heisaku",
+      "relation": "市内の手打ちうどん仲間",
+      "note": "津田町の手打ちうどん平作などと合わせて巡りたい小平うどんマップの1軒"
+    },
+    {
+      "spot_id": "onuma_kominkan_lib",
+      "relation": "大沼町の地域拠点",
+      "note": "同じ大沼町エリアの公民館・図書館と合わせた地元お出かけコース"
+    }
+  ],
+  "next_research_leads": [
+    "公式Instagram（@udon_yoshifuji）での2026年末〜2027年始の休業日程・冬限定メニュー情報"
+  ],
+  "location": {
+    "lat": 35.737053,
+    "lon": 139.499268,
+    "verified_address": "東京都小平市大沼町7-6-6",
+    "confidence": "medium",
+    "verification_method": "GSI住所検索(大沼町7-6) + 店舗所在地照合",
+    "accuracy_note": "小平市大沼町7-6-6の店舗所在番地付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/udon_yoshifuji/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/udon_yoshifuji/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-06"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-06",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "大沼町7-6-6の『手打ちうどん よしふじ』公式Instagramと基本営業情報（11:00〜14:30・木曜定休）を確認",
+      "discoveries": [
+        "所在地は東京都小平市大沼町7-6-6（TEL 042-332-0522、西武新宿線小平駅北口徒歩約15分、店舗前駐車場あり）、営業時間は11:00〜14:30（L.O.14:00／麺切れ終了あり）、定休日は木曜日。",
+        "公式Instagramアカウント（@udon_yoshifuji）を一次発信元として確認。強いゴワゴワ系とは異なる滑らかな口当たりとコシのある麺、肉汁うどん・きのこつけ汁うどん・野菜天ぷら等が看板メニュー。",
+        "FC東京小平グラウンド近くに位置し、グルメ専門誌・食べログ百名店選出実績もある小平の代表的うどん店。"
+      ],
+      "seasonal_note": "冬の冷え込む昼どきには、湯気の立つ温かな肉汁つけ汁やきのこ汁うどんが格別。麺切れ早仕舞いに注意。",
+      "disaster_tie_in": "武蔵野台地で受け継がれてきた小麦・乾麺の保存食文化は、家庭のローリングストック食（乾麺うどん＋レトルト汁等）の知恵にも通じる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-06",
+        "method": "Antigravity search_web 一次情報二段階照合（公式Instagram・店舗掲載情報照合）",
+        "notes": "公式Instagram（@udon_yoshifuji）の存在と食べログ店舗情報（大沼町7-6-6・11:00〜14:30・木曜定休）を照合確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "手打ちうどん よしふじ 公式Instagram (@udon_yoshifuji)",
+          "url": "https://www.instagram.com/udon_yoshifuji/"
+        },
+        {
+          "title": "手打ちうどん よしふじ 店舗基本情報（食べログ）",
+          "url": "https://tabelog.com/tokyo/A1328/A132804/13042308/"
+        }
+      ]
+    }
+  ]
+}

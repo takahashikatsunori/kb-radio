@@ -3,23 +3,28 @@
   "spot_name": "小平市福祉会館・小平市社会福祉協議会",
   "category": "public_institution",
   "patrol_tier": "high",
-  "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-01",
-  "last_check_note": "通常開館中・災害ボランティアセンター拠点として機能、12/19にはKIFA日本語発表会会場に",
+  "last_researched_at": "2026-12-06",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "年末年始休館（12/29〜1/3）と館内『こだいら生活相談支援センター』でのフードドライブ受付条件を公式確認",
   "operating_status": "open",
-  "operating_status_note": "通常開館中（市民ホール・集会室・老人福祉センター・社会福祉協議会・ボランティアセンターが稼働／大規模災害時は災害ボランティアセンター拠点となる）",
+  "operating_status_note": "通常開館中（年末年始休館：2026年12月29日〜2027年1月3日）／館内4Fこだいら生活相談支援センターで平日9:00〜17:00にフードドライブ受付中（祝日・年末年始除く）",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html",
-    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
+    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html",
+    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/donategoods.html"
   ],
   "curated_highlights": [
     "学園東町1-19-13にあり、小平市社会福祉協議会やこだいらボランティアセンター、老人福祉センターが入る福祉の中枢",
     "5階市民ホールや各種集会室を備え、12月19日にはKIFAの第12回日本語発表会も開催予定",
-    "大規模災害時には小平市災害対策本部や都社協と連携して『災害ボランティアセンター』を開設する要の施設"
+    "大規模災害時には小平市災害対策本部や都社協と連携して『災害ボランティアセンター』を開設する要の施設",
+    "集会施設・B1F老人福祉センター・社協窓口ともに12月29日〜1月3日が年末年始休館",
+    "館内4F『こだいら生活相談支援センター』で未利用食品や日用品のフードドライブを通年受付（平日9:00〜17:00）"
   ],
   "story_angles": [
     "発災後に復旧支援をつなぐ「災害ボランティアセンター」の役割と平時からのボランティア登録",
-    "フードドライブや生活相談、中央エリア公共施設再編で今後の動きが注目される福祉拠点"
+    "フードドライブや生活相談、中央エリア公共施設再編で今後の動きが注目される福祉拠点",
+    "家庭のローリングストック点検と結びつく社会福祉協議会のフードドライブ",
+    "災害ボランティアセンター拠点としての平時からの福祉・生活支援"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -34,6 +39,26 @@
     ],
     "editor_note": "12月19日には5階市民ホールでKIFAの日本語発表会も開かれます。普段の行事やボランティア窓口で館内の雰囲気を知っておくことが、災害時の心強い備えになりますね。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市福祉会館・社会福祉協議会 外観",
+      "caption": "学園東町1丁目にある5階建ての福祉拠点。社会福祉協議会やボランティアセンターが入り、市民ホールや相談窓口を備える。",
+      "src": "assets/spots/welfare_hall/hero.jpg",
+      "based_on": "小平市福祉会館外観写真 (welfare_hall_exterior.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "feature_volunteer_tent",
+      "kind": "feature",
+      "title": "災害ボランティアセンター設置訓練の風景",
+      "caption": "発災時には小平市災害対策本部や都社協と連携し、災害ボランティアセンターを開設・運営する拠点となる。",
+      "src": "assets/spots/welfare_hall/feature_volunteer_tent.jpg",
+      "based_on": "小平市災害ボランティアセンター設置訓練写真 (welfare_bousai.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ],
   "connections": [
     {
       "spot_id": "health_center_clinic",
@@ -53,7 +78,8 @@
   ],
   "next_research_leads": [
     "小平市社会福祉協議会の年末年始業務・フードドライブ受付日程",
-    "中央エリア公共施設再編における福祉会館建て替え検討の続報"
+    "中央エリア公共施設再編における福祉会館建て替え検討の続報",
+    "年明け（2027年1月4日〜）のフードドライブ・福祉ボランティア講座予定"
   ],
   "location": {
     "lat": 35.726604,
@@ -110,26 +136,40 @@
           "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平市福祉会館・社会福祉協議会 外観",
-      "caption": "学園東町1丁目にある5階建ての福祉拠点。社会福祉協議会やボランティアセンターが入り、市民ホールや相談窓口を備える。",
-      "src": "assets/spots/welfare_hall/hero.jpg",
-      "based_on": "小平市福祉会館外観写真 (welfare_hall_exterior.jpg)",
-      "added_at": "2026-12-04"
     },
     {
-      "id": "feature_volunteer_tent",
-      "kind": "feature",
-      "title": "災害ボランティアセンター設置訓練の風景",
-      "caption": "発災時には小平市災害対策本部や都社協と連携し、災害ボランティアセンターを開設・運営する拠点となる。",
-      "src": "assets/spots/welfare_hall/feature_volunteer_tent.jpg",
-      "based_on": "小平市災害ボランティアセンター設置訓練写真 (welfare_bousai.jpg)",
-      "added_at": "2026-12-04"
+      "researched_at": "2026-12-06",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "年末年始休館（12/29〜1/3）と館内『こだいら生活相談支援センター』でのフードドライブ受付条件を公式確認",
+      "discoveries": [
+        "小平市福祉会館（学園東町1-19-13）の集会施設および地下1階老人福祉センター、館内の小平市社会福祉協議会窓口は12月29日〜1月3日が年末年始休館・閉所日であることを公式確認（老人福祉センターは日祝も休館※娯楽室のみ日曜利用可）。",
+        "福祉会館4階の「こだいら生活相談支援センター」では、平日9:00〜17:00（祝日・年末年始除く）にフードドライブ（未開封・常温保存可能・賞味期限が概ね1〜2か月以上ある米・レトルト・乾物・缶詰・飲料や石けん・洗剤・ティッシュ等の日用品寄付）を受付中。",
+        "年末年始休館中はフードドライブ受付や各種相談対応もお休みとなるため、年内の持ち込みは12月28日(月)までの平日利用が必要。"
+      ],
+      "seasonal_note": "年末の大掃除や備蓄食品の棚卸しに合わせて、賞味期限に余裕のある未開封食品を年内にフードドライブへ届けるのも地域の助け合い。",
+      "disaster_tie_in": "家庭の非常食ローリングストックを定期的に見直し、余剰品を福祉会館のフードドライブにつなぐことで、平時と災害時の支え合いが循環する。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-06",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市・小平市社会福祉協議会公式）",
+        "notes": "小平市福祉会館公式ページと小平市社協のフードドライブ公式案内（donategoods.html）で年末年始休館日と受付時間・対象品目を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市公式 福祉会館利用案内",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html"
+        },
+        {
+          "title": "小平市社会福祉協議会 フードドライブ（食品・日用品寄付）案内",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/donategoods.html"
+        },
+        {
+          "title": "小平市社会福祉協議会 災害ボランティアセンター案内",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
+        }
+      ]
     }
   ]
 }

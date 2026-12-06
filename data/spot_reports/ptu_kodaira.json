@@ -1,0 +1,119 @@
+{
+  "spot_id": "ptu_kodaira",
+  "spot_name": "職業能力開発総合大学校（職業大／PTU）",
+  "category": "university_school",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-06",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "2026年11月の学園祭・『おもしろ工学館』『PTUフォーラム2026』実施実績と2027年3月オープンキャンパス予定を公式確認",
+  "operating_status": "open",
+  "operating_status_note": "通常運用中（小平キャンパス：〒187-0035 小平市小川西町2-32-1・小川駅西口徒歩約5分／公開イベント・見学会は事前確認制）",
+  "official_urls": [
+    "https://www.uitec.jeed.go.jp/",
+    "https://www.uitec.jeed.go.jp/kiban/research/forum2026.html",
+    "https://www.uitec.jeed.go.jp/examinee/event/opencampus.html"
+  ],
+  "curated_highlights": [
+    "厚生労働省所管・JEED運営による日本で唯一の職業訓練指導員養成大学校（機械・電気・電子情報・建築の4専攻）",
+    "2026年11月7日学園祭＆子ども向け『おもしろ工学館』、11月27日・28日『PTUフォーラム2026』を小平キャンパスで開催"
+  ],
+  "story_angles": [
+    "ものづくりの先生（指導員）を育てる小川西町の知られざる全国拠点",
+    "建築・電気・機械の専門知識と災害へのレジリエンス"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の専門大学校・研究機関シリーズ（職業大・国土交通大学校・警察学校等）",
+    "reason": "小平には市民大学だけでなく国の専門人材育成機関が複数立地しており、地域防災・街の個性として掘り下げがいがあるため。"
+  },
+  "editorial_essay": {
+    "lead": "西武拝島線・国分寺線の小川駅西口を出て、富士見通り方面へ歩いて約5分。小川西町2丁目に広々としたキャンパスを構えるのが、通称「職業大（PTU）」こと「職業能力開発総合大学校」です。",
+    "paragraphs": [
+      "厚生労働省が所管し、独立行政法人高齢・障害・求職者雇用支援機構（JEED）が運営する、日本で唯一の職業訓練指導員養成機関。ものづくりの現場を支える「機械」「電気」「電子情報」「建築」の4専攻があり、少人数制の徹底した実験・実習を通じて、将来各地のポリテクセンターや企業でものづくりの先生・実践的エンジニアとして活躍する人材を送り出しています。",
+      "普段は静かな学園キャンパスですが、毎年秋には学生たちの熱気に包まれます。2026年11月7日には学園祭と子どもたち向けのものづくり教室「おもしろ工学館」が開かれ、11月27日・28日には全国の研究者や指導員が集う「PTUフォーラム2026（第34回職業能力開発研究発表講演会）」も小平キャンパス3号館で開催されました。次は2027年3月20日にオープンキャンパスも予定されており、暮らしを支える工学技術の現場を身近に感じられる拠点です。"
+    ],
+    "editor_note": "建築や電気のプロを育てる大学校が小川駅のすぐ近くにあるって、まちの安心感にもつながりますね！（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "station_ogawa_shinkodaira_ome",
+      "relation": "最寄り駅（小川駅西口）",
+      "note": "西武拝島線・国分寺線の小川駅西口から徒歩約5分でアクセス可能"
+    },
+    {
+      "spot_id": "ogawa_palette",
+      "relation": "小川西町の地域交流拠点",
+      "note": "同じ小川西町エリアで地域の子育て・市民活動と近接する施設"
+    },
+    {
+      "spot_id": "mlit_college",
+      "relation": "市内の国の専門大学校",
+      "note": "喜平町の国土交通大学校と並び、小平が誇る専門人材育成キャンパスのひとつ"
+    }
+  ],
+  "next_research_leads": [
+    "2027年3月20日(土)予定の春のオープンキャンパス開催詳細",
+    "地域連携イベントや公開講座（ものづくり教室等）の2027年度予定"
+  ],
+  "location": {
+    "lat": 35.738555,
+    "lon": 139.459087,
+    "verified_address": "東京都小平市小川西町2-32-1",
+    "confidence": "high",
+    "verification_method": "OSM施設検索(Nominatim 職業能力開発総合大学校) + 公式住所照合",
+    "accuracy_note": "職業能力開発総合大学校（小平キャンパス）の敷地位置を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/ptu_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/ptu_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-06"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-06",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2026年11月の学園祭・『おもしろ工学館』『PTUフォーラム2026』実施実績と2027年3月オープンキャンパス予定を公式確認",
+      "discoveries": [
+        "職業能力開発総合大学校（〒187-0035 小平市小川西町2-32-1、小川駅西口徒歩約5分）は厚労省所管・JEED運営の省庁大学校で、機械・電気・電子情報・建築の4専攻で職業訓練指導員等を養成し学士号を授与している。",
+        "2026年11月7日(土)に学園祭および子ども向けものづくり体験教室『おもしろ工学館』（イルミネーション点灯等含む）を実施し、11月27日(金)・28日(土)に3号館で『PTUフォーラム2026（第34回職業能力開発研究発表講演会）』を開催したことを公式確認。",
+        "公式サイトの2026年度オープンキャンパス案内にて、次回オープンキャンパスが2027年3月20日(土)に予定されているほか個別見学も随時受付中であることを確認。"
+      ],
+      "seasonal_note": "秋の学園祭・研究フォーラムを終え、冬〜春先は3月20日のオープンキャンパスに向けた受験・進学相談シーズンへ。",
+      "disaster_tie_in": "建築構造・電気設備・機械インフラなどの工学知見は、建物の耐震や非常用電源の安全を支える基盤技術につながる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-06",
+        "method": "Antigravity search_web 一次情報二段階照合（職業能力開発総合大学校公式サイト）",
+        "notes": "uitec.jeed.go.jp のトップ・PTUフォーラム2026・オープンキャンパス公式ページで所在地・4専攻・2026〜2027年度イベント日程を一次確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "職業能力開発総合大学校（PTU）公式サイト",
+          "url": "https://www.uitec.jeed.go.jp/"
+        },
+        {
+          "title": "PTUフォーラム2026（第34回職業能力開発研究発表講演会）公式ページ",
+          "url": "https://www.uitec.jeed.go.jp/kiban/research/forum2026.html"
+        },
+        {
+          "title": "職業能力開発総合大学校 2026年度オープンキャンパス案内",
+          "url": "https://www.uitec.jeed.go.jp/examinee/event/opencampus.html"
+        }
+      ]
+    }
+  ]
+}

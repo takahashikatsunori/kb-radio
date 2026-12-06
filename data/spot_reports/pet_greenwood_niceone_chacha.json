@@ -1,0 +1,121 @@
+{
+  "spot_id": "pet_greenwood_niceone_chacha",
+  "spot_name": "DogHotel＆Cafe Green Wood ＆ ナイスワン／ちゃちゃ",
+  "category": "pet_book_zakka",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-06",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "天神町『Green Wood』『ちゃちゃ』・新小平『ナイスワン』3店の公式HPと冬期営業時間・所在地を照合確認",
+  "operating_status": "open",
+  "operating_status_note": "各店営業中（Green Wood：12〜3月は10:00〜17:00・木金定休／ナイスワン：10:00〜18:00・利用前電話推奨／ちゃちゃ：10:00〜19:00・水曜定休※一部媒体で20:00表記あり）",
+  "official_urls": [
+    "https://mimi-greenwood.com/",
+    "https://nice-one.shop/",
+    "http://www7b.biglobe.ne.jp/~petshop-chacha/"
+  ],
+  "curated_highlights": [
+    "天神町1-17-17『DOG HOTEL & CAFE GREEN WOOD』は冬期（12〜3月）10:00〜17:00営業、雨でも使える屋根付き人工芝ドッグラン完備",
+    "小川町2-1949-3『NICE ONE（ナイスワン）』は新小平駅徒歩1分の犬専門ショップ＆サロン（10:00〜18:00）",
+    "天神町1-11-6『ペットショップちゃちゃ』は自家繁殖の子犬販売・トリミング・ペットホテルを展開（水曜定休）"
+  ],
+  "story_angles": [
+    "雨の日や冬でも愛犬の社会化・クレート慣れを支える地域ショップの役割",
+    "天神町・小川町エリアの飼い主同士のゆるやかな見守りネットワーク"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "",
+    "reason": ""
+  },
+  "editorial_essay": {
+    "lead": "犬やペットと暮らす小平の毎日を、それぞれの個性で支えてくれる地域密着の3店舗――天神町の「DogHotel＆Cafe Green Wood」「ペットショップ ちゃちゃ」、そして新小平駅前の「NICE ONE（ナイスワン）」。大型店とはひと味違う、顔の見える温かいサポートが魅力です。",
+    "paragraphs": [
+      "天神町1-17-17の「DOG HOTEL & CAFE GREEN WOOD」は、屋根付き・人工芝のドッグランを併設しているため、雨の日や冬場でも愛犬の足を汚さずに思い切り走らせられる頼もしい拠点（12〜3月の冬期は10:00〜17:00、木・金定休、駐車場3台）。セルフシャンプーや完全予約制トリミング、無添加おやつも揃います。同じく天神町1-11-6 星ビル1Fの「ペットショップ ちゃちゃ」（10:00〜19:00・水曜定休）は、長年地域で親しまれてきた自家繁殖・トリミング・ペットホテルのお店です。",
+      "一方、JR武蔵野線・新小平駅から徒歩約1分の小川町2-1949-3にあるのが「ペットショップ NICE ONE（ナイスワン）」（10:00〜18:00）。お散歩がてら気軽に立ち寄れるアットホームなトリミング＆ホテルの拠点として愛犬家が集まります。ペットとの防災では「同行避難に備えたクレートトレーニングと社会化（他の人や犬に慣れること）」が何より大切。こうしたまちのサロンやドッグランでのふれあいが、いざという時の落ち着きにつながります。"
+    ],
+    "editor_note": "Green Woodは12月から冬時間（〜17:00）に変わるのでお気をつけて！ペットの防災グッズや連絡先の見直しもぜひこの機会に。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "pet_forest_kodaira",
+      "relation": "市内の大型ペットショップ",
+      "note": "小川東町FLAT小平内のペットフォレストと合わせ、用品調達と専門ケア・ドッグランで使い分けできる"
+    },
+    {
+      "spot_id": "pet_kojima_hanakoganei",
+      "relation": "花小金井エリアのペット拠点",
+      "note": "花小金井のペットの専門店コジマと合わせた小平のペットライフ支援マップ"
+    },
+    {
+      "spot_id": "kodaira_furusato_mura",
+      "relation": "天神町エリア近接",
+      "note": "Green Woodやちゃちゃと同じ天神町エリアの地域スポット（※ふるさと村園内へのペット同伴ルールは別途要確認）"
+    }
+  ],
+  "next_research_leads": [
+    "Green Wood・ナイスワン・ちゃちゃ各店の年末年始（12月下旬〜1月上旬）ペットホテル・トリミング営業案内"
+  ],
+  "location": {
+    "lat": 35.729107,
+    "lon": 139.494476,
+    "verified_address": "東京都小平市天神町1-17-17（Green Wood）ほか",
+    "confidence": "area",
+    "verification_method": "GSI住所検索(天神町1-17) + 各店舗公式住所照合",
+    "accuracy_note": "複数店舗スポットのため代表して『DogHotel＆Cafe Green Wood』（天神町1-17-17）所在番地付近を示しています（近隣に『ちゃちゃ』・新小平駅前に『ナイスワン』があります）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/pet_greenwood_niceone_chacha/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/pet_greenwood_niceone_chacha/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-06"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-06",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "天神町『Green Wood』『ちゃちゃ』・新小平『ナイスワン』3店の公式HPと冬期営業時間・所在地を照合確認",
+      "discoveries": [
+        "「DOG HOTEL & CAFE GREEN WOOD」（〒187-0004 小平市天神町1-17-17、TEL 042-347-1269、駐車場3台）は冬期（12〜3月）10:00〜17:00（4〜11月は18:00まで）、木・金定休。屋根付き人工芝ドッグラン（30分300円〜、セルフシャンプー利用者30分無料）やトリミングを運営。",
+        "「ペットショップ NICE ONE（ナイスワン）」（小平市小川町2-1949-3 サンハイツ新小平1F、TEL 042-341-8411、新小平駅徒歩約1分）は10:00〜18:00営業（※定休は公式HP明記なしのため来店前電話確認推奨）。",
+        "「ペットショップ ちゃちゃ」（小平市天神町1-11-6 星ビル1F、TEL 042-346-7858）は自家繁殖の子犬販売・トリミング・ペットホテルを運営し、公式HPやサロン情報で10:00〜19:00（一部20:00表記）・水曜定休を確認。"
+      ],
+      "seasonal_note": "Green Woodは12月〜3月が冬期営業時間（10:00〜17:00）となる。年末のペットホテル・トリミングは混雑しやすいため早めの確認・予約が安心。",
+      "disaster_tie_in": "ペットとの同行避難では、クレートに落ち着いて入る習慣と普段からの社会化が不可欠。地域のトリミングサロンや屋根付きドッグランでの経験が防災力になる。",
+      "excluded_unverified_claims": [
+        "ペットショップちゃちゃについて一部外部ディレクトリサイト等で住所『天神町1-48-3』や『年中無休』とする旧記載・表記揺れが見られたため、公式HPおよび最新トリミング情報（天神町1-11-6 星ビル1F・水曜定休）と分離して記録。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-06",
+        "method": "Antigravity search_web 一次情報二段階照合（各店舗公式HP・サロン掲載情報照合）",
+        "notes": "mimi-greenwood.com、nice-one.shop、biglobe公式HP（petshop-chacha）および電話番号・所在地情報を2段階で照合確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "DOG HOTEL & CAFE GREEN WOOD 公式サイト",
+          "url": "https://mimi-greenwood.com/"
+        },
+        {
+          "title": "ペットショップ NICE ONE（ナイスワン）公式サイト",
+          "url": "https://nice-one.shop/"
+        },
+        {
+          "title": "ペットショップ ちゃちゃ 公式ホームページ",
+          "url": "http://www7b.biglobe.ne.jp/~petshop-chacha/"
+        }
+      ]
+    }
+  ]
+}

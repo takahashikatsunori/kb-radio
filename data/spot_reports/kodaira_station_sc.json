@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-01",
-  "last_check_note": "小平駅南口のKSC・グリーンプラザ商店会ともに各店営業中（富士そばは2026年1月末閉店を公式確認）",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "小平駅前ショッピングセンター（ksc50.com）およびグリーンプラザ商店会（greenplaza.org）公式を再確認し、新たな歳末イベントやテナント異動の告知は出ておらず通常営業中であることを確認。",
   "operating_status": "open",
   "operating_status_note": "個店集合型の商店街（小平駅前ショッピングセンター／グリーンプラザ商店会）のため施設共通の営業時間はなく各店舗ごとに営業（ビル内郵便局ATMは平日8:00〜20:00・土曜9:00〜19:00・日祝9:00〜18:00等）",
   "official_urls": [

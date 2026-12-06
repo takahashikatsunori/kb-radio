@@ -4,8 +4,8 @@
   "category": "public_institution",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-01",
-  "last_check_note": "平日の通常窓口と一部土曜窓口(8:30〜12:15)を継続運用中、年末年始閉庁は12/29〜1/3",
+  "last_checked_at": "2026-12-06",
+  "last_check_note": "小平市公式開庁案内ページを再確認し、平日8:30〜17:00・土曜窓口8:30〜12:15（1F市民課/保険年金課・2F税務課/収納課の一部業務、祝日・12/29〜1/3除く）および年末年始閉庁（12月29日〜1月3日）に変更がないことを確認。",
   "operating_status": "open",
   "operating_status_note": "通常開庁：月〜金曜 8:30〜17:00（土曜窓口は一部窓口のみ 8:30〜12:15実施）／閉庁日：日曜・祝日・年末年始（12月29日〜1月3日）",
   "official_urls": [
@@ -35,6 +35,26 @@
     ],
     "editor_note": "隣接する中央公民館・中央図書館・警察署・JAムーちゃん広場と合わせ、小平の暮らしと安心がギュッと詰まった小川町2丁目の要です。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "けやき並木に寄り添う小平市役所本庁舎",
+      "caption": "小川町2丁目に立つ小平市役所。平常時の暮らしの窓口であり、災害時には防災の司令塔となります。",
+      "src": "assets/spots/city_hall/hero.jpg",
+      "based_on": "Wikimedia Commons File:Kodaira City Hall 2019.jpg (city_hall_2019.jpg)",
+      "added_at": "2026-12-03"
+    },
+    {
+      "id": "feature_plaza",
+      "kind": "feature",
+      "title": "正面玄関前広場とケヤキ並木・彫刻",
+      "caption": "平時は暮らしの手続きの窓口、有事には3階に災害対策本部が置かれる小平市役所の正面玄関前広場",
+      "src": "assets/spots/city_hall/feature_plaza.jpg",
+      "based_on": "Wikimedia Commons File:Kodaira City Hall.jpg (city_hall_alt.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ],
   "connections": [
     {
       "spot_id": "chuo_kominkan_library",
@@ -111,26 +131,6 @@
           "url": "https://www.city.kodaira.tokyo.jp/kurashi/000/000242.html"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "けやき並木に寄り添う小平市役所本庁舎",
-      "caption": "小川町2丁目に立つ小平市役所。平常時の暮らしの窓口であり、災害時には防災の司令塔となります。",
-      "src": "assets/spots/city_hall/hero.jpg",
-      "based_on": "Wikimedia Commons File:Kodaira City Hall 2019.jpg (city_hall_2019.jpg)",
-      "added_at": "2026-12-03"
-    },
-    {
-      "id": "feature_plaza",
-      "kind": "feature",
-      "title": "正面玄関前広場とケヤキ並木・彫刻",
-      "caption": "平時は暮らしの手続きの窓口、有事には3階に災害対策本部が置かれる小平市役所の正面玄関前広場",
-      "src": "assets/spots/city_hall/feature_plaza.jpg",
-      "based_on": "Wikimedia Commons File:Kodaira City Hall.jpg (city_hall_alt.jpg)",
-      "added_at": "2026-12-04"
     }
   ]
 }
