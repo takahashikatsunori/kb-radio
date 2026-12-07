@@ -121,5 +121,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平駅南口ロータリーとショッピングセンター",
+      "caption": "花壇の彩りと昭和の面影を残す入口アーケードが迎える、小平駅南口の日常風景。",
+      "src": "assets/spots/kodaira_station_sc/hero.jpg",
+      "based_on": "https://www.ksc50.com/ (公式写真 ksc_top.jpg / south_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_kodaira_nature_mural",
+      "kind": "feature",
+      "title": "小平の自然を描いた歩道沿いの壁画",
+      "caption": "ショッピングセンター脇の歩道沿いに描かれた、タヌキや野鳥・ブルーベリーが彩る親しみやすい壁画アート。",
+      "src": "assets/spots/kodaira_station_sc/feature_kodaira_nature_mural.jpg",
+      "based_on": "https://www.ksc50.com/ (公式写真 ksc_wall.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
   ]
 }

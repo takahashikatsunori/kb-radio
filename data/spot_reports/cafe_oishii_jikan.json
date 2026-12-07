@@ -146,5 +146,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "グリーンロード沿いのアーチ窓カフェとテラス",
+      "caption": "吹き抜けの大きなアーチ窓と赤いパラソルのウッドテラスが迎える、花小金井の一軒家カフェ。",
+      "src": "assets/spots/cafe_oishii_jikan/hero.jpg",
+      "based_on": "https://hanakoganeicafe.info/ (公式写真 gaikan.jpg / terrace.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "menu_marron_cake_flowers",
+      "kind": "menu",
+      "title": "国産和栗のケーキとドライフラワーの店内",
+      "caption": "アーチ窓から緑を望むテーブルに並ぶ国産和栗のケーキと珈琲、壁を彩るドライフラワー。",
+      "src": "assets/spots/cafe_oishii_jikan/menu_marron_cake_flowers.jpg",
+      "based_on": "https://hanakoganeicafe.info/ (公式写真 marron_cake.png / seki1.jpg / dried.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
   ]
 }

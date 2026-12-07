@@ -107,5 +107,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平工場と直売所イフの街並み",
+      "caption": "白い工場棟と黄色い外観の直売所ベーカリーアウトレット イフが並ぶ、新小平エリアの朝の風景。",
+      "src": "assets/spots/daiichipan_if_outlet/hero.jpg",
+      "based_on": "https://www.daiichipan.co.jp/ (Wikimedia Commons / 工場外観参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "item_fresh_baked_rolls",
+      "kind": "item",
+      "title": "焼きたてロールパンの並ぶ棚",
+      "caption": "朝日が差し込む直売所の棚に、つややかに焼き上がった丸パンや食パンがずらりと並びます。",
+      "src": "assets/spots/daiichipan_if_outlet/item_fresh_baked_rolls.jpg",
+      "based_on": "https://www.daiichipan.co.jp/ (公式写真 magokoro01.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
   ]
 }

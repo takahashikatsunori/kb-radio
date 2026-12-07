@@ -111,5 +111,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "一橋学園駅北口と学園坂の玄関口",
+      "caption": "円形模様の石畳と開放的な改札が迎える、学園坂商店会へと続く一橋学園駅北口の風景。",
+      "src": "assets/spots/hitotsubashi_gakuenzaka_street/hero.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons north_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_south_gate_street",
+      "kind": "feature",
+      "title": "南口商店会へ続く一橋学園駅南口",
+      "caption": "かまぼこ型の白い屋根と緑の歩道が印象的な、一橋学園南口商店会へと抜ける駅前のたたずまい。",
+      "src": "assets/spots/hitotsubashi_gakuenzaka_street/feature_south_gate_street.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons south_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
   ]
 }
