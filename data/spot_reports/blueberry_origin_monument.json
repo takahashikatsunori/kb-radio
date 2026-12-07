@@ -1,0 +1,119 @@
+{
+  "spot_id": "blueberry_origin_monument",
+  "spot_name": "日本におけるブルーベリー栽培発祥の地 記念碑・モニュメント",
+  "category": "monument_art",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-07",
+  "last_checked_at": "2026-12-07",
+  "last_check_note": "1968年発祥の歴史を伝える花小金井駅南口ロータリーの標柱と「ぶるべー」の由来を市公式確認",
+  "operating_status": "open",
+  "operating_status_note": "花小金井駅南口ロータリー内に常設展示（24時間見学可能・屋外）",
+  "official_urls": [
+    "https://www.city.kodaira.tokyo.jp/faq/014/014809.html",
+    "https://kodaira-tourism.com/blueberry/"
+  ],
+  "curated_highlights": [
+    "1968年（昭和43年）に花小金井南町で日本初の農産物としてのブルーベリー栽培が始まった史実を伝える駅南口ロータリーの標柱",
+    "標柱の傍らにはブルーベリーの木（苗）が植えられ、ムサビ学生がデザインしたシンボルキャラクター「ぶるべー」も描かれている"
+  ],
+  "story_angles": [
+    "花小金井駅南口の待ち合わせ・非常時集合の目印としてのシンボルと、小平の豊かな農地・食料生産力の物語",
+    "東京農工大学・岩垣駛夫教授から小平の農家・島村速雄氏へ受け継がれた開拓精神"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平3大名物「ブルーベリー・グリーンロード・丸ポスト」を歩く駅前記念碑ツアー",
+    "reason": "島村ブルーベリー園や小平グリーンロードと結びつけると街歩きの導入スポットとして最適。"
+  },
+  "editorial_essay": {
+    "lead": "西武新宿線・花小金井駅の南口を出ると、ロータリーの一角にそっと立つ「ブルーベリー栽培発祥の地こだいら」の標柱と、そばに植えられたブルーベリーの木が出迎えてくれます。",
+    "paragraphs": [
+      "小平市公式案内やこだいら観光まちづくり協会によると、日本の「ブルーベリーの父」と呼ばれる東京農工大学の故・岩垣駛夫（いわがきはやお）教授の情熱を、教え子で花小金井南町の農家だった島村速雄氏が受け継ぎ、昭和43年（1968年）に日本で初めて農産物としての商業栽培をスタートさせました。大消費地・東京へ新鮮な生果を届けられる立地も追い風となり、いまや小平を代表する名産品へと育っています。",
+      "標柱にあしらわれた愛らしいシンボルキャラクター「ぶるべー」は、平成18年に武蔵野美術大学の学生がデザインし、平成20年の公募で愛称が決まったもの。駅南口の分かりやすい待ち合わせスポットであると同時に、小平の「農の力」と大学とのつながりを毎日そっと語りかけてくれる存在です。"
+    ],
+    "editor_note": "小平市公式FAQと観光協会の公式ページで1968年発祥の経緯や「ぶるべー」誕生の由来を一次確認しました。南口から島村ブルーベリー園方面へ歩く出発点にもぴったりです。"
+  },
+  "connections": [
+    {
+      "spot_id": "shimamura_blueberry_farm",
+      "relation": "発祥の歴史の当事者",
+      "note": "1968年に日本初の農産物栽培を始めた花小金井南町の農園と、その功績を讃える駅前記念碑"
+    },
+    {
+      "spot_id": "station_hanakoganei",
+      "relation": "駅南口ロータリー内",
+      "note": "花小金井駅南口を出てすぐのロータリーにあり、駅利用者の日常の目印"
+    },
+    {
+      "spot_id": "kodaira_blueberry_farms",
+      "relation": "市内ブルーベリー園の原点",
+      "note": "市内各地の摘み取り農園・スイーツ店へと広がる小平ブルーベリー文化の起点"
+    },
+    {
+      "spot_id": "musabi_museum_library",
+      "relation": "シンボルデザイン連携",
+      "note": "市のシンボルキャラクター「ぶるべー」を武蔵野美術大学の学生がデザイン"
+    }
+  ],
+  "next_research_leads": [
+    "花小金井駅南口ロータリー内のブルーベリー植栽の春（開花4月）〜夏（結実7月）の変化",
+    "夏シーズンに向けた市内ブルーベリーマップ最新版の配布・公開情報"
+  ],
+  "location": {
+    "lat": 35.72592,
+    "lon": 139.5128,
+    "verified_address": "東京都小平市花小金井南町1丁目（花小金井駅南口ロータリー内）",
+    "confidence": "high",
+    "verification_method": "kbt-2608詳細地図上の花小金井駅南口ロータリー照合 + 小平市公式(南口ロータリー内設置)確認",
+    "accuracy_note": "花小金井駅南口ロータリー内の「ブルーベリー栽培発祥の地こだいら」標柱周辺を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/blueberry_origin_monument/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/blueberry_origin_monument/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-07"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-07",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "1968年発祥の歴史を伝える花小金井駅南口ロータリーの標柱と「ぶるべー」の由来を市公式確認",
+      "discoveries": [
+        "小平市公式FAQおよびこだいら観光まちづくり協会公式にて、昭和43年(1968年)に東京農工大学・故岩垣駛夫教授と小平市の農家により花小金井南町で日本初の農産物としてのブルーベリー栽培が始まった史実を確認。",
+        "花小金井駅南口ロータリー内に「ブルーベリー栽培発祥の地こだいら」の標柱が建てられ、傍らにブルーベリーの苗木が植えられていることを確認。",
+        "市のブルーベリーシンボルマーク「ぶるべー」は平成18年に武蔵野美術大学の学生がデザインし、平成20年に市民公募で愛称が決定したことを市公式FAQで確認。"
+      ],
+      "seasonal_note": "冬の落葉期を迎える駅前のブルーベリー植栽。春の白い釣鐘状の花や夏の収穫期へ続く地域のシンボル。",
+      "disaster_tie_in": "駅南口ロータリーという誰の目にも分かりやすい場所にあり、家族の非常時集合目標や地域の食料生産力の大切さを想起させる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-07",
+        "method": "Antigravity search_web + 小平市公式FAQ・こだいら観光まちづくり協会公式ページ直接照合",
+        "notes": "city.kodaira.tokyo.jp/faq/014/014809.html および kodaira-tourism.com/blueberry/ にて設置場所・歴史経緯を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "ブルーベリーの栽培発祥の地とは｜東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/faq/014/014809.html"
+        },
+        {
+          "title": "ブルーベリー（小平市3大名物）｜フラッとNAVI（こだいら観光まちづくり協会）",
+          "url": "https://kodaira-tourism.com/blueberry/"
+        }
+      ]
+    }
+  ]
+}

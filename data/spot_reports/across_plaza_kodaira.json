@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-12-02",
-  "last_check_note": "アクロスプラザ小平公式・ロピア公式を再確認。ロピア・サンドラッグ（9:00〜20:00）、サイゼリヤ（10:00〜22:00）、Seria等主要テナントの通常営業に変更なし。",
+  "last_checked_at": "2026-12-07",
+  "last_check_note": "アクロスプラザ小平公式およびロピア小平店公式を再確認。ロピア・サンドラッグ（9:00〜20:00）、Seria、サイゼリヤ、ハクジュプラザ（2026年5月移転）等主要テナントの通常営業に変更なし。年末年始特別営業時間の一括告知は未発表のため継続監視。",
   "operating_status": "open",
   "operating_status_note": "通常営業中（ロピア・サンドラッグ等 9:00〜20:00／店舗により異なる）",
   "official_urls": [
@@ -34,6 +34,17 @@
     ],
     "editor_note": "買い出しのついでに『この100均コーナーにアルミブランケットや携帯トイレがあるな』と確認しておくだけでも、防災力がぐっと上がります。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "アクロスプラザ小平",
+      "caption": "上水本町の住宅街に並ぶ2階建て商業施設。スロープや駐輪場、案内タワーが日常の買い物拠点として親しまれる",
+      "src": "assets/spots/across_plaza_kodaira/hero.jpg",
+      "based_on": "https://acrossplaza.jp/facility/kodaira.html (kodaira_20260904.jpg)",
+      "added_at": "2026-12-07"
+    }
+  ],
   "connections": [
     {
       "spot_id": "hanakoganei_market_trial_inageya",

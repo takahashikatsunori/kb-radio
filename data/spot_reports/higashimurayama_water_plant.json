@@ -1,0 +1,113 @@
+{
+  "spot_id": "higashimurayama_water_plant",
+  "spot_name": "東京都水道局 東村山浄水場（小平北側隣接・多摩水道主力拠点）",
+  "category": "water_facility",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-07",
+  "last_checked_at": "2026-12-07",
+  "last_check_note": "日量126.5万㎥の処理能力・小水力発電・朝霞との原水連絡管を都水道局公式確認（所在地は隣接・東村山市美住町）",
+  "operating_status": "open",
+  "operating_status_note": "東京都水道局の基幹浄水場として24時間稼働中（※所在地は小平市北側隣接の「東京都東村山市美住町2-20-235（236）」）",
+  "official_urls": [
+    "https://www.waterworks.metro.tokyo.lg.jp/suidojigyo/gaiyou/shisetsu",
+    "https://www.waterworks.metro.tokyo.lg.jp/suigen/map"
+  ],
+  "curated_highlights": [
+    "所在地は隣接する東村山市美住町だが、玉川上水（小平監視所経由）や多摩湖・狭山湖、利根川・荒川系（朝霞浄水場との原水連絡管）を受け入れて日量126.5万立方メートルの処理能力を持つ主力浄水場",
+    "高い標高を活かした自然流下送水と、原水流入の落差を使う小水力発電施設（平成13年度稼働）を併設する防災・脱炭素インフラ"
+  ],
+  "story_angles": [
+    "玉川上水・小平監視所からつながる水のライフラインと、朝霞浄水場との原水連絡管による災害時バックアップ体制",
+    "市境をまたぐインフラの正確な立地理解（東村山市所在）と、小水力発電による省エネ給水"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の水を守るインフラ縦断記（小平監視所〜東村山浄水場〜小平市内給水拠点）",
+    "reason": "小平監視所、小川浄水所、上水南浄水所、深井戸群と一本の線（ネットワーク）で結ぶ水道防災特集の中核になる。"
+  },
+  "editorial_essay": {
+    "lead": "小平市美園町・栄町の北側すぐ隣、東村山市美住町に広大な敷地を構える「東京都水道局 東村山浄水場」は、小平をはじめ多摩地域と区部の水道を支える巨大な生命線です。",
+    "paragraphs": [
+      "東京都水道局の公式施設概要によると、日量126.5万立方メートル（うち高度浄水処理88万立方メートル）という都内有数の処理能力を備えています。多摩川水系の貯水池や小平監視所を経た玉川上水ルートから自然流下で原水を取り入れているほか、利根川・荒川水系の朝霞浄水場とも「原水連絡管」で結ばれており、渇水や水質事故・災害時でも両水系を融通し合える二重化体制が築かれています。",
+      "また、比較的高台に位置するため送水の大半をポンプに頼りすぎない自然流下で行えるうえ、原水流入時の高低差を活かした「小水力発電施設」も平成13年度（2001年度）から稼働し、浄水場自身の電力の一部を賄っています。市境を越えて私たちの蛇口につながる水の仕組みを知ると、日頃の節水や防災用飲料水（1人1日3L×最低3日分）の備蓄にも一層実感が湧いてきます。"
+    ],
+    "editor_note": "所在地は小平市ではなく北隣の「東京都東村山市美住町2-20-235（236）」であることを市境確認のうえ明記しました。"
+  },
+  "connections": [
+    {
+      "spot_id": "kodaira_kanshisyo",
+      "relation": "原水導水ルート直結",
+      "note": "玉川上水から小平監視所で取り込まれた原水を受け入れて浄水する上流・下流の要"
+    },
+    {
+      "spot_id": "water_ogawa",
+      "relation": "都水道局の給水網",
+      "note": "基幹浄水場と小平市内の応急給水拠点（小川浄水所等）がつながる広域水道ネットワーク"
+    },
+    {
+      "spot_id": "water_josuiminami",
+      "relation": "市内南部給水拠点連携",
+      "note": "浄水場からの送水と市内の応急給水拠点の役割分担"
+    }
+  ],
+  "next_research_leads": [
+    "東京都水道局による東村山浄水場・朝霞東村山原水連絡施設二重化事業の進捗や一般見学イベント情報"
+  ],
+  "location": {
+    "lat": 35.752598,
+    "lon": 139.456543,
+    "verified_address": "東京都東村山市美住町2-20-235（※小平市美園町・栄町北側すぐ隣）",
+    "confidence": "high",
+    "verification_method": "GSI住所ジオコーディング(美住町2-20) + 東京都水道局公式施設案内照合",
+    "accuracy_note": "小平市北側すぐ隣の東村山市美住町2丁目に所在する東京都水道局 東村山浄水場の敷地を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/higashimurayama_water_plant/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/higashimurayama_water_plant/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-07"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-07",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "日量126.5万㎥の処理能力・小水力発電・朝霞との原水連絡管を都水道局公式確認（所在地は隣接・東村山市美住町）",
+      "discoveries": [
+        "東京都水道局公式「浄水施設の紹介」にて、東村山浄水場の施設能力は日量126.5万立方メートル（うち高度浄水処理88万立方メートル、平成22年3月導入）であることを確認。",
+        "多摩川水系の貯水池から自然流下で原水を取水し、その高低差を活かした水力発電施設が平成13年度から稼働して場内電力の一部を賄っているほか、高標高立地により送水の大半を自然流下で行えることを確認。",
+        "朝霞浄水場との間に原水連絡管を設置して利根川・荒川水系と多摩川水系を相互利用でき、原水連絡施設の二重化や東村山市側の応急給水拠点としての役割も確認（所在地は東京都東村山市美住町2-20-235/236、小平市北側すぐ隣）。"
+      ],
+      "seasonal_note": "冬場の水道管凍結防止や年末年始の安定給水を24時間支える重要インフラ。",
+      "disaster_tie_in": "自然流下送水と原水連絡管による二水系バックアップは、地震・停電・渇水時にも都市の水道網を守る要。家庭側でも給水車到着までの飲料水備蓄を意識したい。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-07",
+        "method": "Antigravity search_web + 東京都水道局公式サイト直接照合",
+        "notes": "waterworks.metro.tokyo.lg.jp/suidojigyo/gaiyou/shisetsu および suigen/map にて施設能力・小水力発電・原水連絡管・所在地を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "浄水施設の紹介｜東京の水道の概要｜東京都水道局",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/suidojigyo/gaiyou/shisetsu"
+        },
+        {
+          "title": "東京の水道水源と浄水場別給水区域｜東京都水道局",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/suigen/map"
+        }
+      ]
+    }
+  ]
+}

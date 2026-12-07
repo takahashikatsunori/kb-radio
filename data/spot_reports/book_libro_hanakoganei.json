@@ -1,0 +1,115 @@
+{
+  "spot_id": "book_libro_hanakoganei",
+  "spot_name": "リブロ 花小金井店",
+  "category": "pet_book_zakka",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-07",
+  "last_checked_at": "2026-12-07",
+  "last_check_note": "NICリテールズ公式で花小金井1-8-3 いなげや2F・営業時間9:30〜21:30を確認（1Fいなげやは〜23:00）",
+  "operating_status": "open",
+  "operating_status_note": "通常営業中（9:30〜21:30／電話 042-450-4600）。1階「いなげや花小金井駅前店」は9:30〜23:00・駐車場70台",
+  "official_urls": [
+    "https://www.nic-retails.co.jp/shop/?brand_key=key_libro",
+    "https://stores.inageya.co.jp/store/?s=180"
+  ],
+  "curated_highlights": [
+    "花小金井駅北口徒歩約1分の「いなげや花小金井駅前店」2階に入る地域密着型の書店（NICリテールズ運営）",
+    "9:30〜21:30まで営業しており、食品買い出しのついでに防災ムック・児童書・文具・手帳を気軽に購入可能"
+  ],
+  "story_angles": [
+    "日常の食料買い出し（1Fいなげや）と同じ建物内で防災本やノート・ペンを揃えられる駅前生活動線",
+    "駅前の公共図書館（花小金井図書館）と新刊書店（リブロ）の使い分け"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平のまちの本屋さん・文具店で出会う防災と知の拠点",
+    "reason": "市内の個性派書店（草舟あんとす号等）や駅近書店と組み合わせたカルチャー散歩企画に発展可能。"
+  },
+  "editorial_essay": {
+    "lead": "花小金井駅北口を出てすぐ、スーパー「いなげや」の2階に上がると広がるのが「リブロ 花小金井店」。毎日の買い物の延長線上に本のある暮らしを支える駅前書店です。",
+    "paragraphs": [
+      "運営元であるNICリテールズの公式店舗一覧によると、所在地は小平市花小金井1-8-3（いなげや花小金井駅前店2階）、営業時間は9:30〜21:30（電話042-450-4600）。1階のいなげや（9:30〜23:00、駐車場70台）で食料品や日用品を買い物した足で、新刊や雑誌、児童書、季節の手帳・文具をさっと見渡せる使い勝手の良さが魅力です。",
+      "目と鼻の先の東部市民センターには花小金井図書館もあり、「借りてじっくり読む本は図書館、手元に置いて書き込みたい防災ハンドブックや家族のメモ帳・ペンはリブロで」と使い分けられるのも駅前ならではの便利さ。年末年始の買い出しシーズンにも頼れる一軒です。"
+    ],
+    "editor_note": "NICリテールズ公式では営業時間は9:30〜21:30と案内されています（1階いなげやは23:00まで）。一部外部サイトの23時閉店表記とは異なるため公式時間を採用しました。"
+  },
+  "connections": [
+    {
+      "spot_id": "hanakoganei_market_trial_inageya",
+      "relation": "同一建物（2階・1階）",
+      "note": "いなげや花小金井駅前店の2階に位置し、食料・日用品買い出しと一体的につながる"
+    },
+    {
+      "spot_id": "tobu_simin_center",
+      "relation": "花小金井1丁目すぐ隣",
+      "note": "花小金井図書館と同じ花小金井1丁目エリアにあり、図書館と書店を徒歩1〜2分で往復できる"
+    },
+    {
+      "spot_id": "station_hanakoganei",
+      "relation": "駅北口徒歩約1分",
+      "note": "西武新宿線花小金井駅北口ロータリーからすぐの帰宅導線上"
+    }
+  ],
+  "next_research_leads": [
+    "リブロ花小金井店・いなげや花小金井駅前店の年末年始営業時間（2026年末〜2027年始）",
+    "店頭での防災特集・小平郷土本コーナーの有無"
+  ],
+  "location": {
+    "lat": 35.72692,
+    "lon": 139.5135,
+    "verified_address": "東京都小平市花小金井1-8-3（いなげや花小金井駅前店2F）",
+    "confidence": "high",
+    "verification_method": "kbt-2608詳細地図上の「いなげや」建物位置照合 + NICリテールズ公式住所照合",
+    "accuracy_note": "花小金井駅北口すぐのいなげや花小金井駅前店（2階リブロ花小金井店）の店舗建物を指しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/book_libro_hanakoganei/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/book_libro_hanakoganei/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-07"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-07",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "NICリテールズ公式で花小金井1-8-3 いなげや2F・営業時間9:30〜21:30を確認（1Fいなげやは〜23:00）",
+      "discoveries": [
+        "運営会社NICリテールズ公式店舗一覧にて、リブロ 花小金井店の所在地は〒187-0002 東京都小平市花小金井1-8-3 いなげや花小金井駅前店2F、電話番号042-450-4600、営業時間9:30〜21:30であることを確認。",
+        "いなげや公式店舗ページにて、1階「いなげや花小金井駅前店」は花小金井駅北口徒歩1分・営業時間9:30〜23:00・駐車場70台であることを確認。"
+      ],
+      "seasonal_note": "12月の年末年始カレンダー・手帳・児童書ギフト選びや、年末の買い出しと合わせた立ち寄り需要が高まる時期。",
+      "disaster_tie_in": "食料品スーパーと同じ建物内で防災関連書籍や油性マーカー・ノートなどの備え品を手軽に確認・補充できる。",
+      "excluded_unverified_claims": [
+        "一部の外部店舗情報まとめサイトでリブロ花小金井店の営業時間を「9:00〜23:00」とする記述が見られるが、1階いなげやの閉店時刻（23:00）等との混同または旧情報の可能性があるため、NICリテールズ公式の「9:30〜21:30」を採用し除外。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-07",
+        "method": "Antigravity search_web + NICリテールズ公式店舗一覧・いなげや公式店舗ページ二段階照合",
+        "notes": "nic-retails.co.jp 公式店舗一覧および stores.inageya.co.jp 公式店舗ページで住所・営業時間・電話・駐車場台数を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "リブロ 店舗一覧（花小金井店）｜株式会社NICリテールズ",
+          "url": "https://www.nic-retails.co.jp/shop/?brand_key=key_libro"
+        },
+        {
+          "title": "いなげや花小金井駅前店のご案内｜株式会社いなげや",
+          "url": "https://stores.inageya.co.jp/store/?s=180"
+        }
+      ]
+    }
+  ]
+}
