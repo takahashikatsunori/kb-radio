@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第17回・2026-12-08（火曜日）朝7時号 ― 野火止用水緑道＆九道の辻公園さんぽ！冬のマイ・タイムラインと水平・垂直避難の判断基準",
+    "episode_date": "2026-12-08",
+    "episode_number": 17,
+    "output_filename": "kodaira_radio_20261208.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 15,
+    "total_duration_sec": 651.95,
+    "total_duration_formatted": "10:52",
+    "line_count": 37,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 15,
+      "flex_calls": 15,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2475,
+      "flex_output_tokens": 15728,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2475,
+      "total_output_tokens": 15728,
+      "estimated_list_usd": 0.14279,
+      "estimated_list_jpy": 22.56
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "12月異例の大雨と暖かさ！今朝の小平のお天気＆気象トピック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 107.6,
+      "duration_sec": 107.6,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月8日、火曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第17回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.745,
+          "duration_sec": 12.745
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。12月とは思えないしっとり暖かい朝ですね。まずは小平のお天気です。",
+          "start_sec": 17.745,
+          "end_sec": 28.292,
+          "duration_sec": 10.547
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は晴れ時々曇り、気温10.9度、湿度96パーセント。今日は雨で最高20.7度、最低10.6度、降水確率100パーセントです。ただ明日9日水曜は小雨で最高11.6度と約9度も急降下、10日木曜は霧雨で最高8.5度の予報。雨具と寒暖差対策を。",
+          "start_sec": 28.292,
+          "end_sec": 56.418,
+          "duration_sec": 28.126
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日20度超えで明日は11度台、あさっては8度台！？体がついていけるかなー！全国の防災ニュースは？",
+          "start_sec": 56.418,
+          "end_sec": 67.185,
+          "duration_sec": 10.767
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平の揺れや全国震度4以上の地震はなく静かですが、注目は「12月異例の大雨」です。九州で記録的大雨となり鹿児島市に一時「レベル4・大雨危険警報」や避難指示が発令。さらに東京都心でも昨日7日に年間降水量が2,230.0ミリに達し、1938年の2,229.6ミリを88年ぶりに更新しました。",
+          "start_sec": 67.465,
+          "end_sec": 93.073,
+          "duration_sec": 25.608
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "88年ぶりの最多更新！現在、小平市に警報や注意報はありませんが、火曜テーマ「気象・水害」にぴったりな朝ですね！今日も約10分レギュラー版で楽しく学びましょう！",
+          "start_sec": 93.073,
+          "end_sec": 107.22,
+          "duration_sec": 14.147
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "栄町〜小川東町2丁目さんぽ！「野火止用水緑道」＆9本の古道「九道の辻公園」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 107.6,
+      "speech_start_sec": 109.8,
+      "end_sec": 251.845,
+      "duration_sec": 144.245,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "平蔵さん！雨上がりに歩きたい、栄町から小川東町2丁目の歴史さんぽ！「野火止用水緑道」と「九道の辻公園」ですね！",
+          "start_sec": 109.8,
+          "end_sec": 120.848,
+          "duration_sec": 11.048
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！冬の落葉で木漏れ日が美しい栄町沿いの「野火止用水緑道」から、八坂駅近くの「九道の辻公園」へ続く名コースです。",
+          "start_sec": 120.848,
+          "end_sec": 132.297,
+          "duration_sec": 11.449
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ねえ平蔵さん、野火止用水って玉川上水と同じ1653年に造られたんでしたっけ？それに九道の辻公園では、新田義貞が植えた「迷いの桜」の大木が見られるんですよね？",
+          "start_sec": 132.297,
+          "end_sec": 147.965,
+          "duration_sec": 15.668
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、惜しい点が2つ！玉川上水は1653年ですが、野火止用水はその2年後、承応4年・1655年に川越藩主・松平伊豆守信綱が家臣の安松金右衛門らに命じて開削した最初の分水で、別名「伊豆殿堀」と呼ばれます。",
+          "start_sec": 148.245,
+          "end_sec": 172.755,
+          "duration_sec": 24.51
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "昭和48年に渇水などで流れが途絶えた後、地域住民の保全運動で昭和49年に東京都の「歴史環境保全地域」に指定され、昭和59年・1984年の「清流復活事業」で高度処理した再生水が蘇ったんですよ。",
+          "start_sec": 172.755,
+          "end_sec": 194.721,
+          "duration_sec": 21.966
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "1655年の伊豆殿堀で、1984年に清流復活したんですね！じゃあ「迷いの桜」は？",
+          "start_sec": 194.721,
+          "end_sec": 203.97,
+          "duration_sec": 9.249
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "新田義貞が鎌倉街道や江戸街道など9本の古道が交差する「九道の辻」で道に迷い桜を植えた伝承は有名ですが、古木や後の苗木は枯死や伐採で現在は現存しません。今は解説板で歴史を伝え、西武多摩湖線・八坂駅徒歩約3分、小川東町2-3-1の「九道の辻公園」が親しまれています。",
+          "start_sec": 204.25,
+          "end_sec": 231.037,
+          "duration_sec": 26.787
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "桜は現存せず解説板なんですね！面積3,432平方メートルで常時開放、車椅子対応トイレもあって安心。赤松並木や渓流風の親水空間、『みず・武蔵野』モニュメントを歩きながら避難ルートも確かめたくなりました！",
+          "start_sec": 231.037,
+          "end_sec": 251.485,
+          "duration_sec": 20.448
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "雨宮栞さんと学ぶ「マイ・タイムライン」＆「水平避難・垂直避難の判断基準」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 251.845,
+      "speech_start_sec": 254.345,
+      "end_sec": 447.265,
+      "duration_sec": 195.42,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは火曜テーマ「気象・水害・都市河川」！気象防災アドバイザーの雨宮栞さんです！おはようございます！",
+          "start_sec": 254.345,
+          "end_sec": 264.726,
+          "duration_sec": 10.381
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "おはようございます、雨宮栞です。野火止用水の歴史から九道の辻の道の交わりまで、水と地形を感じる素敵な散歩コースですね。",
+          "start_sec": 264.726,
+          "end_sec": 276.505,
+          "duration_sec": 11.779
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "雨宮さん！今日は「マイ・タイムライン」ですけど、もう12月だし、大雨の避難計画って来年の夏前に作れば間に合いますよね？",
+          "start_sec": 276.505,
+          "end_sec": 288.284,
+          "duration_sec": 11.779
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "小春さん、今朝のニュースが答えなんです！九州で12月異例の大雨と「レベル4・大雨危険警報」、東京都心も88年ぶりの最多降水量ですよね。大雨は季節を問わず起きますし、台風が落ち着く冬の今こそ、家族で落ち着いて「マイ・タイムライン」を作る好機なんですよ。",
+          "start_sec": 288.284,
+          "end_sec": 313.24,
+          "duration_sec": 24.956
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "雨が迫ってからでは慌ててしまいますね。「マイ・タイムライン」はどんな仕組みですか？",
+          "start_sec": 313.58,
+          "end_sec": 321.385,
+          "duration_sec": 7.805
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "風水害が近づくとき、「いつ・誰が・何をするか」を時系列で決める自分専用の避難行動計画です。「東京マイ・タイムライン」では台風接近、長引く大雨、短時間の急な豪雨の3パターンで、東京都防災アプリのチャットボットやWeb、手書きシートから簡単に作れます。",
+          "start_sec": 321.385,
+          "end_sec": 344.991,
+          "duration_sec": 23.606
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "コツは先週学んだ「5段階の警戒レベル」を行動スイッチにすること！レベル2の大雨注意報などでハザードマップと持ち出し品を確認。レベル3「高齢者等避難」で高齢の方や小さなお子さんのいる家庭は避難開始。レベル4「避難指示」や今年5月新設の「レベル4危険警報」で危険な場所から全員避難を完了させます。",
+          "start_sec": 344.991,
+          "end_sec": 372.785,
+          "duration_sec": 27.794
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "レベル3・レベル4が予定表の目印になるんですね！あ、じゃあもし大雨が降っても、外へ出ずに自宅の2階へ上がれば、どんな家でも安心ですよね？",
+          "start_sec": 373.125,
+          "end_sec": 387.06,
+          "duration_sec": 13.935
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "そこが2つ目の重要テーマ、「水平避難」と「垂直避難」の判断基準です！国の避難情報ガイドラインでは、危険な場所から離れ指定緊急避難場所や安全な親戚宅へ移る「立退き避難（水平避難）」が原則です。",
+          "start_sec": 387.06,
+          "end_sec": 406.529,
+          "duration_sec": 19.469
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "自宅上階にとどまる「屋内安全確保（垂直避難）」を選べるのは3条件すべてを満たすときだけ。①家屋倒壊等氾濫想定区域にない、②想定浸水深より生活する階が高い、③水が引くまでライフライン停止でも在宅避難を続けられること。1つでも不安ならレベル4までに水平避難を！",
+          "start_sec": 406.529,
+          "end_sec": 432.76,
+          "duration_sec": 26.231
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「水平避難が原則、垂直避難は3条件すべてクリア」ですね！九道の辻のような細街路エリアでも、晴れた日の散歩で安全な道を確かめておくと計画が生きてきますね。",
+          "start_sec": 433.1,
+          "end_sec": 446.905,
+          "duration_sec": 13.805
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小平市ハザードマップ＆オフラインアプリ、1月4日締切の無料オンライン防災講座",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 447.265,
+      "speech_start_sec": 449.465,
+      "end_sec": 525.495,
+      "duration_sec": 78.23,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "自宅が3条件に当てはまるかすぐ調べたいです！平蔵さん、小平市のハザードマップとおすすめ講座を教えてください！",
+          "start_sec": 449.465,
+          "end_sec": 458.885,
+          "duration_sec": 9.42
+        },
+        {
+          "index": 1,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！「小平市ハザードマップ」では、総雨量690ミリ・時間最大153ミリ想定などに基づく浸水予想区域図や土砂災害警戒区域図が確認できます。さらに「小平市防災マップアプリ」ならオフラインでもGPSで最寄り避難所へ誘導してくれますよ。問合せは防災危機管理課、042-346-9519です。",
+          "start_sec": 458.885,
+          "end_sec": 483.657,
+          "duration_sec": 24.772
+        },
+        {
+          "index": 2,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "オフラインGPSは頼もしい！あと東京都の「防災ウーマンセミナー」も気になります！これって女性しか受けられないんですか？",
+          "start_sec": 483.657,
+          "end_sec": 493.95,
+          "duration_sec": 10.293
+        },
+        {
+          "index": 3,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "実は性別不問で、都内在住・在勤・在学で初めて防災を学ぶ方ならどなたでも無料受講できます！浅野幸子さんが講師のe-learning動画講座で、日程延長により申込締切は2027年1月4日月曜、配信は1月12日火曜まで。雨の日のお家時間にぴったりですね。",
+          "start_sec": 494.23,
+          "end_sec": 518.181,
+          "duration_sec": 23.951
+        },
+        {
+          "index": 4,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "誰でも無料でお家から動画で学べるなら、家族みんなでチャレンジできますね！",
+          "start_sec": 518.181,
+          "end_sec": 525.135,
+          "duration_sec": 6.954
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月9日（水）リサイクルセンター＆ごみ発電所の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 525.495,
+      "speech_start_sec": 527.695,
+      "end_sec": 651.455,
+      "duration_sec": 125.96,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！雨宮さん、冬のマイ・タイムラインと水平・垂直避難の3条件、バッチリ覚えました！ありがとうございました！",
+          "start_sec": 527.695,
+          "end_sec": 538.05,
+          "duration_sec": 10.355
+        },
+        {
+          "index": 1,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "こちらこそ楽しかったです！雨の朝と明日からの冷え込みに気をつけて、今夜はお家で東京マイ・タイムラインを開いてみてくださいね。",
+          "start_sec": 538.05,
+          "end_sec": 548.75,
+          "duration_sec": 10.7
+        },
+        {
+          "index": 2,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①1655年開削の野火止用水緑道と九道の辻公園を歩き避難ルートを確認。②東京マイ・タイムラインで警戒レベル2・3・4を行動スイッチに。③原則は水平避難、垂直避難は倒壊区域外・高さ・継続時間の3条件必須。防災マップアプリや1月4日締切の防災ウーマンセミナーもご活用を。",
+          "start_sec": 549.05,
+          "end_sec": 580.13,
+          "duration_sec": 31.08
+        },
+        {
+          "index": 3,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月9日水曜の予告です！朝7時からの平日10分レギュラー版、テーマは「火災・電気・特殊消防機材」、ゲストは火ノ原鉄平さんです！",
+          "start_sec": 580.13,
+          "end_sec": 594.375,
+          "duration_sec": 14.245
+        },
+        {
+          "index": 4,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "年末の大掃除・片付け時期に知っておきたい、小川東町5丁目「小平市リサイクルセンター」資源循環課窓口での小型充電式電池回収ルールと、中島町の「小平・村山・大和衛生組合 ごみ焼却施設発電所」（最大出力6,000kW・市役所や小中学校へ電力を自己託送する地産地消拠点）を火災事故から守る分別マナーを特集！火ノ原さんと「リチウムイオン電池の熱暴走と絶縁処分」を学びます。",
+          "start_sec": 594.655,
+          "end_sec": 627.44,
+          "duration_sec": 32.785
+        },
+        {
+          "index": 5,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ごみ発電所を守る分別マナー、気になりますね！まずは今日12月8日、傘を忘れずに元気にスタートしましょう！",
+          "start_sec": 627.76,
+          "end_sec": 637.26,
+          "duration_sec": 9.5
+        },
+        {
+          "index": 6,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "足元と寒暖差に気をつけて！今日も笑顔でいってらっしゃい！お気をつけて！",
+          "start_sec": 637.26,
+          "end_sec": 643.655,
+          "duration_sec": 6.395
+        }
+      ]
+    }
+  ]
+}
