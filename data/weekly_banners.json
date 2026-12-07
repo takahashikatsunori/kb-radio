@@ -50,6 +50,61 @@
         }
       ],
       "updated_at": "2026-11-29T13:06:14+09:00"
+    },
+    {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "rel_path": "assets/weekly/2026-12-07.jpg",
+      "width": 1376,
+      "height": 768,
+      "spot_name": "ルネこだいら（小平市民文化会館・日本一大きい丸ポスト広場）",
+      "season_label": "初冬〜師走・クリスマス＆大晦日",
+      "caption": "2026-12-07週｜ルネこだいら＆日本一大きい丸ポスト（冬晴れの青空と高さ2.8mの赤いシンボル）",
+      "alt": "小春・平蔵と星野創・結城美咲・白川優子が冬晴れのルネこだいら前で高さ2.8mの日本一大きい丸ポストを見上げる番組バナーイラスト",
+      "selected_pattern": "B",
+      "selection_mode": "auto",
+      "candidates": [
+        {
+          "pattern": "A",
+          "spot_name": "GAS MUSEUM がす資料館（赤レンガ洋館とガス灯庭園）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-07週｜GAS MUSEUM がす資料館（夕暮れの明治赤レンガ洋館と灯るガス灯）",
+          "alt": "小春・平蔵と火ノ原鉄平・出雲健太が初冬の夕暮れのGAS MUSEUM がす資料館で灯るガス灯と赤レンガ洋館を巡る番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\gen_pattern_A.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\a_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\a_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.8（左奥のガス灯館・白石飾り・中央ペディメント・白バルコニー・緑半円庇・薄緑銅板マンサード屋根とドーム風見鶏、右手くらし館の白星破風・アーチ窓白格子・緑半円庇、3灯式黒鋳鉄ガス灯＆単灯式緑ガス灯、左生垣・ベンチまで実写Wide/Detailに精密一致）②実寸スケール9.7（高さ約3.3mのガス灯柱・約3.0mの緑庇・約12mのガス灯館に対し、前景の小春160cm・平蔵175cmと中景右の鉄平・健太が正確な遠近比）③キャスト同一性9.6（小春・平蔵が前景主役、鉄平・健太が中景脇役、重複・ヘッドホンなし・指描写良好、小春ヘアピンのみ両側に微増）④季節・開館整合9.8（火〜日10:00〜17:00開館・企画展『時代を創るモダン・テクノロジー』会期中、16時台夕暮れのガス灯点灯と防寒冬服が調和）⑤文字崩れゼロ10.0（出口看板撤去、緑テント・緑プレートも完全無地で文字崩れゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-07/pattern_A.jpg"
+        },
+        {
+          "pattern": "B",
+          "spot_name": "ルネこだいら（小平市民文化会館・日本一大きい丸ポスト広場）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-07週｜ルネこだいら＆日本一大きい丸ポスト（冬晴れの青空と高さ2.8mの赤いシンボル）",
+          "alt": "小春・平蔵と星野創・結城美咲・白川優子が冬晴れのルネこだいら前で高さ2.8mの日本一大きい丸ポストを見上げる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\gen_pattern_B.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\b_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\b_detail.jpg",
+          "qc_score": 9.9,
+          "qc_notes": "①建築再現度9.9（青空を映すジグザグ形状の青ミラーガラス外観・薄ピンク御影石擁壁と外階段・上段植栽・曲面シルバー庇エントランス・時計柱・玉砂利台座の巨大丸ポスト・誘導ブロックまで実写Wide/Detailに1:1一致）②実寸スケール9.9（全高約2.8mの巨大丸ポストが175cm平蔵の頭頂より約1m高くそびえる圧倒的実寸比、約4.2m時計柱と中景3名の比率も極めて正確）③キャスト同一性9.8（アイボリーコートの小春・濃紺ダッフルの平蔵が前景主役、中景に星野・結城・白川の3名が破綻・重複・ヘッドホンなしで精確に配置）④季節・開館整合9.9（12/7〜13無休開館9:00〜22:00・丸ポスト24時間見学可、左端街路樹を冬木立・わずかな落葉へ季節適応、冬服完備）⑤文字崩れゼロ10.0（右端解説看板を撤去、丸ポスト円筒・時計柱・案内板をすべて無地化し文字崩れゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-07/pattern_B.jpg"
+        },
+        {
+          "pattern": "C",
+          "spot_name": "津田塾大学 小平キャンパス（正門とハーツホン・ホール前イルミネーション）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-07週｜津田塾大学 小平キャンパス（正門から望むハーツホン・ホールとクリスマスイルミネーション）",
+          "alt": "小春・平蔵と岩城剛・雨宮栞が冬の宵の津田塾大学小平キャンパス正門前からハーツホン・ホールとヒマラヤ杉のクリスマスイルミネーションを眺める番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\gen_pattern_C.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\c_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-07\\refs\\c_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.8（御影石正門門柱・鉄柵・守衛所・中央低木松・3階建黄土色レンガのハーツホン・ホール・赤瓦寄棟屋根・白格子窓・塔屋軒下の白透かし模様まで実写Wide/Detailに忠実、ヒマラヤ杉のイルミも美麗）②実寸スケール9.6（右門柱が脇の岩城・雨宮よりやや高めに描かれているが遠近感は自然、奥の本館・大樹のスケールも良好）③キャスト同一性9.8（小春・平蔵・岩城・雨宮の4名が基準シート準拠、手袋は素手省略だが指描写破綻なし・重複/ヘッドホンなし）④季節・開館整合9.9（12/1〜25点灯・一般鑑賞17:00〜20:00正門付近ルールに厳密適合し全キャストを正門外側歩道に配置、12月トワイライトと冬服が調和）⑤文字崩れゼロ10.0（三角標識・立看板・信号表示・門柱銘板をすべて撤去／無地化し文字崩れゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-07/pattern_C.jpg"
+        }
+      ],
+      "updated_at": "2026-12-07T19:48:39+09:00"
     }
   ]
 }
