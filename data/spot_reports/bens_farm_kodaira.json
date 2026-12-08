@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "青空の下で楽しむブルーベリー摘み取り農園",
+      "caption": "鈴木町の陽だまりに広がるベンズファーム。たわわに実ったブルーベリーの木々と収穫カゴが、季節の農園体験へと誘います。",
+      "src": "assets/spots/bens_farm_kodaira/hero.jpg",
+      "based_on": "ベンズファーム公式ホームページ掲載の農園・ブルーベリー実写写真（farm_photo.jpg / blueberry_photo.jpg）",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_garden_cafe",
+      "kind": "feature",
+      "title": "スロープと草花が出迎える喫茶室の庭先",
+      "caption": "花鉢やヤシの葉、スロープ手すりに囲まれた明るいウッドチップの中庭。収穫体験のあとにひと息つける喫茶室の入口です。",
+      "src": "assets/spots/bens_farm_kodaira/feature_garden_cafe.jpg",
+      "based_on": "ベンズファーム公式ホームページ掲載の新喫茶室写真（cafe_photo.png）",
+      "added_at": "2026-12-08"
+    }
   ]
 }

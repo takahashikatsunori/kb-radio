@@ -107,5 +107,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "緑の小道に佇む小さな白い本屋さん",
+      "caption": "木々の緑に囲まれたウッドデッキとアイアンフェンスの奥に、柔らかな灯りと本棚がのぞく草舟あんとす号の外観。",
+      "src": "assets/spots/book_kusabune_antosu/hero.jpg",
+      "based_on": "公式ショップサイト（kusafune-anthos.shop-pro.jp）掲載の実写外観写真（official_2.jpg / official_3.jpg）",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_botanical_bookshelf",
+      "kind": "feature",
+      "title": "門扉の奥へ続く植物と本の隠れ家",
+      "caption": "木々のアーチと鉄製門扉の向こうにステンドグラスの扉が開き、植物の本が並ぶ書棚とウッドチップの小道が出迎えてくれます。",
+      "src": "assets/spots/book_kusabune_antosu/feature_botanical_bookshelf.jpg",
+      "based_on": "公式ショップサイト（kusafune-anthos.shop-pro.jp）掲載の入口実写写真（official_3.jpg）",
+      "added_at": "2026-12-08"
+    }
   ]
 }

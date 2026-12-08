@@ -146,5 +146,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "古民家の庭先で響く冬のもちつき体験",
+      "caption": "茅葺き屋根の旧神山家住宅主屋の前庭で、杵と臼を囲んで楽しむ小平ふるさと村の冬の伝統体験風景。",
+      "src": "assets/spots/kodaira_furusato_theater_crafts/hero.jpg",
+      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および園内景観写真（kate_udon.jpg）",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "item_traditional_toys_crafts",
+      "kind": "item",
+      "title": "懐かしい昔のおもちゃと手作りの帯リース",
+      "caption": "障子越しの柔らかな光が差し込む古民家内に並んだ竹とんぼやけん玉、花のかるたと、柱に飾られた着物の帯リース。",
+      "src": "assets/spots/kodaira_furusato_theater_crafts/item_traditional_toys_crafts.jpg",
+      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および帯リース体験教室写真（obi.jpg）",
+      "added_at": "2026-12-08"
+    }
   ]
 }

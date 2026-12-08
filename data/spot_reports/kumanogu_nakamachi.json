@@ -115,5 +115,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "夫婦欅が見守る熊野宮の参道と鳥居",
+      "caption": "青梅街道沿いの仲町に鎮座する古社・熊野宮。石鳥居と石灯籠の向こうに夫婦欅がそびえ、静かな拝殿へ導きます。",
+      "src": "assets/spots/kumanogu_nakamachi/hero.jpg",
+      "based_on": "Wikimedia Commons実写写真（commons_shrine.jpg）および公式ホームページ掲載の境内写真（ps20252.jpg）",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_ooharai_shrine_offering",
+      "kind": "feature",
+      "title": "拝殿前の大祓人形と奉納提灯",
+      "caption": "朝の光が差し込む熊野宮の拝殿前。ヒノキの木箱に納められた大祓人形や奉納提灯が、季節の祈りの風景を伝えます。",
+      "src": "assets/spots/kumanogu_nakamachi/feature_ooharai_shrine_offering.jpg",
+      "based_on": "熊野宮公式ホームページ掲載写真（ooharai.jpg）に基づく拝殿前情景",
+      "added_at": "2026-12-08"
+    }
   ]
 }
