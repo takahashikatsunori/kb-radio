@@ -3,27 +3,33 @@
   "spot_name": "第一屋製パン 小平工場・ベーカリーアウトレット イフ",
   "category": "company_factory",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-12-03",
-  "last_check_note": "第一屋製パン公式サイトを再確認。本社・小平工場（小平市小川東町3-6-1）の稼働および敷地内直売所『ベーカリーアウトレット・イフ』（公式個別ページなし、10:00〜16:00目安・売切次第終了）の案内から変更なし。",
+  "last_researched_at": "2026-12-08",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "12/1より定番ポケモンパン6品刷新＆12/25まで「アップルリング」等クリスマス限定パッケージ出荷中",
   "operating_status": "open",
-  "operating_status_note": "小平工場（小川東町3-6-1）は稼働中。工場敷地内の直売所『ベーカリーアウトレット・イフ』は10:00〜16:00頃（不定休・売切次第終了、公式個別ページなしのため現地掲示確認推奨）",
+  "operating_status_note": "本社・小平工場（小川東町3-6-1）は稼働中。工場敷地内の直売所『ベーカリーアウトレット・イフ（iF）』は専用公式ページがないため現地掲示確認推奨（目安10:00〜16:00・不定休・売切次第終了）。",
   "official_urls": [
-    "https://www.daiichipan.co.jp/"
+    "https://www.daiichipan.co.jp/",
+    "https://www.daiichipan.co.jp/news/11327/",
+    "https://www.daiichipan.co.jp/news/11498/"
   ],
   "curated_highlights": [
     "1947年創業・『ポケモンパン』などで知られる第一屋製パンの本社および基幹工場が小平市小川東町3-6-1に所在",
     "敷地内に工場直売所『ベーカリーアウトレット イフ（iF）』を併設し、規格外品等のパン販売による食品ロス削減でも親しまれる",
-    "新小平駅から徒歩圏で、工場周辺の地域産業・食糧供給インフラとして大きな存在感を持つ"
+    "新小平駅から徒歩圏で、工場周辺の地域産業・食糧供給インフラとして大きな存在感を持つ",
+    "2026年12月1日より、定番「ポケモンパン」6品のパッケージをリニューアル発売",
+    "12月1日〜25日まで「アップルリング」「オールドファッションドーナツ」計6品のクリスマス限定パッケージを出荷"
   ],
   "story_angles": [
     "規格外パンのアウトレット販売を通じた食品ロス削減と、家庭での手軽な日常備蓄（ローリングストック）",
-    "市内に製パン大手本社工場がある心強さと、工場周辺の歩行・駐車場利用マナー"
+    "市内に製パン大手本社工場がある心強さと、工場周辺の歩行・駐車場利用マナー",
+    "小平の本社工場から全国へ届くクリスマス限定パン＆ポケモンパンの話題",
+    "フードロス削減と工場直売所・非常食ローリングストックの知恵"
   ],
   "special_feature_potential": {
-    "ready": false,
-    "theme_idea": "小平の『食とものづくり』大型工場めぐり",
-    "reason": "ブリヂストン技術センターなど小川東町〜小川町周辺の企業・工場拠点とつないで地域産業シリーズを組める。"
+    "ready": true,
+    "theme_idea": "小川東町から生まれる身近なパンと食品ロス削減・備えの暮らし",
+    "reason": "12月の公式新商品・季節パッケージと小平工場の稼働状況が揃ったため"
   },
   "editorial_essay": {
     "lead": "新小平駅から歩いて数分、小川東町の一角から焼きたてパンの香りを届ける第一屋製パンの本社・小平工場。敷地内の直売所「ベーカリーアウトレット イフ」も地元の人気スポットです。",
@@ -33,6 +39,26 @@
     ],
     "editor_note": "公式HPに直売所専用ページがない点は正直に明記しつつ、本社工場の所在地と食品ロス削減の価値を丁寧にご紹介します。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平工場と直売所イフの街並み",
+      "caption": "白い工場棟と黄色い外観の直売所ベーカリーアウトレット イフが並ぶ、新小平エリアの朝の風景。",
+      "src": "assets/spots/daiichipan_if_outlet/hero.jpg",
+      "based_on": "https://www.daiichipan.co.jp/ (Wikimedia Commons / 工場外観参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "item_fresh_baked_rolls",
+      "kind": "item",
+      "title": "焼きたてロールパンの並ぶ棚",
+      "caption": "朝日が差し込む直売所の棚に、つややかに焼き上がった丸パンや食パンがずらりと並びます。",
+      "src": "assets/spots/daiichipan_if_outlet/item_fresh_baked_rolls.jpg",
+      "based_on": "https://www.daiichipan.co.jp/ (公式写真 magokoro01.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
+  ],
   "connections": [
     {
       "spot_id": "station_ogawa_shinkodaira_ome",
@@ -52,7 +78,9 @@
   ],
   "next_research_leads": [
     "第一屋製パン公式IR・ニュースでの小平工場関連トピックや年末年始の稼働・直売所スケジュール",
-    "冬〜春の季節限定パン商品や地域連携イベントの有無"
+    "冬〜春の季節限定パン商品や地域連携イベントの有無",
+    "年末〜年始（12月末〜1月初旬）の工場直売所イフの営業予定や初売り情報",
+    "1月以降の冬〜春限定パンや能登復興応援商品など地域・社会貢献企画の続報"
   ],
   "location": {
     "lat": 35.734818,
@@ -106,26 +134,40 @@
           "url": "https://www.daiichipan.co.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平工場と直売所イフの街並み",
-      "caption": "白い工場棟と黄色い外観の直売所ベーカリーアウトレット イフが並ぶ、新小平エリアの朝の風景。",
-      "src": "assets/spots/daiichipan_if_outlet/hero.jpg",
-      "based_on": "https://www.daiichipan.co.jp/ (Wikimedia Commons / 工場外観参照)",
-      "added_at": "2026-12-08"
     },
     {
-      "id": "item_fresh_baked_rolls",
-      "kind": "item",
-      "title": "焼きたてロールパンの並ぶ棚",
-      "caption": "朝日が差し込む直売所の棚に、つややかに焼き上がった丸パンや食パンがずらりと並びます。",
-      "src": "assets/spots/daiichipan_if_outlet/item_fresh_baked_rolls.jpg",
-      "based_on": "https://www.daiichipan.co.jp/ (公式写真 magokoro01.jpg 参照)",
-      "added_at": "2026-12-08"
+      "researched_at": "2026-12-08",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "12/1より定番ポケモンパン6品刷新＆12/25まで「アップルリング」等クリスマス限定パッケージ出荷中",
+      "discoveries": [
+        "第一屋製パン（本社・小平工場：小平市小川東町3-6-1）の公式ニュースにて、2026年12月1日（火）より定番ポケモンパン6品（ミニ蒸しケーキ3種、クロワッサン2種、チョコサンド）のパッケージをリニューアル発売したことを発表（11月30日付）。",
+        "あわせて12月1日（火）〜25日（金）店舗納品分まで、1982年発売のロングセラー『アップルリング』シリーズや『オールドファッションドーナツ』シリーズ計6品をクリスマスデザインパッケージで出荷している（11月25日付）。",
+        "敷地内の直売所『ベーカリーアウトレット・イフ』は個別公式Webページを持たないため、年末年始の臨時休業や営業時間は現地掲示と売切れ状況に留意が必要。"
+      ],
+      "seasonal_note": "クリスマスまでの期間限定パッケージが店頭を彩る12月。ちぎって分け合える大きなアップルリングは冬の家族団らんにぴったり。",
+      "disaster_tie_in": "食品ロスを減らす工場直売の工夫とともに、家庭では普段食べるパンや日持ちする食品を少しずつ多めに買って循環させる「ローリングストック」を意識すると安心です。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-08",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "第一屋製パン公式サイト（daiichipan.co.jp）の2026年11月25日付・11月30日付プレスリリースを直接確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "ポケモンパン6品のパッケージを12月1日（火）よりリニューアル！ | 第一パン",
+          "url": "https://www.daiichipan.co.jp/news/11327/"
+        },
+        {
+          "title": "クリスマスデザインの期間限定パッケージが登場！「アップルリング」など6品 | 第一パン",
+          "url": "https://www.daiichipan.co.jp/news/11498/"
+        },
+        {
+          "title": "第一パン | 第一屋製パン公式サイト",
+          "url": "https://www.daiichipan.co.jp/"
+        }
+      ]
     }
   ]
 }

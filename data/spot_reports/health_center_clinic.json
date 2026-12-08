@@ -4,13 +4,14 @@
   "category": "public_institution",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "小平市医師会公式（kodaira-mediasso.jp）および小平市公式を再確認。2026年5月11日からの電話予約廃止・直接来所方式、現金払いのみ、休日昼間（9:00〜16:45）および準夜（19:15〜22:15／12/29〜1/3夜間は18:15〜）の診療体制に変更なし。",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "小平市医師会公式ガイドおよび小平市公式ページを再確認。2026年5月11日以降の直接来所方式・現金払いのみ、年末年始（12/29〜1/3）の昼間受付（9:00〜16:45）＆夜間受付（18:15〜22:15・診療18:30〜22:30）に変更なし。予約制再導入等の告知は現時点でなし。",
   "operating_status": "open",
   "operating_status_note": "応急診療所（内科・小児科）は2026年5月11日より電話予約制を廃止し直接来所方式へ変更。休日昼間受付9:00〜16:45、準夜（毎日）受付19:15〜22:15（12/29〜1/3夜間は18:15〜）。現金払いのみ。",
   "official_urls": [
     "https://www.kodaira-mediasso.jp/",
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://www.kodaira-mediasso.jp/pages/227/"
   ],
   "curated_highlights": [
     "2026年（令和8年）5月11日より事前電話予約制を廃止し、受付時間内に「直接来所」して受診する運用へ変更された",

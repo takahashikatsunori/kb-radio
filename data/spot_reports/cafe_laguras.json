@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-12-03",
-  "last_check_note": "Cafe LAGURAS公式サイトを再確認。営業時間10:30〜16:00、定休日 水曜・木曜（祝日は営業）、小平市美園町1-24-14 ヴァンベール1F（TEL 042-344-7199）に変更なし。",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "公式サイト（cafelaguras.jp）を再確認。営業時間10:30〜16:00、定休日：水曜・木曜（祝日の場合は営業）、小平市美園町1-24-14 ヴァンベール1F、銀座カフェパウリスタ仕入の無農薬・有機コーヒーや自家製ケーキ提供に変更なし。",
   "operating_status": "open",
   "operating_status_note": "営業中（10:30〜16:00／水曜・木曜定休※祝日営業）",
   "official_urls": [
@@ -33,6 +33,26 @@
     ],
     "editor_note": "グリーンロードを歩きながらワンちゃん連れでほっと一息つける場所。お出かけ前は公式Instagramやホームページで臨時営業変更がないか確認すると完璧です。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "Cafe LAGURAS（カフェ・ラグラス）",
+      "caption": "小平グリーンロード沿い、あじさい公園隣に佇む1階の自然派カフェと花に囲まれたテラス席",
+      "src": "assets/spots/cafe_laguras/hero.jpg",
+      "based_on": "https://www.cafelaguras.jp/ (access1.jpg, garden_bg.jpg)",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "menu_lunch",
+      "kind": "menu",
+      "title": "週替わりラグラスランチと有機珈琲",
+      "caption": "地元小平産の新鮮野菜や生活クラブ生協の食材を使った、緑道テラスで味わう手作りランチ",
+      "src": "assets/spots/cafe_laguras/menu_lunch.jpg",
+      "based_on": "https://www.cafelaguras.jp/ (slide3.jpg)",
+      "added_at": "2026-12-04"
+    }
+  ],
   "connections": [
     {
       "spot_id": "book_kusabune_antosu",
@@ -48,6 +68,11 @@
       "spot_id": "nobidome_josui_walk",
       "relation": "緑道ウォーク連携",
       "note": "グリーンロード・用水路沿い散歩のほっとできるカフェ休憩点"
+    },
+    {
+      "spot_id": "ajisai_park",
+      "relation": "すぐ隣の緑の公園",
+      "note": "お店のすぐ隣が小川用水の流れるあじさい公園。散策とカフェをセットで楽しめる"
     }
   ],
   "next_research_leads": [
@@ -105,26 +130,6 @@
           "url": "https://www.cafelaguras.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "Cafe LAGURAS（カフェ・ラグラス）",
-      "caption": "小平グリーンロード沿い、あじさい公園隣に佇む1階の自然派カフェと花に囲まれたテラス席",
-      "src": "assets/spots/cafe_laguras/hero.jpg",
-      "based_on": "https://www.cafelaguras.jp/ (access1.jpg, garden_bg.jpg)",
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "menu_lunch",
-      "kind": "menu",
-      "title": "週替わりラグラスランチと有機珈琲",
-      "caption": "地元小平産の新鮮野菜や生活クラブ生協の食材を使った、緑道テラスで味わう手作りランチ",
-      "src": "assets/spots/cafe_laguras/menu_lunch.jpg",
-      "based_on": "https://www.cafelaguras.jp/ (slide3.jpg)",
-      "added_at": "2026-12-04"
     }
   ]
 }

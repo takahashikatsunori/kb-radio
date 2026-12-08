@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-04",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "12月限定「国産和栗のマロンケーキ」開始＆12/21〜23「小さな和飾りワークショップ」開催発表",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "公式HP（hanakoganeicafe.info）を再確認。営業時間10:00〜16:00（月・火・水定休※月祝営業）、12月限定「国産和栗のマロンケーキ」および12/21〜23「小さな和飾りワークショップ」案内から新規変更なし。",
   "operating_status": "open",
   "operating_status_note": "営業時間10:00〜16:00、定休日：月・火・水（月曜祝日の場合は営業／テラス席ペット同伴可）。12月より期間限定「国産和栗のマロンケーキ」開始、12/21〜23にお正月飾りワークショップ開催予定。",
   "official_urls": [
@@ -38,6 +38,26 @@
     ],
     "editor_note": "月・火・水が定休（月曜祝日は営業）で10〜16時の日中営業なので、公式HPやInstagramで月の営業カレンダーを確認してから散歩に組み込むのがおすすめです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "グリーンロード沿いのアーチ窓カフェとテラス",
+      "caption": "吹き抜けの大きなアーチ窓と赤いパラソルのウッドテラスが迎える、花小金井の一軒家カフェ。",
+      "src": "assets/spots/cafe_oishii_jikan/hero.jpg",
+      "based_on": "https://hanakoganeicafe.info/ (公式写真 gaikan.jpg / terrace.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "menu_marron_cake_flowers",
+      "kind": "menu",
+      "title": "国産和栗のケーキとドライフラワーの店内",
+      "caption": "アーチ窓から緑を望むテーブルに並ぶ国産和栗のケーキと珈琲、壁を彩るドライフラワー。",
+      "src": "assets/spots/cafe_oishii_jikan/menu_marron_cake_flowers.jpg",
+      "based_on": "https://hanakoganeicafe.info/ (公式写真 marron_cake.png / seki1.jpg / dried.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_green_road",
@@ -145,26 +165,6 @@
           "url": "https://hanakoganeicafe.info/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "グリーンロード沿いのアーチ窓カフェとテラス",
-      "caption": "吹き抜けの大きなアーチ窓と赤いパラソルのウッドテラスが迎える、花小金井の一軒家カフェ。",
-      "src": "assets/spots/cafe_oishii_jikan/hero.jpg",
-      "based_on": "https://hanakoganeicafe.info/ (公式写真 gaikan.jpg / terrace.jpg 参照)",
-      "added_at": "2026-12-08"
-    },
-    {
-      "id": "menu_marron_cake_flowers",
-      "kind": "menu",
-      "title": "国産和栗のケーキとドライフラワーの店内",
-      "caption": "アーチ窓から緑を望むテーブルに並ぶ国産和栗のケーキと珈琲、壁を彩るドライフラワー。",
-      "src": "assets/spots/cafe_oishii_jikan/menu_marron_cake_flowers.jpg",
-      "based_on": "https://hanakoganeicafe.info/ (公式写真 marron_cake.png / seki1.jpg / dried.jpg 参照)",
-      "added_at": "2026-12-08"
     }
   ]
 }

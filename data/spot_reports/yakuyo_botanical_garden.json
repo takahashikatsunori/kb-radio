@@ -4,13 +4,14 @@
   "category": "museum_garden",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-03",
-  "last_checked_at": "2026-12-03",
-  "last_check_note": "2026年12月休園カレンダー（月曜＆12/29〜1/3）と『草星舎』物販終了（令和8年3月〜）の最新案内を確認",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "東京都健康安全研究センター（TMIPH）公式ページと東京生薬協会の季節の花案内を再確認。開園時間9:00〜16:00（10〜3月）、休園日（毎週月曜および12/29〜1/3）、『草星舎』物販終了に変更なし。12月の園内ではヤブコウジ・マンリョウの実、12月中旬以降のロウバイ、冷え込む朝にはシモバシラの氷柱（午前10時頃まで）などの冬の見どころが確認できる。",
   "operating_status": "open",
   "operating_status_note": "10月〜3月は9:00〜16:00開園（入園無料）。2026年12月の休園日は12/7・14・21・28（月）および年末年始12/29〜1/3。園内『草星舎』の物品販売は2026年3月以降終了。",
   "official_urls": [
     "https://www.tmiph.metro.tokyo.lg.jp/lb_iyaku/plant/",
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://www.tokyo-shoyaku.com/ohana.php?ss=vz"
   ],
   "curated_highlights": [
     "東京都健康安全研究センターが運営する入園無料の都立植物園で、小平市中島町21-1（東大和市駅近く）に所在",

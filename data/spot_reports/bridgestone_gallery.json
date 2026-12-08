@@ -3,28 +3,37 @@
   "spot_name": "Bridgestone Innovation Gallery（ブリヂストン技術センター）",
   "category": "company_factory",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-12-03",
-  "last_check_note": "Bridgestone Innovation Gallery公式HP（来館案内・Events & Topics）を再確認。月〜土 10:00〜16:00（最終入館15:30）・入館無料・個人予約不要・日祝休館の通常開館から変更なし（年末年始営業のお知らせ掲載確認）。",
+  "last_researched_at": "2026-12-08",
+  "last_checked_at": "2026-12-08",
+  "last_check_note": "年末年始は12/25〜1/5休館・12/21は館内改装工事を実施｜企画展「Formula E展」開催中",
   "operating_status": "open",
-  "operating_status_note": "通常開館中（月〜土 10:00〜16:00・入館15:30まで／日祝・年末年始等休館・個人予約不要・無料）",
+  "operating_status_note": "通常開館（月〜土 10:00〜16:00・最終入館15:30／入館無料・個人予約不要／日祝休館）。公式発表により12月21日（月）は館内改装工事実施、年末年始は2026年12月25日（金）〜2027年1月5日（火）まで休館。",
   "official_urls": [
     "https://www.bridgestone.co.jp/",
     "https://www.bridgestone.co.jp/corporate/innovation_gallery/information/",
-    "https://www.bridgestone.co.jp/corporate/innovation_gallery/events/index.html"
+    "https://www.bridgestone.co.jp/corporate/innovation_gallery/events/index.html",
+    "https://www.bridgestone.co.jp/corporate/innovation_gallery/",
+    "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006194/",
+    "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006193/",
+    "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006167/"
   ],
   "curated_highlights": [
     "小川東町3-1-1で無料・個人予約不要で入館できるブリヂストンの企業ミュージアム",
-    "巨大タイヤ展示や建物を地震から守る『免震ゴム』技術の展示が見どころ"
+    "巨大タイヤ展示や建物を地震から守る『免震ゴム』技術の展示が見どころ",
+    "2026年12月1日付公式告知で、年末年始休館は2026年12月25日（金）〜2027年1月5日（火）に決定",
+    "2026年12月21日（月）は館内改装工事（一部見学不可エリアや騒音・臭いの可能性あり）を実施",
+    "企画展「Formula E展」を開催中（実物大レースカーパネルやタイヤ実物展示、クイズ等）"
   ],
   "story_angles": [
     "小平の技術が全国の建物・橋の地震対策を支える『免震構造』の仕組み",
-    "冬場の路面状況とタイヤ空気圧・溝点検など日常の交通安全"
+    "冬場の路面状況とタイヤ空気圧・溝点検など日常の交通安全",
+    "小平発の免震ゴム技術と次世代EVモータースポーツ展示",
+    "12月21日の改装工事日・12/25〜1/5の年末年始休館を踏まえた冬休み来館ガイド"
   ],
   "special_feature_potential": {
     "ready": true,
-    "theme_idea": "小平から世界へ！Bridgestone Innovation Galleryで学ぶ『免震ゴム』と地震防災特集",
-    "reason": "月曜テーマ（地震・建築・地盤）との相性が抜群で、小平の技術拠点と免震の仕組みを深く接続できる。"
+    "theme_idea": "小川東町のものづくり・免震防災技術と冬休み見学スポット",
+    "reason": "Formula E展や改装工事・年末年始休館など最新トピックが揃い、防災（免震ゴム・冬タイヤ安全）と直結するため"
   },
   "editorial_essay": {
     "lead": "小川東町の技術センターに併設された無料ミュージアム。巨大タイヤの迫力と、建物を地震から守る『免震ゴム』の世界基準技術を学べます。",
@@ -69,11 +78,18 @@
       "spot_id": "book_kusabune_antosu",
       "relation": "小川・新小平エリア",
       "note": "小川駅〜新小平駅を結ぶ休日知的好奇心さんぽルート"
+    },
+    {
+      "spot_id": "daiichipan_if_outlet",
+      "relation": "小川東町3丁目おとなり企業",
+      "note": "同じ小川東町3丁目に隣接する第一屋製パン小平工場とともに小平の産業拠点エリアを形成"
     }
   ],
   "next_research_leads": [
     "2026年末〜2027年始の特別休館カレンダーおよび土曜日開館日の変更有無",
-    "免震ゴム・次世代タイヤ展示の特別企画やワークショップ開催情報"
+    "免震ゴム・次世代タイヤ展示の特別企画やワークショップ開催情報",
+    "12月21日（月）の改装工事後の展示エリア変化と年始1月6日（水）開館後の新企画",
+    "「Formula E展」の展示期間終了予定（2027年2月末頃）と次の春企画展情報"
   ],
   "location": {
     "lat": 35.737872,
@@ -124,6 +140,40 @@
         {
           "title": "株式会社ブリヂストン 公式ホームページ（Bridgestone Innovation Gallery）",
           "url": "https://www.bridgestone.co.jp/corporate/innovation_gallery/information/"
+        }
+      ]
+    },
+    {
+      "researched_at": "2026-12-08",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "年末年始は12/25〜1/5休館・12/21は館内改装工事を実施｜企画展「Formula E展」開催中",
+      "discoveries": [
+        "公式HPの2026年12月1日付『年末年始営業のお知らせ』にて、2026年12月25日（金）〜2027年1月5日（火）を年末年始休館とすることが発表された。",
+        "同じく2026年11月27日付『改装工事のお知らせ』にて、12月21日（月）に館内の改装工事を実施し、一部見学不可エリアや騒音・臭いが発生する場合があると案内されている。",
+        "2026年10月16日からは企画展『Formula E展』が開催されており、実物大レースカーパネルや解説クイズ、実際に使用されるタイヤの実物展示を通じてEVレースとタイヤ技術を学べる（入館無料・個人予約不要）。"
+      ],
+      "seasonal_note": "年内の通常見学は12月24日（木）まで（12月21日は工事による一部制限あり）。冬休みのお出かけ計画は1月6日（水）以降の日程も含めてチェックしたい。",
+      "disaster_tie_in": "建物の揺れを抑える「免震ゴム」の実物展示は、地震大国で暮らす私たちの防災の原点。冬の冷え込みに伴うタイヤの空気圧や路面凍結への備えもあわせて確認しておきたい。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-08",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "ブリヂストン公式サイト内の告知ページ（006194年末年始営業・006193改装工事・006167 Formula E展）と告知画像を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "年末年始営業のお知らせ | Bridgestone Innovation Gallery",
+          "url": "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006194/"
+        },
+        {
+          "title": "改装工事のお知らせ | Bridgestone Innovation Gallery",
+          "url": "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006193/"
+        },
+        {
+          "title": "（企画展）Formula E展 | Bridgestone Innovation Gallery",
+          "url": "https://www.bridgestone.co.jp/corporate/innovation_gallery/events_topics/006167/"
         }
       ]
     }
