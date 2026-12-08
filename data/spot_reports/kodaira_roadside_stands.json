@@ -118,5 +118,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平の庭先農産物直売所",
+      "caption": "住宅街や畑のわきに並ぶ木造の庭先直売所と採れたて野菜",
+      "src": "assets/spots/kodaira_roadside_stands/hero.jpg",
+      "based_on": "Wikimedia Commons File:Mujinhanbaijo.jpg",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_tokyo_udo",
+      "kind": "item",
+      "title": "小平特産の東京うどと冬野菜",
+      "caption": "軟白栽培の真っ白な東京うどや採れたての冬野菜の詰め合わせ",
+      "src": "assets/spots/kodaira_roadside_stands/item_tokyo_udo.jpg",
+      "based_on": "Wikimedia Commons File:Japanese tokyo udo 2015.jpg",
+      "added_at": "2026-12-09"
+    }
   ]
 }

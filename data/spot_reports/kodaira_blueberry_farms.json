@@ -122,5 +122,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平ブルーベリー観光農園の畑",
+      "caption": "雑木林の緑に囲まれた小平市内のブルーベリー摘み取り農園風景",
+      "src": "assets/spots/kodaira_blueberry_farms/hero.jpg",
+      "based_on": "Wikimedia Commons File:Blueberry farm in michigan.jpg",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_blueberry_harvest",
+      "kind": "item",
+      "title": "摘みたての小平ブルーベリーとジャム",
+      "caption": "枝に実る瑞々しいブルーベリーと器いっぱいの収穫の恵み・手作りジャム",
+      "src": "assets/spots/kodaira_blueberry_farms/item_blueberry_harvest.jpg",
+      "based_on": "Wikimedia Commons File:Vaccinium corymbosum Beeren.jpg / File:Dish of blueberries.jpg",
+      "added_at": "2026-12-09"
+    }
   ]
 }

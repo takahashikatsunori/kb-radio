@@ -162,5 +162,16 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "学園西町地域センター（KIFA拠点）",
+      "caption": "3階に小平市国際交流協会（KIFA）の事務局がある学園西町地域センター",
+      "src": "assets/spots/kifa_kodaira_intl/hero.jpg",
+      "based_on": "小平市公式 学園西町地域センター施設写真 (00746_01.jpg)",
+      "added_at": "2026-12-09"
+    }
   ]
 }

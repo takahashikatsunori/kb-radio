@@ -155,6 +155,15 @@
       "src": "assets/spots/pet_forest_kodaira/hero.jpg",
       "based_on": "ペットフォレスト公式ページ（小平店写真 shop_interior_or_ext.jpg）を参照",
       "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_exterior",
+      "kind": "feature",
+      "title": "FLAT小平1Fの店舗外観",
+      "caption": "小川東町3丁目の生活施設「FLAT小平」1階に入る総合ペットショップ外観",
+      "src": "assets/spots/pet_forest_kodaira/feature_exterior.jpg",
+      "based_on": "ペットフォレスト 小平店 施設外観写真 (flat_kodaira_ichiken.jpg)",
+      "added_at": "2026-12-09"
     }
   ]
 }

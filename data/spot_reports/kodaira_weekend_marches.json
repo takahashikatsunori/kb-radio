@@ -205,5 +205,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市立中央公園の週末マルシェ",
+      "caption": "ケヤキ並木と石垣の園内にテントが並ぶ季節の地域マルシェ",
+      "src": "assets/spots/kodaira_weekend_marches/hero.jpg",
+      "based_on": "小平市公式 小平市立中央公園施設写真 (01127_01.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_star_procession",
+      "kind": "feature",
+      "title": "ウクライナのクリスマス・星の行列",
+      "caption": "手作りの星を掲げて冬の中央公園を歩く多文化交流の夜のひとコマ",
+      "src": "assets/spots/kodaira_weekend_marches/feature_star_procession.jpg",
+      "based_on": "NPO法人ウクライナ文化センター 公式イベント写真 (ukraine_xmas.png)",
+      "added_at": "2026-12-09"
+    }
   ]
 }
