@@ -53,6 +53,15 @@
       "src": "assets/spots/asupia_citizen_center/hero.jpg",
       "based_on": "小川パレット公式サイト館内・外観写真（ogawa-palette.jp）",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_ogawa_palette",
+      "kind": "feature",
+      "title": "小川駅西口駅前の新拠点「小川パレット」外観",
+      "caption": "2026年11月1日に移転オープンした小平市民活動支援センター「あすぴあ」が入る小川パレット。ガラス張りの明るい低層フロアの4・5階に相談窓口や交流スペースが整い、駅徒歩1分のアクセスの良さで地域の活動をつなぎます。",
+      "src": "assets/spots/asupia_citizen_center/feature_ogawa_palette.jpg",
+      "based_on": "小川パレット公式ページ（施設外観写真 exterior.jpg）を参照",
+      "added_at": "2026-12-09"
     }
   ],
   "connections": [

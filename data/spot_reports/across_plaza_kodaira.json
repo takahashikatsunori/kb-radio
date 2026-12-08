@@ -43,6 +43,15 @@
       "src": "assets/spots/across_plaza_kodaira/hero.jpg",
       "based_on": "https://acrossplaza.jp/facility/kodaira.html (kodaira_20260904.jpg)",
       "added_at": "2026-12-07"
+    },
+    {
+      "id": "feature_shopping_arcade",
+      "kind": "feature",
+      "title": "地域の暮らしを支える1階アプローチと買い物風景",
+      "caption": "自転車置き場や屋上駐車場スロープの脇を通り、植え込みに囲まれた歩行者アプローチの先にはロピアやサンドラッグ、Seriaなどが集います。買い物かごやカートが並ぶ1階軒先から2階テラスまで、日々の買い出しと防災備蓄の点検に頼れる空間です。",
+      "src": "assets/spots/across_plaza_kodaira/feature_shopping_arcade.jpg",
+      "based_on": "Wikimedia Commons（アクロスプラザ小平 commons_plaza.jpg）を参照",
+      "added_at": "2026-12-09"
     }
   ],
   "connections": [

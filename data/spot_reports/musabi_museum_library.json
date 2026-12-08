@@ -47,6 +47,15 @@
       "src": "assets/spots/musabi_museum_library/hero.jpg",
       "based_on": "https://mauml.musabi.ac.jp/about/ (about_library.jpg)",
       "added_at": "2026-12-07"
+    },
+    {
+      "id": "feature_museum_facade",
+      "kind": "feature",
+      "title": "光と緑を映し込む美術館棟のガラスファサード",
+      "caption": "木型枠の縦リブが並ぶ外観の中央に、二層吹き抜けの大きなガラス面が開かれた美術館棟。キャンパスの空や雑木林をやわらかく映し込み、建築家・藤本壮介氏の設計空間へ来館者を静かに迎え入れます。",
+      "src": "assets/spots/musabi_museum_library/feature_museum_facade.jpg",
+      "based_on": "武蔵野美術大学 美術館・図書館公式ページ（美術館棟外観 ext_museum.jpg）を参照",
+      "added_at": "2026-12-09"
     }
   ],
   "connections": [

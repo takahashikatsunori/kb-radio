@@ -47,6 +47,15 @@
       "src": "assets/spots/suzuki_iseki_museum/hero.jpg",
       "based_on": "Wikimedia Commons (museum_commons.jpg) + 小平市公式HP (exterior_city.jpg)",
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "feature_exhibit",
+      "kind": "feature",
+      "title": "旧石器時代の石器と関東ローム層が語る展示室",
+      "caption": "臙脂色の布幕の前に並ぶガラスケースには、約3万8千年前から1万6千年前の旧石器時代の石器や発掘区ごとの分布図が丁寧に展示されています。右手前には地層の剥ぎ取り標本や砂層展示もあり、武蔵野台地と石神井川源流の暮らしの記憶を静かに伝えます。",
+      "src": "assets/spots/suzuki_iseki_museum/feature_exhibit.jpg",
+      "based_on": "小平市公式ページ（鈴木遺跡資料館展示室写真 exhibit_city.jpg）を参照",
+      "added_at": "2026-12-09"
     }
   ],
   "connections": [

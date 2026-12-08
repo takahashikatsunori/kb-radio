@@ -113,5 +113,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "緑の並木が迎えるイオン小平（フードスタイル小平店）",
+      "caption": "40年以上にわたり小川東町の暮らしを支えてきたイオン小平。2026年11月に「フードスタイル小平店」として刷新オープンし、並木と生け垣に囲まれたレンガ敷きのアプローチが日々の食料品やローリングストックの買い出しを迎えます。",
+      "src": "assets/spots/aeon_kodaira/hero.jpg",
+      "based_on": "Wikimedia Commons（イオンフードスタイル小平店外観 exterior_commons.jpg）を参照",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_domdom",
+      "kind": "feature",
+      "title": "1階に復活したドムドムハンバーガー イオン小平店",
+      "caption": "2026年12月5日に1階でリニューアル復活したドムドムハンバーガー。赤いタイル柱やどむぞうくんのモチーフ、木製テーブルと赤い椅子が並ぶ明るい38席のイートイン空間で、お買い物の合間にほっと一息つけます。",
+      "src": "assets/spots/aeon_kodaira/feature_domdom.jpg",
+      "based_on": "ドムドムハンバーガー公式新店情報（domdom_shop_01.jpg / domdom_shop_02.jpg）を参照",
+      "added_at": "2026-12-09"
+    }
   ]
 }

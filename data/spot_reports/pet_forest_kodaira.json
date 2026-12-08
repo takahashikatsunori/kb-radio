@@ -145,5 +145,16 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ペットとの暮らしと防災を支えるペットフォレスト 小平店",
+      "caption": "小川東町3丁目「FLAT小平」1階に入る総合ペット専門店。肉球モチーフが続く明るい通路の先に、災害時の同行避難にも心強いペットカートやフード・ケア用品がそろい、動物病院も併設しています。",
+      "src": "assets/spots/pet_forest_kodaira/hero.jpg",
+      "based_on": "ペットフォレスト公式ページ（小平店写真 shop_interior_or_ext.jpg）を参照",
+      "added_at": "2026-12-09"
+    }
   ]
 }

@@ -42,6 +42,15 @@
       "src": "assets/spots/ogawadera_temple/hero.jpg",
       "based_on": "Wikimedia Commons 小川寺写真（File:Shosenji-4.jpg, CC BY-SA 4.0）",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_bell_tower",
+      "kind": "feature",
+      "title": "境内に佇む小川寺の鐘楼と市指定有形文化財の梵鐘",
+      "caption": "山門をくぐり石畳を進んだ境内に建つ木造の鐘楼。貞享3年（1686年）鋳造の小平市指定有形文化財「小川寺梵鐘」が吊るされ、苔むした石仏と緑の木立に囲まれて開拓以来の歴史を静かに伝えます。",
+      "src": "assets/spots/ogawadera_temple/feature_bell_tower.jpg",
+      "based_on": "Wikimedia Commons（小川寺鐘楼写真 shosenji_5.jpg）を参照",
+      "added_at": "2026-12-09"
     }
   ],
   "connections": [
