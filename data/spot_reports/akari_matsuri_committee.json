@@ -4,14 +4,15 @@
   "category": "community_circle",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "小平市公式・こだいら観光まちづくり協会を再確認。2026年8月1日（第21回）開催後の次回準備期であり、冬期の新規発表・変更なし。",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "小平市・観光協会・小平ふるさと村公式を再確認。夏季行事「灯りまつり」は2027年夏に向けた準備期で変化なし。なお主要会場の小平ふるさと村では12月12日もちつき体験、12月16日〜1月11日郷土かるた展示、12月27日〜1月5日年末年始休園が案内されている。",
   "operating_status": "seasonal",
   "operating_status_note": "夏季限定の市民行事「第21回 小平グリーンロード灯りまつり」は2026年8月1日（土）18:30〜20:30に全16会場で無事開催終了。現在は実行委員会・連携団体が次年度や地域行事に向けて活動。",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/",
     "https://kodaira-tourism.com/",
-    "https://kodaira-furusatomura.jp/"
+    "https://kodaira-furusatomura.jp/",
+    "http://kodaira-furusatomura.jp/detail/z00185.html"
   ],
   "curated_highlights": [
     "2026年8月1日（土）に「第21回 小平グリーンロード灯りまつり」が開催され、小平駅周辺・中央公園・ふるさと村・あじさい公園・熊野宮・ガスミュージアムなど全16会場が手作り灯ろうで照らされた",
@@ -35,6 +36,26 @@
     ],
     "editor_note": "2026年は16会場もの広がりを見せてくれた灯りまつり。来年の第22回に向けた準備や、地口行灯づくりのワークショップ情報も春頃から追いかけたいですね。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "夕暮れの小平中央公園を照らす手作り灯ろうの小径",
+      "caption": "夏の夕暮れ、中央公園やグリーンロード沿いに市民手づくりの温かな和紙灯ろうが連なり、まちの夜をやさしく包み込む灯りまつりの情景。",
+      "src": "assets/spots/akari_matsuri_committee/hero.jpg",
+      "based_on": "Wikimedia Commons (Kodaira-Chuo-Koen.jpg, Mishimajuku-jikuchiandon_2013.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_handmade_lanterns",
+      "kind": "item",
+      "title": "竹竿に並ぶ手描きイラストの祭り灯ろう",
+      "caption": "会場の一つ・小平ふるさと村の夜に灯る、和紙と木枠の手作り灯ろう。月やフクロウ、富士山、金魚などの絵柄がほのかに浮かびます。",
+      "src": "assets/spots/akari_matsuri_committee/item_handmade_lanterns.jpg",
+      "based_on": "Wikimedia Commons (Mishimajuku-jikuchiandon_2013.jpg)",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_green_road",
@@ -115,26 +136,6 @@
           "url": "https://kodaira-furusatomura.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "夕暮れの小平中央公園を照らす手作り灯ろうの小径",
-      "caption": "夏の夕暮れ、中央公園やグリーンロード沿いに市民手づくりの温かな和紙灯ろうが連なり、まちの夜をやさしく包み込む灯りまつりの情景。",
-      "src": "assets/spots/akari_matsuri_committee/hero.jpg",
-      "based_on": "Wikimedia Commons (Kodaira-Chuo-Koen.jpg, Mishimajuku-jikuchiandon_2013.jpg)",
-      "added_at": "2026-12-09"
-    },
-    {
-      "id": "item_handmade_lanterns",
-      "kind": "item",
-      "title": "竹竿に並ぶ手描きイラストの祭り灯ろう",
-      "caption": "会場の一つ・小平ふるさと村の夜に灯る、和紙と木枠の手作り灯ろう。月やフクロウ、富士山、金魚などの絵柄がほのかに浮かびます。",
-      "src": "assets/spots/akari_matsuri_committee/item_handmade_lanterns.jpg",
-      "based_on": "Wikimedia Commons (Mishimajuku-jikuchiandon_2013.jpg)",
-      "added_at": "2026-12-09"
     }
   ]
 }

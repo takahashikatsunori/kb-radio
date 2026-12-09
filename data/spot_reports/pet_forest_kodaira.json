@@ -4,8 +4,8 @@
   "category": "pet_book_zakka",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-04",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "2027年1月1日・2日の年末年始店休（1月3日より通常営業）を12月3日付公式発表で確認",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "ペットフォレスト公式サイトを再確認。小平店（10:00〜20:00）および12月3日付の2027年1月1日・2日店休（美容室等含む年末年始案内）に変更なし。12月31日時短や併設アニホック小平病院の個別案内は引き続き確認対象。",
   "operating_status": "open",
   "operating_status_note": "店舗10:00〜20:00（トリミング・ホテル10:00〜18:00、生体販売11:00〜19:00／不定休）。年末年始は全店共通で2027年1月1日（金・祝）・1月2日（土）が店休日、1月3日（日）より通常営業。館内併設アニホック動物医療センター小平病院は通常10:00〜19:00・木曜休診。",
   "official_urls": [
@@ -37,6 +37,26 @@
     ],
     "editor_note": "外部まとめサイトの一部で古い短縮時間（平日11〜19時）が載っている例がありましたが、ペットフォレスト公式サイト（10:00〜20:00）を一次情報として採用しました。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ペットとの暮らしと防災を支えるペットフォレスト 小平店",
+      "caption": "小川東町3丁目「FLAT小平」1階に入る総合ペット専門店。肉球モチーフが続く明るい通路の先に、災害時の同行避難にも心強いペットカートやフード・ケア用品がそろい、動物病院も併設しています。",
+      "src": "assets/spots/pet_forest_kodaira/hero.jpg",
+      "based_on": "ペットフォレスト公式ページ（小平店写真 shop_interior_or_ext.jpg）を参照",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_exterior",
+      "kind": "feature",
+      "title": "FLAT小平1Fの店舗外観",
+      "caption": "小川東町3丁目の生活施設「FLAT小平」1階に入る総合ペットショップ外観",
+      "src": "assets/spots/pet_forest_kodaira/feature_exterior.jpg",
+      "based_on": "ペットフォレスト 小平店 施設外観写真 (flat_kodaira_ichiken.jpg)",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "daiichipan_if_outlet",
@@ -144,26 +164,6 @@
           "url": "https://petforest.co.jp/shop/kodaira/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "ペットとの暮らしと防災を支えるペットフォレスト 小平店",
-      "caption": "小川東町3丁目「FLAT小平」1階に入る総合ペット専門店。肉球モチーフが続く明るい通路の先に、災害時の同行避難にも心強いペットカートやフード・ケア用品がそろい、動物病院も併設しています。",
-      "src": "assets/spots/pet_forest_kodaira/hero.jpg",
-      "based_on": "ペットフォレスト公式ページ（小平店写真 shop_interior_or_ext.jpg）を参照",
-      "added_at": "2026-12-09"
-    },
-    {
-      "id": "feature_exterior",
-      "kind": "feature",
-      "title": "FLAT小平1Fの店舗外観",
-      "caption": "小川東町3丁目の生活施設「FLAT小平」1階に入る総合ペットショップ外観",
-      "src": "assets/spots/pet_forest_kodaira/feature_exterior.jpg",
-      "based_on": "ペットフォレスト 小平店 施設外観写真 (flat_kodaira_ichiken.jpg)",
-      "added_at": "2026-12-09"
     }
   ]
 }

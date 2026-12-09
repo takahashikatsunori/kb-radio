@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "小平市公式・こだいら観光まちづくり協会情報を再確認。11月14日の「どんどん市」以降、12月の歳末特設催事の追加告知はなく、商店会各店舗は通常営業中（前回から変化なし）。",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "小平市公式・こだいら観光まちづくり協会を再確認。11月14日の「どんどん市」後に新たな特別催事変更はなく、学園坂商店会・南口商店会の各店舗は通常営業継続。",
   "operating_status": "open",
   "operating_status_note": "一橋学園駅南北の商店街各店舗が営業中。学園坂商店会では7月に「学園坂七夕まつり」、11月14日に「どんどん市（ハロウィン変身ストリート）」を実施。南口商店会では8月に「第58回市民ふれあい納涼盆踊り大会」を開催。",
   "official_urls": [
@@ -34,6 +34,26 @@
     ],
     "editor_note": "北口側の「レトロ雑貨 くるみ屋」やこだいら観光まちづくり協会の拠点ともすぐ近く。一橋学園駅周辺の横のつながりを感じられるエリアです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "一橋学園駅北口と学園坂の玄関口",
+      "caption": "円形模様の石畳と開放的な改札が迎える、学園坂商店会へと続く一橋学園駅北口の風景。",
+      "src": "assets/spots/hitotsubashi_gakuenzaka_street/hero.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons north_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_south_gate_street",
+      "kind": "feature",
+      "title": "南口商店会へ続く一橋学園駅南口",
+      "caption": "かまぼこ型の白い屋根と緑の歩道が印象的な、一橋学園南口商店会へと抜ける駅前のたたずまい。",
+      "src": "assets/spots/hitotsubashi_gakuenzaka_street/feature_south_gate_street.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons south_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
+  ],
   "connections": [
     {
       "spot_id": "zakka_kurumiya",
@@ -110,26 +130,6 @@
           "url": "https://kodaira-tourism.com/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "一橋学園駅北口と学園坂の玄関口",
-      "caption": "円形模様の石畳と開放的な改札が迎える、学園坂商店会へと続く一橋学園駅北口の風景。",
-      "src": "assets/spots/hitotsubashi_gakuenzaka_street/hero.jpg",
-      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons north_gate.jpg 参照)",
-      "added_at": "2026-12-08"
-    },
-    {
-      "id": "feature_south_gate_street",
-      "kind": "feature",
-      "title": "南口商店会へ続く一橋学園駅南口",
-      "caption": "かまぼこ型の白い屋根と緑の歩道が印象的な、一橋学園南口商店会へと抜ける駅前のたたずまい。",
-      "src": "assets/spots/hitotsubashi_gakuenzaka_street/feature_south_gate_street.jpg",
-      "based_on": "https://www.city.kodaira.tokyo.jp/ (Wikimedia Commons south_gate.jpg 参照)",
-      "added_at": "2026-12-08"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "category": "community_circle",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-04",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "12月19日「クリスマスマルシェ2026」（小平中央公園）開催＆冬野菜スタンプラリー・まち歩き展開",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "こだいら観光まちづくり協会公式（フラッとNAVI）および小平市公式を再確認。12月19日「クリスマスマルシェ2026」（小平中央公園 10:00〜15:00）等の予定に変更なし。",
   "operating_status": "open",
   "operating_status_note": "こだいら観光まちづくり協会（学園東町1-16-1）および市内公民館サークル群は通常活動中。12月は「ガスミュージアム・クリスマスマルシェ」（12/5）や「クリスマスマルシェ2026」（12/19 小平中央公園）など冬イベントを展開。",
   "official_urls": [
@@ -38,6 +38,26 @@
     ],
     "editor_note": "学園東町のまちづくり協会と市内各所の公民館・あすぴあを結ぶことで、小平の「人のつながりマップ」が見えてきます。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "桜と花だいこんの小平まち巡りガイドツアー",
+      "caption": "市民ボランティアガイドが地図を片手に小平の自然と歴史を案内する、和やかなまち巡りツアーの風景。",
+      "src": "assets/spots/kodaira_guide_circles/hero.jpg",
+      "based_on": "https://kodaira-tourism.com/ (img_slider_2.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_chuo_kominkan",
+      "kind": "feature",
+      "title": "ハナミズキ咲く小平市中央公民館の中庭",
+      "caption": "多様な学習サークルが集う中央公民館の広場。白いハナミズキと木製ベンチの周りで、地域の仲間が和やかに語らいます。",
+      "src": "assets/spots/kodaira_guide_circles/feature_chuo_kominkan.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/kurashi/001/001354.html (att_0000001.jpg)",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "asupia_citizen_center",
@@ -148,26 +168,6 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "桜と花だいこんの小平まち巡りガイドツアー",
-      "caption": "市民ボランティアガイドが地図を片手に小平の自然と歴史を案内する、和やかなまち巡りツアーの風景。",
-      "src": "assets/spots/kodaira_guide_circles/hero.jpg",
-      "based_on": "https://kodaira-tourism.com/ (img_slider_2.jpg)",
-      "added_at": "2026-12-09"
-    },
-    {
-      "id": "feature_chuo_kominkan",
-      "kind": "feature",
-      "title": "ハナミズキ咲く小平市中央公民館の中庭",
-      "caption": "多様な学習サークルが集う中央公民館の広場。白いハナミズキと木製ベンチの周りで、地域の仲間が和やかに語らいます。",
-      "src": "assets/spots/kodaira_guide_circles/feature_chuo_kominkan.jpg",
-      "based_on": "https://www.city.kodaira.tokyo.jp/kurashi/001/001354.html (att_0000001.jpg)",
-      "added_at": "2026-12-09"
     }
   ]
 }

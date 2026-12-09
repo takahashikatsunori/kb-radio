@@ -3,25 +3,32 @@
   "spot_name": "イオン小平（フードスタイル小平店）",
   "category": "shopping",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "イオンフードスタイル公式（aeonfoodstyle.com/stores/d0325/）およびドムドム公式（domdomhamburger.com/topics/7885.html）を再確認。12/1からの朝8:00〜22:00営業移行と、明日12/5(土)のドムドムハンバーガー イオン小平店オープン予定（10:00〜21:00）について前回調査から変更なし。",
+  "last_researched_at": "2026-12-09",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "12/5ドムドムハンバーガー復活オープン確認＆イオン小平公式ショップリストで新テナント陣容を把握",
   "operating_status": "open",
-  "operating_status_note": "2026年11月27日に『フードスタイル小平店』へ転換オープン（11/27〜30は9:00〜22:00、12/1〜は8:00〜22:00）。12月5日には1Fに『ドムドムハンバーガー イオン小平店』（10:00〜21:00）が再オープン予定",
+  "operating_status_note": "フードスタイル小平店（1F）は8:00〜22:00営業（2F専門店街等は10:00〜20:00など店舗により異なる）。11月27日にミスタードーナツ、12月5日に「ドムドムハンバーガー イオン小平店」（1F・10:00〜21:00）がオープンし、12月29日にはケンタッキーフライドチキンもオープン予定。",
   "official_urls": [
     "https://www.aeonfoodstyle.com/stores/d0325/",
     "https://www.domdomhamburger.com/",
     "https://aeonfoodstyle.com/stores/d0325/",
-    "https://domdomhamburger.com/topics/7885.html"
+    "https://domdomhamburger.com/topics/7885.html",
+    "https://www.aeon-cre-solutions.jp/sc/kodaira/",
+    "https://www.aeon-cre-solutions.jp/sc/kodaira/shops/"
   ],
   "curated_highlights": [
     "2026年11月27日(金)、長年親しまれた店舗が新たなスーパー『フードスタイル小平店』として刷新オープン（12月1日以降は8:00〜22:00営業）",
     "2026年12月5日(土)10:00、今年1月末に惜しまれつつ閉店した『ドムドムハンバーガー イオン小平店』が1階にリニューアル復活（38席・10:00〜21:00）",
-    "小川駅・萩山駅からの買い物拠点として日々の食料品・ローリングストック調達を支える"
+    "小川駅・萩山駅からの買い物拠点として日々の食料品・ローリングストック調達を支える",
+    "12月5日に1F「ドムドムハンバーガー イオン小平店」が予定通り再オープンし、どむぞうくんグッズコーナーも新設",
+    "1Fにフードスタイル小平店・ウエルシア・ミスタードーナツ・ドムドム、12月29日にKFCオープン予定、2Fにノジマ・セリア・JINS・パシオス等が揃う生活拠点",
+    "朝8時開店の食品スーパーと100円ショップ・ドラッグストア・衣料品が同居し、ローリングストックや防災小物補充に便利"
   ],
   "story_angles": [
     "リニューアルオープンしたスーパーでの、無理のない食品・日用品ローリングストック術",
-    "約10か月ぶりのドムドム復活など、地域の商業施設の記憶と多世代の交流"
+    "約10か月ぶりのドムドム復活など、地域の商業施設の記憶と多世代の交流",
+    "復活したドムドムハンバーガーとミスタードーナツ、12月末のKFCで活気づく小川東町の商店街・商業拠点",
+    "1Fの食料品・医薬品（ウエルシア）と2Fの100円ショップ（セリア）・家電（ノジマ）を巡る「ワンストップ防災買い出し」"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -36,6 +43,26 @@
     ],
     "editor_note": "11/27転換・12/1朝8時開店化・12/5ドムドム復活と、まさに今小平で一番熱い商業ニュースの現場です。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "緑の並木が迎えるイオン小平（フードスタイル小平店）",
+      "caption": "40年以上にわたり小川東町の暮らしを支えてきたイオン小平。2026年11月に「フードスタイル小平店」として刷新オープンし、並木と生け垣に囲まれたレンガ敷きのアプローチが日々の食料品やローリングストックの買い出しを迎えます。",
+      "src": "assets/spots/aeon_kodaira/hero.jpg",
+      "based_on": "Wikimedia Commons（イオンフードスタイル小平店外観 exterior_commons.jpg）を参照",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_domdom",
+      "kind": "feature",
+      "title": "1階に復活したドムドムハンバーガー イオン小平店",
+      "caption": "2026年12月5日に1階でリニューアル復活したドムドムハンバーガー。赤いタイル柱やどむぞうくんのモチーフ、木製テーブルと赤い椅子が並ぶ明るい38席のイートイン空間で、お買い物の合間にほっと一息つけます。",
+      "src": "assets/spots/aeon_kodaira/feature_domdom.jpg",
+      "based_on": "ドムドムハンバーガー公式新店情報（domdom_shop_01.jpg / domdom_shop_02.jpg）を参照",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "zakka_marche_kodaira",
@@ -55,7 +82,8 @@
   ],
   "next_research_leads": [
     "2026年12月5日(土)『ドムドムハンバーガー イオン小平店』グランドオープン後の状況と12/1以降の朝8時営業定着",
-    "年末年始の特別営業時間案内（フードスタイル小平店公式）"
+    "年末年始の特別営業時間案内（フードスタイル小平店公式）",
+    "12月29日ケンタッキーフライドチキン イオン小平店オープン状況と年末年始特別営業時間"
   ],
   "location": {
     "lat": 35.743347,
@@ -112,26 +140,44 @@
           "url": "https://www.domdomhamburger.com/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "緑の並木が迎えるイオン小平（フードスタイル小平店）",
-      "caption": "40年以上にわたり小川東町の暮らしを支えてきたイオン小平。2026年11月に「フードスタイル小平店」として刷新オープンし、並木と生け垣に囲まれたレンガ敷きのアプローチが日々の食料品やローリングストックの買い出しを迎えます。",
-      "src": "assets/spots/aeon_kodaira/hero.jpg",
-      "based_on": "Wikimedia Commons（イオンフードスタイル小平店外観 exterior_commons.jpg）を参照",
-      "added_at": "2026-12-09"
     },
     {
-      "id": "feature_domdom",
-      "kind": "feature",
-      "title": "1階に復活したドムドムハンバーガー イオン小平店",
-      "caption": "2026年12月5日に1階でリニューアル復活したドムドムハンバーガー。赤いタイル柱やどむぞうくんのモチーフ、木製テーブルと赤い椅子が並ぶ明るい38席のイートイン空間で、お買い物の合間にほっと一息つけます。",
-      "src": "assets/spots/aeon_kodaira/feature_domdom.jpg",
-      "based_on": "ドムドムハンバーガー公式新店情報（domdom_shop_01.jpg / domdom_shop_02.jpg）を参照",
-      "added_at": "2026-12-09"
+      "researched_at": "2026-12-09",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "12/5ドムドムハンバーガー復活オープン確認＆イオン小平公式ショップリストで新テナント陣容を把握",
+      "discoveries": [
+        "イオンCREソリューションズが運営する「イオン小平」公式施設サイトおよびショップリストにて、11月27日の「フードスタイル小平店」転換後の最新テナント一覧を確認（1F：フードスタイル小平店、ウエルシア、ミスタードーナツ（11/27オープン）、ドムドムハンバーガー、ケンタッキーフライドチキン（12/29オープン予定）、チャンスセンター、ラビット21、ランドリーカーサ）。",
+        "2Fにはノジマ、セリア（100円ショップ）、JINS、パシオス、ロベリア、モーリーファンタジー、カーブス、おたからや、シーズン、パソコン教室わかるとできる、ペッピーキッズクラブが入居しており、各店10:00〜20:00を中心に営業中。",
+        "12月5日（土）に1F「ドムドムハンバーガー イオン小平店」が予定通りグランドオープンし、赤と白を基調とした空間とともにマスコット「どむぞうくん」のグッズコーナーも登場した。"
+      ],
+      "seasonal_note": "12月5日のドムドム復活に続き、12月29日のKFCオープンを控えて年末の買い物客で賑わう時期。",
+      "disaster_tie_in": "朝8時から開く食品売場と1Fドラッグストア（ウエルシア）、2Fのセリア・ノジマで、乾電池・モバイルバッテリー・常備薬・非常食を日常買い物のついでに点検できる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-09",
+        "method": "Antigravity search_web 一次情報二段階照合（イオンCREソリューションズ公式・イオンフードスタイル公式・ドムドム公式）",
+        "notes": "aeon-cre-solutions.jp/sc/kodaira/shops/ で1F・2F最新テナント構成と12/29 KFC予定を、domdomhamburger.comおよびPR発表で12/5オープンを確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "イオン小平 施設案内（イオンCREソリューションズ公式）",
+          "url": "https://www.aeon-cre-solutions.jp/sc/kodaira/"
+        },
+        {
+          "title": "イオン小平 ショップリスト（イオンCREソリューションズ公式）",
+          "url": "https://www.aeon-cre-solutions.jp/sc/kodaira/shops/"
+        },
+        {
+          "title": "フードスタイル小平店 店舗案内（イオンフードスタイル公式）",
+          "url": "https://www.aeonfoodstyle.com/stores/d0325/"
+        },
+        {
+          "title": "ドムドムハンバーガー イオン小平店 オープン案内（公式）",
+          "url": "https://domdomhamburger.com/topics/7885.html"
+        }
+      ]
     }
   ]
 }

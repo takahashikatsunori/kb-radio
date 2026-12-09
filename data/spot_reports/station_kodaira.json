@@ -1,0 +1,140 @@
+{
+  "spot_id": "station_kodaira",
+  "spot_name": "小平駅（西武新宿線・拝島線・あじさい通り）",
+  "category": "station",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-09",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "西武新宿線・拝島線「小平駅」公式構内情報＆駅前6商店会「2026冬 ちょいスクラッチ」（12/5〜20）開催中を確認",
+  "operating_status": "open",
+  "operating_status_note": "西武新宿線・拝島線「小平駅」（小平市美園町1-34-1）は始発〜終電で通常運行中。2026年12月5日（土）〜12月20日（日）は駅前6商店会（日本一丸ポスト連合商店会）による「小平駅前 スター☆ライト 2026冬 ちょいスクラッチ！」を開催中。",
+  "official_urls": [
+    "https://www.seiburailway.jp/railway/ekimap/kodaira/",
+    "https://marupost-kodaira.tokyo/",
+    "https://www.scratch2026winter.marupost-kodaira.tokyo/"
+  ],
+  "curated_highlights": [
+    "西武新宿線と拝島線が分岐する小平市の玄関口（小平市美園町1-34-1）",
+    "南口側にはロータリーや「ルネこだいら」「日本一大きい丸ポスト」「あじさい公園」、北口側には商店街や都立小平霊園へと続く道が広がる",
+    "2026年12月5日〜20日には駅前6商店会（日本一丸ポスト連合商店会）が「小平駅前 スター☆ライト 2026冬 ちょいスクラッチ！」を開催中"
+  ],
+  "story_angles": [
+    "西武新宿線・拝島線の乗換拠点としての帰宅困難時・鉄道運行見合わせ時の迂回・待機ルート確認",
+    "駅前商店街の冬イベントと南口・北口それぞれの街歩き・踏切安全対策"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平5駅ターミナルめぐりと駅前帰宅支援ガイド",
+    "reason": "花小金井駅・一橋学園駅・鷹の台駅・小川駅と結んで、各駅の周辺施設と防災動線を特集できる。"
+  },
+  "editorial_essay": {
+    "lead": "西武新宿線と拝島線が交わり、都心方面へも多摩湖・拝島方面へも旅立てる市の玄関口「小平駅」。南口の文化・商業の顔と、北口の落ち着いた緑と商店街の顔をあわせ持つ、暮らしの基点です。",
+    "paragraphs": [
+      "小平市美園町1-34-1に位置する小平駅を南口へ出ると、駅前の買い物スポットやあじさい通り、そして徒歩数分で正面広場に高さ約2.8mの「日本一大きい丸ポスト」が立つ「ルネこだいら」へたどり着きます。一方の北口は、小平霊園の大きなケヤキや桜並木へと通じる穏やかな表情を持ち、駅周辺に広がる6つの商店会（日本一丸ポスト連合商店会）では2026年12月5日から20日まで「小平駅前 スター☆ライト 2026冬 ちょいスクラッチ！」などの地域イベントも開かれています。",
+      "2路線が乗り入れる乗換駅だからこそ、災害や悪天候による列車見合わせ時には多くの利用者が集まりやすい場所でもあります。日頃から南口・北口それぞれのエレベーターや階段の位置、駅前広場の状況、近くの待機・文化施設（ルネこだいらやあじさい公園方面など）への歩きやすさを確かめておくと、いざという時の落ち着きにつながります。"
+    ],
+    "editor_note": "西武鉄道公式の小平駅案内で所在地（美園町1-34-1）と駅構内・設備情報を確認し、あわせて日本一丸ポスト連合商店会公式サイトおよび2026冬特設サイトで12月開催中の商店街キャンペーンを一次検証しました。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "西武線・小平駅南口ロータリー",
+      "caption": "西武新宿線と拝島線が分岐する小平駅南口。時計塔のある駅舎と小さな赤いポスト、季節の花壇がまちの玄関口を彩ります。",
+      "src": "assets/spots/station_kodaira/hero.jpg",
+      "based_on": "Wikimedia Commons: File:Kodaira-station-south-gate 20200607.jpg (CC BY-SA 4.0)",
+      "added_at": "2026-12-09"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "rene_kodaira",
+      "relation": "南口徒歩約3分の文化拠点",
+      "note": "南口ロータリーからまっすぐ伸びる動線の先にある小平市民文化会館"
+    },
+    {
+      "spot_id": "giant_round_post",
+      "relation": "駅南口のシンボル",
+      "note": "ルネこだいら正面広場に立ち、駅前商店街連合の名前にも冠される「日本一丸ポスト」"
+    },
+    {
+      "spot_id": "kodaira_station_sc",
+      "relation": "駅前商圏・ショッピング",
+      "note": "グリーンプラザなど小平駅周辺の商店街・商業エリア一帯"
+    },
+    {
+      "spot_id": "ajisai_park",
+      "relation": "あじさい通り沿いの公園",
+      "note": "駅南口からあじさい通りを歩いて訪ねられる季節の憩いスポット"
+    },
+    {
+      "spot_id": "kodaira_reien_sakura",
+      "relation": "北口側の緑・散歩ルート",
+      "note": "小平駅北口から霊園方面へ抜ける緑豊かな参道・桜並木エリア"
+    }
+  ],
+  "next_research_leads": [
+    "12月5日〜20日「スター☆ライト 2026冬 ちょいスクラッチ！」の開催状況と年末年始の駅前商店会・鉄道ダイヤ案内",
+    "小平駅北口再開発や駅周辺バリアフリー・踏切安全対策の最新進捗"
+  ],
+  "location": {
+    "lat": 35.737129,
+    "lon": 139.488068,
+    "verified_address": "東京都小平市美園町1-34-1",
+    "confidence": "high",
+    "verification_method": "国土地理院ジオコーダ(GSI AddressSearch)住所照合 + 西武鉄道公式駅案内",
+    "accuracy_note": "西武新宿線・拝島線 小平駅の駅舎・ロータリー位置を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/station_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/station_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-09"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-09",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "西武新宿線・拝島線「小平駅」公式構内情報＆駅前6商店会「2026冬 ちょいスクラッチ」（12/5〜20）開催中を確認",
+      "discoveries": [
+        "西武鉄道公式「小平駅のご案内」にて、所在地（〒187-0041 東京都小平市美園町1-34-1）と構内図・バリアフリー設備・駅運営を確認。",
+        "小平駅周辺の6商店会で構成される「日本一丸ポスト連合商店会」公式サイトおよび特設サイトにて、2026年12月5日（土）〜12月20日（日）に「小平駅前 スター☆ライト 2026冬 ちょいスクラッチ！」（1,000円以上購入でスクラッチ進呈、当たり500円相当金券・当選本数1,100本・総額55万円）が開催中であることを一次確認。"
+      ],
+      "seasonal_note": "12月5日〜20日の冬のスクラッチキャンペーンで、年末の駅前商店街に買い物客の笑顔が集まるシーズン。",
+      "disaster_tie_in": "西武新宿線と拝島線の分岐駅として、運行見合わせ時の代替ルートや駅周辺の徒歩帰宅・待機動線を日頃から把握しておきたい。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-09",
+        "method": "Antigravity search_web 一次情報二段階照合（西武鉄道公式・日本一丸ポスト連合商店会公式）",
+        "notes": "seiburailway.jp/railway/ekimap/kodaira/ で駅基本情報を、marupost-kodaira.tokyo および特設サイトで2026年12月イベントを一次確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平駅のご案内（西武鉄道公式）",
+          "url": "https://www.seiburailway.jp/railway/ekimap/kodaira/"
+        },
+        {
+          "title": "日本一丸ポスト連合商店会 公式サイト",
+          "url": "https://marupost-kodaira.tokyo/"
+        },
+        {
+          "title": "小平駅前 スター☆ライト 2026冬 ちょいスクラッチ！ 特設サイト",
+          "url": "https://www.scratch2026winter.marupost-kodaira.tokyo/"
+        }
+      ]
+    }
+  ]
+}

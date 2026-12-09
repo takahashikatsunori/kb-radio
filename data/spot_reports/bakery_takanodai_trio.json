@@ -1,0 +1,129 @@
+{
+  "spot_id": "bakery_takanodai_trio",
+  "spot_name": "しょう'sベーカリー ＆ torpet（トルペット）",
+  "category": "gourmet_cafe",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-09",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "鷹の台駅至近の「しょう'sベーカリー」（水・日休）と北欧カフェ「torpet」（通販＆駅からハイキング掲載）を一次確認",
+  "operating_status": "open",
+  "operating_status_note": "【しょう'sベーカリー】小平市たかの台44-11（鷹の台駅徒歩約1分）／9:00〜売り切れ次第終了、水・日定休。【torpet（トルペット）】小平市たかの台38-5 小宮店舗105（鷹の台駅徒歩約2〜4分）／9:00〜17:00（平日18:00までの場合あり、売り切れ次第終了）、火・水定休（変更の場合あり・公式Instagram要確認）。",
+  "official_urls": [
+    "https://torpet.theshop.jp/",
+    "https://www.instagram.com/torpet_bakery/",
+    "https://jrekihai.com/web/course/detail?id=1195",
+    "https://kodaira-tourism.com/"
+  ],
+  "curated_highlights": [
+    "鷹の台駅から徒歩1分の対面販売ベーカリー「しょう'sベーカリー」（マーガリン・ショートニング不使用）と、徒歩2〜4分の北欧・スウェーデン風カフェ「torpet」が並ぶパン好き注目のエリア",
+    "torpetは豪徳寺の北欧菓子店「FIKAFABRIKEN」の姉妹店で、カルダモンロールやシナモンロール、キャロットケーキをイートインや通販（BASE）で提供",
+    "JR東日本「駅からハイキング」の玉川上水散歩コースでも立ち寄りスポットとして紹介される鷹の台の玄関口グルメ"
+  ],
+  "story_angles": [
+    "玉川上水や上水公園の散歩前に焼きたてパンと温かいコーヒーでひと息つく「たかの台の朝」",
+    "散歩コース上で防災看板や橋・避難経路を目視確認する「歩きながら防災」のきっかけに"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "玉川上水・鷹の台エリアのベーカリーと水辺さんぽマップ",
+    "reason": "鷹の台駅・玉川上水緑道・上水公園・武蔵野美大周辺と組み合わせて季節の街歩き特集にできる。"
+  },
+  "editorial_essay": {
+    "lead": "西武国分寺線・鷹の台駅を降りて玉川上水へ向かうと、個性豊かな2軒のパン屋さんが朝の空気をやさしく温めてくれます。毎日の暮らしに寄り添う「しょう'sベーカリー」と、北欧のフィーカ（お茶の時間）を届ける「torpet（トルペット）」をめぐる鷹の台さんぽへ出かけましょう。",
+    "paragraphs": [
+      "駅の線路沿いすぐ（たかの台44-11）に構える「しょう'sベーカリー」は、マーガリンやショートニングを使わず素材にこだわった対面式の小さなパン屋さん。朝9時の開店から、石窯焼きの食パンやクロワッサン、かわいらしい「くましょく」などを求めて地元の方が訪れ、午後の早い時間に売り切れることもある人気ぶりです。水曜・日曜が定休で、公式SNSを持たない昔ながらの地域密着スタイルが魅力です。",
+      "そこから西へ徒歩2〜3分（たかの台38-5）にある「torpet」は、スウェーデン語で「サマーハウス（別荘）」の名を冠した北欧スタイルのお店。豪徳寺「FIKAFABRIKEN」の姉妹店として、スパイス香るカルダモンロールやシナモンロールを焼き上げ、店内でのモーニングやコーヒー、全国向けのオンラインストアも展開しています。お気に入りのパンをバッグに詰めて玉川上水を歩く休日は、いつもの通学・散歩ルートや周辺の橋・広場を確かめる絶好の機会にもなりますね。"
+    ],
+    "editor_note": "しょう'sベーカリーは公式Web・SNSを開設していない地域密着店のため、所在地と水・日定休・売切終了の基本情報を複数資料で照合し、臨時休業等の最新情報は店頭確認をおすすめする形で整理しました。torpetは公式BASEショップ・公式InstagramおよびJR駅からハイキング公式コース情報で一次確認しています。"
+  },
+  "connections": [
+    {
+      "spot_id": "station_takanodai",
+      "relation": "最寄り駅（徒歩1〜4分）",
+      "note": "どちらのお店も西武国分寺線・鷹の台駅から歩いてすぐの駅前エリアに立地"
+    },
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "テイクアウト散歩ルート",
+      "note": "焼きたてパンを買って玉川上水緑道や小川水衛所跡方面へ気持ちよく歩ける"
+    },
+    {
+      "spot_id": "josui_park_takanodai",
+      "relation": "近隣の憩いの場",
+      "note": "鷹の台駅南側のせせらぎが心地よい上水公園とのセット散策が定番"
+    },
+    {
+      "spot_id": "musabi_museum_library",
+      "relation": "鷹の台の文化・美術散歩",
+      "note": "小平アートサイト等でも縁のある武蔵野美術大学方面へ抜ける朝の立ち寄り拠点"
+    }
+  ],
+  "next_research_leads": [
+    "torpetの冬〜春限定ブッレ（セムラ等）や年末年始営業スケジュール（公式Instagram・BASE確認）",
+    "しょう'sベーカリーの年末年始営業・地域イベント参加情報（小平アートサイト等）"
+  ],
+  "location": {
+    "lat": 35.722939,
+    "lon": 139.460938,
+    "verified_address": "東京都小平市たかの台44-11（しょう'sベーカリー）／同38-5（torpet）",
+    "confidence": "medium",
+    "verification_method": "国土地理院ジオコーダ(GSI AddressSearch)住所照合",
+    "accuracy_note": "鷹の台駅周辺の2店舗のうち駅至近のしょう'sベーカリー地点を示しています。torpetは西方約190mのたかの台38-5に位置します。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/bakery_takanodai_trio/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/bakery_takanodai_trio/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-09"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-09",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "鷹の台駅至近の「しょう'sベーカリー」（水・日休）と北欧カフェ「torpet」（通販＆駅からハイキング掲載）を一次確認",
+      "discoveries": [
+        "「torpet（トルペット）」の公式オンラインストア（torpet.theshop.jp）および公式Instagram（@torpet_bakery）、JR東日本「駅からハイキング」玉川上水コース情報にて、小平市たかの台38-5 小宮店舗105での営業（9:00〜17:00・火水定休中心、カルダモンロール・シナモンロール・ベーグル等の販売と冷凍便通販）を確認。",
+        "「しょう'sベーカリー」は小平市たかの台44-11（鷹の台駅徒歩約1分）に立地し、9:00〜売り切れ次第終了、水曜・日曜定休でマーガリン・ショートニング不使用の対面販売を行っていることを確認。公式SNSや独立サイトは開設していない。"
+      ],
+      "seasonal_note": "冬の澄んだ朝の鷹の台散歩に、スパイスの効いたカルダモンロールや焼きたてパンの温もりが嬉しい季節。",
+      "disaster_tie_in": "駅から玉川上水へと歩く日常のパン散歩を通じて、踏切の位置や見通しのよい広域避難ルートを肌感覚で覚えておける。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-09",
+        "method": "Antigravity search_web 一次情報二段階照合（torpet公式BASE/Instagram・JR駅からハイキング公式＋店舗所在複数照合）",
+        "notes": "torpetは公式BASEショップ・Instagram・JR駅からハイキング公式で営業・商品・ルート掲載を確認。しょう'sベーカリーは公式SNS非設置のため複数グルメ・地域情報で住所（たかの台44-11）と定休（水・日）を照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "torpet 公式オンラインストア（BASE）",
+          "url": "https://torpet.theshop.jp/"
+        },
+        {
+          "title": "torpet 公式Instagram（@torpet_bakery）",
+          "url": "https://www.instagram.com/torpet_bakery/"
+        },
+        {
+          "title": "JR東日本 駅からハイキング コース案内（玉川上水・torpet立ち寄り）",
+          "url": "https://jrekihai.com/web/course/detail?id=1195"
+        },
+        {
+          "title": "こだいら観光まちづくり協会",
+          "url": "https://kodaira-tourism.com/"
+        }
+      ]
+    }
+  ]
+}

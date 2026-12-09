@@ -1,0 +1,130 @@
+{
+  "spot_id": "suzukibayashi_hozonkai",
+  "spot_name": "小平市鈴木ばやし保存会 ＆ 郷土芸能保存サークル",
+  "category": "community_circle",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-09",
+  "last_checked_at": "2026-12-09",
+  "last_check_note": "市指定無形民俗文化財「鈴木ばやし」保存会の毎週木曜稽古場（花小金井8-26-18）と年間行事を一次確認",
+  "operating_status": "open",
+  "operating_status_note": "通年継承・活動中。稽古は毎週木曜日（前半：児童・生徒向け青少年育成、後半：後継者育成）、練習場は小平市花小金井8-26-18（武蔵野神社参道入口となり）。見学・体験随時受付、賛助会員募集中。",
+  "official_urls": [
+    "https://kodairashi-suzukibayashi.org/",
+    "https://kodairashi-suzukibayashi.org/events/",
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://kodaira-tourism.com/"
+  ],
+  "curated_highlights": [
+    "江戸時代末期の弘化4年（1847年）頃に鈴木新田の深谷定右衛門が江戸祭囃子を伝えたとされ、昭和45年（1970年）に小平市指定無形民俗文化財となった小平市唯一の郷土芸能",
+    "大太鼓1・小太鼓2・笛1・鉦1の5人囃子を基本に、獅子舞・ばか面踊り・おかめ踊りを披露",
+    "4月「花まつり（小平ふるさと村）」・上鈴木稲荷神社・小平神明宮、5月美園町祭礼、7月夏まつり、8月「灯りまつり」や市民まつりで活躍"
+  ],
+  "story_angles": [
+    "子どもからシニアまで毎週木曜の稽古で顔を合わせる、多世代の「顔が見える地域コミュニティ」",
+    "お祭りや山車巡行時の暑熱・人混み安全対策と、郷土の歴史を受け継ぐ街の誇り"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の祭りばやしと神社・ふるさと村めぐり",
+    "reason": "鈴木稲荷神社・武蔵野神社・小平ふるさと村・灯りまつりと横断する年間文化特集が組める。"
+  },
+  "editorial_essay": {
+    "lead": "笛や太鼓の軽やかなリズムが聞こえてくると、まちの空気がぱっと華やぎます。「小平市鈴木ばやし保存会」は、江戸時代から鈴木地区に受け継がれてきた市指定無形民俗文化財「鈴木ばやし」を、次の世代へと大切に手渡し続けている地域団体です。",
+    "paragraphs": [
+      "その始まりは江戸末期の弘化4年（1847年）ごろ。鈴木新田の深谷定右衛門が江戸祭囃子を伝え受けたのが起源とされ、小平市内で唯一残る郷土芸能として昭和45年（1970年）に市の無形民俗文化財に指定されました。大太鼓・小太鼓2・笛・鉦の5人編成に乗せて舞う獅子舞やばか面踊り、おかめ踊りは、春の「花まつり」（小平ふるさと村）や市内神社の例大祭、夏の「灯りまつり」、秋の市民まつりでもおなじみの光景です。",
+      "保存会の練習場（花小金井8-26-18、武蔵野神社参道入口となり）では毎週木曜日に稽古が行われており、前半は小中学生向けの青少年育成、後半は後継者育成の場として見学・体験も随時受け入れています。伝統の技を教え合う多世代のつながりは、いざという時に「あの子・あの家」とすぐ思い浮かぶ、しなやかな地域防災の土台そのものです。"
+    ],
+    "editor_note": "公式サイト（kodairashi-suzukibayashi.org）で毎週木曜の練習日程・練習場所在地（花小金井8-26-18）や年間出演行事（4月・5月・7月・8月）を一次確認し、小平市公式・観光協会資料とあわせてまとめました。"
+  },
+  "connections": [
+    {
+      "spot_id": "suzuki_inari_shrine",
+      "relation": "発祥・ゆかりの鎮守",
+      "note": "鈴木新田の鎮守であり、例大祭で鈴木ばやしが奉納される郷土の拠点"
+    },
+    {
+      "spot_id": "musashino_shrine",
+      "relation": "練習場に隣接する古社",
+      "note": "花小金井8-26-18の武蔵野神社参道入口となりに保存会の練習場がある"
+    },
+    {
+      "spot_id": "kodaira_furusato_mura",
+      "relation": "定期演奏会の主要舞台",
+      "note": "4月の花まつりや8月の灯りまつりなどで鈴木ばやしの定期演奏が披露される"
+    },
+    {
+      "spot_id": "akari_matsuri_committee",
+      "relation": "夏の地域まつり連携",
+      "note": "小平グリーンロード灯りまつりを音色で盛り上げる市民文化の担い手"
+    }
+  ],
+  "next_research_leads": [
+    "2027年4月の小平ふるさと村「花まつり」や上鈴木稲荷神社・小平神明宮祭礼での出演日程",
+    "保存会の体験会・新規メンバー募集や「こだいら鈴木祭」との連動情報"
+  ],
+  "location": {
+    "lat": 35.731456,
+    "lon": 139.505167,
+    "verified_address": "東京都小平市花小金井8-26-18（鈴木ばやし練習場・武蔵野神社参道入口となり）",
+    "confidence": "medium",
+    "verification_method": "保存会公式記載の練習場住所(花小金井8-26-18)と武蔵野神社座標照合",
+    "accuracy_note": "小平市鈴木ばやし保存会の毎週木曜稽古場（武蔵野神社参道入口となり）を示しています。保存会は鈴木稲荷神社や小平ふるさと村など市内各地で活動しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/suzukibayashi_hozonkai/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/suzukibayashi_hozonkai/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-09"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-09",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "市指定無形民俗文化財「鈴木ばやし」保存会の毎週木曜稽古場（花小金井8-26-18）と年間行事を一次確認",
+      "discoveries": [
+        "小平市鈴木ばやし保存会公式サイトにて、練習場所が「東京都小平市花小金井8-26-18（武蔵野神社参道入口となり、鈴木ばやし練習場）」であり、毎週木曜日に青少年育成・後継者育成の稽古（見学・体験随時受付）が行われていることを確認。",
+        "年間出演行事として4月（小平ふるさと村・花まつり定期演奏会、上鈴木稲荷神社祭礼、小平神明宮祭礼）、5月（美園町祭礼）、7月（夏まつり）、8月（小平ふるさと村・灯りまつり定期演奏会）等が案内されている。",
+        "小平市公式および観光協会資料にて、弘化4年（1847年）頃伝承、昭和45年（1970年）小平市指定無形民俗文化財、大太鼓1・小太鼓2・笛1・鉦1の5人構成と獅子舞等の演目を確認。"
+      ],
+      "seasonal_note": "冬は表舞台の祭礼が少ないオフシーズンだが、毎週木曜日の練習場では春・夏の祭りに向けた静かな稽古が続く。",
+      "disaster_tie_in": "子どもから年配の保存会員まで毎週顔を合わせる郷土芸能の稽古場は、地域の多世代見守りと祭り開催時の安全管理力を育てる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-09",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市鈴木ばやし保存会公式・小平市公式・観光協会）",
+        "notes": "kodairashi-suzukibayashi.org および /events/、city.kodaira.tokyo.jp、kodaira-tourism.com で活動拠点・練習曜日・文化財指定経緯を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市鈴木ばやし保存会 公式サイト",
+          "url": "https://kodairashi-suzukibayashi.org/"
+        },
+        {
+          "title": "年間予定・イベント - 小平市鈴木ばやし保存会",
+          "url": "https://kodairashi-suzukibayashi.org/events/"
+        },
+        {
+          "title": "小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        },
+        {
+          "title": "こだいら観光まちづくり協会",
+          "url": "https://kodaira-tourism.com/"
+        }
+      ]
+    }
+  ]
+}
