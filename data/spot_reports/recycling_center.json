@@ -106,5 +106,25 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市リサイクルセンター全景",
+      "caption": "小川東町5丁目にある資源循環の中枢。屋上の太陽光パネルと広い搬入動線を備え、小型充電式電池の拠点回収なども行っています。",
+      "src": "assets/spots/recycling_center/hero.jpg",
+      "based_on": "小平市公式ホームページ（小平市リサイクルセンター施設案内）",
+      "added_at": "2026-12-10"
+    },
+    {
+      "id": "feature_ripure_kodaira",
+      "kind": "feature",
+      "title": "再生家具が並ぶ「リプレこだいら」展示室",
+      "caption": "施設内に併設された粗大ごみ再生展示販売施設では、丁寧に修理された木製タンスや収納棚などが次の暮らし手との出会いを待っています。",
+      "src": "assets/spots/recycling_center/feature_ripure_kodaira.jpg",
+      "based_on": "小平市公式ホームページ（小平市リサイクルセンター施設案内）",
+      "added_at": "2026-12-10"
+    }
+  ]
 }

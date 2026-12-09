@@ -118,5 +118,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "災害時給水ステーション（小川給水所イメージ）",
+      "caption": "小川町1丁目に位置する東京都水道局の給水拠点。平時は東村山浄水場系統や深井戸からの水を守り、断水時には地域の応急給水を支えます。",
+      "src": "assets/spots/water_ogawa/hero.jpg",
+      "based_on": "Wikimedia Commons (東京都水道局 応急給水拠点施設 実写参照)",
+      "added_at": "2026-12-10"
+    },
+    {
+      "id": "feature_water_supply_path",
+      "kind": "feature",
+      "title": "緑道沿いに続く水道施設と地域のライフライン",
+      "caption": "東村山浄水場系統から小平市内へとつながる水道網。緑豊かな散歩道のそばで、日々の暮らしに欠かせない安全な水インフラが静かに稼働しています。",
+      "src": "assets/spots/water_ogawa/feature_water_supply_path.jpg",
+      "based_on": "Wikimedia Commons (東村山浄水場・多摩湖自転車歩行者道 実写参照)",
+      "added_at": "2026-12-10"
+    }
   ]
 }

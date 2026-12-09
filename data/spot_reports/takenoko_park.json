@@ -43,6 +43,15 @@
       "src": "assets/spots/takenoko_park/hero.jpg",
       "based_on": "小平市公式ホームページ（たけのこ公園案内写真）",
       "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_stone_monument",
+      "kind": "feature",
+      "title": "竹林と竹の子モニュメントが迎える公園入口",
+      "caption": "狭山・境緑道に寄り添う園内では、竹林の風音とともにシンボルの石造モニュメントやあずまやが地域の憩いの場を見守っています。",
+      "src": "assets/spots/takenoko_park/feature_stone_monument.jpg",
+      "based_on": "Wikimedia Commons (File:小平市花小金井 たけのけ公園 20250619.jpg)",
+      "added_at": "2026-12-10"
     }
   ],
   "connections": [

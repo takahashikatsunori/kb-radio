@@ -44,6 +44,15 @@
       "src": "assets/spots/station_kodaira/hero.jpg",
       "based_on": "Wikimedia Commons: File:Kodaira-station-south-gate 20200607.jpg (CC BY-SA 4.0)",
       "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_north_gate",
+      "kind": "feature",
+      "title": "緑と商店街へ続く小平駅北口",
+      "caption": "駅前ロータリーが広がる南口とは対照的に、北口はケヤキの木陰と落ち着いた商店街、小平霊園方面へと続く穏やかな玄関口です。",
+      "src": "assets/spots/station_kodaira/feature_north_gate.jpg",
+      "based_on": "Wikimedia Commons (File:Kodaira-station-north-gate 20200607.jpg)",
+      "added_at": "2026-12-10"
     }
   ],
   "connections": [

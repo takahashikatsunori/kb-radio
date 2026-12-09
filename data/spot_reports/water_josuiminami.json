@@ -118,5 +118,16 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "上水南給水所・応急給水拠点の風景",
+      "caption": "上水南町の給水所と津田公園の応急給水槽が連携し、市南部・東南部の命の水を守る防災インフラの拠点となっています。",
+      "src": "assets/spots/water_josuiminami/hero.jpg",
+      "based_on": "Wikimedia Commons (東京都水道局 災害時給水ステーション 実写参照)",
+      "added_at": "2026-12-10"
+    }
   ]
 }

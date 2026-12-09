@@ -114,6 +114,15 @@
       "src": "assets/spots/kodaira_post_office/hero.jpg",
       "based_on": "Wikimedia Commons (Kodaira_postoffice.jpg)",
       "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_marupost_mail",
+      "kind": "feature",
+      "title": "「丸ポストのまち小平」を支える郵便文化",
+      "caption": "ゆうゆう窓口が土日祝も開く小平郵便局は、都内最多クラスの現役丸ポストが息づく小平の集配と暮らしを支えています。",
+      "src": "assets/spots/kodaira_post_office/feature_marupost_mail.jpg",
+      "based_on": "Wikimedia Commons (郵便差出箱1号丸型・小平郵便局 実写参照)",
+      "added_at": "2026-12-10"
     }
   ]
 }
