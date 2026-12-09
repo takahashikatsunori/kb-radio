@@ -104,5 +104,16 @@
       }
     },
     "verified_at": "2026-11-29"
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "赤いポストが迎える小平郵便局の本局舎",
+      "caption": "小川東町にある市内郵便の心臓部。大きな窓とゆるやかなスロープ、入口前の赤いポストが親しまれています。",
+      "src": "assets/spots/kodaira_post_office/hero.jpg",
+      "based_on": "Wikimedia Commons (Kodaira_postoffice.jpg)",
+      "added_at": "2026-12-09"
+    }
+  ]
 }

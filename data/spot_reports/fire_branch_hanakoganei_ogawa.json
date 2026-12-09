@@ -118,5 +118,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "出動に備える小平の消防拠点と車庫",
+      "caption": "仲町の本署と東西の出張所が連携し、赤い消防車や救急車がいつでも出動できる体制でまちの安全を守っています。",
+      "src": "assets/spots/fire_branch_hanakoganei_ogawa/hero.jpg",
+      "based_on": "Wikimedia Commons (Kodaira_Fire_station.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_pumper_truck",
+      "kind": "item",
+      "title": "地域の初期消火を担う消防ポンプ車",
+      "caption": "狭い住宅街の路地にも駆けつけ、消火栓や防火水槽と連携して初期消火にあたる頼もしいポンプ車。",
+      "src": "assets/spots/fire_branch_hanakoganei_ogawa/item_pumper_truck.jpg",
+      "based_on": "Wikimedia Commons (TFD_P18091_Ranger_Fire_Engine_with_Not_in_Service_sign.jpg)",
+      "added_at": "2026-12-09"
+    }
   ]
 }

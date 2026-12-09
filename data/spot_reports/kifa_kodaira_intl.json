@@ -172,6 +172,15 @@
       "src": "assets/spots/kifa_kodaira_intl/hero.jpg",
       "based_on": "小平市公式 学園西町地域センター施設写真 (00746_01.jpg)",
       "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_kifa_lounge",
+      "kind": "feature",
+      "title": "光さす3階の日本語会話・多文化交流スペース",
+      "caption": "学園西町地域センター3階の明るい窓辺で、地域のボランティアと外国につながる市民が和やかに言葉を交わす多文化交流の風景。",
+      "src": "assets/spots/kifa_kodaira_intl/feature_kifa_lounge.jpg",
+      "based_on": "https://www.kifa-tokyo.jp/access (P1130882.jpg)",
+      "added_at": "2026-12-09"
     }
   ]
 }

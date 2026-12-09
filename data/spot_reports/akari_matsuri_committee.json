@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "夕暮れの小平中央公園を照らす手作り灯ろうの小径",
+      "caption": "夏の夕暮れ、中央公園やグリーンロード沿いに市民手づくりの温かな和紙灯ろうが連なり、まちの夜をやさしく包み込む灯りまつりの情景。",
+      "src": "assets/spots/akari_matsuri_committee/hero.jpg",
+      "based_on": "Wikimedia Commons (Kodaira-Chuo-Koen.jpg, Mishimajuku-jikuchiandon_2013.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_handmade_lanterns",
+      "kind": "item",
+      "title": "竹竿に並ぶ手描きイラストの祭り灯ろう",
+      "caption": "会場の一つ・小平ふるさと村の夜に灯る、和紙と木枠の手作り灯ろう。月やフクロウ、富士山、金魚などの絵柄がほのかに浮かびます。",
+      "src": "assets/spots/akari_matsuri_committee/item_handmade_lanterns.jpg",
+      "based_on": "Wikimedia Commons (Mishimajuku-jikuchiandon_2013.jpg)",
+      "added_at": "2026-12-09"
+    }
   ]
 }

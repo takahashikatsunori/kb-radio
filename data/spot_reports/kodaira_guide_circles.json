@@ -149,5 +149,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "桜と花だいこんの小平まち巡りガイドツアー",
+      "caption": "市民ボランティアガイドが地図を片手に小平の自然と歴史を案内する、和やかなまち巡りツアーの風景。",
+      "src": "assets/spots/kodaira_guide_circles/hero.jpg",
+      "based_on": "https://kodaira-tourism.com/ (img_slider_2.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_chuo_kominkan",
+      "kind": "feature",
+      "title": "ハナミズキ咲く小平市中央公民館の中庭",
+      "caption": "多様な学習サークルが集う中央公民館の広場。白いハナミズキと木製ベンチの周りで、地域の仲間が和やかに語らいます。",
+      "src": "assets/spots/kodaira_guide_circles/feature_chuo_kominkan.jpg",
+      "based_on": "https://www.city.kodaira.tokyo.jp/kurashi/001/001354.html (att_0000001.jpg)",
+      "added_at": "2026-12-09"
+    }
   ]
 }
