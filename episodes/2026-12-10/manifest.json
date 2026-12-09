@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第19回・2026-12-10（木曜日）朝7時号 ― 約20年ぶり新装『おふろの王様 花小金井店』＆仲町『熊野宮』！白川優子と学ぶDMAT・災害時の口腔ケア・年末前のお薬手帳＆処方薬チェック",
+    "episode_date": "2026-12-10",
+    "episode_number": 19,
+    "output_filename": "kodaira_radio_20261210.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 24,
+    "total_duration_sec": 878.91,
+    "total_duration_formatted": "14:39",
+    "line_count": 44,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 24,
+      "flex_calls": 24,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3204,
+      "flex_output_tokens": 21191,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3204,
+      "total_output_tokens": 21191,
+      "estimated_list_usd": 0.192321,
+      "estimated_list_jpy": 30.39
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "朝7時のごあいさつ＆冷たい雨の小平お天気・特別拡大版オープニング",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 77.98,
+      "duration_sec": 77.98,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月10日、木曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第19回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.948,
+          "duration_sec": 12.948
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。午前5時台の小平は7.5度・湿度93パーセント。日中は小雨で降水確率100パーセント、最高8.0度・最低6.3度と真冬並みの寒さです。",
+          "start_sec": 17.948,
+          "end_sec": 34.538,
+          "duration_sec": 16.59
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "最高8度で雨100パーセント！暖かいコートと傘が必須ですね。明日も雨ですか？",
+          "start_sec": 34.538,
+          "end_sec": 42.226,
+          "duration_sec": 7.688
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日11日も小雨・降水確率88パーセントで最高12.4度。滑りやすい路面と気圧変化にご注意を。直近48時間、小平で揺れた地震や全国の震度4以上の地震はありませんでした。",
+          "start_sec": 42.226,
+          "end_sec": 59.22,
+          "duration_sec": 16.994
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日は約13分の特別コーナー拡大版！昨日新装オープンしたあの温浴施設と仲町の古社、そして白川優子さんと年末前に整える医療とお薬の備えをたっぷりお届けします！",
+          "start_sec": 59.52,
+          "end_sec": 77.62,
+          "duration_sec": 18.1
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "仲町の古社『熊野宮』の一本榎と夫婦欅＆年末年始の小平医療体制チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 77.98,
+      "speech_start_sec": 80.18,
+      "end_sec": 247.36,
+      "duration_sec": 169.38,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「小平の暮らしとまち便り」！今日は仲町の古社「熊野宮」と、小平市の年末年始医療体制をお届けします。",
+          "start_sec": 80.18,
+          "end_sec": 90.627,
+          "duration_sec": 10.447
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "仲町の熊野宮！小平駅南口から青梅街道へ徒歩10分から12分ですよね。境内の大きな木がいつも頼もしくて好きなんです！",
+          "start_sec": 90.627,
+          "end_sec": 102.78,
+          "duration_sec": 12.153
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "宝永元年、1704年に小川新田の開拓で、武蔵野の旅人の道標だった巨木「一本榎」のもとに守護神を遷座したのが始まり。市指定史跡「武蔵野乃一本榎跡」では今も三代目の孫木が守られています。正面の樹齢約250〜300年の二本木は市天然記念物「夫婦欅」。伊邪那岐大神・伊邪那美大神の夫婦神を祀り、家内安全の象徴です。",
+          "start_sec": 103.04,
+          "end_sec": 139.76,
+          "duration_sec": 36.72
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ロマンがありますね！12月は新年の御札やお守りも気になります。初詣の時間は決まっていますか？",
+          "start_sec": 140.1,
+          "end_sec": 150.129,
+          "duration_sec": 10.029
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お賽銭箱前は24時間参拝可、ご祈願は042-344-0638へ電話予約制。例年12月から新年授与が始まりますが、令和9年お正月の詳しい社務所時間は12月下旬の公式更新を確認するのが確実です。夜間参拝は防寒具・懐中電灯と強風時の落枝にもご注意を。",
+          "start_sec": 150.129,
+          "end_sec": 176.727,
+          "duration_sec": 26.598
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年末といえば、大晦日やお正月に急な熱や歯の痛みが出たらどうしようって不安になりますよね。",
+          "start_sec": 176.727,
+          "end_sec": 186.32,
+          "duration_sec": 9.593
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "12月29日から1月3日の内科・小児科は、学園東町・健康センター1階の「小平市医師会応急診療所」042-346-3706が開きます。今年5月から直接来所方式で支払いは現金のみ。昼間は9時〜17時、準夜診療は通常19時半からですが年末年始は1時間早まり18時30分〜22時30分です。9時〜17時の「休日歯科応急診療」も市報こだいら12月5日号に12月27・29〜31日の当番医が掲載中で事前電話確認が必須ですよ！",
+          "start_sec": 186.58,
+          "end_sec": 236.04,
+          "duration_sec": 49.46
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "準夜18時半へ前倒しと現金のみ、しっかりメモ！ではお口と命を守る災害医療のお話を白川優子さんに伺いましょう！",
+          "start_sec": 236.38,
+          "end_sec": 246.98,
+          "duration_sec": 10.6
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "白川優子さんと学ぶ「DMATの役割」と「誤嚥性肺炎を防ぐ災害時の口腔ケア」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 247.36,
+      "speech_start_sec": 249.86,
+      "end_sec": 442.6,
+      "duration_sec": 195.24,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "木曜専門コーナー！ゲストは災害看護・救護専門官で看護師・DMAT経験者の白川優子さんです！おはようございます！",
+          "start_sec": 249.86,
+          "end_sec": 260.428,
+          "duration_sec": 10.568
+        },
+        {
+          "index": 1,
+          "global_index": 14,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "小春さん、平蔵さん、小平のみなさん、おはようございます！白川優子です。冷たい雨の朝、ひと息つきながらお話ししましょうね。",
+          "start_sec": 260.428,
+          "end_sec": 271.957,
+          "duration_sec": 11.529
+        },
+        {
+          "index": 2,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "白川さんのご経歴にある「DMAT」って、地震から1週間くらい後に避難所を巡回診療してくださるチーム……でしたっけ？",
+          "start_sec": 271.957,
+          "end_sec": 282.91,
+          "duration_sec": 10.953
+        },
+        {
+          "index": 3,
+          "global_index": 16,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "素敵な質問ありがとう！実はタイミングが逆なんです。DMATは「災害派遣医療チーム」といって、発災直後のおおむね48時間以内、命のタイムリミットが迫る「超急性期」に真っ先に駆けつける機動力の高い専門チームなんですよ。",
+          "start_sec": 282.91,
+          "end_sec": 303.47,
+          "duration_sec": 20.56
+        },
+        {
+          "index": 4,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あっ、逆だったんですね！48時間以内の最前線！どうして生まれたんですか？",
+          "start_sec": 303.79,
+          "end_sec": 311.721,
+          "duration_sec": 7.931
+        },
+        {
+          "index": 5,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "1995年阪神・淡路大震災で初期医療が遅れた「防げた死」の教訓から、2004年に東京都が全国に先駆け「東京DMAT」を設立、翌2005年に厚生労働省が「日本DMAT」を発足させました。標準1チームは医師1名、看護師2名、通信や移動・情報調整を担う業務調整員1名の計4名構成です。",
+          "start_sec": 311.721,
+          "end_sec": 342.345,
+          "duration_sec": 30.624
+        },
+        {
+          "index": 6,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "DMATが超急性期を支え、その後の避難所医療は日本医師会の「JMAT」や地域救護所へバトンが渡るんですね。小平市内にも救護所体制がありますよね。",
+          "start_sec": 342.685,
+          "end_sec": 357.828,
+          "duration_sec": 15.143
+        },
+        {
+          "index": 7,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "はい！小平市では大地震時に公立昭和病院やむさしの救急病院、多摩済生病院、一橋病院など市内8病院に「緊急医療救護所」が開設され、トリアージや応急処置を行います。そして避難生活で命を守るもう一つの柱が「災害時の口腔ケア」なんです。",
+          "start_sec": 357.828,
+          "end_sec": 381.595,
+          "duration_sec": 23.767
+        },
+        {
+          "index": 8,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "断水して大変なときに、どうして歯磨きがそんなに大事なんですか？",
+          "start_sec": 381.935,
+          "end_sec": 387.28,
+          "duration_sec": 5.345
+        },
+        {
+          "index": 9,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "阪神・淡路大震災では震災関連死の約4分の1が肺炎、多くは「誤嚥性肺炎」だったといわれます。ストレスや水不足で唾液が減り口内の細菌が増え、睡眠中に肺へ入って命を脅かすんです。そこで日本歯科医師会も勧めるのが、大さじ2杯ほど「約30ミリリットル」の水での歯磨き！泡立つ歯磨き粉は使わないかごく少量にし、磨く途中でブラシの汚れをティッシュ等で拭き取り、30ミリリットルの水を「2〜3回に小分けして」すすぐと、少ない水でも驚くほどきれいになりますよ。",
+          "start_sec": 387.54,
+          "end_sec": 430.555,
+          "duration_sec": 43.015
+        },
+        {
+          "index": 10,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "30ミリリットルを小分けすすぎ＆ティッシュ拭き取り！水がないときはデンタルリンスや口腔ケアシート、入れ歯ケアも防災リュックに足しておきたいですね。",
+          "start_sec": 430.915,
+          "end_sec": 442.22,
+          "duration_sec": 11.305
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "編集長ワクワク特集：約20年ぶり新装『おふろの王様 花小金井店』温浴ガイド＆年末前のお薬手帳・処方薬チェック",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 442.6,
+      "speech_start_sec": 444.8,
+      "end_sec": 717.76,
+      "duration_sec": 275.16,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ編集長ワクワク特集！「約20年ぶり新装オープン！『おふろの王様 花小金井店』温浴ガイド＆年末前に整えるお薬手帳・処方薬チェック」！昨日12月9日水曜、約8か月の改装を経てついにリニューアルオープンしましたよー！",
+          "start_sec": 444.8,
+          "end_sec": 467.528,
+          "duration_sec": 22.728
+        },
+        {
+          "index": 1,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井南町3丁目、花小金井駅南口からグリーンロード沿い徒歩約13分、無料駐車場162台・車高制限2.2メートル。営業は9時〜24時・最終受付23時・年中無休です。地下1,500メートルの天然温泉「黒湯」（ナトリウム-塩化物温泉）かけ流し露天風呂「王様の湯」は健在！",
+          "start_sec": 467.528,
+          "end_sec": 495.78,
+          "duration_sec": 28.252
+        },
+        {
+          "index": 2,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "しかもサウナと休憩エリアが大進化！男女共通「キングスサウナ」は30分ごとオートロウリュで男性側は天井ファン導入、男湯露天に本格「ロウリュサウナ」、女湯に過熱水蒸気アロマの「うるおいサウナ」とクナイプシャワーが新設！約1万冊コミック＆Wi-Fi・電源完備の無料休憩「The Woodland Lounge・帰らずの森」に、岩盤浴「温癒 Onyu Lounge」、十割蕎麦の食事処「王寿庵」まであって一日中いられちゃう！",
+          "start_sec": 496.1,
+          "end_sec": 535.47,
+          "duration_sec": 39.37
+        },
+        {
+          "index": 3,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "入館料は大人会員が平日1,100円・土日祝1,250円、一般1,200円・土日祝1,320円、4歳以上小人530円・土日祝580円、4歳未満無料。岩盤浴は中学生以上平日750円・土日祝800円。年末年始の特別料金や混雑は0570-02-2603や公式HPでご確認を。さて白川さん、冬の温浴やサウナで先週のヒートショック対策に足したい安全ワザは？",
+          "start_sec": 535.79,
+          "end_sec": 576.2,
+          "duration_sec": 40.41
+        },
+        {
+          "index": 4,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "サウナ1回で約300〜400ミリリットル発汗するので、入浴前後にコップ1杯・200〜300ミリリットルずつ水分補給を。飲酒後の入浴は厳禁、立ち上がりもゆっくりが鉄則です。",
+          "start_sec": 576.54,
+          "end_sec": 593.486,
+          "duration_sec": 16.946
+        },
+        {
+          "index": 5,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "疑問なんですが、血圧を下げるお薬を飲んでいる人が「今日はサウナで汗をかくからお薬お休みしようかな」って言うのはありですか？",
+          "start_sec": 593.486,
+          "end_sec": 605.648,
+          "duration_sec": 12.162
+        },
+        {
+          "index": 6,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "絶対にNG！降圧薬などの自己中断は大変危険で、医師の指示どおり継続が大前提です。また服薬中は温浴の血管拡張や脱水で血圧が下がりすぎ立ちくらみしやすいため、持病がある方は必ず主治医にサウナの可否を相談してくださいね。",
+          "start_sec": 605.648,
+          "end_sec": 626.98,
+          "duration_sec": 21.332
+        },
+        {
+          "index": 7,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そしていよいよ年末休診シーズン。年末と災害の両方で命を守る「お薬手帳・処方薬・マイナ保険証」のチェックポイントを教えてください！",
+          "start_sec": 627.32,
+          "end_sec": 639.23,
+          "duration_sec": 11.91
+        },
+        {
+          "index": 8,
+          "global_index": 32,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "3つあります！①高血圧や糖尿病などの処方薬は、災害時と12月29日〜1月3日の休診に備え「最低3日、できれば1週間分以上」の余裕を確保。年末直前は混むので今のうちに受診を。②災害救助法適用時等はマイナ保険証がなくても氏名等から薬剤歴を見られる「災害時モード」がありますが、停電・通信障害時は止まります。だからこそ「紙のお薬手帳・スマホアプリや最新ページの写真・マイナ保険証」のハイブリッド持ちが最強！",
+          "start_sec": 639.51,
+          "end_sec": 678.18,
+          "duration_sec": 38.67
+        },
+        {
+          "index": 9,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "マイナ保険証があっても停電に備えて紙と写真も一緒に！そして3つ目は災害時の薬局特例ですか？",
+          "start_sec": 678.54,
+          "end_sec": 687.367,
+          "duration_sec": 8.827
+        },
+        {
+          "index": 10,
+          "global_index": 34,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "はい！③被災で受診できないやむを得ない場合、お薬手帳や写真で確認できれば医師への事後確認等を条件に処方箋なしで7日分以内など交付できる特例があります。ただし麻薬や向精神薬など特別な薬は制限があるため、日頃の1週間分の備えと手帳が命のバトン。ぜひ今日、お薬手帳の最新ページをスマホで1枚撮ってみてくださいね！",
+          "start_sec": 687.367,
+          "end_sec": 717.38,
+          "duration_sec": 30.013
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 717.76,
+      "speech_start_sec": 719.96,
+      "end_sec": 788.81,
+      "duration_sec": 71.05,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」です！①発災48時間以内の超急性期を担う「DMAT」から小平市内8病院の緊急医療救護所へ命をつなぐ要がお薬手帳。②誤嚥性肺炎を防ぐ災害時の口腔ケアは、約30ミリリットルの水を2〜3回に分けてすすぎ、ティッシュ拭き取りと液体ハミガキ備蓄を。",
+          "start_sec": 719.96,
+          "end_sec": 748.996,
+          "duration_sec": 29.036
+        },
+        {
+          "index": 1,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③年末休診と災害に備え処方薬は最低1週間分の余裕を確保し、紙のお薬手帳・スマホ写真・マイナ保険証を併用！急病時は小平市医師会応急診療所042-346-3706（年末年始準夜は18時半〜）や#7119・#8000もメモに。",
+          "start_sec": 748.996,
+          "end_sec": 773.378,
+          "duration_sec": 24.382
+        },
+        {
+          "index": 2,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "新装オープンの「おふろの王様 花小金井店」でも水分補給とお薬ルールを忘れずに！私も帰ったらお薬手帳の写真と歯磨きグッズをチェックします！",
+          "start_sec": 773.378,
+          "end_sec": 788.45,
+          "duration_sec": 15.072
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月11日（金曜）レギュラー版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 788.81,
+      "speech_start_sec": 791.01,
+      "end_sec": 878.41,
+      "duration_sec": 89.6,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "白川さん、今すぐできる温かいアドバイスを本当にありがとうございました！",
+          "start_sec": 791.01,
+          "end_sec": 798.396,
+          "duration_sec": 7.386
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "こちらこそ！冷たい雨の1日、お体を温めてお薬と笑顔のゆとりを整えてくださいね。また来週！",
+          "start_sec": 798.396,
+          "end_sec": 807.682,
+          "duration_sec": 9.286
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月11日・金曜日の予告！朝7時からの平日10分レギュラー版、テーマは「食・備蓄・ライフライン」、ゲストは出雲健太さんです！",
+          "start_sec": 807.682,
+          "end_sec": 821.4,
+          "duration_sec": 13.718
+        },
+        {
+          "index": 3,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、回田町「小平うどん 本店」（11時〜20時・年中無休）の地粉自家製・極太コシ名物『武蔵野肉汁うどん』と、東村山浄水場の河川系水と市内深井戸地下水をブレンドする小平のハイブリッド水道網「津田二号水源・災害時給水ステーション」！解説予定は「ポリ袋調理（パッククッキング／高密度ポリエチレン袋）」と「防災庁の備蓄推奨と東京備蓄ナビ」です。",
+          "start_sec": 821.68,
+          "end_sec": 855.8,
+          "duration_sec": 34.12
+        },
+        {
+          "index": 4,
+          "global_index": 42,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "肉汁うどんにパッククッキング、楽しみすぎます！それでは冷たい雨に気をつけて、今日も笑顔でいってらっしゃーい！",
+          "start_sec": 856.12,
+          "end_sec": 865.78,
+          "duration_sec": 9.66
+        },
+        {
+          "index": 5,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お薬も体もぽかぽかに整えて、安全に、いってらっしゃい！",
+          "start_sec": 865.78,
+          "end_sec": 870.61,
+          "duration_sec": 4.83
+        }
+      ]
+    }
+  ]
+}
