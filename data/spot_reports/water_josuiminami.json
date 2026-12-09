@@ -128,6 +128,15 @@
       "src": "assets/spots/water_josuiminami/hero.jpg",
       "based_on": "Wikimedia Commons (東京都水道局 災害時給水ステーション 実写参照)",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": "feature_water_tower",
+      "kind": "feature",
+      "title": "正門と配水塔・通信鉄塔",
+      "caption": "コンクリートの門柱と格子扉の奥に配水塔と通信鉄塔がそびえる給水拠点の正門風景",
+      "src": "assets/spots/water_josuiminami/feature_water_tower.jpg",
+      "based_on": "Wikimedia Commons 実写写真 (tokyo_water_station2.jpg)",
+      "added_at": "2026-12-10"
     }
   ]
 }

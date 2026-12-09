@@ -110,5 +110,16 @@
         "scale_label": "詳細"
       }
     }
-  }
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "上水南公民館・上水南図書館 正面外観",
+      "caption": "二本のシンボルツリーと淡いオリーブ色のひさしが迎える上水南公民館・図書館分室の玄関",
+      "src": "assets/spots/josuiminami_kominkan/hero.jpg",
+      "based_on": "小平市公式施設写真 (00006_01.jpg) / カーリル写真",
+      "added_at": "2026-12-10"
+    }
+  ]
 }
