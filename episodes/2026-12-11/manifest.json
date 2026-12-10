@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第20回・2026-12-11（金曜日）朝7時号 ― 回田町『小平うどん 本店』＆東村山浄水場・津田二号水源！出雲健太と学ぶパッククッキング3鉄則・防災庁備蓄推奨＆東京備蓄ナビ",
+    "episode_date": "2026-12-11",
+    "episode_number": 20,
+    "output_filename": "kodaira_radio_20261211.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 20,
+    "total_duration_sec": 697.6,
+    "total_duration_formatted": "11:38",
+    "line_count": 35,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 20,
+      "flex_calls": 20,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2668,
+      "flex_output_tokens": 16741,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2668,
+      "total_output_tokens": 16741,
+      "estimated_list_usd": 0.152003,
+      "estimated_list_jpy": 24.02
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "朝7時のごあいさつ＆第20回記念・師走の霧雨の小平お天気",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 80.37,
+      "duration_sec": 80.37,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月11日、金曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」記念すべき第20回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 18.004,
+          "duration_sec": 13.004
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。おかげさまで20回目！午前5時台の小平は晴れ間も見えて5.5度・湿度85パーセントでしたが、今日の予報は弱い霧雨で降水確率98パーセント、最高12.4度・最低5.4度です。",
+          "start_sec": 18.004,
+          "end_sec": 37.039,
+          "duration_sec": 19.035
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "朝は晴れてても油断禁物、傘が必須ですね！週末のお天気と地震の状況はどうでしょう？",
+          "start_sec": 37.039,
+          "end_sec": 44.577,
+          "duration_sec": 7.538
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日土曜は曇りで最高14.1度・降水確率25パーセント、日曜は最高10.0度。現在、小平市に警報・注意報は出ておらず、ここ48時間で小平が揺れた地震や全国の震度4以上の地震もありませんでした。",
+          "start_sec": 44.577,
+          "end_sec": 62.67,
+          "duration_sec": 18.093
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ホッとしました！金曜日のテーマは「食・備蓄・ライフライン」。ゲストに出雲健太さんをお迎えし、あったか小平うどんと水のヒミツ、そしてポリ袋調理をたっぷりお届けします！",
+          "start_sec": 62.97,
+          "end_sec": 80.01,
+          "duration_sec": 17.04
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "回田町『小平うどん 本店』の肉汁うどん＆東村山浄水場×深井戸『津田二号水源』のヒミツ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 80.37,
+      "speech_start_sec": 82.57,
+      "end_sec": 287.475,
+      "duration_sec": 207.105,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「小平の暮らしとまち便り」！今日は寒い霧雨の日に恋しくなる回田町の「小平うどん 本店」と、暮らしを支える小平の水道網をご紹介します。",
+          "start_sec": 82.57,
+          "end_sec": 96.913,
+          "duration_sec": 14.343
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、回田町の小平うどん本店！極太でゴツゴツしたコシの強い麺をアツアツの肉汁につけて……朝からよだれが出そうです！",
+          "start_sec": 96.913,
+          "end_sec": 109.3,
+          "duration_sec": 12.387
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市回田町300-2、新小金井街道沿いで小平団地近く。一橋学園駅南口から徒歩約25分、小平駅南口や武蔵小金井駅北口からは西武バス「回田本通り」下車徒歩約2分、無料駐車場もあります。武蔵野の地粉と国産小麦をブレンドした自家製麺に、豚バラ肉とネギ、本枯かつお等の出汁が効いた「武蔵野肉汁うどん」が名物です！",
+          "start_sec": 109.56,
+          "end_sec": 141.6,
+          "duration_sec": 32.04
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "麺の量が300グラムから200グラム刻みで最大1キロまで選べて、レンジ対応容器のお持ち帰りもありますよね！年末年始のお休みはいつからですか？",
+          "start_sec": 141.94,
+          "end_sec": 155.924,
+          "duration_sec": 13.984
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "通常は11時〜20時・年中無休ですが、12月8日発表の2026年年末年始日程では、12月29日火曜まで11時営業で麺が無くなり次第終了、12月30日水曜から2027年1月4日月曜まで休業、1月5日火曜から通常営業です！食べ納めはお早めに。電話は042-300-3133です。",
+          "start_sec": 155.924,
+          "end_sec": 183.294,
+          "duration_sec": 27.37
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年内は29日までですね！ところで平蔵さん、小平のおいしいうどんを茹でる水道水って、ぜんぶ川の水を浄水して届いているんですよね？",
+          "start_sec": 183.294,
+          "end_sec": 195.88,
+          "duration_sec": 12.586
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "惜しい！実は小平市の水道水は、河川系の水と市内の深井戸地下水をブレンドするハイブリッド方式なんです。河川系を担うのが、美園町・栄町の北側すぐ隣、東村山市美住町にある東京都水道局「東村山浄水場」。日量126.5万立方メートル、うち高度浄水88万立方メートルの能力を持ち、多摩川水系と、朝霞浄水場を結ぶ原水連絡管による利根川・荒川水系の二水系バックアップ、さらに高低差を活かした小水力発電も稼働しています。",
+          "start_sec": 196.14,
+          "end_sec": 237.63,
+          "duration_sec": 41.49
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "へえ〜！お隣の東村山市の大きな浄水場と、小平の地下深くの水のダブル体制なんですね！",
+          "start_sec": 237.99,
+          "end_sec": 248.545,
+          "duration_sec": 10.555
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！市内には津田町3丁目の「津田二号水源」など深井戸があり、隣接公園の地下には容量100立方メートルの応急給水槽を備えた災害時給水ステーションもあります。冬はマイナス4度以下や強風時に水道管が凍結しやすいので、凍ったら熱湯厳禁でタオル越しに40度ほどのぬるま湯を。相談は東京都水道局お客さまセンター0570-091-100、多摩固定042-548-5110です！",
+          "start_sec": 248.805,
+          "end_sec": 287.115,
+          "duration_sec": 38.31
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "出雲健太さんと学ぶ「パッククッキング3鉄則」＆「防災庁の備蓄推奨・東京備蓄ナビ・応急給水」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 287.475,
+      "speech_start_sec": 289.975,
+      "end_sec": 538.41,
+      "duration_sec": 250.935,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "金曜専門コーナー！ライフライン防災研究家の出雲健太さんです！おはようございます！",
+          "start_sec": 289.975,
+          "end_sec": 296.965,
+          "duration_sec": 6.99
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "おはようございます、出雲健太です！第20回おめでとうございます！肉汁うどんのお話で僕もお腹が鳴りましたよ。今日は断水や停電の冬でも温かい食事が作れる「ポリ袋調理」と、「防災庁の備蓄推奨＆東京備蓄ナビ」、応急給水のコツを楽しくお届けします！",
+          "start_sec": 296.965,
+          "end_sec": 317.762,
+          "duration_sec": 20.797
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "やったあ！ポリ袋調理、パッククッキングですよね！スーパーのサッカー台にあるツルツル透明なポリ袋に食材を入れて、お鍋に直接ポンッと入れてフタをして強火でグツグツ煮ればいいんでしたっけ？",
+          "start_sec": 317.762,
+          "end_sec": 333.665,
+          "duration_sec": 15.903
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "小春さん、ストップストップ！それ全部、袋が溶けて大惨事になっちゃう落とし穴なんです！まず袋は、ツルツル柔らかい「低密度ポリエチレン（LDPE）」は熱で溶けるのでNG。必ずシャカシャカ音のする半透明の「高密度ポリエチレン（HDPE）」製で、湯せん・ボイル対応、耐熱温度110度前後の食品用ポリ袋を選んでください！",
+          "start_sec": 333.925,
+          "end_sec": 365.018,
+          "duration_sec": 31.093
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "シャカシャカの高密度ポリエチレンと湯せん対応表示が合言葉ですね。お鍋に入れる時の鉄則もぜひ！",
+          "start_sec": 365.018,
+          "end_sec": 374.245,
+          "duration_sec": 9.227
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "はい！①熱い鍋底に袋が直接触れると溶けて穴が開くので、必ず鍋底に耐熱皿やシリコンマットを敷くこと。②破裂を防ぐため袋の空気をしっかり抜き、上の方を固く結ぶこと。③強火や鍋肌・フタへの接触で袋が溶けないよう、弱〜中火で安全に加熱します。",
+          "start_sec": 374.245,
+          "end_sec": 397.715,
+          "duration_sec": 23.47
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お皿を敷く・空気を抜いて上を結ぶ・鍋肌に触れない弱〜中火！これでご飯やうどんが作れるんですか？",
+          "start_sec": 398.055,
+          "end_sec": 406.55,
+          "duration_sec": 8.495
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "作れます！ご飯1人分は無洗米1/2カップと水110〜120ミリリットルを入れ、沸騰した湯で約20分加熱し火を止めて10〜15分蒸らせばふっくら！乾麺うどんなら袋を2重にし、半分に折った乾麺80〜100グラムと水400ミリリットル、だしやツナ缶を入れ、途中で1度もみほぐしつつ計20〜25分。ゆでうどんなら5〜10分です！お湯は汚れず再利用でき、器に袋を被せれば洗い物ゼロ！",
+          "start_sec": 406.81,
+          "end_sec": 441.3,
+          "duration_sec": 34.49
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "節水しながら温かい麺やご飯が食べられるのは心強いですね！続いて、今年11月2日発足の「防災庁」による備蓄推奨と「東京備蓄ナビ」も教えてください。",
+          "start_sec": 441.66,
+          "end_sec": 454.52,
+          "duration_sec": 12.86
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "防災庁の「事前防災徹底のための緊急要請」では、国難級災害に備え水・食料・携帯トイレを「最低3日分、できれば1週間分」備蓄するよう呼びかけています。飲料・調理用の水は1人1日3リットル、1週間で21リットル、4人家族なら84リットル、2リットルペットボトル42本分が目安で、生活用水は別枠です！東京都の「東京備蓄ナビ」で家族構成を入力すれば、水・食料・カセットボンベ・ポリ袋の必要数がすぐ分かりますよ。",
+          "start_sec": 454.8,
+          "end_sec": 493.22,
+          "duration_sec": 38.42
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "4人家族で84リットルってすごい量！断水が長引いて給水拠点へもらいに行くときのコツはありますか？",
+          "start_sec": 493.58,
+          "end_sec": 502.62,
+          "duration_sec": 9.04
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "断水時は津田二号水源周辺などの災害時給水ステーションが開設され、病院や福祉施設の受水槽へは「加圧式給水車」が効率よく補水します。住民は清潔な容器持参が原則で、まず「東京都水道局アプリ」で最寄り拠点と開設状況を確認。そして3リットルの水は約3キロあり手で提げると本当に重いので、背負えるリュック型ウォーターバッグや空ペットボトル＋リュック、キャリーカートを備えておきましょう！",
+          "start_sec": 502.88,
+          "end_sec": 538.05,
+          "duration_sec": 35.17
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 538.41,
+      "speech_start_sec": 540.61,
+      "end_sec": 594.97,
+      "duration_sec": 56.56,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①パッククッキング3鉄則は「高密度ポリエチレン（HDPE）の湯せん対応袋」「鍋底に耐熱皿」「空気を抜いて上を結ぶ」。②防災庁の緊急要請に沿い、飲料水1人1日3リットル×最低3日・できれば1週間分を「東京備蓄ナビ」で試算！",
+          "start_sec": 540.61,
+          "end_sec": 564.94,
+          "duration_sec": 24.33
+        },
+        {
+          "index": 1,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③「東京都水道局アプリ」で津田二号水源周辺など最寄りの災害時給水ステーションを確認し、背負えるウォーターバッグと冬の水道管凍結対策（マイナス4度以下警戒・凍ったらぬるま湯）をセットで備えましょう！",
+          "start_sec": 564.94,
+          "end_sec": 584.324,
+          "duration_sec": 19.384
+        },
+        {
+          "index": 2,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "帰ったらキッチンのポリ袋の表示をチェックして、週末に無洗米と乾麺うどんでパッククッキング練習してみます！",
+          "start_sec": 584.324,
+          "end_sec": 594.61,
+          "duration_sec": 10.286
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月12日（土曜）約18分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 594.97,
+      "speech_start_sec": 597.17,
+      "end_sec": 697.105,
+      "duration_sec": 102.135,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "出雲さん、おいしくて心強い食と水の防災術、ありがとうございました！",
+          "start_sec": 597.17,
+          "end_sec": 603.683,
+          "duration_sec": 6.513
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "こちらこそ！ぜひ一度パッククッキングを楽しく体験して、わが家の味を見つけてくださいね。また来週！",
+          "start_sec": 603.683,
+          "end_sec": 613.156,
+          "duration_sec": 9.473
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月12日・土曜日の予告！テーマは「地域コミュニティ・避難所運営・ペット・福祉防災」、ゲストは結城美咲さんです！",
+          "start_sec": 613.156,
+          "end_sec": 624.8,
+          "duration_sec": 11.644
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日は土曜15分特集版に、ワクワク特集「花小金井で整える冬の休日！図書館・24時間スマートストアめぐり＆『在宅避難とTKB』やさしい入門」を加えた約18分拡大版！土曜10時〜17時開館の「東部市民センター・花小金井図書館」（花小金井1-8-1）での読書や、24時間営業「トライアル西友 花小金井店」・「いなげや花小金井駅前店」、小金井街道沿い「BOOKOFF 花小金井店」をめぐる年末整理＆普段買い備蓄プランと、「在宅避難・分散避難・福祉避難所」「TKB（トイレ・キッチン・ベッド／段ボールベッドとパーティション）」をじっくりお届けします！",
+          "start_sec": 625.08,
+          "end_sec": 674.085,
+          "duration_sec": 49.005
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "約18分の週末スペシャル、楽しみすぎます！それでは霧雨と足元に気をつけて、今日も笑顔でいってらっしゃーい！",
+          "start_sec": 674.425,
+          "end_sec": 684.042,
+          "duration_sec": 9.617
+        },
+        {
+          "index": 5,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "温かい一杯と確かな備えで素敵な金曜日を！いってらっしゃい！",
+          "start_sec": 684.042,
+          "end_sec": 689.305,
+          "duration_sec": 5.263
+        }
+      ]
+    }
+  ]
+}
