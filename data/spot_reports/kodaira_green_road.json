@@ -1,0 +1,125 @@
+{
+  "spot_id": "kodaira_green_road",
+  "spot_name": "小平グリーンロード（全周約21kmの緑の散歩道）",
+  "category": "park_water_walk",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-10",
+  "last_checked_at": "2026-12-10",
+  "last_check_note": "全長約21kmの環状緑道『小平グリーンロード』の全ルート構成・国認定実績と冬期通行状況を確認",
+  "operating_status": "open",
+  "operating_status_note": "通年通行可能（全長約21kmの市内環状散歩道。玉川上水・野火止用水・狭山・境緑道・都立小金井公園を結び、市内の各駅からアクセス可）。",
+  "official_urls": [
+    "https://kodaira-tourism.com/greenroad/",
+    "https://kodaira-tourism.com/greenroad/saitousogan/",
+    "https://www.city.kodaira.tokyo.jp/"
+  ],
+  "curated_highlights": [
+    "玉川上水緑道・野火止用水・狭山・境緑道・都立小金井公園を結ぶ全長約21kmの環状緑道",
+    "平成16年『美しい日本の歩きたくなるみち500選』、平成27年『新日本歩く道紀行100選（水辺の道）』に認定",
+    "起伏が少なく市内の複数駅と接しているため、好みの区間で切り取って歩けるのが魅力"
+  ],
+  "story_angles": [
+    "『緑の帯』が普段のウォーキングだけでなく災害時の延焼遮断帯・徒歩帰宅ルートにもなる価値",
+    "冬の木漏れ日の中を歩く彫刻点描（彫刻の径）と歴史用水の散策"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "全周21km・小平グリーンロード四季縦断と防災『緑のベルト』マップ",
+    "reason": "玉川上水・野火止用水・狭山・境緑道・あじさい公園など既存個別スポットを総括するハブ路線として特集価値が高い。"
+  },
+  "editorial_essay": {
+    "lead": "小平市の外周をぐるりと囲む、全長約21キロメートルの『小平グリーンロード』。玉川上水・野火止用水・狭山・境緑道・都立小金井公園をひと繋ぎにする、小平自慢の水と緑の散歩道です。",
+    "paragraphs": [
+      "『美しい日本の歩きたくなるみち500選』や『新日本歩く道紀行100選（水辺の道）』にも選ばれている小平グリーンロードの最大の特長は、アップダウンがほとんどなく、市内を通る多くの鉄道路線の駅と交差していること。西武拝島線・国分寺線・多摩湖線・新宿線やJR武蔵野線の駅から数分で緑道に合流できるため、丸一日かけて全周21kmに挑戦するだけでなく、『今日はあじさい公園から小平ふるさと村まで』と気分に合わせて歩けます。",
+      "12月の冬木立の季節は、落葉したケヤキやクヌギの枝越しに明るい陽光が差し込み、澄んだ空気の中で遠くの山並みや水面の表情を楽しみやすい時期です。さらに防災の視点で見れば、この環状の緑道帯は市街地の火災延焼を抑える『緑の延焼遮断帯』であると同時に、鉄道が止まった際にも自動車交通から切り離された安全な徒歩移動軸として街を支えています。"
+    ],
+    "editor_note": "季節ごとに歩く区間を変えると、同じ小平の景色がまるで違って見えます。冬の歩き初めは日なたの多い狭山・境緑道区間も気持ちいいですよ。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "南部幹線ルート",
+      "note": "グリーンロード南辺を形づくる江戸時代開削の国史跡・玉川上水緑道"
+    },
+    {
+      "spot_id": "nobidome_josui_walk",
+      "relation": "北部水辺ルート",
+      "note": "九道の辻から小川・野火止方面へ続くグリーンロード北側の歴史水路"
+    },
+    {
+      "spot_id": "sayama_sakai_greenway",
+      "relation": "東西横断緑道",
+      "note": "旧水道道路を活用した自転車歩行者道で、齋藤素巖の彫刻群と出会える区間"
+    },
+    {
+      "spot_id": "koganei_park_kodaira_side",
+      "relation": "東端の広域公園",
+      "note": "グリーンロード東側の結節点であり、広域防災拠点にもなる都立小金井公園"
+    }
+  ],
+  "next_research_leads": [
+    "2027年春の新緑・桜シーズンのグリーンロード沿道イベントや『グリーンロード灯りまつり』等の年間計画",
+    "公式ガイドマップ『小平グリーンロード＆オープンガーデンマップ』の改訂・配布情報"
+  ],
+  "location": {
+    "lat": 35.734611,
+    "lon": 139.491376,
+    "verified_address": "東京都小平市内全域環状約21km（代表地点：小平市美園町・あじさい公園／狭山・境緑道沿い）",
+    "confidence": "area",
+    "verification_method": "小平市・観光まちづくり協会公式ルート＋OSM緑道拠点照合",
+    "accuracy_note": "全長約21kmの環状遊歩道（玉川上水・野火止用水・狭山・境緑道・都立小金井公園）全体を対象としているため、緑道沿いの代表的結節点（あじさい公園付近）を表示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_green_road/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_green_road/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-10"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-10",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "全長約21kmの環状緑道『小平グリーンロード』の全ルート構成・国認定実績と冬期通行状況を確認",
+      "discoveries": [
+        "小平市およびこだいら観光まちづくり協会『フラッとNAVI』公式にて、小平グリーンロードが玉川上水緑道・野火止用水・狭山・境緑道・都立小金井公園を結ぶ全長約21kmの環状散歩道であることを確認。",
+        "平成16年（2004年）『美しい日本の歩きたくなるみち500選』認証および平成27年（2015年）『新日本歩く道紀行100選「水辺の道」』認定を受けた公式ウォーキングルートであり、沿道に複数駅が隣接するため途中参加・離脱が容易。",
+        "『小平グリーンロード＆オープンガーデンマップ』や『彫刻の径（齋藤素巖作品群）』などの公式ガイドが整備され、通年通行可能となっている。"
+      ],
+      "seasonal_note": "12月は落葉樹の葉が落ちて見通しが良くなり、日中の日差しを浴びながらの冬散歩・ウォーキングに最適な季節。",
+      "disaster_tie_in": "市街地をぐるりと取り囲む緑道帯は、火災時の延焼遮断効果と、災害時の安全な徒歩避難・帰宅ネットワークとしての役割も担っています。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-10",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "こだいら観光まちづくり協会公式（kodaira-tourism.com/greenroad/）および東京都小平市公式ホームページの記載と照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平グリーンロード｜こだいら観光まちづくり協会 フラッとNAVI",
+          "url": "https://kodaira-tourism.com/greenroad/"
+        },
+        {
+          "title": "彫刻の径（齋藤素巖）｜こだいら観光まちづくり協会",
+          "url": "https://kodaira-tourism.com/greenroad/saitousogan/"
+        },
+        {
+          "title": "東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
+    }
+  ]
+}

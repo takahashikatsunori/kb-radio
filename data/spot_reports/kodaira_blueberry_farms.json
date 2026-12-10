@@ -4,15 +4,16 @@
   "category": "orchard_farm",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "東京都公式観光情報・こだいら観光まちづくり協会・JA東京むさしを再確認。生果摘み取りの冬期休業と、島村ブルーベリー園の無添加ジャムやJAムーちゃん広場等での加工品通年販売に変化なし。",
+  "last_checked_at": "2026-12-10",
+  "last_check_note": "こだいら観光まちづくり協会・市公式サイトを再確認し、冬期は生果摘み取りオフシーズンで加工品（ジャム・冷凍品等）の通年販売中心である点に変更なしを確認。",
   "operating_status": "seasonal",
   "operating_status_note": "生果実の摘み取り体験は夏期（例年6月下旬〜8月頃）限定。12月の冬期は多くの観光農園で摘み取り休業中だが、ジャム・冷凍品等の加工品直売やJA直売所等での関連商品販売は通年展開。",
   "official_urls": [
     "https://www.kodaira-kanko.com/",
     "https://kodaira-tourism.com/",
     "https://www.city.kodaira.tokyo.jp/shihou/131/131096.html",
-    "https://www.jatm.or.jp/"
+    "https://www.jatm.or.jp/",
+    "https://kodaira-tourism.com/blueberry/"
   ],
   "curated_highlights": [
     "日本におけるブルーベリー商業栽培発祥の地・小平に点在する観光農園ネットワーク",
@@ -36,6 +37,26 @@
     ],
     "editor_note": "冬の枝先では、すでに小さな花芽が来年の夏を待っています。夏のにぎわいを思い浮かべながら、ジャムや焼き菓子で小平の恵みを味わいたい季節です。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平ブルーベリー観光農園の畑",
+      "caption": "雑木林の緑に囲まれた小平市内のブルーベリー摘み取り農園風景",
+      "src": "assets/spots/kodaira_blueberry_farms/hero.jpg",
+      "based_on": "Wikimedia Commons File:Blueberry farm in michigan.jpg",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_blueberry_harvest",
+      "kind": "item",
+      "title": "摘みたての小平ブルーベリーとジャム",
+      "caption": "枝に実る瑞々しいブルーベリーと器いっぱいの収穫の恵み・手作りジャム",
+      "src": "assets/spots/kodaira_blueberry_farms/item_blueberry_harvest.jpg",
+      "based_on": "Wikimedia Commons File:Vaccinium corymbosum Beeren.jpg / File:Dish of blueberries.jpg",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "shimamura_blueberry_farm",
@@ -121,26 +142,6 @@
           "url": "https://www.city.kodaira.tokyo.jp/shihou/131/131096.html"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平ブルーベリー観光農園の畑",
-      "caption": "雑木林の緑に囲まれた小平市内のブルーベリー摘み取り農園風景",
-      "src": "assets/spots/kodaira_blueberry_farms/hero.jpg",
-      "based_on": "Wikimedia Commons File:Blueberry farm in michigan.jpg",
-      "added_at": "2026-12-09"
-    },
-    {
-      "id": "item_blueberry_harvest",
-      "kind": "item",
-      "title": "摘みたての小平ブルーベリーとジャム",
-      "caption": "枝に実る瑞々しいブルーベリーと器いっぱいの収穫の恵み・手作りジャム",
-      "src": "assets/spots/kodaira_blueberry_farms/item_blueberry_harvest.jpg",
-      "based_on": "Wikimedia Commons File:Vaccinium corymbosum Beeren.jpg / File:Dish of blueberries.jpg",
-      "added_at": "2026-12-09"
     }
   ]
 }

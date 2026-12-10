@@ -3,24 +3,29 @@
   "spot_name": "小平市内 庭先農産物直売所めぐり（東京うど・冬野菜・柿）",
   "category": "farm_direct",
   "patrol_tier": "high",
-  "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "小平市公式・こだいら産直ドットコム・観光協会を再確認。約36店舗参加の「小平くだもの野菜スタンプラリー」（12月7日まで）は予定通り終盤を迎えており、前回から変更なし。",
+  "last_researched_at": "2026-12-10",
+  "last_checked_at": "2026-12-10",
+  "last_check_note": "「小平くだもの野菜スタンプラリー」押印期間が12月7日終了（応募締切12/16）、市役所では冬野菜メニュー企画も",
   "operating_status": "open",
-  "operating_status_note": "市内60か所以上の庭先直売所が農家ごとの収穫・時間帯に合わせて営業。農商連携「小平くだもの野菜スタンプラリー」が2026年10月30日〜12月7日（月）まで開催中（直売所デジタルスタンプラリー秋期は11/22終了）。",
+  "operating_status_note": "市内各庭先直売所は農家ごとの収穫・時間帯に合わせ営業中。「小平くだもの野菜スタンプラリー」のスタンプ押印期間は12月7日(月)で終了、応募締切は12月16日(水)必着。",
   "official_urls": [
     "https://kodaira-sanchoku.com/",
     "https://www.city.kodaira.tokyo.jp/",
-    "https://kodaira-tourism.com/"
+    "https://kodaira-tourism.com/",
+    "https://www.city.kodaira.tokyo.jp/event/122/122607.html"
   ],
   "curated_highlights": [
     "「農産物直売所デジタルスタンプラリー2026」は夏（6/27〜7/25）と秋（10/24〜11/22）に60か所以上の直売所を対象として実施され、小平ファーマーズ・マーケット等で抽選会が行われた",
     "現在も小平産農産物メニューを扱う市内飲食店等を巡る農商連携「小平くだもの野菜スタンプラリー」が2026年12月7日（月）まで実施中",
-    "11月末〜冬は甘い大根・小松菜・白菜などの冬野菜や、これから冬〜春に出荷期を迎える特産「東京うど」の季節"
+    "11月末〜冬は甘い大根・小松菜・白菜などの冬野菜や、これから冬〜春に出荷期を迎える特産「東京うど」の季節",
+    "『小平くだもの野菜スタンプラリー』の購入期間は12月7日終了、抽選応募の締切は12月16日(水)必着",
+    "12月10日(木)には市役所6階食堂で小平産冬野菜を使った1日限定メニュー（けんちんうどん等）も提供"
   ],
   "story_angles": [
     "住宅街のすぐそばに生産緑地（都市農地）と庭先直売所がある小平ならではの暮らしと、災害時の延焼防止・避難空間・生鮮供給機能",
-    "地場野菜を無駄なく美味しく食べるポリ袋調理（パッククッキング）のアイデア"
+    "地場野菜を無駄なく美味しく食べるポリ袋調理（パッククッキング）のアイデア",
+    "冬の直売所に並ぶ大根・小松菜・白菜と、これから旬を迎える東京うど",
+    "小平冬野菜の地産地消が都市農地（生産緑地）の保全と防災緑地機能につながる話"
   ],
   "special_feature_potential": {
     "ready": false,
@@ -35,6 +40,26 @@
     ],
     "editor_note": "直売所デジタルスタンプラリー秋期（〜11/22）と、飲食店等を巡る『小平くだもの野菜スタンプラリー』（〜12/7）の2種類が秋〜初冬に展開されている点をしっかり整理してお伝えします。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平の庭先農産物直売所",
+      "caption": "住宅街や畑のわきに並ぶ木造の庭先直売所と採れたて野菜",
+      "src": "assets/spots/kodaira_roadside_stands/hero.jpg",
+      "based_on": "Wikimedia Commons File:Mujinhanbaijo.jpg",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "item_tokyo_udo",
+      "kind": "item",
+      "title": "小平特産の東京うどと冬野菜",
+      "caption": "軟白栽培の真っ白な東京うどや採れたての冬野菜の詰め合わせ",
+      "src": "assets/spots/kodaira_roadside_stands/item_tokyo_udo.jpg",
+      "based_on": "Wikimedia Commons File:Japanese tokyo udo 2015.jpg",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "ja_muchan_hiroba",
@@ -54,7 +79,9 @@
   ],
   "next_research_leads": [
     "12月7日終了後の「小平くだもの野菜スタンプラリー」結果・反響",
-    "1月〜3月の冬〜早春に出回る「小平の東京うど」直売・むろ見学等の情報"
+    "1月〜3月の冬〜早春に出回る「小平の東京うど」直売・むろ見学等の情報",
+    "12月16日応募締切後のスタンプラリー抽選結果・反響",
+    "2027年1月〜3月の『小平の東京うど』出荷最盛期・直売所およびむろ見学情報"
   ],
   "location": {
     "lat": 35.730742,
@@ -117,26 +144,40 @@
           "url": "https://kodaira-tourism.com/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平の庭先農産物直売所",
-      "caption": "住宅街や畑のわきに並ぶ木造の庭先直売所と採れたて野菜",
-      "src": "assets/spots/kodaira_roadside_stands/hero.jpg",
-      "based_on": "Wikimedia Commons File:Mujinhanbaijo.jpg",
-      "added_at": "2026-12-09"
     },
     {
-      "id": "item_tokyo_udo",
-      "kind": "item",
-      "title": "小平特産の東京うどと冬野菜",
-      "caption": "軟白栽培の真っ白な東京うどや採れたての冬野菜の詰め合わせ",
-      "src": "assets/spots/kodaira_roadside_stands/item_tokyo_udo.jpg",
-      "based_on": "Wikimedia Commons File:Japanese tokyo udo 2015.jpg",
-      "added_at": "2026-12-09"
+      "researched_at": "2026-12-10",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "「小平くだもの野菜スタンプラリー」押印期間が12月7日終了（応募締切12/16）、市役所では冬野菜メニュー企画も",
+      "discoveries": [
+        "農商連携推進事業『小平くだもの野菜スタンプラリー』は2026年10月30日（金）〜12月7日（月）のスタンプ対象期間を終了し、2026年12月16日（水）必着で小平産農産物セット抽選の応募を受付中。",
+        "12月10日（木）には小平市役所6階食堂にて小平産冬野菜を使った1日限定『冬野菜メニュー』（けんちんうどん・ミニコロッケ・きのこご飯、税込740円）が販売されるなど、冬の地場野菜の消費拡大が図られている。",
+        "市内の庭先直売所ではダイコン・コマツナ・カブなどの冬野菜が並ぶ季節に入り、年明けの特産品『東京うど』シーズンへバトンをつないでいる。"
+      ],
+      "seasonal_note": "12月中旬は冬の葉物・根菜が美味しい季節。直売所は売り切れ次第終了のため午前中の立ち寄りが狙い目。",
+      "disaster_tie_in": "身近な庭先直売所で買える旬の冬野菜は、停電時でもカセットコンロとポリ袋調理で温かい具だくさん汁物に活かせます。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-10",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "小平市公式ページ（event/122/122607.html 等）および農産物直売所デジタルスタンプラリー公式サイト（kodaira-sanchoku.com）を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平冬野菜メニュー 市役所食堂で12月10日 限定販売｜東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/event/122/122607.html"
+        },
+        {
+          "title": "農産物直売所デジタルスタンプラリー 公式サイト",
+          "url": "https://kodaira-sanchoku.com/"
+        },
+        {
+          "title": "こだいら観光まちづくり協会 フラッとNAVI",
+          "url": "https://kodaira-tourism.com/"
+        }
+      ]
     }
   ]
 }

@@ -4,8 +4,8 @@
   "category": "leisure",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-02",
-  "last_checked_at": "2026-12-06",
-  "last_check_note": "小平ふるさと村公式サイトを再確認し、12月9日締切のお芝居WS『ひみつきち』（12/12・13）、12月12日もちつき体験、12月16日〜郷土かるた展示、12月19日〜遊びのひろばの日程に変更がないことを確認。",
+  "last_checked_at": "2026-12-10",
+  "last_check_note": "小平ふるさと村公式サイトを再確認し、12月12日もちつき体験・12/12〜13お芝居WS『ひみつきち』（申込締切12/9終了）・12/16〜26郷土かるた展示・12/19〜26遊びのひろばの日程に変更なしを確認。",
   "operating_status": "open",
   "operating_status_note": "12月・年始の体験企画を順次開催（お芝居WS『ひみつきち』は12/9申込締切、12/12もちつき、12/16〜郷土かるた展示、12/19〜遊びのひろば）。",
   "official_urls": [
@@ -37,6 +37,26 @@
     ],
     "editor_note": "12月後半から年始にかけての「遊びのひろば」「郷土かるた展示」の日程と、お芝居WS「ひみつきち」の締切（12/9）をふるさと村公式ページで確認しました。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "古民家の庭先で響く冬のもちつき体験",
+      "caption": "茅葺き屋根の旧神山家住宅主屋の前庭で、杵と臼を囲んで楽しむ小平ふるさと村の冬の伝統体験風景。",
+      "src": "assets/spots/kodaira_furusato_theater_crafts/hero.jpg",
+      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および園内景観写真（kate_udon.jpg）",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "item_traditional_toys_crafts",
+      "kind": "item",
+      "title": "懐かしい昔のおもちゃと手作りの帯リース",
+      "caption": "障子越しの柔らかな光が差し込む古民家内に並んだ竹とんぼやけん玉、花のかるたと、柱に飾られた着物の帯リース。",
+      "src": "assets/spots/kodaira_furusato_theater_crafts/item_traditional_toys_crafts.jpg",
+      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および帯リース体験教室写真（obi.jpg）",
+      "added_at": "2026-12-08"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_furusato_mura",
@@ -145,26 +165,6 @@
           "url": "http://kodaira-furusatomura.jp/detail/z00184.html"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "古民家の庭先で響く冬のもちつき体験",
-      "caption": "茅葺き屋根の旧神山家住宅主屋の前庭で、杵と臼を囲んで楽しむ小平ふるさと村の冬の伝統体験風景。",
-      "src": "assets/spots/kodaira_furusato_theater_crafts/hero.jpg",
-      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および園内景観写真（kate_udon.jpg）",
-      "added_at": "2026-12-08"
-    },
-    {
-      "id": "item_traditional_toys_crafts",
-      "kind": "item",
-      "title": "懐かしい昔のおもちゃと手作りの帯リース",
-      "caption": "障子越しの柔らかな光が差し込む古民家内に並んだ竹とんぼやけん玉、花のかるたと、柱に飾られた着物の帯リース。",
-      "src": "assets/spots/kodaira_furusato_theater_crafts/item_traditional_toys_crafts.jpg",
-      "based_on": "小平ふるさと村公式チラシ写真（yotei2.jpg）および帯リース体験教室写真（obi.jpg）",
-      "added_at": "2026-12-08"
     }
   ]
 }
