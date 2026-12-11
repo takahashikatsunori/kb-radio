@@ -1,0 +1,653 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第21回・2026-12-12（土曜日）朝7時号 ― 花小金井で整える冬の休日！東部市民センター・図書館＆24時間スマートストア・BOOKOFFめぐりと「在宅避難・TKB・安否確認171」拡大特集",
+    "episode_date": "2026-12-12",
+    "episode_number": 21,
+    "output_filename": "kodaira_radio_20261212.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 26,
+    "total_duration_sec": 1129.45,
+    "total_duration_formatted": "18:49",
+    "line_count": 54,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 26,
+      "flex_calls": 26,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 4245,
+      "flex_output_tokens": 27425,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 4245,
+      "total_output_tokens": 27425,
+      "estimated_list_usd": 0.248947,
+      "estimated_list_jpy": 39.33
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "朝7時のごあいさつ＆今朝の小平の天気・明後日からの大雨警戒と昨夜の浦河沖地震",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 140.0,
+      "duration_sec": 140.0,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月12日、土曜日、朝7時です！「毎朝7時！こだいら防災＆まちラジオ」第21回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 16.108,
+          "duration_sec": 11.108
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。12月も中盤の土曜日。今朝はしっとり冷えますが、小春さん、元気いっぱいですね。",
+          "start_sec": 16.108,
+          "end_sec": 25.941,
+          "duration_sec": 9.833
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日は出雲さんにパッククッキングと水備蓄を教わって、週末はおうちを整えたくなっちゃいました！今朝と週末の小平のお天気はいかがですか？",
+          "start_sec": 25.941,
+          "end_sec": 37.96,
+          "duration_sec": 12.019
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は曇り、8.2度、湿度94パーセント、風は穏やかです。今日12日は弱い霧雨の場面もありそうですが、降水確率26パーセント、最高13.7度・最低6.0度と週末で一番お出かけ向き！一方、都心は12月として1998年以来28年ぶりの6日連続降水と異例の雨続きで、明日日曜は霧雨・最高10.1度・最低3.7度・66パーセント、明後日14日月曜は発達する南岸低気圧で最高6.5度・90パーセントの真冬並みの冷たい雨、関東沿岸部や伊豆諸島では警報級の大雨の恐れもあります。買い出しや点検は今日のうちが安心ですね。",
+          "start_sec": 38.24,
+          "end_sec": 91.07,
+          "duration_sec": 52.83
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "月曜に最高6.5度で冷たい雨！今日のうちに動かなきゃ！地震の情報はどうですか？",
+          "start_sec": 91.42,
+          "end_sec": 98.484,
+          "duration_sec": 7.064
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直近48時間の放送対象地震は1件。昨夜12月11日21時58分ごろ、北海道・浦河沖でマグニチュード5.0、深さ約90キロメートルの地震があり、函館市と青森県東通村で最大震度4を観測しました。津波の心配はなく、小平市での揺れもありませんが、冬の夜の揺れは改めて備えの大切さを思い出させますね。",
+          "start_sec": 98.484,
+          "end_sec": 124.747,
+          "duration_sec": 26.263
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日は土曜15分特集に「編集長ワクワク特集」を加えた約18分拡大版！花小金井エリアの冬の休日めぐりと、結城美咲さんとの「在宅避難とTKB」スペシャルでお届けします！",
+          "start_sec": 124.747,
+          "end_sec": 139.6,
+          "duration_sec": 14.853
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "花小金井1丁目〜6丁目めぐり！東部市民センター当日展示＆図書館・24時間スマートストア・BOOKOFF",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 140.0,
+      "speech_start_sec": 142.2,
+      "end_sec": 414.035,
+      "duration_sec": 274.035,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平が好きになる「まち＆暮らしトピック」！今日は西武新宿線の花小金井駅北口エリアを巡る冬の休日プランですね！",
+          "start_sec": 142.2,
+          "end_sec": 153.327,
+          "duration_sec": 11.127
+        },
+        {
+          "index": 1,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！まず花小金井駅北口から徒歩約3分、花小金井1丁目8番1号の「東部市民センター・花小金井図書館」へ。なんと今日12月12日土曜日の午前9時から正午まで、東部市民センター集会室で「都市計画道路整備などに関するパネル展示（令和8年度）」が開かれます！事前申込不要・入場無料です。",
+          "start_sec": 153.327,
+          "end_sec": 181.967,
+          "duration_sec": 28.64
+        },
+        {
+          "index": 2,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日のお昼12時まで限定で無料！どんな展示が見られるんですか？",
+          "start_sec": 181.967,
+          "end_sec": 188.355,
+          "duration_sec": 6.388
+        },
+        {
+          "index": 3,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "市内の都市計画道路の整備状況や、西武新宿線の踏切の現状と課題、花小金井駅周辺の踏切・ビッグデータからみた交通課題の資料です。道路や踏切を知ることは、緊急車両の通り道や避難路を考える防災にも直結しますよ。担当は小平市道路課、電話042-346-9828です。",
+          "start_sec": 188.635,
+          "end_sec": 215.283,
+          "duration_sec": 26.648
+        },
+        {
+          "index": 4,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "いいですね！あ、東部市民センターなら1階の東部出張所で、今日土曜日のついでに住民票も取れちゃいますね！",
+          "start_sec": 215.283,
+          "end_sec": 225.9,
+          "duration_sec": 10.617
+        },
+        {
+          "index": 5,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "あはは、そこは要注意！1階の東部出張所（電話042-467-1211）は平日8時30分から17時のみで、土日祝と12月29日〜1月3日はお休みなんです。今日土曜日に開いているのは午前9時〜正午の集会室展示と、2・3階の「花小金井図書館」（電話042-467-1215）ですよ！",
+          "start_sec": 225.9,
+          "end_sec": 254.63,
+          "duration_sec": 28.73
+        },
+        {
+          "index": 6,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "聞いておいてよかったー！花小金井図書館は今日何時まで開いていますか？年末年始のお休みも教えてください！",
+          "start_sec": 254.97,
+          "end_sec": 265.863,
+          "duration_sec": 10.893
+        },
+        {
+          "index": 7,
+          "global_index": 14,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井図書館は今日土曜日は10時〜17時開館！普段は火・水が祝休日除き20時まで、月・木・土・日・祝休日が10時〜17時。休館は毎週金曜と第3木曜（祝休日は開館）、年末年始は12月28日〜来年1月4日です。小平市民や在勤・在学の方などは図書・雑誌10冊とCD等3点を2週間借りられるので、年末の読み納め選びにも最高です。",
+          "start_sec": 265.863,
+          "end_sec": 300.251,
+          "duration_sec": 34.388
+        },
+        {
+          "index": 8,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "午前9時に展示を見て10時から図書館、最高の流れ！駅前のスーパーや本屋さんもすぐ近くですよね？",
+          "start_sec": 300.251,
+          "end_sec": 310.29,
+          "duration_sec": 10.039
+        },
+        {
+          "index": 9,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お隣の花小金井1丁目8番3号、駅北口徒歩約1分には朝9時30分〜夜11時営業の「いなげや 花小金井駅前店」（電話042-460-0081・元日定休）があり、2階には新刊書店「リブロ 花小金井店」も併設。さらに駅北口徒歩約3分、花小金井1丁目2番23号には「トライアル西友 花小金井店」（電話042-462-2121）があります！",
+          "start_sec": 310.57,
+          "end_sec": 345.021,
+          "duration_sec": 34.451
+        },
+        {
+          "index": 10,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨年秋オープンの融合1号店ですね！さらに小金井街道沿いには「BOOKOFF 花小金井店」もあるんですよね？",
+          "start_sec": 345.021,
+          "end_sec": 356.155,
+          "duration_sec": 11.134
+        },
+        {
+          "index": 11,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！トライアル西友は2025年11月28日オープンで1周年、医薬品等一部売場を除き24時間営業、1階が食品・2階が酒類や日用品・衣料品で、セルフレジ機能付きカート「Skip Cart」や西友「みなさまのお墨付き」とトライアルPBが揃います。そして駅北口から小金井街道を北へ徒歩約8分、正確な所在地は花小金井6丁目26番13号の「BOOKOFF 花小金井店」は10時〜22時営業、駐車場46台、電話受付11時〜18時30分（042-460-8188）で本・コミックからゲーム・ホビー・家電・楽器まで扱う総合リユース店。年末年始は各店とも時短や買取変更があり得るので公式確認を！さあ、ここから結城美咲さんをお迎えしましょう！",
+          "start_sec": 356.435,
+          "end_sec": 413.635,
+          "duration_sec": 57.2
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "土曜15分特集：結城美咲さんと学ぶ「在宅避難・分散避難・福祉避難所」と避難所の新基準『TKB』",
+      "bgm": "bgm_feature",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 414.035,
+      "speech_start_sec": 416.535,
+      "end_sec": 670.845,
+      "duration_sec": 256.81,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 19,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "土曜日の専門家ゲスト、地域防災コーディネーターの結城美咲さんです！おはようございます！",
+          "start_sec": 416.535,
+          "end_sec": 424.005,
+          "duration_sec": 7.47
+        },
+        {
+          "index": 1,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "おはようございます、結城美咲です！先週の中央公園・多文化共助のお話に続き、今日は花小金井の暮らしから、わが家と避難所の命を守る大切なテーマを深掘りしましょう！",
+          "start_sec": 424.005,
+          "end_sec": 437.728,
+          "duration_sec": 13.723
+        },
+        {
+          "index": 2,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まず素朴な疑問なんですが、大地震が起きたら、とにかく荷物を抱えて全員すぐ近くの小中学校の体育館へ行かなきゃいけないんですよね？",
+          "start_sec": 437.728,
+          "end_sec": 448.672,
+          "duration_sec": 10.944
+        },
+        {
+          "index": 3,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小春さん、多くの方がそう思いがちですよね！実は「避難」は「避難所へ行くこと」ではなく「難を避けること」。自宅の耐震性があり倒壊・火災・浸水の危険がなければ、住み慣れた家で暮らす「在宅避難」がいちばん負担が少なく感染症も防げる第一選択肢なんです。",
+          "start_sec": 448.672,
+          "end_sec": 469.865,
+          "duration_sec": 21.193
+        },
+        {
+          "index": 4,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市も安全な自宅に留まれるなら在宅避難を呼びかけていますし、親戚や友人宅、安全なホテルへ身を寄せる「分散避難」もありますよね。",
+          "start_sec": 470.205,
+          "end_sec": 481.205,
+          "duration_sec": 11.0
+        },
+        {
+          "index": 5,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "そう！分散避難は急に行くとお互い大変なので、平時から「もしもの時は頼ってもいい？」と約束しておくのがコツです。そして一般避難所での生活が難しい高齢者や障がい者、妊産婦や乳幼児を支えるのが「福祉避難所」。小平市では地域センターやたいよう福祉センター、あおぞら福祉センター、小平福祉園などが位置づけられ、原則は一般避難所等からの調整を経て移りますが、個別避難計画での事前指定・直接避難の体制づくりも進んでいます。",
+          "start_sec": 481.505,
+          "end_sec": 518.895,
+          "duration_sec": 37.39
+        },
+        {
+          "index": 6,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ちなみに小平市では小川西町公民館の移転に伴い、先月・令和8年11月1日付で「小川駅西口複合施設」の4階・5階が新たに指定避難所へ追加されました。小平市防災マップで最寄りの最新情報も確認したいですね。",
+          "start_sec": 519.255,
+          "end_sec": 538.109,
+          "duration_sec": 18.854
+        },
+        {
+          "index": 7,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "状況に合わせて選べるんですね！それで結城さん、もう一つの主役「TKB」って……東京の新しいアイドルグループですか！？",
+          "start_sec": 538.109,
+          "end_sec": 549.155,
+          "duration_sec": 11.046
+        },
+        {
+          "index": 8,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "あはは！覚えやすいですよね！Tは「トイレ」、Kは「キッチン（温かい食事）」、Bは「ベッド」の頭文字で、入浴のバスを加えて「TKBB」とも呼びます。能登半島地震などでも、体育館の床での雑魚寝、冷たい食事、トイレを我慢して水分を控えることが、エコノミークラス症候群や低体温、誤嚥性肺炎、生活不活発病といった「災害関連死」を招いてしまいました。",
+          "start_sec": 549.435,
+          "end_sec": 580.542,
+          "duration_sec": 31.107
+        },
+        {
+          "index": 9,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そこで国際基準の「スフィア基準」（居住スペース1人最低3.5平方メートル・畳約2枚分、トイレ初期50人に1基・中期20人に1基）や「発災後48時間以内のTKB整備」が重視され、2024年12月の取組指針改定に続き、先月・2026年11月2日発足の「防災庁」のもとでも災害対策基本法に「被災者の良好な生活環境の確保」が位置づけられました。",
+          "start_sec": 580.542,
+          "end_sec": 611.465,
+          "duration_sec": 30.923
+        },
+        {
+          "index": 10,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "特にBの「段ボールベッド」は高さ35〜40センチが標準で、床の冷気・ホコリ・振動を防ぎ、高齢者も立ち座りが楽になって生活不活発病を予防します。さらに「パーティション」で視線を遮ればプライバシーが守られ、ストレスも感染症リスクも激減するんです！",
+          "start_sec": 611.815,
+          "end_sec": 633.51,
+          "duration_sec": 21.695
+        },
+        {
+          "index": 11,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "35〜40センチの高さだけで体への負担がそんなに変わるんですね！小平市ではどんな取り組みが進んでいますか？",
+          "start_sec": 633.51,
+          "end_sec": 643.012,
+          "duration_sec": 9.502
+        },
+        {
+          "index": 12,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小平市は2017年2月にセッツカートン株式会社と「段ボール製簡易ベッド等の物資供給協定」を結んでいて、福祉避難所などの訓練でもベッドやパーティション設営を重ねています。小中学校のマンホールトイレや体育館冷暖房も整備中で、市民総合体育館の第2〜第4体育室も来年2027年3月末予定で空調工事が進んでいますよ！",
+          "start_sec": 643.012,
+          "end_sec": 670.445,
+          "duration_sec": 27.433
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "【編集長ワクワク特集】花小金井で整える冬の休日！図書館・24時間スマートストアめぐり＆『在宅避難とTKB』やさしい入門",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 670.845,
+      "speech_start_sec": 673.045,
+      "end_sec": 832.575,
+      "duration_sec": 161.73,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは「編集長ワクワク特集」！「花小金井で整える冬の休日！図書館・24時間スマートストアめぐり＆『在宅避難とTKB』やさしい入門」です！花小金井のお出かけコースで『わが家版TKB』を整えちゃいましょう！",
+          "start_sec": 673.045,
+          "end_sec": 693.462,
+          "duration_sec": 20.417
+        },
+        {
+          "index": 1,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まず午前中は東部市民センターの9時〜正午パネル展示と10時からの花小金井図書館で、まちの未来と冬の読書を楽しみつつ防災本や絵本もチェック！そして午後、BOOKOFF 花小金井店へ行く前の年末整理が在宅避難の要になりますね。",
+          "start_sec": 693.462,
+          "end_sec": 715.465,
+          "duration_sec": 22.003
+        },
+        {
+          "index": 2,
+          "global_index": 34,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "大正解！東京都防災でも強調されていますが、近年の大地震で負傷した人の30〜50パーセントの原因は「家具の転倒・落下・移動」。年末整理で不要な本を手放し、重い本は下段・軽い本は上段へ移して重心を低くしましょう。固定は壁の下地にL型金具でネジ止めが最強、難しければ突っ張り棒と粘着マットやストッパーを併用してくださいね。",
+          "start_sec": 715.785,
+          "end_sec": 745.365,
+          "duration_sec": 29.58
+        },
+        {
+          "index": 3,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "マンション高層階は長周期地震動でキャスター付き家具が動き回るので必ずロックと固定を！寝室と出入り口に倒れる家具を置かない配置が基本ですね。木曜に白川先生と確認したお薬や、月曜の岩城さんの耐震チェックともつながります。",
+          "start_sec": 745.365,
+          "end_sec": 765.585,
+          "duration_sec": 20.22
+        },
+        {
+          "index": 4,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして帰り道に駅前の「トライアル西友 花小金井店」や「いなげや 花小金井駅前店」で『わが家版TKB』を買い足すんですね！",
+          "start_sec": 765.925,
+          "end_sec": 776.125,
+          "duration_sec": 10.2
+        },
+        {
+          "index": 5,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "そう！『家庭のT・トイレ』は配管確認まで水を流せない時に備え、携帯トイレを最低3日分・できれば1週間分、1人1日5回×7日で35回分を目安に。『家庭のK・キッチン』は昨日出雲さんと学んだ高密度ポリエチレン袋のパッククッキングやカセットコンロ・ボンベ、1人1日3リットル×7日分の飲料水と、普段食べるレトルトや缶詰のローリングストック！24時間営業の駅前ストアがあると、気づいた時に1品ずつ楽しく買い足せますよね。",
+          "start_sec": 776.405,
+          "end_sec": 815.125,
+          "duration_sec": 38.72
+        },
+        {
+          "index": 6,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして『家庭のB・ベッドと暖かさ』は、家具が倒れない安全な寝室と、冬停電に備える毛布・寝袋・カイロ・アルミ保温シート！花小金井のお出かけ一日で『わが家版TKB』がバッチリ整いますね！",
+          "start_sec": 815.485,
+          "end_sec": 832.175,
+          "duration_sec": 16.69
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "3日後の12月15日は体験利用日！「災害用伝言ダイヤル171・Web171」＆小平市災害ボランティアセンター",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 832.575,
+      "speech_start_sec": 834.775,
+      "end_sec": 966.035,
+      "duration_sec": 133.46,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "続いて「暮らしの防災チェック」！在宅避難や分散避難をした時の安否確認と、災害後の地域の支え合いを確認しましょう。",
+          "start_sec": 834.775,
+          "end_sec": 845.439,
+          "duration_sec": 10.664
+        },
+        {
+          "index": 1,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "電話がつながりにくい時の定番、NTTの「災害用伝言ダイヤル171」って、大地震が起きてから初めて電話すればいいんですよね？",
+          "start_sec": 845.439,
+          "end_sec": 857.055,
+          "duration_sec": 11.616
+        },
+        {
+          "index": 2,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いえいえ、本番で慌てないよう「体験利用日」に練習しておくのが鉄則！しかも3日後の12月15日火曜の0時〜24時がまさに体験利用日です。毎月1日・15日、正月三が日、防災週間、1月15日からの防災とボランティア週間に無料で試せますよ。",
+          "start_sec": 857.055,
+          "end_sec": 879.145,
+          "duration_sec": 22.09
+        },
+        {
+          "index": 3,
+          "global_index": 42,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "局番なしの「171」にかけて、録音は「1」、再生は「2」、家族で決めたキー電話番号を入れ、30秒以内で録音します（最大20伝言）。文字100字まで登録できる「web171」とは音声・文字で相互連携も可能！今度の15日火曜に「無事だよ、在宅避難だよ」とぜひお試しください。",
+          "start_sec": 879.485,
+          "end_sec": 906.344,
+          "duration_sec": 26.859
+        },
+        {
+          "index": 4,
+          "global_index": 43,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "録音1・再生2で30秒、12月15日に家族と試してみます！もう一つ、災害後に助け合う「災害ボランティアセンター」は小平市ではどこが担うんですか？",
+          "start_sec": 906.344,
+          "end_sec": 920.669,
+          "duration_sec": 14.325
+        },
+        {
+          "index": 5,
+          "global_index": 44,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "市と協定を結ぶ「小平市社会福祉協議会」が、大規模災害時に学園東町1丁目の「小平市福祉会館」内などに設置し、被災者の困りごととボランティアを結ぶ司令塔になります。普段の窓口は福祉会館4階「こだいらボランティアセンター」、平日8時30分〜17時、電話042-346-1424です。",
+          "start_sec": 920.669,
+          "end_sec": 948.125,
+          "duration_sec": 27.456
+        },
+        {
+          "index": 6,
+          "global_index": 45,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして明後日14日月曜は南岸低気圧による冷たい雨、関東沿岸部では警報級の大雨の恐れもあります。今日のうちにベランダの排水口点検と買い出しを済ませておきましょうね。",
+          "start_sec": 948.465,
+          "end_sec": 965.635,
+          "duration_sec": 17.17
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "小春＆平蔵の防災ノート＆明日の日曜15分特集版予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 966.035,
+      "speech_start_sec": 968.235,
+      "end_sec": 1128.955,
+      "duration_sec": 162.92,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 46,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！結城さん、在宅避難とTKB、171と災害ボランティアセンターまで本当にありがとうございました！",
+          "start_sec": 968.235,
+          "end_sec": 978.56,
+          "duration_sec": 10.325
+        },
+        {
+          "index": 1,
+          "global_index": 47,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "楽しかったです！小平のみなさん、花小金井の冬の休日を楽しみながら、本棚整理と12月15日の171体験、笑顔で試してくださいね！",
+          "start_sec": 978.56,
+          "end_sec": 990.175,
+          "duration_sec": 11.615
+        },
+        {
+          "index": 2,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①避難は『難を避けること』。在宅避難・事前約束の分散避難・福祉避難所を使い分け、年末整理と家具転倒防止を！②避難所と家庭の命を守るTKB（トイレ・キッチン・ベッド）はスフィア基準1人3.5平方メートルや48時間整備、高さ35〜40センチの段ボールベッドとパーティションが鍵。③3日後の12月15日は171（録音1・再生2・30秒）とweb171の体験利用日！小平市社協の災害ボランティアセンター（042-346-1424）も覚えておきましょう。",
+          "start_sec": 990.495,
+          "end_sec": 1040.545,
+          "duration_sec": 50.05
+        },
+        {
+          "index": 3,
+          "global_index": 49,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2026年12月13日・日曜日の予告です！明日は【日曜日の15分特集版】！テーマは「防災テック・ハザードマップ・衛星・最新情報」、ゲストは星野創さんです！",
+          "start_sec": 1040.905,
+          "end_sec": 1055.996,
+          "duration_sec": 15.091
+        },
+        {
+          "index": 4,
+          "global_index": 50,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、年賀状準備で賑わう日曜も朝7時〜18時開いている小川東町5丁目「小平郵便局（ゆうゆう窓口）」から、12月20日まで開催中の4市連携サイクル企画『ライドアラウンド in 多摩湖』でスマホGPSスポット巡りも楽しめる「狭山・境緑道（多摩湖自転車歩行者道）」、国際色豊かな「一橋大学 小平国際キャンパス」へと抜けるルート！",
+          "start_sec": 1055.996,
+          "end_sec": 1087.897,
+          "duration_sec": 31.901
+        },
+        {
+          "index": 5,
+          "global_index": 51,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星野さんの解説は「緊急速報メール（エリアメール）とスマホ緊急通知設定」、そして「災害時の偽情報・インフォデミック対策（一次情報確認）」！大雨前にもスマホ点検ばっちりですね！",
+          "start_sec": 1087.897,
+          "end_sec": 1104.325,
+          "duration_sec": 16.428
+        },
+        {
+          "index": 6,
+          "global_index": 52,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それでは今日、花小金井の図書館や駅前ショッピングを楽しみながら、おうちの安全も少し整える素敵な土曜日を！",
+          "start_sec": 1104.605,
+          "end_sec": 1113.569,
+          "duration_sec": 8.964
+        },
+        {
+          "index": 7,
+          "global_index": 53,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬の休日を楽しみながら、わが家のあんしんアップデート！今日も元気に、いってらっしゃーい！",
+          "start_sec": 1113.569,
+          "end_sec": 1121.155,
+          "duration_sec": 7.586
+        }
+      ]
+    }
+  ]
+}
