@@ -4,14 +4,15 @@
   "category": "community_space",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-07",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "12/11・12に東部市民センター集会室で都市計画道路・西武新宿線踏切パネル展示を開催（申込不要）",
+  "last_checked_at": "2026-12-11",
+  "last_check_note": "小平市公式・小平市立図書館公式を再確認。12/11(金)・12/12(土)に東部市民センター集会室で実施中の都市計画道路・西武新宿線踏切パネル展示、および花小金井図書館の通常開館・年末年始休館（12/28〜1/4）について前回から変更なし。",
   "operating_status": "open",
   "operating_status_note": "花小金井図書館は火・水10:00〜20:00／月・木・土・日・祝10:00〜17:00（金曜・第3木曜・12/28〜1/4休館）。東部市民センター集会室で12/11・12/12に市都市計画道路パネル展示を開催",
   "official_urls": [
     "https://library.kodaira.ed.jp/",
     "https://www.city.kodaira.tokyo.jp/",
-    "https://www.city.kodaira.tokyo.jp/event/130/130984.html"
+    "https://www.city.kodaira.tokyo.jp/event/130/130984.html",
+    "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html"
   ],
   "curated_highlights": [
     "花小金井駅北口から徒歩約3分（小平市花小金井1-8-1）に、市民センター・花小金井図書館・東部出張所が一体で集積",

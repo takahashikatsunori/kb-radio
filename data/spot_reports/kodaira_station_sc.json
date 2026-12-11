@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-01",
-  "last_checked_at": "2026-12-06",
-  "last_check_note": "小平駅前ショッピングセンター（ksc50.com）およびグリーンプラザ商店会（greenplaza.org）公式を再確認し、新たな歳末イベントやテナント異動の告知は出ておらず通常営業中であることを確認。",
+  "last_checked_at": "2026-12-11",
+  "last_check_note": "小平駅前ショッピングセンター公式（ksc50.com）およびグリーンプラザ商店会公式（greenplaza.org）を再確認。各店舗ともに通常営業中で、年末年始の営業・休業は個店ごとの案内に準ずることを確認。",
   "operating_status": "open",
   "operating_status_note": "個店集合型の商店街（小平駅前ショッピングセンター／グリーンプラザ商店会）のため施設共通の営業時間はなく各店舗ごとに営業（ビル内郵便局ATMは平日8:00〜20:00・土曜9:00〜19:00・日祝9:00〜18:00等）",
   "official_urls": [
@@ -34,6 +34,26 @@
     ],
     "editor_note": "電車の乗り継ぎの合間にコーヒーや焼きたてパンの香りが漂う小平駅南口。店主さんとのちょっとした会話が、街の安心感をつくってくれます。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平駅南口ロータリーとショッピングセンター",
+      "caption": "花壇の彩りと昭和の面影を残す入口アーケードが迎える、小平駅南口の日常風景。",
+      "src": "assets/spots/kodaira_station_sc/hero.jpg",
+      "based_on": "https://www.ksc50.com/ (公式写真 ksc_top.jpg / south_gate.jpg 参照)",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "feature_kodaira_nature_mural",
+      "kind": "feature",
+      "title": "小平の自然を描いた歩道沿いの壁画",
+      "caption": "ショッピングセンター脇の歩道沿いに描かれた、タヌキや野鳥・ブルーベリーが彩る親しみやすい壁画アート。",
+      "src": "assets/spots/kodaira_station_sc/feature_kodaira_nature_mural.jpg",
+      "based_on": "https://www.ksc50.com/ (公式写真 ksc_wall.jpg 参照)",
+      "added_at": "2026-12-08"
+    }
+  ],
   "connections": [
     {
       "spot_id": "station_kodaira",
@@ -120,26 +140,6 @@
           "url": "http://www.greenplaza.org/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平駅南口ロータリーとショッピングセンター",
-      "caption": "花壇の彩りと昭和の面影を残す入口アーケードが迎える、小平駅南口の日常風景。",
-      "src": "assets/spots/kodaira_station_sc/hero.jpg",
-      "based_on": "https://www.ksc50.com/ (公式写真 ksc_top.jpg / south_gate.jpg 参照)",
-      "added_at": "2026-12-08"
-    },
-    {
-      "id": "feature_kodaira_nature_mural",
-      "kind": "feature",
-      "title": "小平の自然を描いた歩道沿いの壁画",
-      "caption": "ショッピングセンター脇の歩道沿いに描かれた、タヌキや野鳥・ブルーベリーが彩る親しみやすい壁画アート。",
-      "src": "assets/spots/kodaira_station_sc/feature_kodaira_nature_mural.jpg",
-      "based_on": "https://www.ksc50.com/ (公式写真 ksc_wall.jpg 参照)",
-      "added_at": "2026-12-08"
     }
   ]
 }

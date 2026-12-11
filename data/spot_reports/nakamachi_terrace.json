@@ -4,13 +4,14 @@
   "category": "community_space",
   "patrol_tier": "high",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "小平市公式ページを再確認。イルミネーション『陽』（〜2027年2月末頃）、仲町公民館・図書館（火水〜20時、他曜日〜17時、金曜・第3木曜・12/28〜1/4休館）、館内カフェの通常運営に変更なし。",
+  "last_checked_at": "2026-12-11",
+  "last_check_note": "小平市公式を再確認。正面入口の冬イルミネーション『陽』（2026/10/31〜2027年2月末頃）点灯および仲町公民館・仲町図書館の開館・年末年始休館（12/28〜1/4）について前回から変更なし。",
   "operating_status": "open",
   "operating_status_note": "通常開館中（仲町公民館 9:00〜22:00・受付21:30まで／図書館 火水 9:00〜20:00、他曜日・祝 9:00〜17:00／休館：金曜・第3木曜（祝日開館）・12/28〜1/4）",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/",
-    "https://www.city.kodaira.tokyo.jp/shihou/131/131055.html"
+    "https://www.city.kodaira.tokyo.jp/shihou/131/131055.html",
+    "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html"
   ],
   "curated_highlights": [
     "建築家・妹島和世氏設計のガラス張り建築と木を活かした地域交流ハブ（仲町公民館・図書館）",

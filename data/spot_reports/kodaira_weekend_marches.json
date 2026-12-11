@@ -4,8 +4,8 @@
   "category": "leisure",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-07",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "12/19(土)小平中央公園『クリスマスマルシェ2026』＆12/5〜20小平駅前『ちょいスクラッチ』開催中",
+  "last_checked_at": "2026-12-11",
+  "last_check_note": "こだいら観光まちづくり協会公式および日本一丸ポスト連合商店会特設サイトを再確認。12/19(土)10:00〜15:00小平中央公園『クリスマスマルシェ2026』および12/5〜12/20小平駅前『スター★ライト 2026冬 ちょいスクラッチ！』開催状況に変更なし。",
   "operating_status": "seasonal",
   "operating_status_note": "12/5『ウクライナのクリスマス2026』に続き、12/19(土)10:00〜15:00小平中央公園で『クリスマスマルシェ2026』、12/5〜12/20小平駅前で『スター★ライト2026冬ちょいスクラッチ！』開催",
   "official_urls": [
@@ -44,6 +44,26 @@
     ],
     "editor_note": "12/5の国際交流イベントの熱気そのままに、12/19の中央公園クリスマスマルシェと12/20までの駅前ちょいスクラッチという年末2大イベントを確認しました。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市立中央公園の週末マルシェ",
+      "caption": "ケヤキ並木と石垣の園内にテントが並ぶ季節の地域マルシェ",
+      "src": "assets/spots/kodaira_weekend_marches/hero.jpg",
+      "based_on": "小平市公式 小平市立中央公園施設写真 (01127_01.jpg)",
+      "added_at": "2026-12-09"
+    },
+    {
+      "id": "feature_star_procession",
+      "kind": "feature",
+      "title": "ウクライナのクリスマス・星の行列",
+      "caption": "手作りの星を掲げて冬の中央公園を歩く多文化交流の夜のひとコマ",
+      "src": "assets/spots/kodaira_weekend_marches/feature_star_procession.jpg",
+      "based_on": "NPO法人ウクライナ文化センター 公式イベント写真 (ukraine_xmas.png)",
+      "added_at": "2026-12-09"
+    }
+  ],
   "connections": [
     {
       "spot_id": "chuo_park_kodaira",
@@ -204,26 +224,6 @@
           "url": "https://www.ukrainehouse.jp/ja/event-details/ukrainian-christmas-in-kodaira-2026"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "小平市立中央公園の週末マルシェ",
-      "caption": "ケヤキ並木と石垣の園内にテントが並ぶ季節の地域マルシェ",
-      "src": "assets/spots/kodaira_weekend_marches/hero.jpg",
-      "based_on": "小平市公式 小平市立中央公園施設写真 (01127_01.jpg)",
-      "added_at": "2026-12-09"
-    },
-    {
-      "id": "feature_star_procession",
-      "kind": "feature",
-      "title": "ウクライナのクリスマス・星の行列",
-      "caption": "手作りの星を掲げて冬の中央公園を歩く多文化交流の夜のひとコマ",
-      "src": "assets/spots/kodaira_weekend_marches/feature_star_procession.jpg",
-      "based_on": "NPO法人ウクライナ文化センター 公式イベント写真 (ukraine_xmas.png)",
-      "added_at": "2026-12-09"
     }
   ]
 }
