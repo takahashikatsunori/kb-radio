@@ -121,5 +121,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平市東部のにぎわいの玄関口・花小金井駅 北口",
+      "caption": "白いアーチ屋根のエントランスと特徴的な曲線ガラス塔が並ぶ花小金井駅北口。カラフルなパイプオブジェと歩行者広場が街の人々を迎えます。",
+      "src": "assets/spots/station_hanakoganei/hero.jpg",
+      "based_on": "花小金井駅北口実写写真（north_exit.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    },
+    {
+      "id": "feature_south_exit_greenway",
+      "kind": "feature",
+      "title": "桜と緑道に直結する花小金井駅 南口と多摩湖自転車歩行者道",
+      "caption": "南口を出るとすぐ目の前に広がる赤レンガ舗装の多摩湖自転車歩行者道（狭山・境緑道）。春には桜の枝越しに橋上駅舎と電車を望む穏やかな風景が広がります。",
+      "src": "assets/spots/station_hanakoganei/feature_south_exit_greenway.jpg",
+      "based_on": "花小金井駅南口・多摩湖自転車歩行者道実写写真（bike_path.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    }
   ]
 }

@@ -116,5 +116,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "都営住宅1階のバリアフリーな地域拠点・大沼公民館＆大沼図書館",
+      "caption": "大沼町7丁目の都営住宅1階に併設された大沼公民館・大沼図書館のエントランス。段差のない穏やかなアプローチと豊かな緑に迎えられます。",
+      "src": "assets/spots/onuma_kominkan_lib/hero.jpg",
+      "based_on": "小平市立図書館・大沼公民館公式外観写真（onuma_lib_01.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    },
+    {
+      "id": "feature_regional_center",
+      "kind": "feature",
+      "title": "大沼町2丁目のもう一つの拠点・大沼地域センター",
+      "caption": "公民館・図書館とは別の大沼町2丁目に建つ大沼地域センター。緑豊かな住宅地と畑のそばで、大沼子ども広場やAED設置拠点として親しまれています。",
+      "src": "assets/spots/onuma_kominkan_lib/feature_regional_center.jpg",
+      "based_on": "小平市公式・大沼地域センター外観写真（facility_01.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    }
   ]
 }

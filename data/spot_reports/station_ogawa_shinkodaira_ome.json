@@ -121,5 +121,25 @@
         }
       ]
     }
+  ],
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "歴史ある瓦屋根とアーチ窓が佇む・西武多摩湖線 青梅街道駅",
+      "caption": "1924年開業の青梅街道駅。味わい深い瓦屋根と鉄格子付きの縦長アーチ窓、踏切脇の丸太風モニュメントが、青梅街道沿いの鉄道の街の趣を伝えます。",
+      "src": "assets/spots/station_ogawa_shinkodaira_ome/hero.jpg",
+      "based_on": "青梅街道駅実写写真（omekaido_station.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    },
+    {
+      "id": "feature_shinkodaira_trench",
+      "kind": "feature",
+      "title": "トンネルと補強梁が印象的な掘り割り構造・JR新小平駅ホーム",
+      "caption": "小平トンネルと東村山トンネルに挟まれた半地下の『掘り割り』ホーム。頭上に渡された頑丈な補強梁は、1991年の地下水隆起災害の教訓と防災対策を今に伝えます。",
+      "src": "assets/spots/station_ogawa_shinkodaira_ome/feature_shinkodaira_trench.jpg",
+      "based_on": "JR新小平駅ホーム実写写真（shinkodaira_platform.jpg）＋統一水彩画風リファレンス",
+      "added_at": "2026-12-12"
+    }
   ]
 }
