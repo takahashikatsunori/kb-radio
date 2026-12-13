@@ -105,6 +105,61 @@
         }
       ],
       "updated_at": "2026-12-07T19:48:39+09:00"
+    },
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "rel_path": "assets/weekly/2026-12-14.jpg",
+      "width": 1376,
+      "height": 768,
+      "spot_name": "小平市平櫛田中彫刻美術館（数寄屋門・白壁と旧宅庭園）",
+      "season_label": "初冬〜師走・クリスマス＆大晦日",
+      "caption": "2026-12-14週｜小平市平櫛田中彫刻美術館（冬晴れの瓦屋根木門と新春を迎える『福来る』展の季節）",
+      "alt": "小春・平蔵と岩城剛・白川優子・火ノ原鉄平が冬晴れの小平市平櫛田中彫刻美術館の数寄屋門前を訪れる番組バナーイラスト",
+      "selected_pattern": "B",
+      "selection_mode": "auto",
+      "candidates": [
+        {
+          "pattern": "A",
+          "spot_name": "西武多摩湖線・一橋学園駅 北口広場（学園商店街入口）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-14週｜一橋学園駅 北口広場（師走の夕暮れ日差しと歳末の学園商店街入口）",
+          "alt": "小春・平蔵と結城美咲・星野創が師走の午後の一橋学園駅北口広場を歩く番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\gen_pattern_A.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\a_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\a_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.8（非対称パラペット屋根・3連開口部・改札＆すりガラス・券売機カウンター・架線柱・右上集合住宅・左掲示板と冬木立・同心円石畳・点字ブロックまで実写Wide/Detailに1:1一致）②実寸スケール9.8（中景の結城・星野が約2.5m開口高の約2/3で実写通勤客と完全一致、前景の小春160cm・平蔵175cmも自然な遠近比）③キャスト同一性9.8（小春・平蔵が前景主役、結城美咲・星野創が中景脇役、重複・ヘッドホン・指破綻なし）④季節・開館整合9.8（12月中旬15:45頃の夕暮れ斜光・冬木立・冬コート＆マフラー＆手袋・通常運行整合）⑤文字崩れゼロ9.7（駅名看板を白＆西武ブルー無地帯に統一、右上商業看板・左掲示板・電柱広告を除去/無地化し崩れ文字なし）",
+          "cached_path": ".cache/weekly_banners/2026-12-14/pattern_A.jpg"
+        },
+        {
+          "pattern": "B",
+          "spot_name": "小平市平櫛田中彫刻美術館（数寄屋門・白壁と旧宅庭園）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-14週｜小平市平櫛田中彫刻美術館（冬晴れの瓦屋根木門と新春を迎える『福来る』展の季節）",
+          "alt": "小春・平蔵と岩城剛・白川優子・火ノ原鉄平が冬晴れの小平市平櫛田中彫刻美術館の数寄屋門前を訪れる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\gen_pattern_B.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\b_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\b_detail.jpg",
+          "qc_score": 9.9,
+          "qc_notes": "①建築再現度9.9（いぶし瓦葺き数寄屋門・両脇の白漆喰塀と瓦笠木・左右の仕立て松・門内木柵と飛び石・奥の旧宅格子戸と瓦屋根・右背後の大クスノキまで実写Wide/Detailに完全一致）②実寸スケール9.9（白壁約1.9m・門軒約2.3m・棟高約3.1mに対し、前景の小春160cm・平蔵175cmと中景右の岩城・白川・火ノ原3名全員が白壁天端より自然に低く収まる極めて正確な実寸比）③キャスト同一性9.9（小春・平蔵＋岩城剛・白川優子・火ノ原鉄平の全5名が基準シートと完全一致、重複・ヘッドホン・指破綻なし）④季節・開館整合9.9（12月中旬11:30頃の冬晴れ昼・企画展『福来る』開催中、梅花を排した常緑松・クスノキ・冬木立と防寒冬服が完璧に調和）⑤文字崩れゼロ10.0（門内木柵の案内板・右壁の解説板を完全撤去、郵便受・インターホン枠も無地化し文字要素ゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-14/pattern_B.jpg"
+        },
+        {
+          "pattern": "C",
+          "spot_name": "小平市ふれあい下水道館（マンホール型円筒レンガ建築と時計塔広場）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-14週｜小平市ふれあい下水道館（冬晴れの円筒形レンガ外観と地下25mライフラインの学び舎）",
+          "alt": "小春・平蔵と雨宮栞・出雲健太が冬晴れの小平市ふれあい下水道館の時計塔前広場を訪れる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\gen_pattern_C.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\c_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-14\\refs\\c_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.8（ベージュレンガ曲面外壁・屋上ルーバー冠部＆小アーチ棟・左2連柱廊開口・中央横長窓・右3連スリット窓＆玄関・ポール2本・自然石基壇＆低植栽石垣・四角柱時計塔・左赤レンガ広場と石ボラードまで実写Wide/Detailに精密一致、架空電線も整理済）②実寸スケール9.6（中景の雨宮・出雲は0.7m低石垣・1.8m石基壇と正確な比率、前景の小春・平蔵も時計塔約4.8m・外壁約9.5mに対して自然だが立ち位置が縁石やや車道寄り）③キャスト同一性9.8（小春・平蔵が前景主役、雲ヘアピンの雨宮栞・出雲健太が中景脇役、重複・ヘッドホン・指破綻なし）④季節・開館整合9.8（12月中旬10:30頃の冬晴れ午前・開館10:00〜16:00整合、時計針も10:30前後、左奥公園の冬木立と防寒冬服が調和）⑤文字崩れゼロ9.9（外壁の青文字・のぼり旗3本・ようこそ看板・黒板ボードを完全撤去、時計盤・掲示ケースも無地化し文字崩れゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-14/pattern_C.jpg"
+        }
+      ],
+      "updated_at": "2026-12-13T18:27:46+09:00"
     }
   ]
 }
