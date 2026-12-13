@@ -1,0 +1,122 @@
+{
+  "spot_id": "yuhodo_coffee",
+  "spot_name": "遊歩堂珈琲",
+  "category": "gourmet_cafe",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-13",
+  "last_checked_at": "2026-12-13",
+  "last_check_note": "野生動物研究家が営む小川町1丁目の『cafe & wildlife gallery 遊歩堂珈琲』を一次情報で確認",
+  "operating_status": "open",
+  "operating_status_note": "営業時間11:00〜22:00（※来店状況により19時以降は早仕舞いの場合あり、東京都健康UPlus掲載は11:00〜20:00／電話042-313-2660）、定休日：毎週月・火曜日（祝日の場合は営業し翌平日休）。年末年始の臨時休業は公式Instagramまたは電話にて確認推奨。",
+  "official_urls": [
+    "https://yuho-do.com/",
+    "https://yuho-do.com/yuhodocoffee-TOP.html",
+    "https://yuho-do.com/yuhodocoffee-access.html",
+    "https://kenkou-uplus.metro.tokyo.lg.jp/shspot/detail/sh1291.html"
+  ],
+  "curated_highlights": [
+    "野生動物研究家・日本野生生物リサーチセンター代表の里中遊歩さんが店長を務める『cafe & wildlife gallery』",
+    "小平市西端の小川町1丁目（青梅街道沿い・西武拝島線東大和市駅徒歩3分）にあり、自家焙煎珈琲や特製カレー、動物写真・オリジナル陶器が楽しめる"
+  ],
+  "story_angles": [
+    "生きものと暮らす小平の自然観・野生動物研究家の視点から語る身近な環境と地域コミュニティ",
+    "東大和市駅すぐそばの小平市西玄関口（市境エリア）にあるホッと一息つける隠れ家ギャラリー"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平の個性派カフェと生きもの語り・小川町西部の小さなギャラリー巡り",
+    "reason": "初回取材完了。今後の年末年始・季節限定企画やライブイベント開催の蓄積により特集化可能"
+  },
+  "editorial_essay": {
+    "lead": "青梅街道沿い、西武拝島線「東大和市駅」から歩いてわずか3分の小平市小川町1丁目に、野生動物研究家の里中遊歩さんが店主を務める『cafe & wildlife gallery 遊歩堂珈琲』があります。",
+    "paragraphs": [
+      "店名のとおり、ここは酸味や雑味を抑えたすっきりとした自家焙煎コーヒーやオリジナルカレー、スイーツを味わいながら、野生動物の写真や書籍、陶工房とコラボした動物カップなどを楽しめるユニークなカフェ＆ギャラリーです。東京都保健医療局の健康応援事業「東京健康UPlus」協賛店としても登録されており、動物に詳しくない方から自然やペットの話題を語り合いたい人まで、思い思いの時間を過ごせる地域のコミュニティ・スペースとして親しまれています。",
+      "所在地は東大和市との市境にほど近い小平市小川町1-75-4。日常的にご近所さんが顔を合わせるこうした個人店は、暮らしの小さな変化に気づき合える地域の大切な居場所でもあります。19時以降の来店や年末年始の営業は日によって変動する場合があるため、お出かけ前に電話（042-313-2660）や公式SNSで確認しておくと安心です。"
+    ],
+    "editor_note": "駅名に『東大和市』と付きますが、お店の住所はしっかり小平市小川町1丁目！市境の街歩きって、こういう発見があって楽しいですよね。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "suzuki_kamijuku_kominkan",
+      "relation": "小川町1丁目のご近所",
+      "note": "同じ小平市小川町1丁目に位置する上宿公民館とあわせて巡れる市西部の生活圏"
+    },
+    {
+      "spot_id": "fire_branch_hanakoganei_ogawa",
+      "relation": "小川町1丁目の防災拠点隣接",
+      "note": "小平消防署小川出張所（小川町1-208-1）と同じ小川町1丁目・青梅街道沿いエリア"
+    },
+    {
+      "spot_id": "nobidome_josui_walk",
+      "relation": "水辺散歩の立ち寄り先",
+      "note": "東大和市駅〜野火止用水・玉川上水方面の小平西部ウォーキングと組み合わせやすいカフェ"
+    }
+  ],
+  "next_research_leads": [
+    "公式Instagram（@yuhodo_coffee）または店舗確認による2026〜2027年末年始の営業日程",
+    "2027年春〜夏のアコースティックライブやギャラリー展示・季節メニュー（コーヒーゼリー等）の案内"
+  ],
+  "location": {
+    "lat": 35.733017,
+    "lon": 139.436798,
+    "verified_address": "東京都小平市小川町1-75-4 シティコーポパルナス東大和103号",
+    "confidence": "high",
+    "verification_method": "遊歩堂珈琲公式住所＋国土地理院ジオコーダ照合",
+    "accuracy_note": "西武拝島線 東大和市駅南東側・青梅街道沿いの小平市小川町1丁目番地",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/yuhodo_coffee/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/yuhodo_coffee/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-13"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-13",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "野生動物研究家が営む小川町1丁目の『cafe & wildlife gallery 遊歩堂珈琲』を一次情報で確認",
+      "discoveries": [
+        "遊歩堂公式ページ（2021年2月20日オープン）および東京都保健医療局『東京健康UPlus』協賛店ページにて、所在地が〒187-0032 東京都小平市小川町1-75-4 シティコーポパルナス東大和103号（西武拝島線・東大和市駅徒歩3分、青梅街道沿い、電話042-313-2660）であることを一次確認。",
+        "野生動物研究家・日本野生生物リサーチセンター代表の里中遊歩さんが店長を務め、自家焙煎コーヒー・フード・デザート提供とともに動物写真や関連グッズ・オリジナル陶器カップ等を展示販売している。",
+        "定休日は毎週月・火曜日（祝日の場合は営業し翌平日休）、営業時間は11:00〜22:00（19時以降は来店状況により早仕舞いの場合あり、健康UPlus登録は11:00〜20:00）。公式Webのカレンダー画像は2024年更新のため、最新の臨時休業・年末年始日程は公式Instagramや電話確認が推奨される。"
+      ],
+      "seasonal_note": "冬の青梅街道歩きで冷えた体を、雑味の少ない自家焙煎珈琲と動物ギャラリーの温もりで癒やせる一軒。",
+      "disaster_tie_in": "野生動物と人の暮らしの距離感を知ることは、都市の緑地保全や災害時のペット・地域の生き物への配慮にもつながる。",
+      "excluded_unverified_claims": [
+        "公式Webサイトのカレンダー画像が2024年表記のままであるため、2026年12月単発のイベント有無については公式Web単体では断定せず除外した。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-13",
+        "method": "Antigravity search_web＋遊歩堂公式サイト＆東京都保健医療局公式協賛店ページ二段階照合",
+        "notes": "yuho-do.com と kenkou-uplus.metro.tokyo.lg.jp で小平市内の正確な番地・営業時間・定休日・店主プロフィールを独立照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "遊歩堂公式サイト（cafe & wildlife gallery 遊歩堂珈琲）",
+          "url": "https://yuho-do.com/"
+        },
+        {
+          "title": "遊歩堂珈琲 アクセス公式ページ",
+          "url": "https://yuho-do.com/yuhodocoffee-access.html"
+        },
+        {
+          "title": "cafe ＆ wildlife gallery 遊歩堂珈琲｜東京都保健医療局 東京健康UPlus公式",
+          "url": "https://kenkou-uplus.metro.tokyo.lg.jp/shspot/detail/sh1291.html"
+        }
+      ]
+    }
+  ]
+}

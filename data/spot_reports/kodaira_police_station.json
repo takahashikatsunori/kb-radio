@@ -1,0 +1,129 @@
+{
+  "spot_id": "kodaira_police_station",
+  "spot_name": "警視庁 小平警察署",
+  "category": "public_institution",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-13",
+  "last_checked_at": "2026-12-13",
+  "last_check_note": "警視庁小平警察署の管轄・窓口時間（年末年始12/29〜1/3窓口休）＆12/20サンデーバイクスクール中止を公式確認",
+  "operating_status": "open",
+  "operating_status_note": "小平市全域を管轄し24時間体制で治安・緊急対応中。窓口業務（免許記載事項変更・車庫証明・道路使用許可等）は平日8:30〜16:30で、土日祝および年末年始12月29日〜1月3日は窓口休業。12/20のサンデーバイクスクールは中止告知あり。",
+  "official_urls": [
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/index.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/ps_info.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/koban/index.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/oshirase/madoguchi.files/madoguchi_202410.pdf"
+  ],
+  "curated_highlights": [
+    "小平市全域（9交番・2駐在所）を管轄する地域の安全と緊急交通路確保の要",
+    "12月20日(日)予定のサンデーバイクスクールは都合により中止との公式お知らせを確認。年末年始の各種窓口は12/29〜1/3休業"
+  ],
+  "story_angles": [
+    "災害時の緊急交通路（青梅街道等）の確保、迷いペット・拾得物対応、特殊詐欺や災害偽情報対策における警察署の役割",
+    "年末の交通安全と年内の窓口手続き（12/28まで・平日8:30〜16:30）の案内"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "消防・市役所・警察が守る小平の安全網〜交番と防災のつながり",
+    "reason": "初回取材完了。小平消防署・市役所との連携訓練や交通安全週間などの継続取材で特集化可能"
+  },
+  "editorial_essay": {
+    "lead": "小川町2丁目、青梅街道と警察通りが交わる一角に立つ警視庁小平警察署は、9つの交番と2つの駐在所を通じて小平市全域の安全と交通安全を守り続ける頼もしい拠点です。",
+    "paragraphs": [
+      "JR武蔵野線の新小平駅から徒歩6分、西武多摩湖線の青梅街道駅からは徒歩8分というアクセスの良い場所に本庁舎があり、日々のパトロールや交通指導はもちろん、交通少年団や少年柔道剣道錬成員の募集など地域の子どもたちとのつながりも大切にしています。なお、小平署公式ページでは12月20日（日曜）に予定されていたサンデーバイクスクールについて『都合により中止』とするお知らせが掲載されています。",
+      "災害が発生した際、警察署は倒壊建物等での救出救助や緊急交通路の確保、さらには避難に伴う空き巣防犯・災害に便乗した詐欺やデマ情報への注意喚起など、暮らしの安全を支える重要な役割を担います。また、迷いペットや遺失物の取り扱いでも頼りになる存在です。免許の記載事項変更や車庫証明などの窓口業務は平日8時30分〜16時30分で、12月29日から1月3日までは窓口休業となるため、年内の手続きはお早めに確認しておくと安心です。"
+    ],
+    "editor_note": "私たちの街にある交番や駐在所の場所を一つ覚えておくだけでも、道に迷ったときや防災の心強さがぐっと変わりますね。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "kodaira_fire_station",
+      "relation": "市の防災・救助連携",
+      "note": "災害時の救出救助・交通規制・避難誘導で密接に連携する東京消防庁小平消防署"
+    },
+    {
+      "spot_id": "city_hall",
+      "relation": "小川町2丁目のご近所・行政防災連携",
+      "note": "同じ小川町2丁目エリアで市の災害対策本部・防犯防災施策と連携"
+    },
+    {
+      "spot_id": "ja_muchan_hiroba",
+      "relation": "小川町2丁目・青梅街道沿いの近接拠点",
+      "note": "小川町2丁目で隣接し、新小平駅〜青梅街道駅エリアのランドマークになっている"
+    },
+    {
+      "spot_id": "kanto_police_school",
+      "relation": "市内の警察・安全教育つながり",
+      "note": "地域の治安を担う小平警察署と、喜平町で関東の警察幹部を養成する関東管区警察学校"
+    }
+  ],
+  "next_research_leads": [
+    "年末・年始の交通安全運動や冬の特殊詐欺・火災便乗防犯に関する小平署公式の最新啓発",
+    "2027年春のサンデーバイクスクール等交通安全教室の再設定案内"
+  ],
+  "location": {
+    "lat": 35.728146,
+    "lon": 139.472809,
+    "verified_address": "東京都小平市小川町2-1264-1",
+    "confidence": "high",
+    "verification_method": "警視庁公式住所＋OpenStreetMap庁舎座標照合",
+    "accuracy_note": "青梅街道・警察通り交点付近の小平警察署庁舎位置",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_police_station/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_police_station/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-13"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-13",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "警視庁小平警察署の管轄・窓口時間（年末年始12/29〜1/3窓口休）＆12/20サンデーバイクスクール中止を公式確認",
+      "discoveries": [
+        "警視庁公式『小平警察署』案内ページにて、所在地〒187-0032 東京都小平市小川町2丁目1264番地の1、代表電話042-343-0110（自動音声ガイダンス導入）、最寄駅（JR新小平駅徒歩6分・西武青梅街道駅徒歩8分）を確認。",
+        "小平市全域を管轄し、交番案内ページにて9交番（小川駅前・学園西町・大沼町・花小金井駅前・小平駅前・学園東・鷹の台駅前・仲町・上宿）および2駐在所（小川・喜平橋）の体制を確認。",
+        "小平警察署トップページのお知らせにて『12月20日（日曜）に開催を予定していましたサンデーバイクスクールについては、都合により中止いたします』との告知を確認。また警視庁窓口案内により通常窓口は平日8:30〜16:30（12/29〜1/3は窓口休業）であることを確認。"
+      ],
+      "seasonal_note": "年末の繁忙期は交通量増加による事故や特殊詐欺に要注意。12/20のサンデーバイクスクール中止情報や年末窓口の12/28最終日に留意したい。",
+      "disaster_tie_in": "青梅街道など主要道路の緊急交通路確保や耐震拠点としての信頼、災害時の迷子・遺失物・偽情報対策に欠かせない存在。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-13",
+        "method": "Antigravity search_web＋警視庁公式小平警察署ページ直接照合",
+        "notes": "keishicho.metro.tokyo.lg.jp の小平警察署トップ・案内・交番一覧・窓口PDFを直接照合確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平警察署トップ｜警視庁公式",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/index.html"
+        },
+        {
+          "title": "小平警察署 警察署の案内｜警視庁公式",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/ps_info.html"
+        },
+        {
+          "title": "小平警察署 交番案内｜警視庁公式",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kodaira/koban/index.html"
+        },
+        {
+          "title": "警察署における窓口受付時間の案内｜警視庁公式PDF",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/oshirase/madoguchi.files/madoguchi_202410.pdf"
+        }
+      ]
+    }
+  ]
+}

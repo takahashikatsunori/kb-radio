@@ -1,0 +1,119 @@
+{
+  "spot_id": "kanto_police_school",
+  "spot_name": "関東管区警察学校",
+  "category": "company_factory",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-13",
+  "last_checked_at": "2026-12-13",
+  "last_check_note": "喜平町2丁目の『関東管区警察学校』を一次情報で確認｜1948年小平開校の幹部養成機関と広域防災上の位置づけ",
+  "operating_status": "open",
+  "operating_status_note": "教育訓練機関として通常運用中（一般公開施設ではないため通常時の見学・立ち入りは不可）。所在地は東京都小平市喜平町2-5-1。",
+  "official_urls": [
+    "https://www.kanto.npa.go.jp/about/syoukai05-6.html",
+    "https://www.kanto.npa.go.jp/about/image/gakkomap-2.pdf"
+  ],
+  "curated_highlights": [
+    "皇宮警察・警視庁および関東管区内10県警察の幹部職員を養成する国家機関（1948年より小平市喜平町の旧陸軍経理学校跡地で開校）",
+    "国の史跡・玉川上水の北側に位置し、桜や銀杏など四季の緑が豊かな広大な敷地を有する"
+  ],
+  "story_angles": [
+    "1947年創設・1948年小平移転という歴史と、玉川上水沿いの緑地景観を守る広大な敷地",
+    "管区機動隊訓練や災害時BCPの参集・代替拠点としての広域防災上の役割"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平に集う研究・教育・研修機関と戦後の学園都市史",
+    "reason": "初回取材完了。国土交通大学校・一橋大学小平国際キャンパス・NICT等と合わせた小平の研修・研究都市特集の核になりうる"
+  },
+  "editorial_essay": {
+    "lead": "国の史跡・玉川上水の北側、喜平町2丁目の豊かな木々に囲まれた一角に、皇宮警察・警視庁および関東10県警察の警察幹部を養成する『関東管区警察学校』があります。",
+    "paragraphs": [
+      "関東管区警察学校のルーツは1947年（昭和22年）1月28日創設の「東京地方警察學校」にさかのぼり、翌1948年に旧陸軍経理学校跡地である小平の現在地へ移転して「東京管区警察学校」として開校、1954年（昭和29年）の現行警察法施行に伴い現在の名称となりました。敷地内には教場棟、学生寮6棟、講堂、道場、体育館などが整い、法学や捜査実務の講義からゼミナール演習、逮捕術や管区機動隊の実戦訓練まで日夜教育が行われています。",
+      "一般向けの公開施設ではありませんが、春には桜、秋から初冬には銀杏など四季折々の緑が玉川上水沿いの景観に溶け込んでいます。また関東管区警察局は広域災害発生時に警察災害派遣隊・広域緊急援助隊の派遣調整を担うほか、大規模地震等の業務継続計画（BCP）においても学校庁舎等が参集・代替拠点の一つに位置づけられており、小平の街並みの中で静かに広域の安全を支えています。"
+    ],
+    "editor_note": "一橋学園のあたりを歩くと、玉川上水の緑と一緒に大きな教育・研修施設が並んでいるのが小平らしい風景ですよね。（小春＆平蔵）"
+  },
+  "connections": [
+    {
+      "spot_id": "suzuki_kamijuku_kominkan",
+      "relation": "喜平町の近接施設",
+      "note": "喜平町3丁目の喜平図書館・小平団地と隣接する喜平町2丁目の広域施設"
+    },
+    {
+      "spot_id": "mlit_college",
+      "relation": "小平の国の研修機関仲間",
+      "note": "同じく旧施設跡地を活かして小平市喜平町に立地する国土交通大学校"
+    },
+    {
+      "spot_id": "tamagawa_josui_ogawa_suieijo",
+      "relation": "玉川上水北側の水と緑の景観",
+      "note": "国の史跡・玉川上水の北側に位置し、四季の木々が緑道と連続する"
+    },
+    {
+      "spot_id": "kodaira_police_station",
+      "relation": "地域の安全・警察連携",
+      "note": "地域の第一線を担う小平警察署と幹部教育・管区機動隊訓練を担う関東管区警察学校"
+    }
+  ],
+  "next_research_leads": [
+    "関東管区警察局・学校による管区機動隊訓練や防災訓練等の公開広報トピック",
+    "2027年1月28日の創設記念日（創設80年節目）に向けた公式沿革・広報の動き"
+  ],
+  "location": {
+    "lat": 35.719219,
+    "lon": 139.486448,
+    "verified_address": "東京都小平市喜平町2-5-1",
+    "confidence": "high",
+    "verification_method": "関東管区警察局公式住所＋OpenStreetMap敷地座標照合",
+    "accuracy_note": "玉川上水北側の喜平町2丁目・関東管区警察学校敷地中心付近",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kanto_police_school/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kanto_police_school/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-13"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-13",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "喜平町2丁目の『関東管区警察学校』を一次情報で確認｜1948年小平開校の幹部養成機関と広域防災上の位置づけ",
+      "discoveries": [
+        "関東管区警察局公式『関東管区警察学校』紹介ページおよびアクセスマップPDFにて、所在地が〒187-8580 東京都小平市喜平町2丁目5番1号（西武多摩湖線一橋学園駅・JR国分寺駅方面）、皇宮警察・警視庁および関東管区内10県警察の幹部養成および管区機動隊訓練等を行う教育機関であることを一次確認。",
+        "1947年1月28日に「東京地方警察學校」として創設、1948年に小平市の現在地（旧陸軍経理学校跡地）へ移転・開校し、1954年に関東管区警察学校へ改称された沿革を確認。",
+        "国の史跡・玉川上水北側に位置し、教場棟・学生寮6棟・講堂・道場・体育館・食堂等を備えるほか、警察庁・関東管区警察局の災害対応・BCP上の参集・代替拠点の一つとして位置づけられている。"
+      ],
+      "seasonal_note": "12月の喜平町・玉川上水沿いは銀杏の落葉を経て冬枯れの静かな散策路となり、校内の豊かな木々が季節の移ろいを伝える。",
+      "disaster_tie_in": "管区機動隊の訓練や大規模災害時のBCP代替・参集拠点としての役割があり、小平という土地が広域災害救援の基盤も担っている。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-13",
+        "method": "Antigravity search_web＋関東管区警察局公式ページ・PDF直接照合",
+        "notes": "kanto.npa.go.jp/about/syoukai05-6.html および gakkomap-2.pdf と警察庁防災業務計画・BCP資料を照合確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "関東管区警察学校｜警察庁 関東管区警察局公式",
+          "url": "https://www.kanto.npa.go.jp/about/syoukai05-6.html"
+        },
+        {
+          "title": "関東管区警察学校へのアクセス｜関東管区警察局公式PDF",
+          "url": "https://www.kanto.npa.go.jp/about/image/gakkomap-2.pdf"
+        }
+      ]
+    }
+  ]
+}
