@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第23回・2026-12-14（月曜日）朝7時号 ― 市民総合体育館＆レトロ雑貨くるみ屋から学ぶ！微動探査装置と窓ガラス飛散防止・寝室の安全空間づくり",
+    "episode_date": "2026-12-14",
+    "episode_number": 23,
+    "output_filename": "kodaira_radio_20261214.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 14,
+    "total_duration_sec": 608.86,
+    "total_duration_formatted": "10:09",
+    "line_count": 38,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 14,
+      "flex_calls": 14,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2342,
+      "flex_output_tokens": 14564,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2342,
+      "total_output_tokens": 14564,
+      "estimated_list_usd": 0.132247,
+      "estimated_list_jpy": 20.9
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "冷たい雨の月曜朝7時＆南岸低気圧の天気チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 73.88,
+      "duration_sec": 73.88,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！12月14日、月曜日、朝7時になりました。「毎朝7時！こだいら防災＆まちラジオ」第23回！お相手は小春と、",
+          "start_sec": 5.0,
+          "end_sec": 17.173,
+          "duration_sec": 12.173
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！今朝の小平は冷たい小雨、5時台の気温は6度前後と真冬並みの寒さですね。",
+          "start_sec": 17.173,
+          "end_sec": 24.901,
+          "duration_sec": 7.728
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわあ、布団から出るのに勇気がいりましたよ！今日はずっと寒いんですか？",
+          "start_sec": 24.901,
+          "end_sec": 31.664,
+          "duration_sec": 6.763
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "南岸低気圧の影響で最高気温は8度台後半どまり、午前中を中心に雨具が必須です。小平市に警報や注意報は出ていませんが、関東沿岸部の大雨や北部山沿いの雪、滑りやすい路面にもご注意くださいね。",
+          "start_sec": 31.664,
+          "end_sec": 49.44,
+          "duration_sec": 17.776
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "暖かいコートと滑りにくい靴ですね！直近で小平が揺れた地震や大きな地震はなかったですよね？",
+          "start_sec": 49.76,
+          "end_sec": 57.931,
+          "duration_sec": 8.171
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、大きな地震はありませんでした。だからこそ穏やかな朝に、耐震構造・地盤工学研究家の岩城剛先生と「地震・建築・地盤」をたっぷり学びましょう！まずは小平のまちネタです！",
+          "start_sec": 57.931,
+          "end_sec": 73.53,
+          "duration_sec": 15.599
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "第2月曜も開館！小平市民総合体育館＆レトロ雑貨くるみ屋",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 73.88,
+      "speech_start_sec": 76.08,
+      "end_sec": 225.08,
+      "duration_sec": 151.2,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は雨の日に頼りになる津田町1丁目の「小平市民総合体育館・室内温水プール」と、一橋学園駅北口の「レトロ雑貨 くるみ屋」を巡る、冬の体づくり＆お部屋見直しコースです。",
+          "start_sec": 76.08,
+          "end_sec": 91.832,
+          "duration_sec": 15.752
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "えっ、平蔵さん待ってください！月曜って公共の体育館はお休みのイメージですし、今は空調工事で温水プールも使えないんじゃなかったでしたっけ？",
+          "start_sec": 91.832,
+          "end_sec": 104.737,
+          "duration_sec": 12.905
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いい質問だね！休館日は第1月曜と12月29日から1月4日なので、第2月曜の今日は通常開館なんだよ。第3・第4体育室は9月から、第2体育室は11月から来年3月ごろ予定で空調工事のため休止、第2駐車場北西側も来年3月末予定まで一部制限中だけどね。",
+          "start_sec": 104.737,
+          "end_sec": 127.7,
+          "duration_sec": 22.963
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "第1体育室と水温29度から30度の25メートル温水プール、トレーニング室は元気に稼働中！鷹の台駅から徒歩2、3分で、プールは大人1時間250円、3歳から中学生は70円、トレーニング室も1時間15分200円と通いやすいよ。",
+          "start_sec": 128.0,
+          "end_sec": 149.09,
+          "duration_sec": 21.09
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "雨でも29度の温水プールならぽかぽかですね！体育室の空調整備は、将来の夏の猛暑対策や災害時の避難環境アップにもつながりますね！",
+          "start_sec": 149.09,
+          "end_sec": 161.168,
+          "duration_sec": 12.078
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そのとおり！まさに今日14日朝10時から17日夜8時は1月定期教室の二次募集があり、20日日曜には事前申込不要・無料の「クリスマス特別イベント」も開かれます。モーニングヨガなどスタジオ5講座や、未就学児向けのクリスマス親子体操もありますよ。",
+          "start_sec": 161.168,
+          "end_sec": 184.175,
+          "duration_sec": 23.007
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "体を動かしたあとの「レトロ雑貨 くるみ屋」さんは、一橋学園駅北口の学園坂商店会にあるお店ですよね？",
+          "start_sec": 184.175,
+          "end_sec": 193.57,
+          "duration_sec": 9.395
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、学園東町1丁目で駅から徒歩5、6分。昭和レトロな器やグラス、古道具にレコードが並び、2軒隣には西洋ヴィンテージの2号店も。日曜定休・水曜不定休で11時半から18時半営業なので電話確認が安心です。懐かしい道具を眺めると、年末のお部屋整理のヒントも浮かびますよ。",
+          "start_sec": 193.83,
+          "end_sec": 224.7,
+          "duration_sec": 30.87
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "岩城剛先生と学ぶ「微動探査装置」＆「窓ガラス飛散防止・寝室の安全空間」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 225.08,
+      "speech_start_sec": 227.58,
+      "end_sec": 419.55,
+      "duration_sec": 194.47,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは月曜テーマ「地震・建築・地盤」！岩城剛先生をお迎えします。先生、おはようございます！",
+          "start_sec": 227.58,
+          "end_sec": 236.21,
+          "duration_sec": 8.63
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おはようございます！岩城です。先週は耐力壁バランスや直下率を学びましたが、今日は家の揺れをそっと測る技術と、寝室の安全空間づくりを一緒に見ていきましょう。",
+          "start_sec": 236.21,
+          "end_sec": 250.349,
+          "duration_sec": 14.139
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "先生、最初のキーワード「微動探査装置」、別名「常時微動計」って、大きな機械で家をガタガタ揺らす検査ですか？うちのお皿が割れちゃいそう！",
+          "start_sec": 250.349,
+          "end_sec": 262.652,
+          "duration_sec": 12.303
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "ははは、揺らさないから安心して！地球は車や風、遠い波などで、人に感じない微小な揺れ「常時微動」がいつも流れているんです。高感度センサーを玄関や各階に置き20分から1時間ほど聴き取る、いわば「お家の聴診器」なんだよ。",
+          "start_sec": 262.652,
+          "end_sec": 282.3,
+          "duration_sec": 19.648
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お家の聴診器！壁を壊さず住んだまま測れるんですね。それで何がわかるんですか？",
+          "start_sec": 282.6,
+          "end_sec": 289.083,
+          "duration_sec": 6.483
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "建物や地盤が一番揺れやすいテンポ「固有周期」がわかります。頑丈な家は短く、傷むと長くなる傾向があり、怖いのが「共振」です。ブランコをリズムよく押すと大きく振れるように、地震と固有周期が重なると揺れが増幅する。微動探査なら今の実際の強さや耐震改修前後の効果も数値で確認できるんですよ。",
+          "start_sec": 289.083,
+          "end_sec": 313.14,
+          "duration_sec": 24.057
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ブランコの例え、すごくわかりやすいです！続いてのテーマが「窓ガラス飛散防止フィルムと寝室の安全空間」ですね！",
+          "start_sec": 313.48,
+          "end_sec": 323.772,
+          "duration_sec": 10.292
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "はい。1995年阪神・淡路大震災は早朝5時46分の就寝中に起き、直接死の7割から8割近くが倒壊や家具による窒息・圧死でした。大地震のケガも3割から5割は家具の転倒・落下、さらに割れガラスで足を切る二次被害も多い。だから寝室を「倒れない・落ちない・飛び散らない」安全空間にすることが命を守ります。",
+          "start_sec": 323.772,
+          "end_sec": 351.79,
+          "duration_sec": 28.018
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あっ先生！うちの寝室、針金入りの「網入りガラス」だから割れても飛び散らないですよね？それに遮熱フィルムなら何でも貼って大丈夫ですか？",
+          "start_sec": 351.79,
+          "end_sec": 364.37,
+          "duration_sec": 12.58
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "そこが一番の落とし穴なんだ！網入りガラスは延焼を防ぐ「防火用」で飛散防止効果はなく、衝撃で飛び散ることもあります。しかも網入りや複層ガラスに不適切な遮熱・色付きフィルムを貼ると、太陽光の温度差でヒビ割れる「熱割れ」の危険があるんです。",
+          "start_sec": 364.65,
+          "end_sec": 385.428,
+          "duration_sec": 20.778
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "必ず「JIS A 5759適合品」を選び、網入りや複層ガラスは適合確認や専門業者の熱割れ計算を。今夜からすぐできるワザは2つ！厚手のカーテンを閉めて寝ること、枕元に厚底のスリッパやスニーカーと懐中電灯を置くこと。寝室に背の高い家具を置かず出入口も塞がないようにしましょう！",
+          "start_sec": 385.428,
+          "end_sec": 409.58,
+          "duration_sec": 24.152
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ガラスの知識から今夜のカーテンと枕元スリッパまで目からウロコでした！岩城先生、今日もありがとうございました！",
+          "start_sec": 409.58,
+          "end_sec": 419.17,
+          "duration_sec": 9.59
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "本日開催リサイクルきゃらばん＆今夜の寝室安全チェック",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 419.55,
+      "speech_start_sec": 421.75,
+      "end_sec": 490.975,
+      "duration_sec": 71.425,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "網入りガラスが防火用って初めて知りました！今夜から厚手のカーテンを閉めて、枕元にスニーカーを置きます！",
+          "start_sec": 421.75,
+          "end_sec": 430.436,
+          "duration_sec": 8.686
+        },
+        {
+          "index": 1,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "その行動力が一番大事！そして年末の食器整理にぴったりな小平市のお知らせが今日12月14日にあります。午後1時半から3時半まで、花小金井南市民広場で「リサイクルきゃらばん」が開かれますよ。",
+          "start_sec": 430.436,
+          "end_sec": 446.274,
+          "duration_sec": 15.838
+        },
+        {
+          "index": 2,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日なんですね！雨でも開催されますか？お皿も持っていけるんでしたっけ？",
+          "start_sec": 446.274,
+          "end_sec": 452.235,
+          "duration_sec": 5.961
+        },
+        {
+          "index": 3,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "申込不要・無料で原則「雨天決行・荒天中止」、確認は資源循環課042-346-9535へどうぞ。家庭の不要な陶磁器食器は割れや欠けがあっても回収してくれますよ。洗って緩衝材は持ち帰ってくださいね。土鍋や強化ガラスは不可ですが、フードドライブや小型充電式電池、中身が残ったスプレー缶も回収します。",
+          "start_sec": 452.235,
+          "end_sec": 477.1,
+          "duration_sec": 24.865
+        },
+        {
+          "index": 4,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "使わない重いお皿を減らすだけでも落下・飛散対策になりますね！東京消防庁の「家具類の転倒・落下・移動防止対策ハンドブック」を見ながら、今夜チェックしてみます！",
+          "start_sec": 477.4,
+          "end_sec": 490.635,
+          "duration_sec": 13.235
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月15日（火）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 490.975,
+      "speech_start_sec": 493.175,
+      "end_sec": 608.365,
+      "duration_sec": 117.39,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①微動探査装置は壁を壊さず家の固有周期や共振を診る聴診器。②窓はJIS A 5759適合フィルムと熱割れ注意を押さえ、今夜から厚手カーテンと枕元スリッパで寝室の安全空間づくり。③市民総合体育館やくるみ屋、リサイクルきゃらばんも活かしましょう。",
+          "start_sec": 493.175,
+          "end_sec": 519.711,
+          "duration_sec": 26.536
+        },
+        {
+          "index": 1,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "月曜から濃い学びでした！平蔵さん、明日12月15日・火曜日の予告をお願いします！",
+          "start_sec": 519.711,
+          "end_sec": 527.753,
+          "duration_sec": 8.042
+        },
+        {
+          "index": 2,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日12月15日、火曜日も朝7時からの平日10分レギュラー版。テーマは「気象・水害・都市河川」、ゲストは雨宮栞さんです！",
+          "start_sec": 527.753,
+          "end_sec": 539.815,
+          "duration_sec": 12.062
+        },
+        {
+          "index": 3,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まちネタは隅田川へ注ぐ一級河川のはじまり「石神井川源流・小平市東部の水辺散策路」で鈴木町から花小金井南町の武蔵野台地の谷戸や窪地・水はけの微地形を歩き、享保9年・1724年に野中新田の鎮守として創建された花小金井8丁目の古社「武蔵野神社」へ足を延ばす初冬の地形＆開拓史さんぽ。キーワードは「水平避難と垂直避難の判断基準」と「気象防災アドバイザー制度」です。",
+          "start_sec": 540.095,
+          "end_sec": 574.895,
+          "duration_sec": 34.8
+        },
+        {
+          "index": 4,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "石神井川のはじまりと300年以上の歴史ある武蔵野神社、明日の晴れ予報にもぴったり！雨宮栞さんのお話も楽しみです！",
+          "start_sec": 575.195,
+          "end_sec": 586.251,
+          "duration_sec": 11.056
+        },
+        {
+          "index": 5,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は暖かくして足元にお気をつけください。参考リンクは公式サイトにも載せています。それではまた明日朝7時に！",
+          "start_sec": 586.251,
+          "end_sec": 596.911,
+          "duration_sec": 10.66
+        },
+        {
+          "index": 6,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "いってらっしゃーい！元気な一週間を！",
+          "start_sec": 596.911,
+          "end_sec": 600.465,
+          "duration_sec": 3.554
+        }
+      ]
+    }
+  ]
+}
