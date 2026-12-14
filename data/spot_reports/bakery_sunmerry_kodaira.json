@@ -1,0 +1,121 @@
+{
+  "spot_id": "bakery_sunmerry_kodaira",
+  "spot_name": "サンメリー 小平店",
+  "category": "gourmet_cafe",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-14",
+  "last_checked_at": "2026-12-14",
+  "last_check_note": "初回取材：小平駅南口グリーンプラザ1F（美園町1-6-1）で朝8時から営業、アントワーヌブレッドや小平あんぱんが人気",
+  "operating_status": "open",
+  "operating_status_note": "営業中（月〜土 8:00〜20:00／日・祝 9:00〜20:00／定休日：1月1日※基本無休・施設に準ずる）。所在地は小平市美園町1-6-1 グリーンプラザ1F。",
+  "official_urls": [
+    "https://tokyojapan.metro.tokyo.lg.jp/shop/shop-248/",
+    "http://www.greenplaza.org/sunmerry.html",
+    "https://www.sunmerrys.co.jp/"
+  ],
+  "curated_highlights": [
+    "小平駅南口徒歩約1〜2分のグリーンプラザ1Fにあり、朝8時（日祝は9時）から焼きたてパンを買える駅前の生活拠点",
+    "フランスパンタイプの食パン『アントワーヌブレッド』や『小平あんぱん』など、店内工房で焼き上げる多彩なパンが人気"
+  ],
+  "story_angles": [
+    "朝8時台から開く駅前のベーカリーが支える通勤・通学と朝の暮らしのリズム",
+    "駅前商店街・複合ビル利用時の感震ブレーカーや避難導線・初期消火の意識"
+  ],
+  "special_feature_potential": {
+    "ready": false,
+    "theme_idea": "小平駅南口『朝パン＆商店街』の暮らしと安全ウォーク",
+    "reason": "小平駅南口グリーンプラザの日常風景と地域の商店会・防災意識をつなげて紹介できる。"
+  },
+  "editorial_essay": {
+    "lead": "小平駅南口を出てすぐ目の前、グリーンプラザの1階から焼きたてパンの香りを届ける「サンメリー 小平店」。朝の通勤・通学前の8時から夜20時まで、駅前の暮らしに寄り添う老舗ベーカリーです。",
+    "paragraphs": [
+      "東京都産業労働局等のポータルやグリーンプラザ商店会の公式案内によると、店舗所在地は小平市美園町1-6-1（グリーンプラザ1F）。月〜土曜日は朝8:00〜20:00、日曜・祝日も9:00〜20:00で営業（定休日は1月1日など）しており、朝から夜まで立ち寄りやすいのが魅力です。店内工房で焼き上げるフランスパンタイプの食パン「アントワーヌブレッド」や、小平らしさを感じる「小平あんぱん」など、日常の食卓を支える定番がそろっています。",
+      "駅と直結するようににぎわう駅前商店街の1階にあるからこそ、朝の慌ただしい時間帯や夕方の買い物時にも地域の見守りの目が自然と集まります。こうした駅前の商業施設や店舗が集まるエリアでは、感震ブレーカー等による通電火災予防や、万一地震に遭った際に落ち着いて南口広場側の安全なスペースへ避難できる導線を日頃からイメージしておくと安心です。"
+    ],
+    "editor_note": "一部資料の番地メモに『美園町1-33-1』とありましたが、東京都公式ポータルおよびグリーンプラザ商店会公式ページで『小平市美園町1-6-1 グリーンプラザ1F』が実店舗番地であることを確認しました。"
+  },
+  "connections": [
+    {
+      "spot_id": "station_kodaira",
+      "relation": "小平駅南口すぐ目の前",
+      "note": "西武線小平駅南口から徒歩1〜2分で直結する駅前商圏の入り口"
+    },
+    {
+      "spot_id": "kodaira_station_sc",
+      "relation": "同ビル・駅前商業エリア",
+      "note": "グリーンプラザを含む小平駅前ショッピングセンター商圏の中核店舗"
+    },
+    {
+      "spot_id": "cafe_laguras",
+      "relation": "美園町南口さんぽ",
+      "note": "駅から南へ数分歩けば、小川用水・あじさい公園隣のカフェ・ラグラスへもつながる"
+    }
+  ],
+  "next_research_leads": [
+    "サンメリー小平店の元日休業・年末年始営業時間と冬〜春の季節パンフェア情報",
+    "グリーンプラザ商店会・小平駅南口エリアの地域イベント連携"
+  ],
+  "location": {
+    "lat": 35.73685,
+    "lon": 139.4874,
+    "verified_address": "東京都小平市美園町1-6-1 グリーンプラザ1F",
+    "confidence": "high",
+    "verification_method": "GSI住所(美園町1-6) + OSMグリーンプラザ(node/13583702682)照合",
+    "accuracy_note": "小平駅南口すぐの商業ビル『グリーンプラザ』1階の位置を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/bakery_sunmerry_kodaira/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/bakery_sunmerry_kodaira/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-12-14"
+  },
+  "entries": [
+    {
+      "researched_at": "2026-12-14",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "初回取材：小平駅南口グリーンプラザ1F（美園町1-6-1）で朝8時から営業、アントワーヌブレッドや小平あんぱんが人気",
+      "discoveries": [
+        "東京都公式ポータル（TOKYO JAPAN）およびグリーンプラザ商店会公式ページにて、サンメリー小平店の正確な所在地が『東京都小平市美園町1-6-1 グリーンプラザ1F』（TEL: 042-344-8834）であることを確認。",
+        "営業時間は月〜土曜8:00〜20:00、日曜・祝日9:00〜20:00、定休日は1月1日（基本無休）で、小平駅南口から徒歩約1〜2分の立地。",
+        "店内工房で焼き上げる多彩なパンに加え、フランスパンタイプの食パン『アントワーヌブレッド』や『小平あんぱん』などが看板商品として親しまれている。"
+      ],
+      "seasonal_note": "冬〜年末年始も朝8時台から温かい焼きたてパンが並び、元日を除く日常の駅前生活を支えている。",
+      "disaster_tie_in": "駅前の商業ビル・飲食店密集エリアにおける感震ブレーカー等の火災対策と、駅南口ロータリー側の安全退避導線の確認。",
+      "excluded_unverified_claims": [
+        "設定メモ上の番地表記『美園町1-33-1』は隣接する西武駅ビル街区側の表記であり、一次確認の実店舗所在地は『美園町1-6-1 グリーンプラザ1F』。"
+      ],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-14",
+        "method": "Antigravity search_web 一次情報二段階照合",
+        "notes": "tokyojapan.metro.tokyo.lg.jp（東京都公式）および greenplaza.org（グリーンプラザ商店会公式）、sunmerrys.co.jp にて所在地・営業時間・定休日・特徴を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "サンメリー 小平店（TOKYO JAPAN｜東京都公式）",
+          "url": "https://tokyojapan.metro.tokyo.lg.jp/shop/shop-248/"
+        },
+        {
+          "title": "サンメリー小平店（グリーンプラザ商店会公式）",
+          "url": "http://www.greenplaza.org/sunmerry.html"
+        },
+        {
+          "title": "サンメリー 公式ホームページ",
+          "url": "https://www.sunmerrys.co.jp/"
+        }
+      ]
+    }
+  ]
+}

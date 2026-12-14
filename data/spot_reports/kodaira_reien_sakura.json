@@ -4,13 +4,14 @@
   "category": "sakura_autumn",
   "patrol_tier": "low",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "冬期開門時間（7:30〜17:00・入場16:30まで）で通常開園中、3市にまたがる65haの緑地を確認",
+  "last_checked_at": "2026-12-14",
+  "last_check_note": "東京都公園協会『TOKYO霊園さんぽ』小平霊園公式ページを再確認し、冬期開閉門時間（7:30〜17:00・車両入場16:30まで、樹林・樹木墓地は7:30〜16:30）および管理事務所の年末年始休業（12/29〜1/3、参拝・散策は可）に変更がないことを確認。園内では雪吊りや松のこも巻き・野鳥観察が楽しめる季節。",
   "operating_status": "open",
   "operating_status_note": "冬期（10月1日〜3月31日）の正門開閉門時間は7:30〜17:00（入場は16:30まで）。管理事務所窓口は8:30〜17:30（書類受付16:30まで）、年末年始（12/29〜1/3）休業。",
   "official_urls": [
     "https://www.tokyo-park.or.jp/reien/kodaira/",
-    "https://www.tokyo-park.or.jp/reien/"
+    "https://www.tokyo-park.or.jp/reien/",
+    "https://www.tokyo-park.or.jp/reien/kodaira/index.html"
   ],
   "curated_highlights": [
     "総面積約65ヘクタール（653,545.40㎡）のうち東村山市359,322.87㎡・小平市201,789.78㎡・東久留米市92,432.75㎡の3市にまたがり、正門・小平駅北口側すぐから広がる広大な都立霊園",
@@ -34,6 +35,26 @@
     ],
     "editor_note": "管理事務所の住所が「東村山市萩山町1-16-1」であるため市境が話題になりやすいスポット。3市の面積内訳まで一次資料で確認できたので、正確にお伝えします。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "小平霊園の正門と赤松・桜並木の参道",
+      "caption": "小平駅北口すぐから広がる都立小平霊園の正門風景。立派な赤松や桜・ケヤキの並木が約65ヘクタールの豊かな緑へと誘います。",
+      "src": "assets/spots/kodaira_reien_sakura/hero.jpg",
+      "based_on": "Wikimedia Commons File:Kodaira_reien.JPG (Public domain)",
+      "added_at": "2026-12-14"
+    },
+    {
+      "id": "jurin_sanctuary",
+      "kind": "feature",
+      "title": "樹林・樹木墓地まわりの緑の丘と散策空間",
+      "caption": "敷地の約半分が武蔵野の雑木林と草地で占められる小平霊園。緩やかな芝生の丘と赤松林が、普段の癒やしと災害時のオープンスペースを兼ね備えています。",
+      "src": "assets/spots/kodaira_reien_sakura/jurin_sanctuary.jpg",
+      "based_on": "公益財団法人東京都公園協会「TOKYO霊園さんぽ」・Wikimedia Commons File:Kodaira_reien_jurin_bochi.jpg",
+      "added_at": "2026-12-14"
+    }
+  ],
   "connections": [
     {
       "spot_id": "station_kodaira",
@@ -55,6 +76,31 @@
     "冬鳥の飛来シーズンにおける園内の自然観察・バードウォッチングの見どころ",
     "2027年春のお彼岸・桜シーズンに向けた臨時開門や開花状況"
   ],
+  "location": {
+    "lat": 35.741386,
+    "lon": 139.482513,
+    "verified_address": "東京都東村山市萩山町1-16-1（小平・東村山・東久留米の3市にまたがる）",
+    "confidence": "area",
+    "verification_method": "GSI住所検索(東村山市萩山町1-16) + 東京都公園協会公式正門案内照合",
+    "accuracy_note": "約65haの園域が3市にまたがるため、小平駅北口すぐの正門・管理事務所側を代表地点として示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_reien_sakura/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_reien_sakura/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -86,30 +132,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.741386,
-    "lon": 139.482513,
-    "verified_address": "東京都東村山市萩山町1-16-1（小平・東村山・東久留米の3市にまたがる）",
-    "confidence": "area",
-    "verification_method": "GSI住所検索(東村山市萩山町1-16) + 東京都公園協会公式正門案内照合",
-    "accuracy_note": "約65haの園域が3市にまたがるため、小平駅北口すぐの正門・管理事務所側を代表地点として示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/kodaira_reien_sakura/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/kodaira_reien_sakura/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }
