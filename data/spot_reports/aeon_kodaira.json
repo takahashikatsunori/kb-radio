@@ -3,18 +3,20 @@
   "spot_name": "イオン小平（フードスタイル小平店）",
   "category": "shopping",
   "patrol_tier": "high",
-  "last_researched_at": "2026-12-09",
-  "last_checked_at": "2026-12-09",
-  "last_check_note": "12/5ドムドムハンバーガー復活オープン確認＆イオン小平公式ショップリストで新テナント陣容を把握",
+  "last_researched_at": "2026-12-15",
+  "last_checked_at": "2026-12-15",
+  "last_check_note": "公式『2026-2027年末年始営業時間のご案内』PDF公開＆12/29ケンタッキー営業時間（10:00〜22:00）を確認",
   "operating_status": "open",
-  "operating_status_note": "フードスタイル小平店（1F）は8:00〜22:00営業（2F専門店街等は10:00〜20:00など店舗により異なる）。11月27日にミスタードーナツ、12月5日に「ドムドムハンバーガー イオン小平店」（1F・10:00〜21:00）がオープンし、12月29日にはケンタッキーフライドチキンもオープン予定。",
+  "operating_status_note": "1Fフードスタイル小平店は12/1以降8:00〜22:00営業。年末年始（12/28〜1/3）はウエルシア・ノジマ・セリア・JINS・ミスド等が通常営業、一部専門店は時短・休業あり。12/29(火)に1Fケンタッキーフライドチキン（10:00〜22:00）がオープン予定。",
   "official_urls": [
     "https://www.aeonfoodstyle.com/stores/d0325/",
     "https://www.domdomhamburger.com/",
     "https://aeonfoodstyle.com/stores/d0325/",
     "https://domdomhamburger.com/topics/7885.html",
     "https://www.aeon-cre-solutions.jp/sc/kodaira/",
-    "https://www.aeon-cre-solutions.jp/sc/kodaira/shops/"
+    "https://www.aeon-cre-solutions.jp/sc/kodaira/shops/",
+    "https://www.aeon-cre-solutions.jp/sc/kodaira/news/30d2653db5bc308d00caab2e3e9ce679/",
+    "https://www.aeon-cre-solutions.jp/img/pdf/261211_kodaira.pdf"
   ],
   "curated_highlights": [
     "2026年11月27日(金)、長年親しまれた店舗が新たなスーパー『フードスタイル小平店』として刷新オープン（12月1日以降は8:00〜22:00営業）",
@@ -22,7 +24,9 @@
     "小川駅・萩山駅からの買い物拠点として日々の食料品・ローリングストック調達を支える",
     "12月5日に1F「ドムドムハンバーガー イオン小平店」が予定通り再オープンし、どむぞうくんグッズコーナーも新設",
     "1Fにフードスタイル小平店・ウエルシア・ミスタードーナツ・ドムドム、12月29日にKFCオープン予定、2Fにノジマ・セリア・JINS・パシオス等が揃う生活拠点",
-    "朝8時開店の食品スーパーと100円ショップ・ドラッグストア・衣料品が同居し、ローリングストックや防災小物補充に便利"
+    "朝8時開店の食品スーパーと100円ショップ・ドラッグストア・衣料品が同居し、ローリングストックや防災小物補充に便利",
+    "12月10日公開の『[2026-2027] 年末年始営業時間のご案内』PDFで12/28〜1/3の専門店別営業時間を事前確認できる",
+    "ウエルシア・ノジマ・セリア・JINS・ミスタードーナツなどは元日も含め年末年始休まず営業予定"
   ],
   "story_angles": [
     "リニューアルオープンしたスーパーでの、無理のない食品・日用品ローリングストック術",
@@ -83,7 +87,8 @@
   "next_research_leads": [
     "2026年12月5日(土)『ドムドムハンバーガー イオン小平店』グランドオープン後の状況と12/1以降の朝8時営業定着",
     "年末年始の特別営業時間案内（フードスタイル小平店公式）",
-    "12月29日ケンタッキーフライドチキン イオン小平店オープン状況と年末年始特別営業時間"
+    "12月29日ケンタッキーフライドチキン イオン小平店オープン状況と年末年始特別営業時間",
+    "2026年12月29日(火)ケンタッキーフライドチキン イオン小平店オープン後の状況と年明け初売り案内"
   ],
   "location": {
     "lat": 35.743347,
@@ -176,6 +181,44 @@
         {
           "title": "ドムドムハンバーガー イオン小平店 オープン案内（公式）",
           "url": "https://domdomhamburger.com/topics/7885.html"
+        }
+      ]
+    },
+    {
+      "researched_at": "2026-12-15",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "公式『2026-2027年末年始営業時間のご案内』PDF公開＆12/29ケンタッキー営業時間（10:00〜22:00）を確認",
+      "discoveries": [
+        "イオン小平公式サイト（イオンCREソリューションズ）が2026年12月10日付で『[2026-2027] 年末年始営業時間のご案内』（261211_kodaira.pdf）を公開した。",
+        "同PDFによると12月28日〜1月3日の期間、ウエルシア（9:00〜22:00）、JINS・セリア・ノジマ・モーリーファンタジー（10:00〜20:00）、ミスタードーナツ（10:00〜21:00）は元日を含め毎日営業。一方、パシオスは12/31〜1/2が10:00〜19:00時短、ロベリアは1/1休業（12/31・1/2・1/3は10:00〜18:00）、宝くじチャンスセンター・おたからや・カーブスは12/31〜1/3休業、ドムドムは『店舗にご確認ください』と案内されている。",
+        "公式ショップリスト上では1Fケンタッキーフライドチキン（12月29日(火)オープン）の営業時間が10:00〜22:00と表記されており、フードスタイル小平店本体は12月1日以降8:00〜22:00で通常通り朝8時開店を継続中。"
+      ],
+      "seasonal_note": "年末の買い出しや元日の急な日用品調達にも対応できる専門店が多く、事前PDFで休業店舗（クリーニング・宝くじ等）を見分けられるのが便利。",
+      "disaster_tie_in": "年末年始は金融機関や個人商店の休業が重なるため、元日も開く食品・ドラッグストア・100円ショップの営業時間を押さえておくと日用品や防災備蓄の補充に安心。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-15",
+        "method": "Antigravity search_web 一次情報二段階照合（イオン小平CRE公式・フードスタイル公式）",
+        "notes": "aeon-cre-solutions.jp/sc/kodaira/news/30d2653db5bc308d00caab2e3e9ce679/ および同リンク先PDF(261211_kodaira.pdf)、shopsページ、aeonfoodstyle.com/stores/d0325/ を直接確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "イオン小平 [2026-2027] 年末年始営業時間のご案内",
+          "url": "https://www.aeon-cre-solutions.jp/sc/kodaira/news/30d2653db5bc308d00caab2e3e9ce679/"
+        },
+        {
+          "title": "イオン小平 年末年始営業時間・休業予定一覧PDF（261211_kodaira.pdf）",
+          "url": "https://www.aeon-cre-solutions.jp/img/pdf/261211_kodaira.pdf"
+        },
+        {
+          "title": "ショップリスト | イオン小平",
+          "url": "https://www.aeon-cre-solutions.jp/sc/kodaira/shops/"
+        },
+        {
+          "title": "フードスタイル小平店 | 株式会社イオンフードスタイル",
+          "url": "https://aeonfoodstyle.com/stores/d0325/"
         }
       ]
     }

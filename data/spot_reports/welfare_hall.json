@@ -3,22 +3,25 @@
   "spot_name": "小平市福祉会館・小平市社会福祉協議会",
   "category": "public_institution",
   "patrol_tier": "high",
-  "last_researched_at": "2026-12-06",
-  "last_checked_at": "2026-12-11",
-  "last_check_note": "小平市公式および小平市社会福祉協議会公式を再確認。年末年始休館（12/29〜1/3）および館内4F『こだいら生活相談支援センター』でのフードドライブ常時受付（平日9:00〜17:00・祝日年末年始除く）について前回から変更なし。",
+  "last_researched_at": "2026-12-15",
+  "last_checked_at": "2026-12-15",
+  "last_check_note": "第54回社協福祉バザーの御礼と『第33回心にしみる短詩』（締切2/1）の募集・年末年始休館（12/29〜1/3）を確認",
   "operating_status": "open",
-  "operating_status_note": "通常開館中（年末年始休館：2026年12月29日〜2027年1月3日）／館内4Fこだいら生活相談支援センターで平日9:00〜17:00にフードドライブ受付中（祝日・年末年始除く）",
+  "operating_status_note": "通常開館中（年末年始休館：2026年12月29日〜2027年1月3日）／4Fこだいら生活相談支援センターで平日9:00〜17:00にフードドライブ受付中（祝日・年末年始除く）",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html",
     "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html",
-    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/donategoods.html"
+    "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/donategoods.html",
+    "https://www.syakaifukushi.kodaira.tokyo.jp/news/news/20261119.html",
+    "https://www.syakaifukushi.kodaira.tokyo.jp/news/news/20261209.html"
   ],
   "curated_highlights": [
     "学園東町1-19-13にあり、小平市社会福祉協議会やこだいらボランティアセンター、老人福祉センターが入る福祉の中枢",
     "5階市民ホールや各種集会室を備え、12月19日にはKIFAの第12回日本語発表会も開催予定",
     "大規模災害時には小平市災害対策本部や都社協と連携して『災害ボランティアセンター』を開設する要の施設",
     "集会施設・B1F老人福祉センター・社協窓口ともに12月29日〜1月3日が年末年始休館",
-    "館内4F『こだいら生活相談支援センター』で未利用食品や日用品のフードドライブを通年受付（平日9:00〜17:00）"
+    "館内4F『こだいら生活相談支援センター』で未利用食品や日用品のフードドライブを通年受付（平日9:00〜17:00）",
+    "令和9年（2027年）2月1日必着で『第33回心にしみる短詩』（テーマ「心があたたかくなるとき」）を福祉会館4階法人総務係で募集中"
   ],
   "story_angles": [
     "発災後に復旧支援をつなぐ「災害ボランティアセンター」の役割と平時からのボランティア登録",
@@ -79,7 +82,9 @@
   "next_research_leads": [
     "小平市社会福祉協議会の年末年始業務・フードドライブ受付日程",
     "中央エリア公共施設再編における福祉会館建て替え検討の続報",
-    "年明け（2027年1月4日〜）のフードドライブ・福祉ボランティア講座予定"
+    "年明け（2027年1月4日〜）のフードドライブ・福祉ボランティア講座予定",
+    "2027年2月1日締切『第33回心にしみる短詩』の募集終了後と6月『こだいら福祉のつどい』での優秀作品発表",
+    "社協だより1月号での第54回社協福祉バザー報告（来場者数・寄附金等）"
   ],
   "location": {
     "lat": 35.726604,
@@ -168,6 +173,44 @@
         {
           "title": "小平市社会福祉協議会 災害ボランティアセンター案内",
           "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/volunteer_emergency.html"
+        }
+      ]
+    },
+    {
+      "researched_at": "2026-12-15",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "第54回社協福祉バザーの御礼と『第33回心にしみる短詩』（締切2/1）の募集・年末年始休館（12/29〜1/3）を確認",
+      "discoveries": [
+        "小平市社会福祉協議会公式サイトで2026年12月9日付『第54回社協福祉バザーについて「御礼」』が公開され、来場者数・売上・寄附金等の詳細は社協だより1月号等で報告予定と案内されている。",
+        "2026年12月14日付お知らせで『第33回心にしみる短詩』（テーマ「心があたたかくなるとき」、50字以内たて書き・一般の部/児童の部、締切：2027年2月1日必着、持参・郵送先は小平市福祉会館4階 法人総務係）を募集中。",
+        "福祉会館の集会施設・地下1階老人福祉センター・社協窓口および4階フードドライブ受付（平日9:00〜17:00）は2026年12月29日〜2027年1月3日が年末年始休館となることを再確認。"
+      ],
+      "seasonal_note": "年内最後のフードドライブ持ち込み（12/28までの平日）や、冬のあたたかな思い出を50字に込める『心にしみる短詩』への応募が重なる年の瀬シーズン。",
+      "disaster_tie_in": "年末年始の休館期間（12/29〜1/3）や日頃の地域福祉活動のつながりを知っておくことで、冬場の見守りや災害ボランティア連携への意識が高まる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-15",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市公式・小平市社会福祉協議会公式）",
+        "notes": "syakaifukushi.kodaira.tokyo.jp の2026-12-09/12-14お知らせおよび city.kodaira.tokyo.jp/kurashi/001/001344.html を直接照合。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市社会福祉協議会「第33回心にしみる短詩」を募集します！",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/news/news/20261119.html"
+        },
+        {
+          "title": "小平市社会福祉協議会 第54回社協福祉バザーについて「御礼」",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/news/news/20261209.html"
+        },
+        {
+          "title": "福祉会館｜東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/001/001344.html"
+        },
+        {
+          "title": "小平市社会福祉協議会 食品・日用品の寄付について",
+          "url": "https://www.syakaifukushi.kodaira.tokyo.jp/use-service/donategoods.html"
         }
       ]
     }

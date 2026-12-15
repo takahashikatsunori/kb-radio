@@ -2,15 +2,22 @@
   "spot_id": "kodaira_waste_power_plant",
   "spot_name": "小平・村山・大和衛生組合 ごみ焼却施設発電所（ごみ発電）",
   "category": "power_energy",
-  "last_researched_at": "2026-11-28",
+  "patrol_tier": "low",
+  "last_researched_at": "2026-12-15",
+  "last_checked_at": "2026-12-15",
+  "last_check_note": "2027年2月23日(火・祝)『ごみ処理施設見学会』開催を公式発表！『こもれびの足湯早春まつり』と同時実施",
   "operating_status": "open",
-  "operating_status_note": "通常稼働中（小平・村山・大和衛生組合／小平市中島町2-1）",
+  "operating_status_note": "通常稼働中（小平・村山・大和衛生組合／小平市中島町2-1）。2027年2月23日(火・祝)にごみ処理施設見学会＆こもれびの足湯早春まつりを同時開催予定。",
   "official_urls": [
-    "https://www.kmy-eiseikumiai.jp/"
+    "https://www.kmy-eiseikumiai.jp/",
+    "https://www.kmy-eiseikumiai.jp/eventjoho/594.html",
+    "https://www.kmy-eiseikumiai.jp/eventjoho/593.html",
+    "https://greenpark-kodairamurayamayamato.co.jp/"
   ],
   "curated_highlights": [
     "最大出力6,000kWの蒸気タービン発電機でごみ焼却熱から発電",
-    "余剰電力を小平市・東大和市・武蔵村山市の市役所・小中学校へ自己託送し、余熱で隣接『こもれびの足湯』を加温"
+    "余剰電力を小平市・東大和市・武蔵村山市の市役所・小中学校へ自己託送し、余熱で隣接『こもれびの足湯』を加温",
+    "2026年12月10日公開情報により、2027年2月23日(火・祝)に『ごみ処理施設見学会』（見学ツアー事前申込制＋午後自由見学）と『こもれびの足湯早春まつり』の同時開催が決定"
   ],
   "story_angles": [
     "地域の廃棄物エネルギー活用と自己託送による3市公共施設への電力供給",
@@ -20,6 +27,81 @@
     "ready": true,
     "theme_idea": "最大6,000kW発電＆3市小中学校へ自己託送！衛生組合のエネルギー循環と分別防災特集",
     "reason": "発電出力・自己託送・こもれびの足湯への余熱活用まで一次根拠が明確で、新規ジャンル『発電・変電施設』を代表する独立特集テーマになる。"
+  },
+  "editorial_essay": {
+    "lead": "小平・村山・大和衛生組合の焼却熱で最大6,000kWを発電。余剰電力は小平など3市の市役所や小中学校へ『自己託送』されています。",
+    "paragraphs": [
+      "小平市中島町2-1に位置する小平・村山・大和衛生組合のごみ焼却施設は、ごみを安全に減容・処理するだけでなく、街のクリーンな発電所としての顔を持っています。焼却時の熱エネルギーを使った蒸気タービン発電機は最大出力6,000kWを備え、まず施設内の電力を自前で賄います。",
+      "さらに素晴らしいのが余剰電力の活用です。余った電気は「自己託送」の仕組みを使って、構成3市（小平市・東大和市・武蔵村山市）の市役所や市立小・中学校へ送電され、子どもたちの学校生活や行政サービスを支えています。加えて余熱は隣接する『こもれびの足湯』の井戸水加温にも使われており、まさに無駄のない地域循環モデル。年末の大掃除でリチウムイオン電池をきちんと分別することが、この大切な発電インフラ火災を防ぐ第一歩にもなります。"
+    ],
+    "editor_note": "最大6,000kWの発電や3市の小中学校への自己託送、足湯の余熱まで一つの物語としてつながる、まさに長期特集の主役候補です。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "緑の屋根が連なるごみ焼却発電施設と西武線",
+      "caption": "緩やかにカーブする屋上緑化テラスと白い煙突、脇を走る黄色い西武線。地域景観に溶け込む次世代のごみ発電拠点です。",
+      "src": "assets/spots/kodaira_waste_power_plant/hero.jpg",
+      "based_on": "小平・村山・大和衛生組合公式HP外観イメージ（mv_01.png）",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "item_energy_cycle",
+      "kind": "feature",
+      "title": "ごみから生まれる電気とぬくもりの循環マップ",
+      "caption": "焼却熱でタービンを回して発電（最大出力6,000kW）し市役所・学校へ自己託送するとともに、余熱で隣接の「こもれびの足湯」を温めます。",
+      "src": "assets/spots/kodaira_waste_power_plant/item_energy_cycle.jpg",
+      "based_on": "衛生組合公式外観（mv_01.png）＋ こもれびの足湯公式写真（komorebi_ashiyu.jpg）＋ 最大6,000kW自己託送データ",
+      "added_at": "2026-11-28"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "komorebi_ashiyu",
+      "relation": "余熱を共有する隣接施設",
+      "note": "焼却余熱がそのまま『こもれびの足湯』の温水エネルギーに生まれ変わるパートナー"
+    },
+    {
+      "spot_id": "recycling_center",
+      "relation": "ごみ分別・安全連動",
+      "note": "小型充電式電池の分離回収が焼却施設や収集車の火災防止に直結"
+    },
+    {
+      "spot_id": "kodaira_kanshisyo",
+      "relation": "中島町・西端インフラ",
+      "note": "玉川上水・野火止用水に近い市西端エリアで『水』と『エネルギー』を支える基盤施設"
+    }
+  ],
+  "next_research_leads": [
+    "衛生組合の最新『環境データ』ページ（年間発電実績・CO2削減量や定期点検予定）の確認",
+    "見学会（施設見学）の個人・学校受け入れ最新状況",
+    "2027年1月18日9:00〜2月19日17:00の見学ツアー申込開始状況と『環境データ』ページ（年間発電実績・CO2削減量）の最新値"
+  ],
+  "location": {
+    "lat": 35.729405,
+    "lon": 139.427526,
+    "verified_address": "東京都小平市中島町2-1",
+    "confidence": "high",
+    "verification_method": "OSM施設ポリゴン(way/1472245144) + GSI中島町2-1照合",
+    "accuracy_note": "小平・村山・大和衛生組合のごみ焼却・発電施設敷地を指しています。",
+    "verified_at": "2026-11-28",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/kodaira_waste_power_plant/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/kodaira_waste_power_plant/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    }
   },
   "entries": [
     {
@@ -47,80 +129,44 @@
           "url": "https://www.kmy-eiseikumiai.jp/"
         }
       ]
-    }
-  ],
-  "editorial_essay": {
-    "lead": "小平・村山・大和衛生組合の焼却熱で最大6,000kWを発電。余剰電力は小平など3市の市役所や小中学校へ『自己託送』されています。",
-    "paragraphs": [
-      "小平市中島町2-1に位置する小平・村山・大和衛生組合のごみ焼却施設は、ごみを安全に減容・処理するだけでなく、街のクリーンな発電所としての顔を持っています。焼却時の熱エネルギーを使った蒸気タービン発電機は最大出力6,000kWを備え、まず施設内の電力を自前で賄います。",
-      "さらに素晴らしいのが余剰電力の活用です。余った電気は「自己託送」の仕組みを使って、構成3市（小平市・東大和市・武蔵村山市）の市役所や市立小・中学校へ送電され、子どもたちの学校生活や行政サービスを支えています。加えて余熱は隣接する『こもれびの足湯』の井戸水加温にも使われており、まさに無駄のない地域循環モデル。年末の大掃除でリチウムイオン電池をきちんと分別することが、この大切な発電インフラ火災を防ぐ第一歩にもなります。"
-    ],
-    "editor_note": "最大6,000kWの発電や3市の小中学校への自己託送、足湯の余熱まで一つの物語としてつながる、まさに長期特集の主役候補です。"
-  },
-  "connections": [
-    {
-      "spot_id": "komorebi_ashiyu",
-      "relation": "余熱を共有する隣接施設",
-      "note": "焼却余熱がそのまま『こもれびの足湯』の温水エネルギーに生まれ変わるパートナー"
     },
     {
-      "spot_id": "recycling_center",
-      "relation": "ごみ分別・安全連動",
-      "note": "小型充電式電池の分離回収が焼却施設や収集車の火災防止に直結"
-    },
-    {
-      "spot_id": "kodaira_kanshisyo",
-      "relation": "中島町・西端インフラ",
-      "note": "玉川上水・野火止用水に近い市西端エリアで『水』と『エネルギー』を支える基盤施設"
-    }
-  ],
-  "next_research_leads": [
-    "衛生組合の最新『環境データ』ページ（年間発電実績・CO2削減量や定期点検予定）の確認",
-    "見学会（施設見学）の個人・学校受け入れ最新状況"
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "緑の屋根が連なるごみ焼却発電施設と西武線",
-      "caption": "緩やかにカーブする屋上緑化テラスと白い煙突、脇を走る黄色い西武線。地域景観に溶け込む次世代のごみ発電拠点です。",
-      "src": "assets/spots/kodaira_waste_power_plant/hero.jpg",
-      "based_on": "小平・村山・大和衛生組合公式HP外観イメージ（mv_01.png）",
-      "added_at": "2026-11-28"
-    },
-    {
-      "id": "item_energy_cycle",
-      "kind": "feature",
-      "title": "ごみから生まれる電気とぬくもりの循環マップ",
-      "caption": "焼却熱でタービンを回して発電（最大出力6,000kW）し市役所・学校へ自己託送するとともに、余熱で隣接の「こもれびの足湯」を温めます。",
-      "src": "assets/spots/kodaira_waste_power_plant/item_energy_cycle.jpg",
-      "based_on": "衛生組合公式外観（mv_01.png）＋ こもれびの足湯公式写真（komorebi_ashiyu.jpg）＋ 最大6,000kW自己託送データ",
-      "added_at": "2026-11-28"
-    }
-  ],
-  "location": {
-    "lat": 35.729405,
-    "lon": 139.427526,
-    "verified_address": "東京都小平市中島町2-1",
-    "confidence": "high",
-    "verification_method": "OSM施設ポリゴン(way/1472245144) + GSI中島町2-1照合",
-    "accuracy_note": "小平・村山・大和衛生組合のごみ焼却・発電施設敷地を指しています。",
-    "verified_at": "2026-11-28",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/kodaira_waste_power_plant/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-15",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2027年2月23日(火・祝)『ごみ処理施設見学会』開催を公式発表！『こもれびの足湯早春まつり』と同時実施",
+      "discoveries": [
+        "小平・村山・大和衛生組合公式サイトにて2026年12月10日付で『ごみ処理施設見学会』（eventjoho/594.html）が発表され、本格稼働後の新ごみ焼却施設を見学できる機会が2027年（令和9年）2月23日（火・祝）に実施されることが判明した。",
+        "当日は午前の見学ツアー（一般の部 9:45/10:45・各回定員20名、親子の部 10:15・1組4名まで、申込期間：2027年1月18日9:00〜2月19日17:00・グリーンパーク小平・村山・大和(株)HPから申込）に加え、午後13:00〜15:00（最終受付14:30）は予約不要の自由見学も実施予定（参加無料・駐車場なし）。",
+        "同日9:45〜15:00には隣接の『こもれびの足湯』（小平市中島町3-5）で『こもれびの足湯早春まつり』（炭酸ガス湯・みかん湯、甘酒/お汁粉ふるまい、国立音大学生ミニ演奏会等）も同時開催される。"
+      ],
+      "seasonal_note": "冬の2月祝日（2/23）に、ごみ焼却熱で発電・温水供給する最新インフラの見学と温かい足湯イベントをセットで楽しめる注目企画。",
+      "disaster_tie_in": "新ごみ焼却施設の安定稼働を守るためにも、年末の大掃除で出やすい小型充電式電池・モバイルバッテリー等の適正分別（不燃ごみ等への混入防止による発火事故予防）を徹底したい。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-15",
+        "method": "Antigravity search_web 一次情報二段階照合（小平・村山・大和衛生組合公式）",
+        "notes": "kmy-eiseikumiai.jp/eventjoho/594.html および 593.html（2026-12-10更新）、greenpark-kodairamurayamayamato.co.jp を直接確認。"
       },
-      "detail": {
-        "src": "assets/spots/kodaira_waste_power_plant/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
+      "primary_sources": [
+        {
+          "title": "ごみ処理施設見学会（2027年2月23日実施）／小平・村山・大和衛生組合",
+          "url": "https://www.kmy-eiseikumiai.jp/eventjoho/594.html"
+        },
+        {
+          "title": "「こもれびの足湯早春まつり」開催のお知らせ／小平・村山・大和衛生組合",
+          "url": "https://www.kmy-eiseikumiai.jp/eventjoho/593.html"
+        },
+        {
+          "title": "小平・村山・大和衛生組合 公式ホームページ",
+          "url": "https://www.kmy-eiseikumiai.jp/"
+        },
+        {
+          "title": "グリーンパーク小平・村山・大和株式会社（施設運営SPC公式）",
+          "url": "https://greenpark-kodairamurayamayamato.co.jp/"
+        }
+      ]
     }
-  }
+  ]
 }

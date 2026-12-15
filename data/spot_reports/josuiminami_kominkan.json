@@ -3,19 +3,21 @@
   "spot_name": "上水南公民館・上水南図書館",
   "category": "community_space",
   "patrol_tier": "low",
-  "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-11-28",
-  "last_check_note": "上水南公民館（月休）と併設・上水南図書館（12:30〜16:30・月金休※日曜開室）の利用案内を公式確認",
+  "last_researched_at": "2026-12-15",
+  "last_checked_at": "2026-12-15",
+  "last_check_note": "年末年始休館（12/28〜1/4）と12/28〜29の図書館ホームページ・WebOPAC一時停止案内を確認",
   "operating_status": "open",
-  "operating_status_note": "開館中（公民館 9:00〜22:00※夜間/日曜は予約利用時／図書館 12:30〜16:30・月金祝等休館）",
+  "operating_status_note": "開館中（公民館 9:00〜22:00・月曜休／上水南図書館 12:30〜16:30・月金祝等休※日曜開室）。12月28日〜1月4日は年末年始休館・特別整理期間。12月28日17時頃〜29日17時頃は図書館HP・WebOPACも一時停止予定。",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/",
     "https://www.city.kodaira.tokyo.jp/kurashi/001/001354.html",
-    "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html"
+    "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html",
+    "https://library.kodaira.ed.jp/viewer/info.html?id=431"
   ],
   "curated_highlights": [
     "上水南公民館（9:00〜22:00・窓口9:00〜17:00日祝除く・月曜/12/28〜1/4休）",
-    "併設の上水南図書館（上水南分室）は午後12:30〜16:30開室（月・金・祝休日※日曜は開室・12/28〜1/4休）"
+    "併設の上水南図書館（上水南分室）は午後12:30〜16:30開室（月・金・祝休日※日曜は開室・12/28〜1/4休）",
+    "12月28日〜1月4日の年末年始休館・特別整理期間に加え、12月28日(月)17:00頃〜翌29日(火)17:00頃は中央図書館設備メンテナンスで図書館HP・WebOPACが一時停止"
   ],
   "story_angles": [
     "公民館と図書館（分室）の開館時間帯の違いを押さえた便利な使い分けガイド",
@@ -25,6 +27,72 @@
     "ready": false,
     "theme_idea": "小平市内8地域の公民館・図書館ネットとご近所防災拠点ガイド",
     "reason": "他の地域センター・公民館とまとめて生活圏別の最寄り防災学びスポット案内を作れる。"
+  },
+  "editorial_essay": {
+    "lead": "上水南町・喜平町エリアに寄り添う地域の居場所。公民館（月休）と図書館分室（12:30〜16:30・月金休※日曜開室）の開館ルールの違いも押さえました。",
+    "paragraphs": [
+      "一橋学園駅・国分寺駅方面からもアクセスしやすい小平市上水南町1-27-1にある「上水南公民館」は、小平市南東部のまちづくりや地域サロン、手打ちうどん講座などを支えるアットホームな拠点です。館内に「小平市図書館 上水南分室」も併設されており、世代を超えた地域の学び場となっています。",
+      "利用するときに気をつけたいのが公民館と図書館の開館・休館ルールの違いです。公民館は9:00〜22:00（火〜土夜間と日祝は利用申請時のみ開館・窓口は9:00〜17:00日祝除く・月曜（祝開館）と12/28〜1/4休）である一方、図書館分室は12:30〜16:30開室で月曜・金曜・祝休日（日曜日の場合は開室）・12/28〜1/4休館となります。普段から地域のサロンで顔を合わせておくことが、いざという時の高齢者見守りにつながります。"
+    ],
+    "editor_note": "『月曜はどちらも休み、図書館は金曜も休み・でも日曜午後は開いている』という細かいルール、実際に調べるとすごく役に立ちます。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "上水南公民館・上水南図書館 正面外観",
+      "caption": "二本のシンボルツリーと淡いオリーブ色のひさしが迎える上水南公民館・図書館分室の玄関",
+      "src": "assets/spots/josuiminami_kominkan/hero.jpg",
+      "based_on": "小平市公式施設写真 (00006_01.jpg) / カーリル写真",
+      "added_at": "2026-12-10"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "nakamachi_terrace",
+      "relation": "市内公民館・図書館網",
+      "note": "開館時間や休館日（仲町は金休／上水南は月休）を相互確認できる"
+    },
+    {
+      "spot_id": "across_plaza_kodaira",
+      "relation": "上水南〜上水本町生活圏",
+      "note": "一橋学園〜国分寺エリアでの買い物と地域交流のセット"
+    },
+    {
+      "spot_id": "kaiganji_temple",
+      "relation": "市南東部の歴史散策",
+      "note": "玉川上水・小金井橋方面の歴史寺社とも近いエリア"
+    }
+  ],
+  "next_research_leads": [
+    "2026年12月〜2027年1月の上水南公民館まつり・公開講座・地域サロン予定",
+    "特別整理期間による図書館分室の臨時休室スケジュール確認",
+    "2027年1月5日以降の年始開館および上水南公民館の冬〜春の公開講座・地域サロン予定"
+  ],
+  "location": {
+    "lat": 35.713092,
+    "lon": 139.483714,
+    "verified_address": "東京都小平市上水南町1-27-1",
+    "confidence": "high",
+    "verification_method": "OSM建物ポリゴン(way/1013430240 上水南公民館) + GSI住所照合",
+    "accuracy_note": "上水南公民館・上水南図書館の併設施設建物を指しています。",
+    "verified_at": "2026-11-28",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/josuiminami_kominkan/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/josuiminami_kominkan/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    }
   },
   "entries": [
     {
@@ -55,71 +123,39 @@
           "url": "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html"
         }
       ]
-    }
-  ],
-  "editorial_essay": {
-    "lead": "上水南町・喜平町エリアに寄り添う地域の居場所。公民館（月休）と図書館分室（12:30〜16:30・月金休※日曜開室）の開館ルールの違いも押さえました。",
-    "paragraphs": [
-      "一橋学園駅・国分寺駅方面からもアクセスしやすい小平市上水南町1-27-1にある「上水南公民館」は、小平市南東部のまちづくりや地域サロン、手打ちうどん講座などを支えるアットホームな拠点です。館内に「小平市図書館 上水南分室」も併設されており、世代を超えた地域の学び場となっています。",
-      "利用するときに気をつけたいのが公民館と図書館の開館・休館ルールの違いです。公民館は9:00〜22:00（火〜土夜間と日祝は利用申請時のみ開館・窓口は9:00〜17:00日祝除く・月曜（祝開館）と12/28〜1/4休）である一方、図書館分室は12:30〜16:30開室で月曜・金曜・祝休日（日曜日の場合は開室）・12/28〜1/4休館となります。普段から地域のサロンで顔を合わせておくことが、いざという時の高齢者見守りにつながります。"
-    ],
-    "editor_note": "『月曜はどちらも休み、図書館は金曜も休み・でも日曜午後は開いている』という細かいルール、実際に調べるとすごく役に立ちます。"
-  },
-  "connections": [
-    {
-      "spot_id": "nakamachi_terrace",
-      "relation": "市内公民館・図書館網",
-      "note": "開館時間や休館日（仲町は金休／上水南は月休）を相互確認できる"
     },
     {
-      "spot_id": "across_plaza_kodaira",
-      "relation": "上水南〜上水本町生活圏",
-      "note": "一橋学園〜国分寺エリアでの買い物と地域交流のセット"
-    },
-    {
-      "spot_id": "kaiganji_temple",
-      "relation": "市南東部の歴史散策",
-      "note": "玉川上水・小金井橋方面の歴史寺社とも近いエリア"
-    }
-  ],
-  "next_research_leads": [
-    "2026年12月〜2027年1月の上水南公民館まつり・公開講座・地域サロン予定",
-    "特別整理期間による図書館分室の臨時休室スケジュール確認"
-  ],
-  "location": {
-    "lat": 35.713092,
-    "lon": 139.483714,
-    "verified_address": "東京都小平市上水南町1-27-1",
-    "confidence": "high",
-    "verification_method": "OSM建物ポリゴン(way/1013430240 上水南公民館) + GSI住所照合",
-    "accuracy_note": "上水南公民館・上水南図書館の併設施設建物を指しています。",
-    "verified_at": "2026-11-28",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/josuiminami_kominkan/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-15",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "年末年始休館（12/28〜1/4）と12/28〜29の図書館ホームページ・WebOPAC一時停止案内を確認",
+      "discoveries": [
+        "上水南公民館および小平市立図書館 上水南分室は、2026年12月28日(月)〜2027年1月4日(月)まで年末年始休館・特別整理期間となることを小平市公式および図書館公式で再確認（上水南分室は通常12:30〜16:30開室、月・金・祝休日休館で日曜は開室）。",
+        "小平市立図書館公式サイトで令和8年（2026年）12月9日掲載『図書館ホームページの一時停止について』（id=431）が公開され、中央図書館の設備メンテナンスのため12月28日(月)17:00頃〜翌29日(火)17:00頃（予定）まで図書館ホームページおよびWebOPAC（蔵書検索・予約システム）が停止する。"
+      ],
+      "seasonal_note": "年内最終開館（公民館は12/27日曜、図書館上水南分室も12/27日曜12:30〜16:30）を前に、冬休みの読書・貸出は12月27日までの利用がおすすめ。",
+      "disaster_tie_in": "公民館の地域サロンや図書分室での日常的な顔合わせは、上水南町エリアの高齢者見守りや災害時の共助ネットワークづくりにつながる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-15",
+        "method": "Antigravity search_web 一次情報二段階照合（小平市公式・小平市立図書館公式）",
+        "notes": "city.kodaira.tokyo.jp/kurashi/001/001354.html、002590.html、library.kodaira.ed.jp/viewer/info.html?id=431 を直接確認。"
       },
-      "detail": {
-        "src": "assets/spots/josuiminami_kominkan/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    }
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "上水南公民館・上水南図書館 正面外観",
-      "caption": "二本のシンボルツリーと淡いオリーブ色のひさしが迎える上水南公民館・図書館分室の玄関",
-      "src": "assets/spots/josuiminami_kominkan/hero.jpg",
-      "based_on": "小平市公式施設写真 (00006_01.jpg) / カーリル写真",
-      "added_at": "2026-12-10"
+      "primary_sources": [
+        {
+          "title": "小平市立図書館 図書館ホームページの一時停止について（2026年12月9日掲載）",
+          "url": "https://library.kodaira.ed.jp/viewer/info.html?id=431"
+        },
+        {
+          "title": "公民館の利用案内｜東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/001/001354.html"
+        },
+        {
+          "title": "図書館の開館時間・休館日｜東京都小平市公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html"
+        }
+      ]
     }
   ]
 }
