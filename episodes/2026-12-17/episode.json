@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第26回・2026-12-17（木曜日）朝7時号 ― 小川東町の歯科専門学校＆小川町『遊歩堂珈琲』さんぽ！白川優子と学ぶ災害時の口腔ケア・ノロ＆インフル衛生対策・こころの応急処置PFA",
+    "episode_date": "2026-12-17",
+    "episode_number": 26,
+    "weekday": "thursday",
+    "weekday_ja": "木曜日",
+    "is_weekend": false,
+    "is_holiday": false,
+    "holiday_name": "",
+    "edition_label": "平日レギュラー版（約10分）",
+    "special_feature": null,
+    "tomorrow_preview": {
+      "date": "2026-12-18",
+      "edition_label": "平日レギュラー版（約10分）",
+      "is_holiday": false,
+      "holiday_name": "",
+      "has_special": false
+    },
+    "theme_name": "災害医療・応急手当・こころのケア",
+    "theme_badge": "木曜テーマ：災害医療・応急手当・こころのケア",
+    "target_duration_sec": 600,
+    "output_filename": "kodaira_radio_20261217.mp3",
+    "kodaira_topics": [
+      "小川東町5-21-14の学校法人啓倫学園校舎（かつて国際パティシエ調理師専門学校が食のプロを育成）で2027年4月開校へ準備が進む歯科衛生士養成校「東京メディカル歯科専門学校（歯科衛生士科・午前/午後2部制・「歯×美×食」）」＆小川町1-700「朝鮮大学校」（1956年創立・1959年小平移転・短期学部含む8学部）など学園都市・小平西部の多彩な学び舎",
+      "小川町1-75-4（東大和市駅徒歩約3分・青梅街道沿い・TEL 042-313-2660）「cafe & wildlife gallery 遊歩堂珈琲」（野生動物研究家・里中遊歩さんが店長を務める自家焙煎カフェ＆動物ギャラリー／水〜日営業・本日木曜営業・11:00〜20:00頃＜最大22:00、19時以降は早仕舞いの場合あり＞・月火定休＜祝日の場合は営業し翌平日休＞・夜間や年末年始は事前確認推奨）",
+      "本日2026年12月17日（第3木曜日）の市内図書館（中央・地区館）および一部公民館の定例休館日注意（図書館分室やその他の公民館は開館）＆明日12月18日（金）18:00締切の年内収集分粗大ごみ申込リマインド（03-5715-1774）",
+      "東京都2026年12月10日発表・第49週インフルエンザ注意報再超過（都全体定点当たり15.37人・小平市を含む多摩小平保健所圏域は25.61人で都内31か所中3位）＆小川東町4-1-1「国立精神・神経医療研究センター（NCNP）」が日本語版普及・研修を担うWHO版PFA、および12月17日小平の冷たい雨（最高6.4〜8℃前後・明日16.1℃予想の寒暖差）と日本海側の暴風・高波・猛吹雪警戒"
+    ],
+    "kodaira_areas": [
+      "小川東町5丁目〜4丁目エリア（東京メディカル歯科専門学校開校準備地・国立精神・神経医療研究センター周辺）",
+      "小川町1丁目エリア（遊歩堂珈琲・朝鮮大学校・東大和市駅周辺）",
+      "小平市内広域（第3木曜定例休館日・多摩小平保健所圏域の冬の感染症対策・災害時口腔ケアとPFA）"
+    ],
+    "models": {
+      "research": "antigravity-local",
+      "script": "antigravity-local",
+      "factcheck": "antigravity-local"
+    },
+    "voices": {
+      "koharu": {
+        "name": "小春",
+        "reading": "こはる",
+        "role": "メインパーソナリティ（「小平」の「小」）",
+        "gemini_voice": "Leda",
+        "edge_voice": "ja-JP-NanamiNeural",
+        "edge_rate": "+4%",
+        "edge_pitch": "+1Hz",
+        "default_style": "bright, cheerful, lively, smiling Japanese morning radio host",
+        "pan": -0.1,
+        "ui": {
+          "color": "#e11d48",
+          "bg_soft": "#fff1f2"
+        }
+      },
+      "heizo": {
+        "name": "平蔵",
+        "reading": "へいぞう",
+        "role": "パートナーキャスター（「小平」の「平」）",
+        "gemini_voice": "Algieba",
+        "edge_voice": "ja-JP-KeitaNeural",
+        "edge_rate": "+2%",
+        "edge_pitch": "-1Hz",
+        "default_style": "warm, gentle, reassuring, friendly Japanese radio co-host",
+        "pan": 0.1,
+        "ui": {
+          "color": "#2563eb",
+          "bg_soft": "#eff6ff"
+        }
+      },
+      "guest": {
+        "name": "白川 優子",
+        "reading": "しらかわ ゆうこ",
+        "role": "災害看護・救護専門官（看護師・DMAT経験者・架空ゲスト）",
+        "gemini_voice": "Sulafat",
+        "edge_voice": "ja-JP-NanamiNeural",
+        "edge_rate": "+1%",
+        "edge_pitch": "+0Hz",
+        "default_style": "warm, calm, compassionate and soothing Japanese medical specialist",
+        "pan": 0.0,
+        "ui": {
+          "color": "#047857",
+          "bg_soft": "#ecfdf5"
+        }
+      }
+    },
+    "fact_check": {
+      "model": "antigravity-local",
+      "status": "patched",
+      "checked_claims_count": 32,
+      "issues_found": 5,
+      "patches_applied": 5,
+      "summary": "2026年（令和8年）12月17日時点の小平市スポット（東京メディカル歯科専門学校：小川東町5-21-14・青梅街道駅徒歩5分／萩山駅7分／新小平駅10〜11分・啓倫学園元国際パティシエ調理師専門学校校舎・2027年4月開校予定・歯科衛生士科午前/午後2部制「歯×美×食」、朝鮮大学校：小川町1-700・1956年創立・1959年小平移転・短期学部含む8学部、遊歩堂珈琲：小川町1-75-4・東大和市駅徒歩3分・里中遊歩さん・水〜日営業11:00〜20:00頃＜最大22:00・19時以降早仕舞いあり＞・月火定休＜祝日営業翌平日休＞・TEL 042-313-2660、国立精神・神経医療研究センター：小川東町4-1-1）、第3木曜（12/17）休館日（中央・地区図書館、仲町・小川西町公民館は休館、図書館分室とその他公民館は開館）、医療・衛生数値（災害時口腔ケア約30mL＝大さじ2杯・液体ハミガキvs洗口液・入れ歯ケース保管・唾液腺マッサージ、ノロウイルス次亜塩素酸ナトリウム環境0.02％／汚物処理0.1％＝水500mLにキャップ約2杯10mL・手指＆噴霧厳禁・金属10分後水拭き、WHO版PFA「見る・聴く・つなぐ」、東京都12/10発表第49週インフル定点15.37人・多摩小平保健所25.61人都内31か所中3位、#7119は24時間・#8000は夜間休日）、年内粗大ごみ12/18金曜18時締切（03-5715-1774）、明日予告（にごりや農園小川町1-185・天神じゃぶじゃぶ公園天神町2-15-6）、気象・地震（12/17朝5.6℃雨最高6.4〜8℃前後・明日16.1℃・日本海側冬の嵐警戒・対象地震0件）、および参考リンク11件のHTTP 200到達と実タイトルを独立検証。①初稿3,965文字の文字数超過を目標レンジ（2,800〜3,600文字）内の3,131文字へ圧縮、②朝鮮大学校の学部数を7学部から短期学部含む8学部へ修正、③30mL目安をキャップ2杯から大さじ2杯へ統一し10mL＝キャップ約2杯と整合化、④#8000の受付時間を「夜間・休日」と明記、⑤HTTP 404だった3URLをHTTP 200確認済みの公式URLへ差し替え＆メタ配列のスポット重複表現を整理の5件を適用しました。",
+      "issues": [
+        {
+          "severity": "major",
+          "claim": "台本全体の表示文字数（target 3,200 / bounds 2,800..3,600）",
+          "reason": "初稿のdisplay_charsが3,965文字となり、平日レギュラー版（約10分）の目標レンジ上限（3,600文字）およびハード上限（3,888文字）を超過していた。",
+          "verified_fact": "全5セグメントの裏取り情報・小春の素朴な疑問と優しい訂正3箇所・明日予告の全要素・表現タグを維持しつつ、目標レンジど真ん中の3,131文字へ洗練圧縮した。"
+        },
+        {
+          "severity": "major",
+          "claim": "参考リンクのURL到達確認（小平市図書館・公民館URL 2件およびNCNP旧pfa.html）",
+          "reason": "実HTTP検証でcity.kodaira.tokyo.jp/kurashi/004/004048.html、004047.htmlおよびsaigai-kokoro.ncnp.go.jp/pfa.htmlの3件がHTTP 404を返した。",
+          "verified_fact": "すべてHTTP 200実到達確認済みの小平市立図書館公式（https://library.kodaira.ed.jp/）、厚生労働省ノロウイルスQ&A（https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html）、NCNPストレス・災害時こころの情報支援センター公式トップ（https://saigai-kokoro.ncnp.go.jp/）へ差し替えた。"
+        },
+        {
+          "severity": "minor",
+          "claim": "朝鮮大学校の学部数",
+          "reason": "初稿で事前取材メモに基づき「7学部」と記載したが、独立確認では短期学部を含む8学部体制であった。",
+          "verified_fact": "政治経済・文学歴史・経営・外国語・理工・教育・体育・短期学部の「短期学部を含め8学部」へ精密修正した。"
+        },
+        {
+          "severity": "minor",
+          "claim": "節水歯磨き約30mLの計量目安表記",
+          "reason": "初稿で30mLを「ペットボトルキャップ約2杯分」と表記した結果、直後の次亜塩素酸ナトリウム希釈（10mL＝キャップ約2杯）と計量基準が矛盾していた。",
+          "verified_fact": "約30mLは「大さじ2杯ほど」に統一し、塩素系漂白剤の10mL＝ペットボトルキャップ約2杯（1杯約5mL基準）と完全整合させた。"
+        },
+        {
+          "severity": "minor",
+          "claim": "東京都小児救急相談 #8000 の受付時間表記",
+          "reason": "初稿では「24時間対応の #7119 や #8000」と誤読されやすい語順になっていた。",
+          "verified_fact": "#7119は24時間年中無休、#8000は夜間・休日対応（平日18時〜翌朝8時、土日祝・年末年始8時〜翌朝8時）であるため、明確に区別して表記した。"
+        }
+      ]
+    }
+  },
+  "guest": {
+    "id": "guest_shirakawa",
+    "name": "白川 優子",
+    "reading": "しらかわ ゆうこ",
+    "title": "災害看護・救護専門官（看護師・DMAT経験者・架空ゲスト）",
+    "theme": "災害医療・応急手当・こころのケア",
+    "voice_name": "Sulafat",
+    "personality": "包み込むような優しさと現場で培った的確な判断力を併せ持つ先生。こわい話になりがちな医療トピックも、安心できる実践ワザに変えて伝えてくれる。",
+    "keywords_featured": [
+      "災害時の口腔ケア（誤嚥性肺炎予防・少量の水での歯磨き）",
+      "冬の感染症対策と避難時の衛生管理",
+      "PFA（サイコロジカル・ファーストエイド／心理的応急処置）"
+    ]
+  },
+  "weather_summary": {
+    "ok": true,
+    "source": "Open-Meteo (小平市座標)",
+    "fetched_at_jst": "2026-12-17T05:15:54+09:00",
+    "current": {
+      "temperature_c": 5.6,
+      "humidity_pct": 80,
+      "weather": "晴れ時々曇り",
+      "wind_speed_kmh": 3.9
+    },
+    "daily": [
+      {
+        "date": "2026-12-17",
+        "weather": "雨",
+        "temp_max_c": 6.4,
+        "temp_min_c": 4.7,
+        "precip_prob_max": 100
+      },
+      {
+        "date": "2026-12-18",
+        "weather": "晴れ時々曇り",
+        "temp_max_c": 16.1,
+        "temp_min_c": 4.0,
+        "precip_prob_max": 0
+      },
+      {
+        "date": "2026-12-19",
+        "weather": "曇り",
+        "temp_max_c": 12.4,
+        "temp_min_c": 5.6,
+        "precip_prob_max": 14
+      }
+    ],
+    "advisories": [
+      "降水確率が高めのため雨具や路面の安全に注意"
+    ]
+  },
+  "earthquake_summary": [],
+  "links": [
+    {
+      "category": "小平の学び舎（新設準備）",
+      "title": "東京メディカル歯科専門学校 公式サイト（2027年4月開校予定）",
+      "url": "https://tokyomd.jp/",
+      "note": "小平市小川東町5-21-14に開校準備中の歯科衛生士科（午前・午後2部制）の公式案内"
+    },
+    {
+      "category": "小平の学び舎",
+      "title": "朝鮮大学校 公式ホームページ",
+      "url": "https://www.korea-u.ac.jp/",
+      "note": "1959年から小平市小川町1-700にキャンパスを構える8学部体制の大学校公式サイト"
+    },
+    {
+      "category": "小平のカフェ＆ギャラリー",
+      "title": "cafe & wildlife gallery 遊歩堂珈琲 公式サイト",
+      "url": "https://yuho-do.com/",
+      "note": "小平市小川町1-75-4・野生動物研究家の里中遊歩さんが営む自家焙煎珈琲とギャラリーの案内"
+    },
+    {
+      "category": "東京都公式スポット案内",
+      "title": "cafe ＆ wildlife gallery 遊歩堂珈琲｜東京都保健医療局 東京健康UPlus",
+      "url": "https://kenkou-uplus.metro.tokyo.lg.jp/shspot/detail/sh1291.html",
+      "note": "遊歩堂珈琲の基本情報・アクセス・電話番号（042-313-2660）掲載の東京都公式ページ"
+    },
+    {
+      "category": "小平市立図書館",
+      "title": "小平市立図書館 公式ホームページ",
+      "url": "https://library.kodaira.ed.jp/",
+      "note": "毎月第3木曜（資料整理日・祝休日開館）の休館日カレンダーや分室開室案内"
+    },
+    {
+      "category": "災害時の口腔ケア",
+      "title": "公益社団法人 日本歯科医師会 公式ホームページ",
+      "url": "https://www.jda.or.jp/",
+      "note": "少量の水（約30mL）での歯磨き・液体ハミガキ・入れ歯ケア・唾液腺マッサージの啓発情報"
+    },
+    {
+      "category": "冬の感染症流行情報",
+      "title": "インフルエンザの流行状況（東京都 2026-2027年シーズン）｜東京都感染症情報センター",
+      "url": "https://idsc.tmiph.metro.tokyo.lg.jp/diseases/flu/flu/",
+      "note": "都内および多摩小平保健所管内の最新定点報告数・注意報・予防ポイント"
+    },
+    {
+      "category": "ノロウイルス衛生対策",
+      "title": "ノロウイルスに関するＱ＆Ａ｜厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html",
+      "note": "石けん手洗い・中心温度85〜90℃90秒以上加熱・次亜塩素酸ナトリウム消毒の一次基準"
+    },
+    {
+      "category": "こころのケア（PFA）",
+      "title": "ストレス・災害時こころの情報支援センター｜国立精神・神経医療研究センター（NCNP）",
+      "url": "https://saigai-kokoro.ncnp.go.jp/",
+      "note": "小平市小川東町4丁目のNCNPによるWHO版PFA（見る・聴く・つなぐ）解説・ガイド公開ページ"
+    },
+    {
+      "category": "小平市公式",
+      "title": "東京都小平市 公式ホームページ",
+      "url": "https://www.city.kodaira.tokyo.jp/",
+      "note": "公民館・図書館休館日、インフルエンザ注意喚起、年末年始ごみ収集・防災情報の公式トップ"
+    },
+    {
+      "category": "気象・地震",
+      "title": "気象庁ホームページ",
+      "url": "https://www.jma.go.jp/jma/index.html",
+      "note": "警報・注意報、低気圧・暴風雪情報、地震・津波の公式発表"
+    }
+  ],
+  "references": [
+    {
+      "category": "小平の学園とカフェ",
+      "title": "東京メディカル歯科専門学校（2027年4月開校予定）・朝鮮大学校・遊歩堂珈琲",
+      "detail": "小平市小川東町5-21-14（青梅街道駅徒歩約5分・萩山駅徒歩約7分・新小平駅徒歩約10〜11分）の学校法人啓倫学園校舎（元・国際パティシエ調理師専門学校）で2027年4月開校予定の歯科衛生士養成校『東京メディカル歯科専門学校（歯科衛生士科・午前/午後2部制・「歯×美×食」）』と、小川町1-700の『朝鮮大学校』（1956年創立・1959年小平移転・短期学部含む8学部）。小川町1-75-4（東大和市駅徒歩約3分・青梅街道沿い）の『cafe & wildlife gallery 遊歩堂珈琲』は野生動物研究家・里中遊歩さんが店主を務める自家焙煎カフェ＆ギャラリー。水〜日営業（月・火定休、祝日の場合は営業し翌平日休）、11:00〜20:00頃（最大22:00、19時以降は来店状況により早仕舞いの場合あり）。夜間や年末年始は事前確認推奨。",
+      "contact": "東京メディカル歯科専門学校（https://tokyomd.jp/）／遊歩堂珈琲（TEL 042-313-2660・https://yuho-do.com/）"
+    },
+    {
+      "category": "災害時の口腔ケア",
+      "title": "誤嚥性肺炎を防ぐ節水歯磨き・液体ハミガキ・入れ歯管理・唾液腺マッサージ",
+      "detail": "断水時や避難生活で唾液が減り口腔内細菌が増えると高齢者等で『誤嚥性肺炎』のリスクが急増。約30mL（大さじ2杯程度）の水で歯ブラシを濡らして磨き、汚れをティッシュでこまめに拭き取り、残りの水で2〜3回に小分けしてすすぐ。『液体ハミガキ』はブラッシング併用で水すすぎ不要な製品が多く断水時に有効（仕上げ用の『洗口液』とは別物なので裏面表示とノンアルコールを確認）。入れ歯は食後に洗うか拭き、就寝時は必ず外してケースや水で保管（ティッシュ包みは誤廃棄に注意）。歯ブラシがない時は指に清潔なティッシュ等を巻いて拭き、耳下腺・顎下腺・舌下腺の唾液腺マッサージやシュガーレスガムで唾液分泌を促す。",
+      "contact": "公益社団法人 日本歯科医師会（https://www.jda.or.jp/）"
+    },
+    {
+      "category": "冬の感染症とPFA",
+      "title": "多摩小平保健所圏域のインフル流行・ノロ対策の次亜塩素酸ナトリウム・WHO版PFA",
+      "detail": "東京都2026年12月10日発表（第49週）で都内インフルエンザ定点当たり15.37人と今シーズン2度目の注意報基準超過、多摩小平保健所圏域は25.61人（都内31保健所中3位）。ノロウイルスにはアルコール消毒が効きにくいため石けん＋流水の手洗いが基本、環境消毒は家庭用塩素系漂白剤（約5％）希釈の次亜塩素酸ナトリウムを使い分け（ドアノブ等0.02％・おう吐物処理0.1％＝水500mLにキャップ約2杯10mL、手指使用・スプレー噴霧は厳禁、金属は10分後に水拭き＋換気）。こころのケア『WHO版PFA（心理的応急処置）』は資格不要で実践できる3原則『見る（Look）・聴く（Listen）・つなぐ（Link）』。日本語版普及・研修を担う国立精神・神経医療研究センター（NCNP）は小平市小川東町4-1-1に所在。",
+      "contact": "東京都感染症情報センター（https://idsc.tmiph.metro.tokyo.lg.jp/diseases/flu/flu/）／NCNP（https://saigai-kokoro.ncnp.go.jp/）／24時間救急相談 #7119（多摩直通 042-521-2323）・夜間休日小児救急相談 #8000（平日18時〜翌8時・土日祝年末年始8時〜翌8時）"
+    },
+    {
+      "category": "本日の休館日＆年末締切",
+      "title": "第3木曜（12/17）の図書館・一部公民館休館日＆年内粗大ごみ申込（12/18締切）",
+      "detail": "毎月第3木曜（祝休日開館）は市立の中央図書館・地区図書館が資料整理日で休館。公民館は多くが月曜休館だが、仲町公民館・小川西町公民館は第3木曜休館（図書館分室［花小金井北・小川・上水南］やその他の公民館は開館）。年内収集希望の粗大ごみ最終申込締切は明日2026年12月18日（金）18:00まで。",
+      "contact": "小平市立図書館（https://library.kodaira.ed.jp/）／小平市粗大ごみ受付センター（TEL 03-5715-1774・月〜土8:30〜18:00）"
+    }
+  ],
+  "learned_notes": {
+    "learned_points": [
+      "災害時の口腔ケアでは、約30mL（大さじ2杯ほど）の節水歯磨きに加えて、仕上げ用の『洗口液』ではなくブラッシング併用の『液体ハミガキ（ノンアルコール推奨）』を備蓄し、入れ歯は寝る前に外してケース保管、さらに耳下腺・顎下腺・舌下腺の唾液腺マッサージで誤嚥性肺炎を防ぐこと",
+      "インフルエンザ（多摩小平保健所圏域で第49週定点当たり25.61人）にはアルコール消毒が効く一方、ノロウイルスには効きにくいため、石けん＋流水の手洗いを徹底し、次亜塩素酸ナトリウム希釈液（環境0.02％・おう吐物処理0.1％＝水500mLにキャップ約2杯10mL）を『手指に使わない・スプレー噴霧しない・金属は10分後に水拭き・換気』の鉄則で使い分けること",
+      "WHO版PFA（サイコロジカル・ファーストエイド／心理的応急処置）は特別な資格がなくても誰もが実践できる『見る（Look）・聴く（Listen）・つなぐ（Link）』の3原則であり、日本語版普及を担う国立精神・神経医療研究センター（NCNP）が小平市小川東町4丁目にあることも身近な誇りとして心に留めておくこと"
+    ],
+    "kodaira_discovery": "2027年4月開校へ準備が進む小川東町『東京メディカル歯科専門学校』や小川町『朝鮮大学校』、野生動物研究家が営む『遊歩堂珈琲』、そしてPFA普及の拠点『国立精神・神経医療研究センター』までが隣り合う小平西部エリアを巡ることで、お口・からだ・こころの3つを丸ごと守る冬の健康防災がぐっと身近になること。"
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "おはようございます！12月17日木曜・冷たい雨の朝も元気にスタート",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "lines": [
+        {
+          "speaker": "koharu",
+          "text": "おはようございます！2026年・令和8年12月17日木曜、朝7時！「こだいら防災＆まちラジオ」第26回、小春です！今日も約10分の平日レギュラー版でお届けします！",
+          "tts_text": "おはようございます！2026年・れいわ8年12月17日木曜、朝7時！<laugh> こだいら防災＆まちラジオ、第26回、こはるです！<short pause> 今日も約10分の平日レギュラー版でお届けします！",
+          "style": "bright, sparkling, joyful morning radio greeting",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "heizo",
+          "text": "おはようございます、平蔵です。朝5時台の小平市は晴れ時々曇り5.6度、湿度80パーセント。朝から昼過ぎは冷たい雨で最高6.4〜8度前後、警報・注意報はありませんが傘と防寒を。",
+          "tts_text": "おはようございます、へいぞうです。<chuckle> 朝5時台の、こだいら市は晴れ時々曇り5.6度、湿度80パーセント。<short pause> 朝から昼過ぎは冷たい雨で最高6.4度から8度前後、警報・注意報はありませんが傘と防寒を。",
+          "style": "warm, steady, attentive morning weather anchor",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "koharu",
+          "text": "木曜テーマは「災害医療・応急手当・こころのケア」、ゲストは災害看護・救護専門官でDMAT経験者の白川優子さんです！",
+          "tts_text": "木曜テーマは、災害医療・応急手当・こころのケア、ゲストは災害看護・救護専門官でディーマット経験者の、しらかわ ゆうこさんです！<laugh>",
+          "style": "lively, enthusiastic, affectionate guest introduction",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "guest",
+          "text": "おはようございます、白川優子です。冷たい雨の木曜ですが、お口・体・心をほっと守る実践ワザをご一緒にお話ししましょう。",
+          "tts_text": "おはようございます、しらかわ ゆうこです。<chuckle> 冷たい雨の木曜ですが、<short pause> お口・体・心をほっと守る実践ワザをご一緒にお話ししましょう。",
+          "style": "gentle, soothing, compassionate medical specialist greeting",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "heizo",
+          "text": "小川東町から小川町1丁目の学び舎とカフェさんぽ、第3木曜の休館日、後半は口腔ケア・冬の感染症・PFAを深掘りします！",
+          "tts_text": "おがわひがしちょうから、おがわちょう1丁目の学び舎とカフェさんぽ、第3木曜の休館日、<breath> 後半は、こうくうケア・冬の感染症・ピーエフエーを深掘りします！<short pause>",
+          "style": "clear, welcoming, smooth show overview",
+          "pause_after": 0.35
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川東町〜小川町1丁目の学び舎＆『遊歩堂珈琲』さんぽ・第3木曜休館日注意",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "lines": [
+        {
+          "speaker": "koharu",
+          "text": "まずは小平西部！小川東町5-21-14、青梅街道駅から徒歩約5分に新しい専門学校が開校準備中なんですって？",
+          "tts_text": "まずは、こだいら西部！<short pause> おがわひがしちょう5の21の14、おうめ街道駅から徒歩約5分に新しい専門学校が開校準備中なんですって？<giggle>",
+          "style": "curious, cheerful, upbeat local reporter",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "heizo",
+          "text": "かつて国際パティシエ調理師専門学校があった啓倫学園の校舎で、2027年4月開校へ準備中の歯科衛生士養成校『東京メディカル歯科専門学校』だよ。萩山駅徒歩約7分、新小平駅からも約10〜11分。",
+          "tts_text": "かつて国際パティシエ調理師専門学校があった、けいりん学園の校舎で、<breath> 2027年4月開校へ準備中の歯科衛生士養成校、東京メディカル歯科専門学校だよ。<short pause> はぎやま駅徒歩約7分、しんこだいら駅からも約10分から11分。",
+          "style": "knowledgeable, warm, crisp neighborhood guide",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "koharu",
+          "text": "「歯×美×食」がコンセプトで午前・午後2部制もあるとか！先生、歯科衛生士さんって虫歯を削る歯医者さんのことですよね？",
+          "tts_text": "歯と美と食がコンセプトで午前・午後2部制もあるとか！<chuckle> 先生、<short pause> 歯科衛生士さんって虫歯を削る歯医者さんのことですよね？",
+          "style": "innocent, playful, inquisitive host question",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "guest",
+          "text": "歯を削る治療は歯科医師の役割なんです。歯科衛生士は国家資格を持つお口の健康づくりの専門家で、歯石取りや歯磨き指導、災害時の口腔ケアでも大活躍するんですよ。",
+          "tts_text": "歯を削る治療は歯科医師の役割なんです。<chuckle> 歯科衛生士は国家資格を持つお口の健康づくりの専門家で、歯石取りや歯磨き指導、災害時の、こうくうケアでも大活躍するんですよ。",
+          "style": "kind, patient, warmly corrective medical mentor",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "heizo",
+          "text": "小川町1-700には1956年創立、1959年小平移転で短期学部を含め8学部を擁する『朝鮮大学校』もあり、食・医療・多文化の学びが息づくエリアなんだ。",
+          "tts_text": "おがわちょう1の700には1956年創立、1959年こだいら移転で短期学部を含め8学部を擁する、ちょうせんだいがっこうもあり、<breath> 食・医療・多文化の学びが息づくエリアなんだ。",
+          "style": "respectful, appreciative, informative storyteller",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "koharu",
+          "text": "雨の日にホッと温まりたいのが、小川町1-75-4の『cafe & wildlife gallery 遊歩堂珈琲』さん！東大和市駅から徒歩約3分です！",
+          "tts_text": "雨の日にホッと温まりたいのが、おがわちょう1の75の4の、カフェ・アンド・ワイルドライフ・ギャラリー、ゆうほどうコーヒーさん！<short pause> ひがしやまとし駅から徒歩約3分です！<laugh>",
+          "style": "delighted, cozy, enthusiastic cafe lover",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "heizo",
+          "text": "野生動物研究家・日本野生生物リサーチセンター代表の里中遊歩さんが店長を務める自家焙煎カフェだよ。動物写真や陶器カップに囲まれて珈琲や特製カレーが楽しめるんだ。",
+          "tts_text": "野生動物研究家・日本野生生物リサーチセンター代表の、さとなか ゆうほさんが店長を務める自家焙煎カフェだよ。<chuckle> 動物写真や陶器カップに囲まれてコーヒーや特製カレーが楽しめるんだ。",
+          "style": "friendly, vivid, appreciative local connoisseur",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "koharu",
+          "text": "月・火定休（祝日営業・翌平日休）なので今日・木曜は営業日！11時から20時ごろ、最大22時までですね。",
+          "tts_text": "月・火定休、祝日営業・翌平日休なので今日・木曜は営業日！<giggle> 11時から20時ごろ、最大22時までですね。",
+          "style": "happy, upbeat, practical listener helper",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "heizo",
+          "text": "19時以降は早仕舞いの場合があるから、夜や年末年始は事前に電話 042-313-2660 か公式SNSで確認を。",
+          "tts_text": "19時以降は早仕舞いの場合があるから、<short pause> 夜や年末年始は事前に電話042、313、2660か公式エスエヌエスで確認を。",
+          "style": "considerate, careful, reassuring practical tip",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "koharu",
+          "text": "あと今日12月17日は第3木曜日！市立図書館へ本を借りに行っても開いてますか？",
+          "tts_text": "あと今日12月17日は第3木曜日！<short pause> 市立図書館へ本を借りに行っても開いてますか？<giggle>",
+          "style": "alert, thoughtful, relatable everyday question",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "heizo",
+          "text": "ナイス確認！第3木曜は資料整理日で中央・地区図書館が全館休館、公民館も月曜休館が多いなか仲町公民館と小川西町公民館は今日お休みだよ。図書館分室や他の公民館は開館しています。",
+          "tts_text": "ナイス確認！<chuckle> 第3木曜は資料整理日で中央・地区図書館が全館休館、公民館も月曜休館が多いなか、なかまち公民館と、おがわにしまち公民館は今日お休みだよ。<breath> 図書館分室や他の公民館は開館しています。",
+          "style": "helpful, accurate, clear civic guide",
+          "pause_after": 0.36
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "白川優子さんと学ぶ『災害時の口腔ケア・冬の感染症対策・こころの応急処置PFA』",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "lines": [
+        {
+          "speaker": "koharu",
+          "text": "ここからは白川先生の医療防災トーク！断水時に歯磨きを我慢すると、どうして命に関わるんですか？",
+          "tts_text": "ここからは、しらかわ先生の医療防災トーク！<short pause> 断水時に歯磨きを我慢すると、どうして命に関わるんですか？",
+          "style": "engaged, curious, attentive interview opener",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "災害時は緊張や水分不足で唾液が減り、お口で細菌が急増します。それが唾液と一緒に気管へ入ると高齢者などの命を奪う『誤嚥性肺炎』になり、過去の震災関連死でも大きな原因でした。",
+          "tts_text": "災害時は緊張や水分不足で、だえきが減り、お口で細菌が急増します。<short pause> それが、だえきと一緒に、きかんへ入ると高齢者などの命を奪う、ごえんせいはいえんになり、過去の震災関連死でも大きな原因でした。",
+          "style": "earnest, clear, empathetic clinical explanation",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "heizo",
+          "text": "先週も約30mL・大さじ2杯ほどの水で歯ブラシを濡らし、汚れをティッシュで拭き取りながら2〜3回に分けてすすぐワザを学びましたよね。さらに一歩進んだ備えのコツは？",
+          "tts_text": "先週も約30ミリリットル・大さじ2杯ほどの水で歯ブラシを濡らし、汚れをティッシュで拭き取りながら2回から3回に分けてすすぐワザを学びましたよね。<short pause> さらに一歩進んだ備えのコツは？",
+          "style": "appreciative, bridging, curious co-host follow-up",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "『液体ハミガキ』と『洗口液（マウスウォッシュ）』の違いを知っておくことです！防災備蓄でよく混同されるんですよ。",
+          "tts_text": "液体ハミガキと、せんこうえき、マウスウォッシュの違いを知っておくことです！<chuckle> 防災備蓄でよく混同されるんですよ。",
+          "style": "friendly, insightful, engaging specialist advice",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "koharu",
+          "text": "えっ、どっちもお口スッキリ液ですよね？洗口液でブクブクすれば歯磨き代わりになりますよね？",
+          "tts_text": "えっ、どっちもお口スッキリ液ですよね？<giggle> せんこうえきでブクブクすれば歯磨き代わりになりますよね？",
+          "style": "surprised, cheeky, relatable misconception",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "guest",
+          "text": "洗口液は仕上げ用で歯垢は落とせません。一方『液体ハミガキ』は練りハミガキの液体版で、口に含んで吐き出したあと歯ブラシで磨きます。水すすぎ不要な製品が多く断水時の味方なので、裏面表示とノンアルコールを確認しましょう。",
+          "tts_text": "せんこうえきは仕上げ用で、しこうは落とせません。<chuckle> 一方、液体ハミガキは練りハミガキの液体版で、口に含んで吐き出したあと歯ブラシで磨きます。<breath> 水すすぎ不要な製品が多く断水時の味方なので、裏面表示とノンアルコールを確認しましょう。",
+          "style": "gentle, crisp, practical corrective guidance",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "heizo",
+          "text": "なるほど！入れ歯のお手入れや、歯ブラシがない時の工夫、乾燥対策もお願いします。",
+          "tts_text": "なるほど！<short pause> 入れ歯のお手入れや、歯ブラシがない時の工夫、乾燥対策もお願いします。",
+          "style": "thoughtful, attentive, supportive prompt",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "入れ歯は食後に洗うか拭き、就寝時は外してケースや水で保管。ティッシュ包みは誤廃棄に要注意！歯ブラシがなければ指に清潔なティッシュ等を巻いて拭き、耳の前やあごの下の『唾液腺マッサージ』やシュガーレスガムで唾液を促しましょう。",
+          "tts_text": "入れ歯は食後に洗うか拭き、就寝時は外してケースや水で保管。<short pause> ティッシュ包みは誤廃棄に要注意！<breath> 歯ブラシがなければ指に清潔なティッシュなどを巻いて拭き、耳の前やあごの下の、だえきせんマッサージやシュガーレスガムで、だえきを促しましょう。",
+          "style": "caring, practical, thorough nursing instruction",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "koharu",
+          "text": "さて冬の避難では感染症も心配です！アルコール消毒をシュッシュッとすればインフルもノロも完璧ですよね？",
+          "tts_text": "さて冬の避難では感染症も心配です！<short pause> アルコール消毒をシュッシュッとすればインフルもノロも完璧ですよね？<giggle>",
+          "style": "cheerful, animated, innocent safety assumption",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "guest",
+          "text": "そこが冬の落とし穴なんです。インフルエンザにはアルコールが効きますが、ノロウイルスには効きにくいんです。基本は石けんと流水の手洗い、環境消毒は塩素系漂白剤を薄めた『次亜塩素酸ナトリウム』が有効ですよ。",
+          "tts_text": "そこが冬の落とし穴なんです。<sigh> インフルエンザにはアルコールが効きますが、ノロウイルスには効きにくいんです。<short pause> 基本は石けんと流水の手洗い、環境消毒は塩素系漂白剤を薄めた、じあえんそさんナトリウムが有効ですよ。",
+          "style": "calm, serious, reassuring medical clarification",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "heizo",
+          "text": "濃度の使い分けはドアノブなど環境が0.02パーセント、おう吐物処理が0.1パーセント。約5パーセントの漂白剤なら水500mLにキャップ約2杯・10mLが目安ですよね。",
+          "tts_text": "濃度の使い分けはドアノブなど環境が0.02パーセント、おうとぶつ処理が0.1パーセント。<short pause> 約5パーセントの漂白剤なら水500ミリリットルにキャップ約2杯、10ミリリットルが目安ですよね。",
+          "style": "precise, organized, reliable co-host confirmation",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "guest",
+          "text": "正解です！ただし手指への使用とスプレー噴霧は厳禁。ペーパータオルで拭き、金属は10分後に水拭きして換気を。室内の換気と濡れタオル等での加湿・保湿ケアも冬の避難の要です。",
+          "tts_text": "正解です！<laugh> ただし手指への使用とスプレーふんむは厳禁。<short pause> ペーパータオルで拭き、金属は10分後に水拭きして換気を。室内の換気と濡れタオルなどでの加湿・保湿ケアも冬の避難の要です。",
+          "style": "warm, authoritative, safety-first guidance",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "koharu",
+          "text": "そして避難生活は心まで不安になりますよね。こころのケアで私たちにできることは？",
+          "tts_text": "そして避難生活は心まで不安になりますよね。<short pause> こころのケアで私たちにできることは？",
+          "style": "empathetic, sincere, gentle questioning tone",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "『PFA（サイコロジカル・ファーストエイド／心理的応急処置）』の3原則『見る・聴く・つなぐ』です。安全と困っている人を見て、無理に聞き出さず相手のペースで聴き、水や医療・家族へつなぐ。資格は不要なんですよ。",
+          "tts_text": "ピーエフエー、サイコロジカル・ファーストエイド、心理的応急処置の3原則、見る・聴く・つなぐです。<short pause> 安全と困っている人を見て、無理に聞き出さず相手のペースで聴き、水や医療・家族へつなぐ。<breath> 資格は不要なんですよ。<chuckle>",
+          "style": "soothing, heartfelt, empowering counselor tone",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "heizo",
+          "text": "このWHO版PFAの日本語版普及を担う『国立精神・神経医療研究センター』は、今日話題の小川東町4丁目にあるんです！小平から全国へ、こころの支えが広がっています。",
+          "tts_text": "この、ダブリューエイチオー版ピーエフエーの日本語版普及を担う、国立精神・神経医療研究センターは、<short pause> 今日話題の、おがわひがしちょう4丁目にあるんです！こだいらから全国へ、こころの支えが広がっています。<chuckle>",
+          "style": "proud, warm, connecting hometown pride",
+          "pause_after": 0.36
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "多摩小平のインフル流行注意報・全国気象警戒＆年末暮らしリマインド",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "lines": [
+        {
+          "speaker": "heizo",
+          "text": "防災・健康トピックです。東京都12月10日発表・第49週のインフルエンザは定点15.37人で今季2度目の注意報超え。小平市を含む多摩小平保健所圏域は25.61人と都内31か所中3位の流行です。",
+          "tts_text": "防災・健康トピックです。<short pause> 東京都12月10日発表・第49週のインフルエンザは定点15.37人で今季2度目の注意報超え。<breath> こだいら市を含む、たまこだいら保健所圏域は25.61人と都内31か所中3位の流行です。",
+          "style": "focused, crisp, serious local news anchor",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "koharu",
+          "text": "25.61人！すぐ身近ですね。手洗い・換気・咳エチケットとお口ケアを徹底します！",
+          "tts_text": "25.61人！<sigh> すぐ身近ですね。<short pause> 手洗い・換気・咳エチケットとお口ケアを徹底します！",
+          "style": "concerned yet determined, sincere host reaction",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "受診や救急車を迷う時は24時間対応の救急相談『#7119（多摩直通 042-521-2323）』、夜間・休日の小児救急相談『#8000』を。緊急時は迷わず119番です。",
+          "tts_text": "受診や救急車を迷う時は24時間対応の救急相談、シャープなないちいちきゅう、多摩直通042、521、2323、<short pause> 夜間・休日の小児救急相談、シャープはっせんを。緊急時は迷わず119番です。",
+          "style": "calm, trustworthy, protective medical advisory",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "heizo",
+          "text": "全国では発達する低気圧で日本海側を中心に暴風・高波・猛吹雪に警戒を。小平市は今日冷たい雨で6.4〜8度前後、明日は晴れ16.1度予想と約10度の寒暖差にご注意を。",
+          "tts_text": "全国では発達する低気圧で日本海側を中心に暴風・高波・猛吹雪に警戒を。<short pause> こだいら市は今日冷たい雨で6.4度から8度前後、明日は晴れ16.1度予想と約10度の寒暖差にご注意を。",
+          "style": "clear, steady, informative weather briefing",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "koharu",
+          "text": "10度差はびっくり！あと年末の粗大ごみ締切も明日ですよね？",
+          "tts_text": "10度差はびっくり！<giggle> あと年末の粗大ごみ締切も明日ですよね？",
+          "style": "bright, alert, everyday reminder prompt",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "heizo",
+          "text": "年内収集分の粗大ごみ申込は明日12月18日金曜18時締切、受付は 03-5715-1774 です。第3木曜の本日は中央・地区図書館と仲町・小川西町公民館休館もお忘れなく。",
+          "tts_text": "年内収集分の粗大ごみ申込は明日12月18日金曜18時締切、受付は03、5715、1774です。<short pause> 第3木曜の本日は中央・地区図書館と、なかまち・おがわにしまち公民館休館もお忘れなく。",
+          "style": "helpful, attentive, friendly municipal wrap-up",
+          "pause_after": 0.36
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "今日の防災ノート＆明日の金曜レギュラー版予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "lines": [
+        {
+          "speaker": "koharu",
+          "text": "お別れの時間です！白川先生、口腔ケアからノロ対策、PFAまでありがとうございました！",
+          "tts_text": "お別れの時間です！<short pause> しらかわ先生、こうくうケアからノロ対策、ピーエフエーまでありがとうございました！<laugh>",
+          "style": "warm, grateful, glowing closing host",
+          "pause_after": 0.28
+        },
+        {
+          "speaker": "guest",
+          "text": "ありがとうございました。雨の日は温かい飲み物でほっとしながら、液体ハミガキや漂白剤の備えを確かめてみてくださいね。",
+          "tts_text": "ありがとうございました。<chuckle> 雨の日は温かい飲み物でほっとしながら、液体ハミガキや漂白剤の備えを確かめてみてくださいね。",
+          "style": "gentle, comforting, smiling farewell",
+          "pause_after": 0.3
+        },
+        {
+          "speaker": "heizo",
+          "text": "今日の防災ノート。①約30mL節水歯磨き・液体ハミガキ・入れ歯管理・唾液腺マッサージで誤嚥性肺炎予防。②ノロには石けん手洗いと次亜塩素酸ナトリウム（0.02％／0.1％、手指・噴霧NG）。③PFAは『見る・聴く・つなぐ』。",
+          "tts_text": "今日の防災ノート。<short pause> 1つ目、約30ミリリットル節水歯磨き・液体ハミガキ・入れ歯管理・だえきせんマッサージで、ごえんせいはいえん予防。<breath> 2つ目、ノロには石けん手洗いと、じあえんそさんナトリウム、0.02パーセントと0.1パーセント、手指・ふんむエヌジー。3つ目、ピーエフエーは、見る・聴く・つなぐ。",
+          "style": "clear, structured, reassuring note summary",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "koharu",
+          "text": "明日2026年12月18日金曜の予告です！朝7時からの『平日10分レギュラー版』、テーマは『食・備蓄・ライフライン』、ゲストは出雲健太さんです！",
+          "tts_text": "明日2026年12月18日金曜の予告です！<giggle> 朝7時からの平日10分レギュラー版、テーマは、食・備蓄・ライフライン、ゲストは、いずも けんたさんです！<laugh>",
+          "style": "upbeat, sparkling, eager preview host",
+          "pause_after": 0.26
+        },
+        {
+          "speaker": "heizo",
+          "text": "明日のまちネタは、地下深く真っ暗な『室（むろ）』で冬の伝統特産・軟化うどを育て自家製ジャムも手がける小川町1-185の『にごりや農園』と、天神町2-15-6の親水・一時集合スポット『天神じゃぶじゃぶ公園』さんぽ！18時締切の年内粗大ごみリマインドも。",
+          "tts_text": "明日のまちネタは、地下深く真っ暗な、むろで冬の伝統特産・なんかうどを育て自家製ジャムも手がける、おがわちょう1の185の、にごりや農園と、<breath> てんじんちょう2の15の6の親水・一時集合スポット、てんじんじゃぶじゃぶ公園さんぽ！<short pause> 18時締切の年内粗大ごみリマインドも。",
+          "style": "warm, evocative, inviting co-host preview",
+          "pause_after": 0.32
+        },
+        {
+          "speaker": "koharu",
+          "text": "解説予定は『飲料水1人1日3リットルと生活用水の確保』と『応急給水拠点と加圧式給水車・ウォーターバッグ』！",
+          "tts_text": "解説予定は、飲料水1人1日3リットルと生活用水の確保と、応急給水拠点と加圧式給水車・ウォーターバッグ！<laugh>",
+          "style": "cheerful, animated, excited sign-off lead",
+          "pause_after": 0.24
+        },
+        {
+          "speaker": "heizo",
+          "text": "冷たい雨に気をつけて、遊歩堂珈琲のように心ほぐれる時間も大切にね。",
+          "tts_text": "冷たい雨に気をつけて、ゆうほどうコーヒーのように心ほぐれる時間も大切にね。<chuckle>",
+          "style": "kind, comforting, warm partner farewell",
+          "pause_after": 0.24
+        },
+        {
+          "speaker": "koharu",
+          "text": "手洗いとお口ケアで元気いっぱい！今日も笑顔で、いってらっしゃーい！",
+          "tts_text": "手洗いとお口ケアで元気いっぱい！<short pause> 今日も笑顔で、いってらっしゃーい！<laugh>",
+          "style": "radiant, joyful, affectionate morning sign-off",
+          "pause_after": 0.4
+        }
+      ]
+    }
+  ]
+}
