@@ -2,15 +2,21 @@
   "spot_id": "kaiganji_temple",
   "spot_name": "海岸寺（茅葺き山門・市指定有形文化財）",
   "category": "shrine_temple",
+  "patrol_tier": "low",
   "last_researched_at": "2026-11-28",
+  "last_checked_at": "2026-12-16",
+  "last_check_note": "小平市公式およびこだいらデジタルアーカイブ（小平市立図書館）を再確認。海岸寺山門（平成元年・1989年指定 小平市指定有形文化財第7号、総ケヤキ造り四脚門・天明3年頃建築、令和5年度に半解体修理実施）および文化財防火デー啓発対象としての位置づけに前回（11/28）から変更なし。",
   "operating_status": "open",
   "operating_status_note": "参拝可能（小平市御幸町318／玉川上水・小金井橋近く）",
   "official_urls": [
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://adeac.jp/kodaira-lib/top/culture-property/kaiganji-001.html"
   ],
   "curated_highlights": [
     "山号は瑞雲山、臨済宗妙心寺派の古刹（元文元年・1736年の鈴木新田開発に伴い移転・開山）",
-    "小平市指定有形文化財に指定されている鎌倉様式の茅葺き山門"
+    "小平市指定有形文化財に指定されている鎌倉様式の茅葺き山門",
+    "平成元年（1989年）指定・小平市指定有形文化財第7号（総ケヤキ造り・天明3年頃建立の茅葺き四脚門）",
+    "令和5年度（2023年度）に建築以来初の大規模な半解体修理を実施、こだいらデジタルアーカイブで3Dビューアと修理報告書を公開"
   ],
   "story_angles": [
     "玉川上水・小金井橋周辺の歴史散策と小平の新田開発物語",
@@ -21,34 +27,6 @@
     "theme_idea": "小平の社寺と新田開発・文化財防災ウォーク",
     "reason": "小平神明宮や小川寺など神社・仏閣ジャンルの取材蓄積と合わせて文化財防災特集に発展可能。"
   },
-  "entries": [
-    {
-      "researched_at": "2026-11-28",
-      "researcher": "local_verified",
-      "operating_status": "open",
-      "headline": "元文元年（1736年）鈴木新田開発と関わる瑞雲山 海岸寺・市指定有形文化財の茅葺き山門を確認",
-      "discoveries": [
-        "所在地は東京都小平市御幸町318（玉川上水・小金井橋付近）。",
-        "臨済宗妙心寺派の寺院（山号：瑞雲山）で、元文元年（1736年）の鈴木新田開発に伴い移転・開山された歴史を持つ。",
-        "鎌倉様式の茅葺き山門は小平市指定有形文化財に指定されている。"
-      ],
-      "seasonal_note": "晩秋〜初冬の玉川上水・小金井橋周辺の歴史散歩スポットとして見どころが多い。",
-      "disaster_tie_in": "冬の乾燥期の火災予防と、貴重な木造・茅葺き文化財を地域全体で火災から守る大切さを伝える話題に好適。",
-      "excluded_unverified_claims": [],
-      "fact_check": {
-        "status": "verified_primary",
-        "checked_at": "2026-11-28",
-        "method": "小平市公式ホームページ 文化財・歴史案内照合",
-        "notes": "所在地（御幸町318）・宗派/山号・元文元年（1736年）移転開山・市指定有形文化財（鎌倉様式茅葺き山門）を確認。"
-      },
-      "primary_sources": [
-        {
-          "title": "小平市 公式ホームページ",
-          "url": "https://www.city.kodaira.tokyo.jp/"
-        }
-      ]
-    }
-  ],
   "editorial_essay": {
     "lead": "元文元年（1736年）の鈴木新田開発とともに移転・開山した瑞雲山 海岸寺。小平市指定有形文化財の鎌倉様式『茅葺き山門』が時代を伝えます。",
     "paragraphs": [
@@ -57,6 +35,26 @@
     ],
     "editor_note": "神社・仏閣ジャンル新設の記念すべき第1号レポート。小平神明宮や熊野宮など、ほかの新田開発ゆかりの古社寺も順次巡っていきます。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "木立の参道と小平市指定有形文化財・茅葺き山門",
+      "caption": "石畳の参道の先に静かに佇む海岸寺の茅葺き山門。木立と生垣に包まれた武蔵野の祈りの風景です。",
+      "src": "assets/spots/kaiganji_temple/hero.jpg",
+      "based_on": "Wikimedia Commons: File:Approach to the gate of Kaiganji temple, Kodaira, Tokyo, Japan.jpg (CC0)",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_thatched_sanmon_closeup",
+      "kind": "feature",
+      "title": "茅葺き屋根の曲線が美しい山門近景",
+      "caption": "市指定有形文化財の鎌倉様式・四脚門。重厚な茅葺き屋根と木組みの風格を間近に感じられます。",
+      "src": "assets/spots/kaiganji_temple/feature_thatched_sanmon_closeup.jpg",
+      "based_on": "Wikimedia Commons kaiganji_gate.jpg (Kaiganji thatched sanmon gate)",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "nobidome_josui_walk",
@@ -103,24 +101,32 @@
       }
     }
   },
-  "illustrations": [
+  "entries": [
     {
-      "id": "hero",
-      "kind": "scene",
-      "title": "木立の参道と小平市指定有形文化財・茅葺き山門",
-      "caption": "石畳の参道の先に静かに佇む海岸寺の茅葺き山門。木立と生垣に包まれた武蔵野の祈りの風景です。",
-      "src": "assets/spots/kaiganji_temple/hero.jpg",
-      "based_on": "Wikimedia Commons: File:Approach to the gate of Kaiganji temple, Kodaira, Tokyo, Japan.jpg (CC0)",
-      "added_at": "2026-11-30"
-    },
-    {
-      "id": "feature_thatched_sanmon_closeup",
-      "kind": "feature",
-      "title": "茅葺き屋根の曲線が美しい山門近景",
-      "caption": "市指定有形文化財の鎌倉様式・四脚門。重厚な茅葺き屋根と木組みの風格を間近に感じられます。",
-      "src": "assets/spots/kaiganji_temple/feature_thatched_sanmon_closeup.jpg",
-      "based_on": "Wikimedia Commons kaiganji_gate.jpg (Kaiganji thatched sanmon gate)",
-      "added_at": "2026-12-03"
+      "researched_at": "2026-11-28",
+      "researcher": "local_verified",
+      "operating_status": "open",
+      "headline": "元文元年（1736年）鈴木新田開発と関わる瑞雲山 海岸寺・市指定有形文化財の茅葺き山門を確認",
+      "discoveries": [
+        "所在地は東京都小平市御幸町318（玉川上水・小金井橋付近）。",
+        "臨済宗妙心寺派の寺院（山号：瑞雲山）で、元文元年（1736年）の鈴木新田開発に伴い移転・開山された歴史を持つ。",
+        "鎌倉様式の茅葺き山門は小平市指定有形文化財に指定されている。"
+      ],
+      "seasonal_note": "晩秋〜初冬の玉川上水・小金井橋周辺の歴史散歩スポットとして見どころが多い。",
+      "disaster_tie_in": "冬の乾燥期の火災予防と、貴重な木造・茅葺き文化財を地域全体で火災から守る大切さを伝える話題に好適。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-28",
+        "method": "小平市公式ホームページ 文化財・歴史案内照合",
+        "notes": "所在地（御幸町318）・宗派/山号・元文元年（1736年）移転開山・市指定有形文化財（鎌倉様式茅葺き山門）を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "小平市 公式ホームページ",
+          "url": "https://www.city.kodaira.tokyo.jp/"
+        }
+      ]
     }
   ]
 }

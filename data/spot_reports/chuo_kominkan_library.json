@@ -4,8 +4,8 @@
   "category": "community_space",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-10",
-  "last_checked_at": "2026-12-10",
-  "last_check_note": "12月10日更新の市公式ページで年明け1月の中央公民館講座を公開（年末年始12/28〜1/4一斉休館）",
+  "last_checked_at": "2026-12-16",
+  "last_check_note": "小平市公式（中央エリア整備12/2更新ページ含む）および小平市立図書館公式を再確認。年末年始休館（12/28〜1/4）、中央公民館1月講座案内、中央エリア整備の10/14再公告入札不調に伴う今後検討に前回（12/10）からの変更なし。なお外部情報サイトに見られた中央図書館LED工事の記述は小平市立図書館・市公式では確認できず除外。",
   "operating_status": "open",
   "operating_status_note": "中央公民館：9:00〜22:00（月曜・年末年始12/28〜1/4休館）／中央図書館：平日10:00〜19:00・土日祝10:00〜17:00（金曜・第3木曜(12/17)・年末年始12/28〜1/4休館）",
   "official_urls": [
@@ -13,7 +13,10 @@
     "https://library.kodaira.ed.jp/viewer/info.html?id=32",
     "https://www.city.kodaira.tokyo.jp/shihou/131/131097.html",
     "https://www.city.kodaira.tokyo.jp/",
-    "https://www.city.kodaira.tokyo.jp/kurashi/043/043741.html"
+    "https://www.city.kodaira.tokyo.jp/kurashi/043/043741.html",
+    "https://library.kodaira.ed.jp/",
+    "https://www.city.kodaira.tokyo.jp/kurashi/106/106555.html",
+    "https://www.city.kodaira.tokyo.jp/event/131/131014.html"
   ],
   "curated_highlights": [
     "市役所隣（小川町2-1325）に並び、共用駐車場122台を備えた市内最大の生涯学習・図書館拠点",

@@ -2,7 +2,10 @@
   "spot_id": "kodaira_kanshisyo",
   "spot_name": "東京都水道局 小平監視所（小平市西端すぐ隣・立川市幸町）",
   "category": "water_facility",
+  "patrol_tier": "low",
   "last_researched_at": "2026-11-28",
+  "last_checked_at": "2026-12-16",
+  "last_check_note": "東京都水道局公式ページを再確認。所在地が小平市西端すぐ隣の東京都立川市幸町6丁目であること、羽村取水堰〜小平監視所（約12km）の現役水道原水導水路終端および東村山浄水場送水・野火止用水分岐・清流復活事業（1986年8月通水開始）起点としての役割に変更なし。特別公開等の新規イベント告知なし。",
   "operating_status": "limited",
   "operating_status_note": "東京都水道局管理の取水・監視施設（構内一般非公開・周辺玉川上水緑道から概観見学可）",
   "official_urls": [
@@ -21,34 +24,6 @@
     "theme_idea": "小平の命の水インフラ特集（小平監視所〜東村山浄水場〜応急給水拠点）",
     "reason": "浄水・給水施設ジャンルの追加取材と組み合わせることで小平の水道防災特集に発展可能。"
   },
-  "entries": [
-    {
-      "researched_at": "2026-11-28",
-      "researcher": "local_verified",
-      "operating_status": "limited",
-      "headline": "玉川上水〜東村山浄水場導水と野火止用水・清流復活起点の役割（市境の立川市幸町6丁目所在）を一次確認",
-      "discoveries": [
-        "東京都水道局（東村山浄水管理事務所管轄）の施設であり、物理的所在地は小平市境に隣接する東京都立川市幸町6丁目。",
-        "沈砂池と除塵機で玉川上水の水からゴミや砂を取り除き、地下の砂川線導水管を通じて東村山浄水場へ送水する。",
-        "野火止用水の分岐点であると同時に、下流側の下水再生水を用いた玉川上水清流復活区間の起点となっている。"
-      ],
-      "seasonal_note": "晩秋〜冬は玉川上水沿いの見通しが良く用水分岐地形を観察しやすい散歩季節。",
-      "disaster_tie_in": "上水道システムへの理解を入り口に、家庭での飲料水備蓄（1人1日3L×最低3日分〜1週間目安）や給水拠点確認を案内できる。",
-      "excluded_unverified_claims": [],
-      "fact_check": {
-        "status": "verified_primary",
-        "checked_at": "2026-11-28",
-        "method": "東京都水道局公式情報照合",
-        "notes": "所在地自治体（立川市幸町6丁目）・取水導水ルート（砂川線〜東村山浄水場）・野火止用水分岐の一次事実を確認。"
-      },
-      "primary_sources": [
-        {
-          "title": "東京都水道局 公式ホームページ",
-          "url": "https://www.waterworks.metro.tokyo.lg.jp/"
-        }
-      ]
-    }
-  ],
   "editorial_essay": {
     "lead": "玉川上水から地下の砂川線を通じて東村山浄水場へ水を送り、野火止用水も分岐する首都圏水道網の要衝。物理所在地が隣接・立川市幸町6丁目である点まで一次確認済みです。",
     "paragraphs": [
@@ -57,6 +32,26 @@
     ],
     "editor_note": "『小平監視所は市境すぐ隣の立川市幸町にある』という正確な豆知識、地域のラジオだからこそ自信を持ってお届けしたい発見です。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "玉川上水の清流を見守る東京都水道局 小平監視所",
+      "caption": "水路と除塵設備が水質と流量を静かに見守る小平監視所。ここから先は再生水『清流復活』の流れへとつながります。",
+      "src": "assets/spots/kodaira_kanshisyo/hero.jpg",
+      "based_on": "Wikimedia Commons: File:TamagawaJosui KodairaStation 3.JPG",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_restored_clear_stream",
+      "kind": "feature",
+      "title": "清流復活の起点・玉川上水への放流滝",
+      "caption": "岩場を伝って玉川上水へ注ぐ高度処理水。かつて途絶えた清流をよみがえらせる水の玄関口です。",
+      "src": "assets/spots/kodaira_kanshisyo/feature_restored_clear_stream.jpg",
+      "based_on": "Wikimedia Commons kanshi02.jpg (Tamagawa Josui restored stream cascade at Kodaira Monitoring Station)",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "nobidome_josui_walk",
@@ -103,24 +98,32 @@
       }
     }
   },
-  "illustrations": [
+  "entries": [
     {
-      "id": "hero",
-      "kind": "scene",
-      "title": "玉川上水の清流を見守る東京都水道局 小平監視所",
-      "caption": "水路と除塵設備が水質と流量を静かに見守る小平監視所。ここから先は再生水『清流復活』の流れへとつながります。",
-      "src": "assets/spots/kodaira_kanshisyo/hero.jpg",
-      "based_on": "Wikimedia Commons: File:TamagawaJosui KodairaStation 3.JPG",
-      "added_at": "2026-11-30"
-    },
-    {
-      "id": "feature_restored_clear_stream",
-      "kind": "feature",
-      "title": "清流復活の起点・玉川上水への放流滝",
-      "caption": "岩場を伝って玉川上水へ注ぐ高度処理水。かつて途絶えた清流をよみがえらせる水の玄関口です。",
-      "src": "assets/spots/kodaira_kanshisyo/feature_restored_clear_stream.jpg",
-      "based_on": "Wikimedia Commons kanshi02.jpg (Tamagawa Josui restored stream cascade at Kodaira Monitoring Station)",
-      "added_at": "2026-12-03"
+      "researched_at": "2026-11-28",
+      "researcher": "local_verified",
+      "operating_status": "limited",
+      "headline": "玉川上水〜東村山浄水場導水と野火止用水・清流復活起点の役割（市境の立川市幸町6丁目所在）を一次確認",
+      "discoveries": [
+        "東京都水道局（東村山浄水管理事務所管轄）の施設であり、物理的所在地は小平市境に隣接する東京都立川市幸町6丁目。",
+        "沈砂池と除塵機で玉川上水の水からゴミや砂を取り除き、地下の砂川線導水管を通じて東村山浄水場へ送水する。",
+        "野火止用水の分岐点であると同時に、下流側の下水再生水を用いた玉川上水清流復活区間の起点となっている。"
+      ],
+      "seasonal_note": "晩秋〜冬は玉川上水沿いの見通しが良く用水分岐地形を観察しやすい散歩季節。",
+      "disaster_tie_in": "上水道システムへの理解を入り口に、家庭での飲料水備蓄（1人1日3L×最低3日分〜1週間目安）や給水拠点確認を案内できる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-11-28",
+        "method": "東京都水道局公式情報照合",
+        "notes": "所在地自治体（立川市幸町6丁目）・取水導水ルート（砂川線〜東村山浄水場）・野火止用水分岐の一次事実を確認。"
+      },
+      "primary_sources": [
+        {
+          "title": "東京都水道局 公式ホームページ",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+        }
+      ]
     }
   ]
 }

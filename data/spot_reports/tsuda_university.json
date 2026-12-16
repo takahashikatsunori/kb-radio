@@ -3,27 +3,109 @@
   "spot_name": "津田塾大学 小平キャンパス",
   "category": "university_school",
   "patrol_tier": "low",
-  "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-11-28",
-  "last_check_note": "本館『ハーツホン・ホール』（1931年竣工・東京都選定歴史的建造物）と小平キャンパス公式情報を確認",
+  "last_researched_at": "2026-12-16",
+  "last_checked_at": "2026-12-16",
+  "last_check_note": "2026年度冬期休業（12/29〜1/4）の小平キャンパス見学案内＆12/22〜26オンライン冬期公開講座を公式確認",
   "operating_status": "open",
-  "operating_status_note": "通常運用中（小平市津田町2-1-1／本館ハーツホン・ホールは東京都選定歴史的建造物）",
+  "operating_status_note": "通常運用中（小平市津田町2-1-1）。2026年度冬期休業期間は2026年12月29日(火)〜2027年1月4日(月)で、期間中の小平キャンパス見学は可（窓口対応なし・守衛所で資料配布）。",
   "official_urls": [
     "https://www.tsuda.ac.jp/",
-    "https://www.tsuda.ac.jp/student-life/campus-guide.html"
+    "https://www.tsuda.ac.jp/student-life/campus-guide.html",
+    "https://www.tsuda.ac.jp/event/20261222.html"
   ],
   "curated_highlights": [
     "1931年（昭和6年）竣工の本館『ハーツホン・ホール』は2001年2月指定の東京都選定歴史的建造物",
-    "創立者・津田梅子の友人アナ・コープ・ハーツホンにちなむ名称と玉川上水沿いの豊かな緑"
+    "創立者・津田梅子の友人アナ・コープ・ハーツホンにちなむ名称と玉川上水沿いの豊かな緑",
+    "2026年度冬期休業期間（2026年12月29日〜2027年1月4日）中の小平キャンパス見学ガイド・守衛所での資料配布案内を確認",
+    "2026年12月22日・23日・24日・26日に大学院文学研究科英語教育実践研究『2026年度冬期公開講座』（オンラインZoom）を開催予定",
+    "1931年竣工の本館『ハーツホン・ホール』は東京都選定歴史的建造物"
   ],
   "story_angles": [
     "1931年竣工の歴史的校舎の保存・耐震化と関東大震災（1923年）復興史のつながり",
-    "学園都市・小平における学生と地域住民の災害時共助のポテンシャル"
+    "学園都市・小平における学生と地域住民の災害時共助のポテンシャル",
+    "年末年始のキャンパス散策可否と守衛所資料配布の親切な案内",
+    "関東大震災後の復興から生まれた歴史建築保存と、大学発の公開講座による地域の学び"
   ],
   "special_feature_potential": {
     "ready": false,
-    "theme_idea": "小平の学園都市・歴史建築ウォーク（津田塾大学ハーツホン・ホール＆一橋・職業大）",
-    "reason": "大学・専門学校カテゴリの他キャンパス調査が揃うと特集化できる。"
+    "theme_idea": "小平の学園都市と歴史建築（津田塾・一橋・武蔵野美大など）めぐり",
+    "reason": "大学キャンパスごとの一般公開ルール・防災協力・歴史建築をつなぐ学園都市特集の核になる。"
+  },
+  "editorial_essay": {
+    "lead": "1931年から小平に根づく『津田塾大学 小平キャンパス』。東京都選定歴史的建造物の本館『ハーツホン・ホール』と玉川上水沿いの木々が織りなす風景とともに、年末の公開講座と冬期休業中の見学案内を確認しました。",
+    "paragraphs": [
+      "鷹の台駅から徒歩約8分、小平市津田町2-1-1に広がる小平キャンパスは、創立者・津田梅子の志を受け継ぎ約1世紀にわたり地域とともに歩んできました。公式ホームページによると、12月22日（火）・23日（水）・24日（木）・26日（土）には大学院文学研究科英語教育実践研究による『2026年度冬期公開講座』（オンラインZoom開催）が予定されています。",
+      "また、2026年度の冬期休業期間は12月29日（火）〜2027年1月4日（月）で、各種施設や入試課などの事務窓口は休業となりますが、小平キャンパスについては期間中も見学自体は可能（窓口質問対応はなし／守衛所にて見学者向け資料を配布）と丁寧に案内されています。冬休みに玉川上水沿いを歩く際も、キャンパスの静かな冬景色と歴史的本館の佇まいを外から味わうことができます。"
+    ],
+    "editor_note": "千駄ヶ谷キャンパスは冬期休業中の見学不可ですが、小平キャンパスは見学可（守衛所で資料配布）という公式の細やかな違いも確認できました。"
+  },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "ハーツホン・ホール（本館）と中庭の芝生",
+      "caption": "登録有形文化財の本館（ハーツホン・ホール）と緑の芝生・花壇が調和する、小平の学びと緑のシンボルです。",
+      "src": "assets/spots/tsuda_university/hero.jpg",
+      "based_on": "津田塾大学公式キャンパス案内（honkan.jpg）＋ Wikimedia Commons: File:Tsudajukuuniv.JPG",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "feature_campus_gate",
+      "kind": "feature",
+      "title": "緑に包まれた正門とキャンパスの木立",
+      "caption": "玉川上水沿いの豊かな緑に囲まれた正門。木立の奥に歴史あるハーツホン・ホールを望みます。",
+      "src": "assets/spots/tsuda_university/feature_campus_gate.jpg",
+      "based_on": "Wikimedia Commons tsuda_commons.jpg (Tsuda University Kodaira Campus main gate)",
+      "added_at": "2026-12-03"
+    }
+  ],
+  "connections": [
+    {
+      "spot_id": "chuo_park_kodaira",
+      "relation": "津田町・鷹の台ご近所",
+      "note": "津田町1丁目〜2丁目に隣接する公園緑地と学園キャンパス"
+    },
+    {
+      "spot_id": "kodaira_kanshisyo",
+      "relation": "玉川上水エリア",
+      "note": "キャンパス南側を流れる玉川上水の上流側にある小平監視所とのつながり"
+    },
+    {
+      "spot_id": "nobidome_josui_walk",
+      "relation": "水辺と武蔵野の学び",
+      "note": "小平の自然・水路史を辿るウォーキングルート"
+    }
+  ],
+  "next_research_leads": [
+    "津田塾大学の地域向け公開講座・一般公開イベント（2026冬〜2027春）の有無",
+    "津田梅子生誕・創立史に関する記念企画や展示会情報",
+    "2027年春の新学期・桜シーズンの一般公開行事やオープンキャンパス予定",
+    "津田梅子・創立史に関する記念企画や展示会情報"
+  ],
+  "location": {
+    "lat": 35.722083,
+    "lon": 139.466423,
+    "verified_address": "東京都小平市津田町2-1-1",
+    "confidence": "high",
+    "verification_method": "OSM大学キャンパス(way/161959856 津田塾大学小平キャンパス) + GSI住所照合",
+    "accuracy_note": "キャンパス敷地中央付近を指しています（正門・鷹の台駅側は南西端）。",
+    "verified_at": "2026-11-28",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/tsuda_university/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/tsuda_university/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    }
   },
   "entries": [
     {
@@ -51,80 +133,40 @@
           "url": "https://www.tsuda.ac.jp/student-life/campus-guide.html"
         }
       ]
-    }
-  ],
-  "editorial_essay": {
-    "lead": "1931年から小平に根づく伝統のキャンパス。関東大震災後の復興を経て建てられた本館『ハーツホン・ホール』は東京都選定歴史的建造物です。",
-    "paragraphs": [
-      "鷹の台駅から徒歩約8分、小平市津田町2-1-1に広がる「津田塾大学 小平キャンパス」は、創立者・津田梅子の精神を受け継ぎ1931年（昭和6年）に小平の地へ移って以来、約1世紀にわたり街とともに歩んできました。玉川上水沿いの豊かな緑に囲まれ、キャンパスの景観自体が小平の宝物のひとつです。",
-      "キャンパスの象徴である本館「ハーツホン・ホール」は、校舎再建に尽力したアナ・コープ・ハーツホン氏の名を冠し、2001年2月に東京都選定歴史的建造物に指定されています。大正・昭和初期の震災復興の歴史を今に伝える建築や、若い世代が学ぶ学園都市ならではの地域共助の広がりに思いを馳せられるスポットです。"
-    ],
-    "editor_note": "キャンパス内の一般立ち入り可否や公開講座・学園祭日程などは時期によって変わるため、都度大学の公式公開予定を確認しながら丁寧にご案内したいですね。"
-  },
-  "connections": [
-    {
-      "spot_id": "chuo_park_kodaira",
-      "relation": "津田町・鷹の台ご近所",
-      "note": "津田町1丁目〜2丁目に隣接する公園緑地と学園キャンパス"
     },
     {
-      "spot_id": "kodaira_kanshisyo",
-      "relation": "玉川上水エリア",
-      "note": "キャンパス南側を流れる玉川上水の上流側にある小平監視所とのつながり"
-    },
-    {
-      "spot_id": "nobidome_josui_walk",
-      "relation": "水辺と武蔵野の学び",
-      "note": "小平の自然・水路史を辿るウォーキングルート"
-    }
-  ],
-  "next_research_leads": [
-    "津田塾大学の地域向け公開講座・一般公開イベント（2026冬〜2027春）の有無",
-    "津田梅子生誕・創立史に関する記念企画や展示会情報"
-  ],
-  "location": {
-    "lat": 35.722083,
-    "lon": 139.466423,
-    "verified_address": "東京都小平市津田町2-1-1",
-    "confidence": "high",
-    "verification_method": "OSM大学キャンパス(way/161959856 津田塾大学小平キャンパス) + GSI住所照合",
-    "accuracy_note": "キャンパス敷地中央付近を指しています（正門・鷹の台駅側は南西端）。",
-    "verified_at": "2026-11-28",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/tsuda_university/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
+      "researched_at": "2026-12-16",
+      "researcher": "local_patrol_verified",
+      "operating_status": "open",
+      "headline": "2026年度冬期休業（12/29〜1/4）の小平キャンパス見学案内＆12/22〜26オンライン冬期公開講座を公式確認",
+      "discoveries": [
+        "津田塾大学公式ホームページにて、2026年度の冬期休業期間が2026年12月29日（火）〜2027年1月4日（月）であることを確認。",
+        "冬期休業期間中、各種施設・窓口業務は休業となるものの、小平キャンパスは見学自体は可能（窓口対応なし／守衛所にて見学者向け資料を配布）と案内されている（千駄ヶ谷キャンパスは見学不可）。",
+        "12月22日（火）・23日（水）・24日（木）・26日（土）各日10:30〜12:00に大学院文学研究科英語教育実践研究『2026年度冬期公開講座』（Zoom）が案内されている。"
+      ],
+      "seasonal_note": "12月下旬の冬期公開講座と、12/29〜1/4の冬期休業期間中における見学ルール（守衛所資料配布）に留意が必要な時期。",
+      "disaster_tie_in": "歴史的建築の保存と、大学キャンパスの公開ルール・広域避難環境を平時から把握しておくことにつながる。",
+      "excluded_unverified_claims": [],
+      "fact_check": {
+        "status": "verified_primary",
+        "checked_at": "2026-12-16",
+        "method": "Antigravity search_web 一次情報二段階照合（津田塾大学公式）",
+        "notes": "津田塾大学公式ホームページの冬期休業のお知らせおよび冬期公開講座ページ（event/20261222.html）を直接確認。"
       },
-      "detail": {
-        "src": "assets/spots/tsuda_university/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    }
-  },
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "ハーツホン・ホール（本館）と中庭の芝生",
-      "caption": "登録有形文化財の本館（ハーツホン・ホール）と緑の芝生・花壇が調和する、小平の学びと緑のシンボルです。",
-      "src": "assets/spots/tsuda_university/hero.jpg",
-      "based_on": "津田塾大学公式キャンパス案内（honkan.jpg）＋ Wikimedia Commons: File:Tsudajukuuniv.JPG",
-      "added_at": "2026-11-30"
-    },
-    {
-      "id": "feature_campus_gate",
-      "kind": "feature",
-      "title": "緑に包まれた正門とキャンパスの木立",
-      "caption": "玉川上水沿いの豊かな緑に囲まれた正門。木立の奥に歴史あるハーツホン・ホールを望みます。",
-      "src": "assets/spots/tsuda_university/feature_campus_gate.jpg",
-      "based_on": "Wikimedia Commons tsuda_commons.jpg (Tsuda University Kodaira Campus main gate)",
-      "added_at": "2026-12-03"
+      "primary_sources": [
+        {
+          "title": "津田塾大学 公式ホームページ（冬期休業・窓口案内）",
+          "url": "https://www.tsuda.ac.jp/"
+        },
+        {
+          "title": "文学研究科英語教育実践研究冬期公開講座のご案内｜津田塾大学",
+          "url": "https://www.tsuda.ac.jp/event/20261222.html"
+        },
+        {
+          "title": "キャンパスガイド｜津田塾大学",
+          "url": "https://www.tsuda.ac.jp/student-life/campus-guide.html"
+        }
+      ]
     }
   ]
 }
