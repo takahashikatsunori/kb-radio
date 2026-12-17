@@ -4,12 +4,13 @@
   "category": "sports",
   "patrol_tier": "low",
   "last_researched_at": "2026-11-29",
-  "last_checked_at": "2026-11-29",
-  "last_check_note": "天神グラウンド（天神町4-12-1）＆萩山公園グラウンド（小川東町4-4-1）運用中｜市営コート所在を一次修正",
+  "last_checked_at": "2026-12-17",
+  "last_check_note": "小平市公式ホームページ『グラウンド・テニスコート』案内を再確認。天神グラウンド（天神町4-12-1）・萩山公園グラウンド（小川東町4-4-1）の利用時間9:00〜17:00、年末年始休場（12/28〜1/4）、市営テニスコート3施設（天神・上水公園・中央公園）の所在とも変更なし。",
   "operating_status": "open",
   "operating_status_note": "利用時間9:00〜17:00（日没により変動）。年末年始（12/28〜1/4）休場、萩山公園グラウンドは第4月曜も休場。市営テニスコートは天神・上水公園・中央公園の3か所（萩山公園にテニスコートはなし）",
   "official_urls": [
-    "https://www.city.kodaira.tokyo.jp/"
+    "https://www.city.kodaira.tokyo.jp/",
+    "https://www.city.kodaira.tokyo.jp/kurashi/001/001348.html"
   ],
   "curated_highlights": [
     "天神グラウンド（小平市天神町4-12-1）・天神テニスコート、および萩山公園グラウンド（小平市小川東町4-4-1）は通常利用可能（9:00〜17:00）",
@@ -54,6 +55,31 @@
     "年末年始休場（12/28〜1/4）後の冬〜春期の日没延長に伴う利用時間案内",
     "萩山公園プール跡地活用や市内屋外スポーツ施設の更新計画（小平市公式）"
   ],
+  "location": {
+    "lat": 35.728409,
+    "lon": 139.497513,
+    "verified_address": "東京都小平市天神町4-12-1（天神グラウンド）／小川東町4-4-1（萩山公園グラウンド）",
+    "confidence": "area",
+    "verification_method": "GSI住所検索(天神町4-12) + 小平市公式施設住所照合",
+    "accuracy_note": "2拠点の代表地点として小平市天神町4-12-1の天神グラウンド周辺を示しています（萩山公園グラウンドは小川東町4-4-1）。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/tenjin_hagiyama_sports/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/tenjin_hagiyama_sports/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-29"
+  },
   "entries": [
     {
       "researched_at": "2026-11-29",
@@ -83,30 +109,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.728409,
-    "lon": 139.497513,
-    "verified_address": "東京都小平市天神町4-12-1（天神グラウンド）／小川東町4-4-1（萩山公園グラウンド）",
-    "confidence": "area",
-    "verification_method": "GSI住所検索(天神町4-12) + 小平市公式施設住所照合",
-    "accuracy_note": "2拠点の代表地点として小平市天神町4-12-1の天神グラウンド周辺を示しています（萩山公園グラウンドは小川東町4-4-1）。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/tenjin_hagiyama_sports/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/tenjin_hagiyama_sports/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-29"
-  }
+  ]
 }
