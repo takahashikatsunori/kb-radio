@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第27回・2026-12-18（金曜日）朝7時号 ― 小川町『にごりや農園』のうど室＆天神町『天神じゃぶじゃぶ公園』さんぽ！出雲健太と学ぶ飲料水3L・生活用水・加圧式給水車＆冷凍ペットボトル保冷術",
+    "episode_date": "2026-12-18",
+    "episode_number": 27,
+    "output_filename": "kodaira_radio_20261218.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 20,
+    "total_duration_sec": 666.72,
+    "total_duration_formatted": "11:07",
+    "line_count": 45,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 20,
+      "flex_calls": 20,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2561,
+      "flex_output_tokens": 15981,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2561,
+      "total_output_tokens": 15981,
+      "estimated_list_usd": 0.14511,
+      "estimated_list_jpy": 22.93
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "おはようございます！12月18日金曜・寒暖差に負けない『食と水』の朝",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 71.07,
+      "duration_sec": 71.07,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月18日金曜、朝7時！「こだいら防災＆まちラジオ」第27回、小春です！今日も約10分の平日レギュラー版です！",
+          "start_sec": 5.0,
+          "end_sec": 20.595,
+          "duration_sec": 15.595
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。朝5時台の小平市は曇り4.1度・湿度99パーセントで無風、日中は最高15.7度・降水確率0パーセントの予報。昨日の冷たい雨から約10度の寒暖差なので服装で調整を。",
+          "start_sec": 20.595,
+          "end_sec": 40.294,
+          "duration_sec": 19.699
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日はぽかぽか陽気！金曜テーマは「食・備蓄・ライフライン」、ゲストはライフライン防災研究家の出雲健太さんです！",
+          "start_sec": 40.294,
+          "end_sec": 51.58,
+          "duration_sec": 11.286
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "おはようございます、出雲健太です！今日は小平の美味しい冬の味覚と、いざという時に命を支える「水と冷蔵庫の知恵」を楽しくお届けしますよ！",
+          "start_sec": 51.84,
+          "end_sec": 64.01,
+          "duration_sec": 12.17
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まずは小川町1丁目から天神町2丁目へ、食と水の金曜さんぽに出かけましょう！",
+          "start_sec": 64.01,
+          "end_sec": 70.73,
+          "duration_sec": 6.72
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小川町『にごりや農園』の地下うど室＆天神町『天神じゃぶじゃぶ公園』さんぽ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 71.07,
+      "speech_start_sec": 73.27,
+      "end_sec": 234.745,
+      "duration_sec": 163.675,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まずは小川町1-185、西武拝島線・東大和市駅から徒歩約10分の「にごりや農園」！江戸時代から続く農園で、12月末から旬を迎える小平特産「東京うど」を育てているんですって！",
+          "start_sec": 73.27,
+          "end_sec": 90.508,
+          "duration_sec": 17.238
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "地下約3メートルの真っ暗な「室（むろ）」に並べ、約20度に保って光を当てずに育てる伝統農法なんだ。1月から3月が最盛期だよ。",
+          "start_sec": 90.508,
+          "end_sec": 102.935,
+          "duration_sec": 12.427
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "えっ、真っ暗な地下で育てるって、太陽の光がないと野菜は枯れちゃわないの？",
+          "start_sec": 102.935,
+          "end_sec": 110.15,
+          "duration_sec": 7.215
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いい疑問だね！1年間畑で太陽を浴びて養分を蓄えた根株を地下へ移して芽を伸ばすから、アクが少なく真っ白で瑞々しい「軟白うど」になるんだよ。",
+          "start_sec": 110.15,
+          "end_sec": 123.78,
+          "duration_sec": 13.63
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "地中の断熱と地熱を活かす「室」の知恵、エコですよね！しかも年間約40品目の野菜に加え、夏みかんやゆず、イチジク、柿など庭木の果樹で作る「季節のジャム」も人気なんですよ。",
+          "start_sec": 124.08,
+          "end_sec": 140.283,
+          "duration_sec": 16.203
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ゆずやイチジクの手作りジャム、美味しそう！直売所は今日も開いてますか？",
+          "start_sec": 140.283,
+          "end_sec": 147.035,
+          "duration_sec": 6.752
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "定休日は毎週木曜なので金曜の今日は営業日。5〜12月は雨よけハウスで10〜12時と15〜17時、1〜2月は自宅前で10時〜日没、自販機もあるよ。ただ天候や年末予定で変動もあるから公式サイトを確認してね。",
+          "start_sec": 147.295,
+          "end_sec": 165.889,
+          "duration_sec": 18.594
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "旬の果物をジャムにして保存する知恵はローリングストックのお手本ですね。クラッカーやパンに添えれば停電の朝もホッとします。",
+          "start_sec": 165.889,
+          "end_sec": 176.935,
+          "duration_sec": 11.046
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "もう1か所、天神町2-15-6の「天神じゃぶじゃぶ公園」！西武新宿線・小平駅から徒歩約12〜15分、夏は浅いじゃぶじゃぶ池や8月第1土曜の灯りまつりで賑わいますよね！",
+          "start_sec": 177.235,
+          "end_sec": 192.999,
+          "duration_sec": 15.764
+        },
+        {
+          "index": 9,
+          "global_index": 14,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "冬は水遊びオフシーズンだけど通年終日開放で、すべり台や動物遊具、水飲み場、バリアフリートイレも完備。駐車場はないから散歩がてら家族の集合場所として確かめておくと安心だよ。",
+          "start_sec": 192.999,
+          "end_sec": 209.144,
+          "duration_sec": 16.145
+        },
+        {
+          "index": 10,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ちなみに天神じゃぶじゃぶ公園にも災害用の防災井戸ってあるんですか？",
+          "start_sec": 209.144,
+          "end_sec": 215.412,
+          "duration_sec": 6.268
+        },
+        {
+          "index": 11,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そこは正確に確認しておこう。同園内に防災井戸の公式設置は未確認だけど、小平市全体では令和8年度版防災マップに生活用水用の「震災対策用井戸」が116か所掲載されているよ。自宅近くはマップで探してみよう！",
+          "start_sec": 215.412,
+          "end_sec": 234.405,
+          "duration_sec": 18.993
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "出雲健太と学ぶ！飲料水3Lと生活用水・加圧式給水車＆冷凍ペットボトル保冷術",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 234.745,
+      "speech_start_sec": 236.945,
+      "end_sec": 434.77,
+      "duration_sec": 200.025,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは出雲さんと「水と冷蔵庫の備え」を深掘りします！水は「1人1日3リットル」備えれば全部まかなえるんですよね？",
+          "start_sec": 236.945,
+          "end_sec": 248.905,
+          "duration_sec": 11.96
+        },
+        {
+          "index": 1,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "そこが大切な分かれ目！1人1日3リットルは「飲料・調理用」の目安で、最低3日分9リットル・理想は1週間分21リットル。トイレや手洗いの生活用水は別枠で1人1日10〜20リットルほど必要です。",
+          "start_sec": 248.905,
+          "end_sec": 268.495,
+          "duration_sec": 19.59
+        },
+        {
+          "index": 2,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "生活用水には先ほどの震災対策用井戸116か所や浴槽の残り湯が役立ちますね。ただ残り湯には安全面の注意も必要ですよね。",
+          "start_sec": 268.795,
+          "end_sec": 280.483,
+          "duration_sec": 11.688
+        },
+        {
+          "index": 3,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "その通り！乳幼児がいるご家庭は数センチでも転落・溺水の危険があるので、必ず浴室ドアにロックをかけ、浴槽の蓋の上に乗せないでくださいね。",
+          "start_sec": 280.483,
+          "end_sec": 293.985,
+          "duration_sec": 13.502
+        },
+        {
+          "index": 4,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "安全第一ですね！では断水した時、小平市内で飲料水をもらえる応急給水拠点はどこですか？",
+          "start_sec": 294.305,
+          "end_sec": 302.746,
+          "duration_sec": 8.441
+        },
+        {
+          "index": 5,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "東京都水道局の「災害時給水ステーション」は都内200か所以上、おおむね半径2キロに1か所で黄色いのぼりが目印。小平市内は小川給水所、上水南給水所、市立津田公園の3か所で、避難所の学校貯水槽も使われます。",
+          "start_sec": 302.746,
+          "end_sec": 323.045,
+          "duration_sec": 20.299
+        },
+        {
+          "index": 6,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "開設状況は「東京都水道局アプリ」で確認できますね。あと「加圧式給水車」はどんな活躍をするんですか？",
+          "start_sec": 323.365,
+          "end_sec": 332.132,
+          "duration_sec": 8.767
+        },
+        {
+          "index": 7,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ポンプで水を押し上げられる車両なので、高所に受水槽がある病院や福祉施設、仮設水槽へ効率よく補水できるんです！そして私たちが拠点へ行く時は容器持参が必須になります。",
+          "start_sec": 332.132,
+          "end_sec": 346.625,
+          "duration_sec": 14.493
+        },
+        {
+          "index": 8,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "じゃあ20リットルの特大ポリタンク1個で家族分まとめて運べば1回で楽ちんですね！",
+          "start_sec": 346.925,
+          "end_sec": 353.731,
+          "duration_sec": 6.806
+        },
+        {
+          "index": 9,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "おっと小春さん、水は1リットル約1キログラムなので20リットルはお米20キロと同じ！腰を痛めますよ。東京都水道局の非常用給水袋が6リットルのリュック型なのも無理なく運べるから。5〜6リットルのリュック型ウォーターバッグを小分けにするか、キャリーカートが現実的です！",
+          "start_sec": 353.731,
+          "end_sec": 376.19,
+          "duration_sec": 22.459
+        },
+        {
+          "index": 10,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "両手が空いて安定しますね！そして備蓄水を使った「停電時の冷蔵庫保冷術」も気になります。",
+          "start_sec": 376.49,
+          "end_sec": 384.785,
+          "duration_sec": 8.295
+        },
+        {
+          "index": 11,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "停電したら、中身が傷む前に何度も扉を開けて様子を確認すれば安心ですよね？",
+          "start_sec": 384.785,
+          "end_sec": 391.73,
+          "duration_sec": 6.945
+        },
+        {
+          "index": 12,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "実はそれが一番のNG！開けるたび冷気が逃げます。農林水産省の目安では、扉を閉めたままなら冷蔵室は約4時間、冷凍室は約1〜2日保冷可能。普段から冷凍OKペットボトルを凍らせて冷凍室に入れ、停電直後に冷蔵室の最上段へさっと移すのが鉄則です！",
+          "start_sec": 391.99,
+          "end_sec": 416.527,
+          "duration_sec": 24.537
+        },
+        {
+          "index": 13,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "冷気は上から下へ降りるから最上段なんですね！溶けたら清潔な飲料水にもなる一石二鳥。ただし目安を超えて常温になった生鮮品や完全解凍品の再冷凍は食中毒防止のため処分しましょう。",
+          "start_sec": 416.527,
+          "end_sec": 434.41,
+          "duration_sec": 17.883
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "本日18時締切の粗大ごみ・図書館金曜休館＆週末の雨雪・インフル速報",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 434.77,
+      "speech_start_sec": 436.97,
+      "end_sec": 524.61,
+      "duration_sec": 89.84,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "暮らしと防災のお知らせです。小平市の年内収集分・粗大ごみ申込は、電話 03-5715-1774・ネット・窓口とも本日12月18日金曜の午後6時締切です！通常ごみ収集は12月29日まで、年始は1月4日再開ですよ。",
+          "start_sec": 436.97,
+          "end_sec": 458.168,
+          "duration_sec": 21.198
+        },
+        {
+          "index": 1,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日夕方6時まで！大掃除の大物がある方は急いでチェックですね！",
+          "start_sec": 458.168,
+          "end_sec": 464.427,
+          "duration_sec": 6.259
+        },
+        {
+          "index": 2,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "また毎週金曜は、小川西町図書館を除く中央・地区図書館と各分室の定例休館日なのでご注意を。",
+          "start_sec": 464.427,
+          "end_sec": 473.31,
+          "duration_sec": 8.883
+        },
+        {
+          "index": 3,
+          "global_index": 34,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "昨日12月17日公表・東京都第50週のインフルエンザは定点16.39人と増加し注意報超えが継続中。水備蓄と一緒に手洗い・換気・保湿も徹底しましょう。",
+          "start_sec": 473.61,
+          "end_sec": 490.077,
+          "duration_sec": 16.467
+        },
+        {
+          "index": 4,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "全国は北日本の日本海側で大雪・暴風雪に注意。小平市は明日19日土曜が曇り最高11.6度、あさって20日日曜は雨100パーセント・最高6.3度・最低0.6度で関東平野部も雪混じりの可能性あり。直近48時間の対象地震は0件です。",
+          "start_sec": 490.077,
+          "end_sec": 515.0,
+          "duration_sec": 24.923
+        },
+        {
+          "index": 5,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "日曜は0.6度で雪の可能性も！ぽかぽかの今日と明日のうちに防寒と水ストックを整えておきます！",
+          "start_sec": 515.32,
+          "end_sec": 524.25,
+          "duration_sec": 8.93
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "今日の防災ノート＆明日は土曜18分拡大版『一橋学園＆クリスマスマルシェ2026』予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 524.61,
+      "speech_start_sec": 526.81,
+      "end_sec": 666.225,
+      "duration_sec": 141.615,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！出雲さん、水の備えから冷蔵庫保冷術まで今日もありがとうございました！",
+          "start_sec": 526.81,
+          "end_sec": 533.841,
+          "duration_sec": 7.031
+        },
+        {
+          "index": 1,
+          "global_index": 38,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ありがとうございました！冷凍OKペットボトル1本を冷凍室へ入れるところから始めてみてくださいね。",
+          "start_sec": 533.841,
+          "end_sec": 541.69,
+          "duration_sec": 7.849
+        },
+        {
+          "index": 2,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノート。①飲料・調理水1人1日3リットル、生活用水別枠10〜20リットルで残り湯の乳幼児ロックと市内116か所の震災対策用井戸を確認。②給水拠点3か所と5〜6リットルのリュック型運搬。③停電時は冷蔵庫を開けず凍ったペットボトルを最上段へ。",
+          "start_sec": 541.99,
+          "end_sec": 568.898,
+          "duration_sec": 26.908
+        },
+        {
+          "index": 3,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2026年12月19日土曜日の予告です！土曜15分特集版にワクワク特集を追加した約18分拡大版！テーマは「地域コミュニティ・避難所運営・ペット・福祉防災」、ゲストは結城美咲さんです！",
+          "start_sec": 568.898,
+          "end_sec": 589.08,
+          "duration_sec": 20.182
+        },
+        {
+          "index": 4,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ワクワク特集は『歳末の一橋学園商店会さんぽ＆クリスマスマルシェ2026！外出先で迷わない帰宅困難対策と「171」伝言ガイド』！一橋学園駅南北の学園坂商店会・南口商店会と、こだいら観光まちづくり協会が明日10〜15時に津田町1-1の中央公園広場で開く「クリスマスマルシェ2026」の冬野菜・雑貨・キッチンカー・コダレンジャーショーをたっぷり案内するよ。",
+          "start_sec": 589.36,
+          "end_sec": 627.79,
+          "duration_sec": 38.43
+        },
+        {
+          "index": 5,
+          "global_index": 42,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "解説予定は「帰宅困難者対策（むやみに移動を開始しない原則）」と「安否確認手段（災害用伝言ダイヤル171・Web171）」！冬の外出ポーチも学びます！",
+          "start_sec": 628.11,
+          "end_sec": 643.475,
+          "duration_sec": 15.365
+        },
+        {
+          "index": 6,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "寒暖差に気をつけて、にごりや農園のジャムみたいに心もほっこりする金曜日にしようね。",
+          "start_sec": 643.475,
+          "end_sec": 651.988,
+          "duration_sec": 8.513
+        },
+        {
+          "index": 7,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "粗大ごみ申込は夕方6時まで！今日も笑顔で、いってらっしゃーい！",
+          "start_sec": 651.988,
+          "end_sec": 658.425,
+          "duration_sec": 6.437
+        }
+      ]
+    }
+  ]
+}
