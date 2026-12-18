@@ -4,8 +4,8 @@
   "category": "park_water_walk",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-13",
-  "last_checked_at": "2026-12-13",
-  "last_check_note": "中央公園グラウンドの供用開始予定が2027年4月から『2027年5月中』へ変更（市・指定管理者12月公式更新）",
+  "last_checked_at": "2026-12-18",
+  "last_check_note": "小平市立公園公式（kodaira-parks.jp/news/3069）・観光まちづくり協会・小平市公式を再確認。明日12月19日（土）10:00〜15:00『クリスマスマルシェ2026』予定通り開催、公園広場通常開放、グラウンド改修の供用開始予定「令和9年（2027年）5月中」に変更なし。",
   "operating_status": "open",
   "operating_status_note": "公園広場・雑木林は通常開放中（12/19『クリスマスマルシェ2026』開催予定）。グラウンドのみPark-PFI改修休止中で、供用開始予定が当初の令和9年4月から「令和9年（2027年）5月中」へ変更。",
   "official_urls": [
@@ -16,7 +16,8 @@
     "https://kodaira-tourism.com/event/23149/",
     "https://www.city.kodaira.tokyo.jp/kurashi/120/120397.html",
     "https://www.city.kodaira.tokyo.jp/kurashi/001/001348.html",
-    "https://sports-kodaira.jp/news/3442"
+    "https://sports-kodaira.jp/news/3442",
+    "https://kodaira-parks.jp/news/3069"
   ],
   "curated_highlights": [
     "2026年12月5日(土)12:00〜18:00『小平でのウクライナのクリスマス 2026』（小平市後援）を開催",

@@ -4,8 +4,8 @@
   "category": "monument_art",
   "patrol_tier": "low",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "ルネこだいら前で現役稼働中（高さ約2.8m・都内最多32本の現役丸ポストの象徴）",
+  "last_checked_at": "2026-12-18",
+  "last_check_note": "ルネこだいら公式（runekodaira.jp）・こだいら観光まちづくり協会（kodaira-tourism.com）・小平市公式を再確認。ルネこだいら正面広場の日本一大きい丸ポスト（高さ約2.8m・現役投函可）および市内32本の現役丸ポストの状況に変更なし。",
   "operating_status": "open",
   "operating_status_note": "ルネこだいら正面広場に常設・屋外のため常時見学および郵便投函が可能（現役の郵便ポストとして集荷あり）。市内には現役丸型ポストが32本点在。",
   "official_urls": [
@@ -35,6 +35,26 @@
     ],
     "editor_note": "投函口が上下2つあるのは、子どもも大人も、さらには記念撮影しながらでも楽しく投函できる工夫ですね。年賀状の時期にもぴったりのスポットです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "feature",
+      "title": "ルネこだいら前の「日本一大きい丸ポスト」",
+      "caption": "高さ約2.8mの真っ赤な丸型ポストとルネこだいらの階段状ガラス壁面。上段・通常段の2つの投函口を持つ現役ポストです。",
+      "src": "assets/spots/giant_round_post/hero.jpg",
+      "based_on": "Wikimedia Commons: File:Runekodaira.jpg (CC BY-SA 4.0)",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "item_giant_post_closeup",
+      "kind": "item",
+      "title": "上下2つの投函口を持つ巨大丸ポスト",
+      "caption": "高さ約2.8メートルの現役丸型ポスト。高い位置の投函口と通常高さの投函口が並ぶユニークな姿です。",
+      "src": "assets/spots/giant_round_post/item_giant_post_closeup.jpg",
+      "based_on": "Wikimedia Commons / official reference photo (rune02.jpg)",
+      "added_at": "2026-12-03"
+    }
+  ],
   "connections": [
     {
       "spot_id": "rene_kodaira",
@@ -56,6 +76,31 @@
     "年賀状シーズン（12月中旬〜年末）の日本一大きい丸ポストでの投函催事や関連イベント有無",
     "市内32本の現役丸ポストのうち、商店街や大学周辺・駅周辺の代表的な設置地点リスト整理"
   ],
+  "location": {
+    "lat": 35.73475,
+    "lon": 139.48745,
+    "verified_address": "東京都小平市美園町1-8-5（ルネこだいら正面広場）",
+    "confidence": "high",
+    "verification_method": "OSMルネこだいら施設座標 + 小平駅南口正面広場位置照合",
+    "accuracy_note": "ルネこだいら正面広場（小平駅南口側）に立つ「日本一大きい丸ポスト」の設置場所付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/giant_round_post/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/giant_round_post/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -91,50 +136,5 @@
         }
       ]
     }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "feature",
-      "title": "ルネこだいら前の「日本一大きい丸ポスト」",
-      "caption": "高さ約2.8mの真っ赤な丸型ポストとルネこだいらの階段状ガラス壁面。上段・通常段の2つの投函口を持つ現役ポストです。",
-      "src": "assets/spots/giant_round_post/hero.jpg",
-      "based_on": "Wikimedia Commons: File:Runekodaira.jpg (CC BY-SA 4.0)",
-      "added_at": "2026-11-30"
-    },
-    {
-      "id": "item_giant_post_closeup",
-      "kind": "item",
-      "title": "上下2つの投函口を持つ巨大丸ポスト",
-      "caption": "高さ約2.8メートルの現役丸型ポスト。高い位置の投函口と通常高さの投函口が並ぶユニークな姿です。",
-      "src": "assets/spots/giant_round_post/item_giant_post_closeup.jpg",
-      "based_on": "Wikimedia Commons / official reference photo (rune02.jpg)",
-      "added_at": "2026-12-03"
-    }
-  ],
-  "location": {
-    "lat": 35.73475,
-    "lon": 139.48745,
-    "verified_address": "東京都小平市美園町1-8-5（ルネこだいら正面広場）",
-    "confidence": "high",
-    "verification_method": "OSMルネこだいら施設座標 + 小平駅南口正面広場位置照合",
-    "accuracy_note": "ルネこだいら正面広場（小平駅南口側）に立つ「日本一大きい丸ポスト」の設置場所付近を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/giant_round_post/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/giant_round_post/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }

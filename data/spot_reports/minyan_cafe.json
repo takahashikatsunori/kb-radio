@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-04",
-  "last_checked_at": "2026-12-04",
-  "last_check_note": "小平駅前ショッピングセンター1F（美園町1-33-1）で11:00〜19:00・木曜定休で営業中",
+  "last_checked_at": "2026-12-18",
+  "last_check_note": "小平駅前ショッピングセンター公式店舗ページ（ksc50.com/shop/minyancafe/）を再確認し、1Fにて11:00〜19:00・木曜定休で案内されていることを確認（独自ドメイン cafeminyan.com は12/18時点もHTTP 403のため商店街公式を一次根拠として維持）。また店内参考写真をもとに手描き水彩イラスト1枚目を新規登録。",
   "operating_status": "open",
   "operating_status_note": "小平市美園町1-33-1（小平駅前ショッピングセンター1F／小平駅南口徒歩1〜2分）にて営業中。営業時間11:00〜19:00、定休日：木曜日（以前は火曜定休だったが木曜定休へ変更／祝日の場合振替や延長営業の場合あり）。",
   "official_urls": [
@@ -33,6 +33,17 @@
     ],
     "editor_note": "小平駅南口からすぐなので、グリーンロードやあじさい公園を歩いた後の冷えた身体を温めるのにぴったりのお店です。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "interior_tea_time",
+      "kind": "scene",
+      "title": "中国提灯と青い壁の店内でほっと中国茶と豆花",
+      "caption": "小平駅前ショッピングセンター1Fのmin*yan cafe店内。青い壁の振り子時計や赤い中国提灯の下、湯気の立つ中国茶器と台湾スイーツ豆花で温まるひととき。",
+      "src": "assets/spots/minyan_cafe/interior_tea_time.jpg",
+      "based_on": "https://www.ksc50.com/shop/minyancafe/",
+      "added_at": "2026-12-18"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_station_sc",
