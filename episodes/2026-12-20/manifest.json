@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第29回・2026-12-20（日曜日）朝7時号 ― こだいらソーラーと西武線再エネ100％、温かな台湾茶「min*yan cafe」へ！星野創と学ぶ不審SMS対策＆デジタル安否メモ＋北海道東方沖『後発地震注意情報』・今夜の積雪緊急特集",
+    "episode_date": "2026-12-20",
+    "episode_number": 29,
+    "output_filename": "kodaira_radio_20261220.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 24,
+    "total_duration_sec": 1062.47,
+    "total_duration_formatted": "17:42",
+    "line_count": 58,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 24,
+      "flex_calls": 24,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3886,
+      "flex_output_tokens": 25788,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3886,
+      "total_output_tokens": 25788,
+      "estimated_list_usd": 0.234035,
+      "estimated_list_jpy": 36.98
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "オープニング＆今朝の小平の天気・雪警戒",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 115.91,
+      "duration_sec": 115.91,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！12月20日、日曜日、朝7時になりました！「毎朝7時！こだいら防災＆まちラジオ」第29回、小平の「小」、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 18.083,
+          "duration_sec": 13.083
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます！小平の「平」、平蔵です。小春ちゃん、今朝の窓の外は冷たい霧雨で、いよいよ冬本番だね。",
+          "start_sec": 18.083,
+          "end_sec": 28.238,
+          "duration_sec": 10.155
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ほんと寒いですよね！今朝5時台の小平市は気温5.5度、湿度86パーセント、弱い霧雨。このあとどうなりますか？",
+          "start_sec": 28.238,
+          "end_sec": 38.782,
+          "duration_sec": 10.544
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "日中は最高6.3度、最低0.4度で降水確率100パーセントの雨。しかも南岸低気圧の影響で夕方から夜に雪へ変わる見込みだよ。明日21日昼頃にかけて多摩北部で5から7センチ前後、多摩南部10センチ、多摩西部15から20センチ程度と、冷え込み次第では警報級の大雪のおそれもあるんだ。",
+          "start_sec": 38.782,
+          "end_sec": 65.73,
+          "duration_sec": 26.948
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今夜から明日の月曜朝は積雪や路面凍結に要注意ですね！外出する方は足元も交通情報も気をつけないと！",
+          "start_sec": 66.08,
+          "end_sec": 74.93,
+          "duration_sec": 8.85
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さらに一昨日18日夜9時54分頃の北海道東方沖地震・最大震度5強を受け、昨日未明に「北海道・三陸沖後発地震注意情報」も発表されたよ。小平市に揺れはなかったけれど、今日は日曜15分特集に4分の緊急防災特集を加えた約19分の拡大版でお届けしよう。",
+          "start_sec": 74.93,
+          "end_sec": 97.238,
+          "duration_sec": 22.308
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まちネタでは「こだいらソーラー」「西武鉄道 小川変電所」、本格台湾茶「min*yan cafe」をご紹介！日曜ゲスト・星野創さんとスマホ防災＆緊急防災特集もたっぷりお届けしますよ！それではスタート！",
+          "start_sec": 97.238,
+          "end_sec": 115.49,
+          "duration_sec": 18.252
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "小平クリーン電力＆温か台湾茶さんぽ・12月20日の市政ニュース",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 115.91,
+      "speech_start_sec": 118.11,
+      "end_sec": 450.07,
+      "duration_sec": 334.16,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ小平のまちネタコーナー！冬の暖房で電気がありがたい今、小平市には市民のみんなで作った太陽光発電所があるって本当ですか？",
+          "start_sec": 118.11,
+          "end_sec": 130.635,
+          "duration_sec": 12.525
+        },
+        {
+          "index": 1,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "上水本町3-16-55に事務所を置く「NPO法人こだいらソーラー」だよ！東日本大震災を機に2012年に発足し、2013年2月に東京初の出資型市民共同発電所「第一号」を学園西町1丁目で稼働させたんだ。",
+          "start_sec": 130.635,
+          "end_sec": 150.961,
+          "duration_sec": 20.326
+        },
+        {
+          "index": 2,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "東京初ってすごい！いまも何機くらい動いているんですか？",
+          "start_sec": 150.961,
+          "end_sec": 156.505,
+          "duration_sec": 5.544
+        },
+        {
+          "index": 3,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "1号機は2025年7月8日に役割を終えたけれど、そのパネルをリユースして、2025年7月1日に8号機「つばさ」が埼玉県所沢市三ケ島の福祉作業所カフェ「つばさカフェ」で稼働開始！今は津田町、小川町2丁目、東村山市廻田町、仲町、小川町1丁目、花小金井3丁目、そして所沢市の2号機から8号機まで計7機・約98.5キロワットが稼働中だよ。",
+          "start_sec": 156.755,
+          "end_sec": 191.241,
+          "duration_sec": 34.486
+        },
+        {
+          "index": 4,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "リユースパネルでバトンをつなぐなんて素敵！あ、でも平蔵さん、大地震でまち全体が停電しちゃったら、屋根の太陽光発電も一緒に止まって使えないんじゃないですか？",
+          "start_sec": 191.241,
+          "end_sec": 207.335,
+          "duration_sec": 16.094
+        },
+        {
+          "index": 5,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いい質問だね！普通の系統連系は安全のため停電すると自動停止するけれど、こだいらソーラーの2号機から5号機のような「自立運転機能」つき設備なら、非常用の自立運転コンセントから日中3キロワットから7.5キロワット程度の電気が取れるんだ。福祉施設の屋根に多いから、災害時の充電や電源としても心強いよ。",
+          "start_sec": 207.615,
+          "end_sec": 235.225,
+          "duration_sec": 27.61
+        },
+        {
+          "index": 6,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "地域の防災力にもなってるんですね！小平市も2022年に「ゼロカーボンシティ宣言」をして『こだいらゼロカー本』で楽しく省エネを広げていますもんね。",
+          "start_sec": 235.225,
+          "end_sec": 248.748,
+          "duration_sec": 13.523
+        },
+        {
+          "index": 7,
+          "global_index": 14,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "令和8年度の市の太陽光・蓄電池モニター助成は9月4日に上限終了したから、来年度の募集は市公式で確認しよう。続いてもう一つの電力インフラが、小川町1丁目、西武国分寺線と拝島線が交わる小川駅の西側にある「西武鉄道 小川変電所」だ！",
+          "start_sec": 248.748,
+          "end_sec": 269.972,
+          "duration_sec": 21.224
+        },
+        {
+          "index": 8,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "線路わきに見える大きな設備ですね！あれ、いつからあるんですか？",
+          "start_sec": 269.972,
+          "end_sec": 275.795,
+          "duration_sec": 5.823
+        },
+        {
+          "index": 9,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "西武鉄道の公式年譜では1987年、昭和62年3月9日使用開始！もちろん安全管理上、敷地内は立入不可だけれど、沿線の外から電車を支える力持ちを見守れるよ。しかも西武鉄道は2024年1月1日から、全線の運行電力を実質再エネ100パーセント、実質CO2排出量ゼロに切り替え済みだ。",
+          "start_sec": 276.045,
+          "end_sec": 303.944,
+          "duration_sec": 27.899
+        },
+        {
+          "index": 10,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "全線実質再エネ100パーセントって誇らしい！今夜からの雪で変電設備や架線の点検による遅延もあり得ますから、西武鉄道の公式運行情報もチェックしたいですね。さて平蔵さん、寒い日にほっと温まれるカフェも教えてください！",
+          "start_sec": 303.944,
+          "end_sec": 325.53,
+          "duration_sec": 21.586
+        },
+        {
+          "index": 11,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平駅南口から徒歩1から2分、美園町1-33-1「小平駅前ショッピングセンター」1階の本格中国茶と台湾料理のお店「min*yan cafe（ミンヤンカフェ）」だよ！本格的な茶器で淹れる凍頂烏龍茶やプーアル茶にお湯のおかわりで温まれて、自家製の角煮パオや魯肉飯、中華粥、温かい生姜シロップの台湾スイーツ「豆花」も冬に最高なんだ！",
+          "start_sec": 325.81,
+          "end_sec": 358.046,
+          "duration_sec": 32.236
+        },
+        {
+          "index": 12,
+          "global_index": 19,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "生姜シロップの温かい豆花に角煮パオ！今すぐ食べたい！営業時間は11時から19時、木曜定休なので今日・日曜日は営業日ですよね？悪天候や年末年始の変更もあり得るので、お出かけ前は小平駅前ショッピングセンター公式や電話 080-5116-7309 で確認すると安心ですね！",
+          "start_sec": 358.046,
+          "end_sec": 384.35,
+          "duration_sec": 26.304
+        },
+        {
+          "index": 13,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "最後に本日12月20日の市政・暮らしニュース！今日発行『市報こだいら 12月20日号』は1面で2026年の小平を振り返り、2面に光ヶ丘自治会自主防災組織の宝くじ助成金テント整備、令和9年4月からの地域センター・一部公民館の夜間閉館21時繰り上げ、証明書コンビニ交付サービス等の臨時休止、3面に「太陽光発電の基礎講座」と2月28日までの一般健診・がん検診、4面に年末年始の施設休業と公立昭和病院休診案内が掲載されているよ。さらに今日から「2027年用年賀状の引受開始」で元日配達目安は12月27日日曜まで！今夜24時締切の「鷹の台公園」愛称・ロゴマーク投票（合言葉『SIDE-P』）、そして本日最終日の「ライドアラウンド in 多摩湖」は悪天候のため無理せず安全第一でね！",
+          "start_sec": 384.65,
+          "end_sec": 449.65,
+          "duration_sec": 65.0
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "星野創の防災テック講座：最新不審SMS対策＆デジタル安否連絡メモ",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 450.07,
+      "speech_start_sec": 452.27,
+      "end_sec": 703.69,
+      "duration_sec": 253.62,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "続いては日曜15分特集！防災テック＆GISエンジニアの星野創さんです！星野さん、おはようございます！",
+          "start_sec": 452.27,
+          "end_sec": 460.232,
+          "duration_sec": 7.962
+        },
+        {
+          "index": 1,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "おはようございます、星野創です！こだいらソーラーの自立運転コンセントの話、ワクワクしましたよ！電気と情報って実はつながってるんですよね。",
+          "start_sec": 460.232,
+          "end_sec": 471.06,
+          "duration_sec": 10.828
+        },
+        {
+          "index": 2,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は年末のスマホ整理に合わせて、「防災DXと個人情報保護・不審メール警戒」と「家族のデジタル安否連絡メモ＆クラウド防災バックアップ」を教えていただきます！",
+          "start_sec": 471.34,
+          "end_sec": 488.373,
+          "duration_sec": 17.033
+        },
+        {
+          "index": 3,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "2026年もフィッシング対策協議会への報告は1月に月20万件超、夏以降も月7万から9万件台後半と高水準です。年末は宅配便不在通知SMSだけでなく、自治体や防災・水道電力を装う偽メッセージも増えますが……最近とくに悪質な手口をご存知ですか？",
+          "start_sec": 488.373,
+          "end_sec": 514.36,
+          "duration_sec": 25.987
+        },
+        {
+          "index": 4,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "えっ、どんな手口ですか？",
+          "start_sec": 514.66,
+          "end_sec": 516.599,
+          "duration_sec": 1.939
+        },
+        {
+          "index": 5,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "送信元に警察庁の英語略称「NPA」と出るSMSで「詐欺対策アプリをダウンロードしてください」と偽サイトへ誘導し、Android向けの不正ファイル「.apk」を入れさせる手口なんです！スマホの遠隔操作やネットバンキングの不正送金につながる危険があるんですよ。",
+          "start_sec": 516.599,
+          "end_sec": 537.278,
+          "duration_sec": 20.679
+        },
+        {
+          "index": 6,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ！？でも星野さん、送信元に「NPA」って出ていて、本物の警察庁推奨アプリも実在するんですよね？私、親切だと思ってタップしちゃいそう！",
+          "start_sec": 537.278,
+          "end_sec": 548.426,
+          "duration_sec": 11.148
+        },
+        {
+          "index": 7,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "そこが一番のワナなんです！本物の警察庁推奨アプリは実在しますが、警察が個人にSMSでアプリのリンクを送ることは絶対にありません。送信元表示は偽装されることもあります。アプリは必ずGoogle PlayやApp Storeなどの正規ストアや公式ブックマークから自分で探して入れてくださいね！",
+          "start_sec": 548.426,
+          "end_sec": 571.69,
+          "duration_sec": 23.264
+        },
+        {
+          "index": 8,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "本物の名前を借りてくるのが怖いね。技術的な防衛策は何がおすすめかな？",
+          "start_sec": 572.01,
+          "end_sec": 577.74,
+          "duration_sec": 5.73
+        },
+        {
+          "index": 9,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ID・パスワードの使い回しをやめ、生体認証と端末で守る「パスキー」や「多要素認証」をオンにすること！パスキーは正規ドメインと紐づくので偽サイトで盗まれにくいんです。万が一怪しいファイルを入れたら即「機内モード」で通信を遮断し、警察相談専用電話「#9110」へ相談しましょう。",
+          "start_sec": 577.74,
+          "end_sec": 600.83,
+          "duration_sec": 23.09
+        },
+        {
+          "index": 10,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "即機内モードと#9110ですね！じゃあ2つ目、「家族のデジタル安否連絡メモ＆クラウド防災バックアップ」は年末に何を整えればいいですか？",
+          "start_sec": 601.15,
+          "end_sec": 612.457,
+          "duration_sec": 11.307
+        },
+        {
+          "index": 11,
+          "global_index": 32,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "「ロック画面・クラウド・紙メモ」の3点セットです！1つ目はスマホの緊急情報機能。iPhoneは「ヘルスケア」右上のプロフィールから「メディカルID」を編集し「ロック中に表示」をオン。Androidは「設定」の「安全性と緊急情報」や「Google＞個人の安全」で医療情報と緊急連絡先を登録し「ロック画面に表示」をオン！自分が話せなくても救急隊員が確認できるんです。",
+          "start_sec": 612.457,
+          "end_sec": 643.002,
+          "duration_sec": 30.545
+        },
+        {
+          "index": 12,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ便利！……でも星野さん、ロック画面で見られるなら、スマホを落とした時に個人情報が丸見えにならないか少し心配かも！",
+          "start_sec": 643.002,
+          "end_sec": 652.79,
+          "duration_sec": 9.788
+        },
+        {
+          "index": 13,
+          "global_index": 34,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "おおっ、鋭いツッコミ！だからこそロック画面には自宅番地や口座・マイナンバー等の秘匿情報は絶対に書かず、「家族の連絡先・アレルギー・持病・服用薬」など命を守る最小限だけに絞るのがプロのコツです！2つ目は、マイナンバーカード・運転免許証・資格確認書・お薬手帳・火災保険証券・ペットのワクチン証明の控えを、多要素認証つきのiCloudやGoogleドライブ・OneDriveに保存してオフライン閲覧可能に（公衆Wi-Fiでの閲覧は避けること）。3つ目は、水没や電池切れに備え家族の番号や171の合言葉を書いた「紙の連絡カード」を財布に1枚入れるハイブリッド二重化です！",
+          "start_sec": 653.07,
+          "end_sec": 703.27,
+          "duration_sec": 50.2
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "緊急防災特集：北海道東方沖『後発地震注意情報』と今夜の積雪・停電に備える防災テック",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 703.69,
+      "speech_start_sec": 705.89,
+      "end_sec": 912.37,
+      "duration_sec": 208.68,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここからは4分拡大の緊急防災特集です。一昨日12月18日夜9時54分頃の北海道東方沖地震は、気象庁精査の暫定値マグニチュード7.4、速報7.2、モーメントマグニチュード7.1、深さ約52キロメートル。北海道別海町で最大震度5強、根室市や清里町などで震度5弱、都内も千代田区と中央区で震度1を観測しました。小平市に揺れはなく、大きな津波被害の心配もありませんでした。",
+          "start_sec": 705.89,
+          "end_sec": 746.1,
+          "duration_sec": 40.21
+        },
+        {
+          "index": 1,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日19日午前0時15分には通算3回目の「北海道・三陸沖後発地震注意情報」が発表されましたね。北海道から千葉の7道県182市町村が対象で、12月25日頃まで1週間、とくに発生後2日から3日の今日・明日が強い揺れに要注意とのことです。",
+          "start_sec": 746.42,
+          "end_sec": 768.902,
+          "duration_sec": 22.482
+        },
+        {
+          "index": 2,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市は対象182市町村ではないけれど、冬の地震への備えを見直す好機だね。星野さん、大地震直後に役立つ公式防災テックはありますか？",
+          "start_sec": 768.902,
+          "end_sec": 781.5,
+          "duration_sec": 12.598
+        },
+        {
+          "index": 3,
+          "global_index": 38,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "気象庁の「推計震度分布図」です！震度5弱以上を観測した時などに発生から約15分後を目途に公開され、2023年2月からは従来の1キロ四方よりずっと細かい250メートルメッシュで、推計震度4以上の範囲を色分け表示してくれるんです。遠方のご家族の揺れ具合を一次情報で把握するのにとても役立ちますよ！",
+          "start_sec": 781.78,
+          "end_sec": 809.209,
+          "duration_sec": 27.429
+        },
+        {
+          "index": 4,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "250メートル単位なんてすごい！あ、でもこういう注意情報が出ている1週間って、SNSで「何月何日に大地震が来る！」という予言や、怪しい義援金リンクも回りそうで不安ですよね……。",
+          "start_sec": 809.209,
+          "end_sec": 825.742,
+          "duration_sec": 16.533
+        },
+        {
+          "index": 5,
+          "global_index": 40,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ハッキリ言いますね！後発地震注意情報は日時を予知するものではなく、発生可能性が平常時より相対的に高まっている1週間に備えを再確認する合図です。日時指定の予言や不審な募金・偽防災アプリSMSに惑わされず、必ず気象庁や防災庁、自治体の一次情報で確認しましょう。",
+          "start_sec": 825.742,
+          "end_sec": 849.79,
+          "duration_sec": 24.048
+        },
+        {
+          "index": 6,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして今夜から明朝にかけて小平で警戒したいのが南岸低気圧の雪だ。国土交通省やNEXCO東日本などからは、中央道・圏央道・首都高速や一部国道での「予防的通行止め」の可能性も発表されているよ。",
+          "start_sec": 850.11,
+          "end_sec": 866.706,
+          "duration_sec": 16.596
+        },
+        {
+          "index": 7,
+          "global_index": 42,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ノーマルタイヤ運転は厳禁ですね！雪の重みや地震で夜に停電しちゃったら、寒さもスマホ電池も心配です……！",
+          "start_sec": 866.706,
+          "end_sec": 875.71,
+          "duration_sec": 9.004
+        },
+        {
+          "index": 8,
+          "global_index": 43,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "今日の日中のうちに3つだけ準備を！1つ目、スマホとモバイルバッテリー、ポータブル電源を今すぐ満充電。2つ目、重ね着の防寒具・毛布・カイロ・換気厳守のカセットコンロ確認。3つ目、電池が減ったら省電力モードと画面暗さ調整で気象庁や鉄道公式だけを見る運用に切り替えましょう！",
+          "start_sec": 875.99,
+          "end_sec": 899.727,
+          "duration_sec": 23.737
+        },
+        {
+          "index": 9,
+          "global_index": 44,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日の月曜朝は路面凍結も心配だから、テレワークや時差出勤の検討、滑りにくい靴、そしてポケットから手を出した「ペンギン歩き」を心がけようね！",
+          "start_sec": 899.727,
+          "end_sec": 911.95,
+          "duration_sec": 12.223
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "今日の防災ノート：3つの実践チェック",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 912.37,
+      "speech_start_sec": 914.57,
+      "end_sec": 981.055,
+      "duration_sec": 68.685,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 45,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "それでは今日の「防災ノート」を3行でまとめますよ！平蔵さん、お願いします！",
+          "start_sec": 914.57,
+          "end_sec": 921.116,
+          "duration_sec": 6.546
+        },
+        {
+          "index": 1,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "1つ目！警察庁「NPA」や宅配便・自治体・防災を装うSMS・メールのリンクは絶対タップしない。正規ストアやブックマークで確認し、多要素認証やパスキーを設定。不審ファイルを入れたら即「機内モード」にして#9110へ！",
+          "start_sec": 921.116,
+          "end_sec": 940.048,
+          "duration_sec": 18.932
+        },
+        {
+          "index": 2,
+          "global_index": 47,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "2つ目！iPhoneの「メディカルID」やAndroidの「緊急情報」に命を守る最小限だけを登録して「ロック中に表示」をオン＆テスト！さらに重要書類の暗号化クラウド控えと財布の紙カードで二重化しよう！",
+          "start_sec": 940.048,
+          "end_sec": 957.741,
+          "duration_sec": 17.693
+        },
+        {
+          "index": 3,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "3つ目！後発地震注意情報の1週間と今夜から明朝の多摩地域積雪・路面凍結に備え、スマホ満充電・防寒具・冬タイヤ・明朝の最新運行情報チェックを今日のうちに整えよう！",
+          "start_sec": 957.741,
+          "end_sec": 971.895,
+          "duration_sec": 14.154
+        },
+        {
+          "index": 4,
+          "global_index": 49,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "温かいお茶を飲みながら5分だけスマホを見直すだけでも、年末の安心感がぐんと高まりますよ！",
+          "start_sec": 972.175,
+          "end_sec": 980.675,
+          "duration_sec": 8.5
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 981.055,
+      "speech_start_sec": 983.255,
+      "end_sec": 1061.97,
+      "duration_sec": 80.915,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星野さん、今日も分かりやすい防災テックのお話ありがとうございました！私、帰ったらすぐメディカルIDと紙メモ作ります！",
+          "start_sec": 983.255,
+          "end_sec": 991.985,
+          "duration_sec": 8.73
+        },
+        {
+          "index": 1,
+          "global_index": 51,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ありがとうございました！みなさんも今夜の雪と寒さに気をつけて、安全な日曜日をお過ごしくださいね！",
+          "start_sec": 991.985,
+          "end_sec": 999.21,
+          "duration_sec": 7.225
+        },
+        {
+          "index": 2,
+          "global_index": 52,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "星野さん、ありがとうございました！さて小春ちゃん、明日の予告を届けようか。",
+          "start_sec": 999.51,
+          "end_sec": 1006.58,
+          "duration_sec": 7.07
+        },
+        {
+          "index": 3,
+          "global_index": 53,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月21日・月曜日の朝7時からは「平日10分レギュラー版」！テーマは「地震・建築・地盤」、ゲストは岩城剛さんです！",
+          "start_sec": 1006.58,
+          "end_sec": 1018.046,
+          "duration_sec": 11.466
+        },
+        {
+          "index": 4,
+          "global_index": 54,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "解説予定キーワードは「長周期地震動と高層住宅の揺れ」、そして「盛り土・切り土の宅地地盤チェック」だよ！一昨日の地震でも長周期地震動が観測されたばかりだから必聴だね。",
+          "start_sec": 1018.046,
+          "end_sec": 1033.715,
+          "duration_sec": 15.669
+        },
+        {
+          "index": 5,
+          "global_index": 55,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "みなさんも今日は温かい中国茶や豆花でぽかぽか温まりつつ、今夜の雪と明朝の足元にお気をつけくださいね！",
+          "start_sec": 1033.715,
+          "end_sec": 1043.27,
+          "duration_sec": 9.555
+        },
+        {
+          "index": 6,
+          "global_index": 56,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここまでのお相手は、小平の「平」、平蔵と、",
+          "start_sec": 1043.53,
+          "end_sec": 1047.21,
+          "duration_sec": 3.68
+        },
+        {
+          "index": 7,
+          "global_index": 57,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平の「小」、小春でした！明日朝7時にまたお会いしましょう！いってらっしゃーい！",
+          "start_sec": 1047.21,
+          "end_sec": 1054.22,
+          "duration_sec": 7.01
+        }
+      ]
+    }
+  ]
+}
