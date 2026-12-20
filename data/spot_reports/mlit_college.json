@@ -4,13 +4,14 @@
   "category": "company_factory",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-05",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "喜平町2-2-1で全国の河川・道路・GIS等の行政研修を担う小平本校と一般向けウェブフォーラムを確認",
+  "last_checked_at": "2026-12-20",
+  "last_check_note": "国土交通大学校公式サイトを再確認。小平本校（喜平町2-2-1）での令和8年度研修実施および第8回ウェブフォーラム見逃し配信中、一般公開予定に変更なし。",
   "operating_status": "limited",
   "operating_status_note": "国土交通省の専門研修機関のため通常は関係者以外の構内立入不可。オンライン公開講座（ウェブフォーラム）や季節の一般公開イベント等の情報公開は実施。",
   "official_urls": [
     "https://www.col.mlit.go.jp/",
-    "https://www.mlit.go.jp/"
+    "https://www.mlit.go.jp/",
+    "https://www.col.mlit.go.jp/info/webforum_8/wf_8_stream.html"
   ],
   "curated_highlights": [
     "小平市喜平町2-2-1（一橋学園駅徒歩約6分）に位置し、全国の国・自治体職員が都市・河川・道路・建築・測量・GIS等を学ぶ国土交通省の研修拠点",

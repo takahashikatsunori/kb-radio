@@ -4,8 +4,8 @@
   "category": "museum_garden",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-15",
-  "last_checked_at": "2026-12-15",
-  "last_check_note": "2027年1月『小平糧うどん』営業日（1/16・17、2月は休止）と12/16〜1/11年末年始展示・遊びのひろばを確認",
+  "last_checked_at": "2026-12-20",
+  "last_check_note": "小平ふるさと村公式サイトを再確認。年末年始休園（12/27〜1/5、1/6開園）のお知らせページ（z00187.html）および12/16〜1/11展示・遊びのひろば・1月糧うどん日程は前回取材内容と変更なし。",
   "operating_status": "open",
   "operating_status_note": "通常開園中（10:00〜16:00・入園無料／休園：月曜・第3火曜・祝翌日（土日除く）・年末年始12/27〜1/5）。2027年1月『小平糧うどん』は1/16(土)・17(日)営業。",
   "official_urls": [
@@ -13,7 +13,8 @@
     "http://kodaira-furusatomura.jp/detail/z00011.html",
     "http://www.kodaira-furusatomura.jp/detail/z00179.html",
     "http://kodaira-furusatomura.jp/detail/z00185.html",
-    "http://kodaira-furusatomura.jp/detail/z00186.html"
+    "http://kodaira-furusatomura.jp/detail/z00186.html",
+    "http://kodaira-furusatomura.jp/detail/z00187.html"
   ],
   "curated_highlights": [
     "開園10:00〜16:00・入場無料で江戸〜明治の復元古民家や旧小平小川郵便局舎を見学可能",

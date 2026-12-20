@@ -4,8 +4,8 @@
   "category": "pet_book_zakka",
   "patrol_tier": "low",
   "last_researched_at": "2026-11-30",
-  "last_checked_at": "2026-11-30",
-  "last_check_note": "学園東町1-16-2にて営業確認（西武鉄道公式で11:30〜18:30・日曜定休/水曜不定休、土曜・祝日は要事前確認）",
+  "last_checked_at": "2026-12-20",
+  "last_check_note": "西武鉄道・こだいら観光まちづくり協会情報を再確認。学園東町1-16-2で営業時間11:30〜18:30（西武鉄道は日曜定休・水曜不定休、観光協会資料では土日祝定休記載のため土曜・祝日・年末年始は電話042-346-3488で事前確認推奨）から変更なし。",
   "operating_status": "open",
   "operating_status_note": "西武鉄道公式案内等では営業時間11:30〜18:30、定休日：日曜日（水曜日は不定休）。※一部で土日祝定休との記載もあるため、土曜・祝日の来店前には電話（042-346-3488）等で確認推奨。",
   "official_urls": [
@@ -55,6 +55,31 @@
     "土曜日・祝日の実際の営業体制（西武鉄道公式「日曜定休・水曜不定休」と事前資料「土日祝定休」の差異を次回巡回で現地・一次情報再照合）",
     "年末年始の休業日程と冬の入荷雑貨トピック"
   ],
+  "location": {
+    "lat": 35.726128,
+    "lon": 139.479935,
+    "verified_address": "東京都小平市学園東町1-16-2",
+    "confidence": "high",
+    "verification_method": "GSI号レベル住所検索(学園東町1-16-2) + 西武鉄道公式住所照合",
+    "accuracy_note": "一橋学園駅北口・学園坂商店会沿いの学園東町1-16-2付近を示しています。",
+    "maps": {
+      "wide": {
+        "src": "assets/spots/zakka_kurumiya/map_wide.png",
+        "zoom": 14,
+        "width": 768,
+        "height": 512,
+        "scale_label": "広域"
+      },
+      "detail": {
+        "src": "assets/spots/zakka_kurumiya/map_detail.png",
+        "zoom": 17,
+        "width": 864,
+        "height": 576,
+        "scale_label": "詳細"
+      }
+    },
+    "verified_at": "2026-11-30"
+  },
   "entries": [
     {
       "researched_at": "2026-11-30",
@@ -88,30 +113,5 @@
         }
       ]
     }
-  ],
-  "location": {
-    "lat": 35.726128,
-    "lon": 139.479935,
-    "verified_address": "東京都小平市学園東町1-16-2",
-    "confidence": "high",
-    "verification_method": "GSI号レベル住所検索(学園東町1-16-2) + 西武鉄道公式住所照合",
-    "accuracy_note": "一橋学園駅北口・学園坂商店会沿いの学園東町1-16-2付近を示しています。",
-    "maps": {
-      "wide": {
-        "src": "assets/spots/zakka_kurumiya/map_wide.png",
-        "zoom": 14,
-        "width": 768,
-        "height": 512,
-        "scale_label": "広域"
-      },
-      "detail": {
-        "src": "assets/spots/zakka_kurumiya/map_detail.png",
-        "zoom": 17,
-        "width": 864,
-        "height": 576,
-        "scale_label": "詳細"
-      }
-    },
-    "verified_at": "2026-11-30"
-  }
+  ]
 }
