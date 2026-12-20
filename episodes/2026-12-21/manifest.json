@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第30回・2026-12-21（月曜日）朝7時号 ― 花小金井の駅前書店＆ブルーベリー発祥碑から学ぶ！長周期地震動の家具移動対策と宅地地盤チェック・応急危険度判定",
+    "episode_date": "2026-12-21",
+    "episode_number": 30,
+    "output_filename": "kodaira_radio_20261221.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 13,
+    "total_duration_sec": 657.61,
+    "total_duration_formatted": "10:58",
+    "line_count": 40,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 13,
+      "flex_calls": 13,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2492,
+      "flex_output_tokens": 15790,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2492,
+      "total_output_tokens": 15790,
+      "estimated_list_usd": 0.143356,
+      "estimated_list_jpy": 22.65
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "第30回！初雪翌朝の冷え込みと路面凍結・最新地震チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 88.59,
+      "duration_sec": 88.59,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！12月21日、月曜日、朝7時になりました。「毎朝7時！こだいら防災＆まちラジオ」第30回！お相手は小春と、",
+          "start_sec": 5.0,
+          "end_sec": 17.036,
+          "duration_sec": 12.036
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！記念すべき第30回の朝は、キリッと冷え込みましたね。今朝5時台の小平は気温1.1度、湿度88パーセントの曇り空です。",
+          "start_sec": 17.036,
+          "end_sec": 29.071,
+          "duration_sec": 12.035
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ぶるぶるっ！昨日は夕方5時半ごろに東京都心で初雪が観測されたんですよね？小平もぐっと真冬の空気になりました！",
+          "start_sec": 29.071,
+          "end_sec": 39.388,
+          "duration_sec": 10.317
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、平年より14日早い初雪でした。今日の小平は最高気温4.9度、最低気温0.6度、降水確率は100パーセントで冷たい霧雨が残る見込みです。多摩地域は雪や雨のあとの路面凍結や、朝の交通機関の運行情報にご注意ください。",
+          "start_sec": 39.388,
+          "end_sec": 60.02,
+          "duration_sec": 20.632
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "橋の上や日陰の歩道、気をつけなきゃですね！直近48時間で小平が揺れた地震や大きな地震はなかったですか？",
+          "start_sec": 60.34,
+          "end_sec": 70.221,
+          "duration_sec": 9.881
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、放送対象の大きな地震は0件でした。なお北海道・三陸沖後発地震注意情報は12月25日ごろまで継続中です。今日は岩城剛先生と「地震・建築・地盤」を深掘りします！まずは小平のまちネタへ！",
+          "start_sec": 70.221,
+          "end_sec": 88.24,
+          "duration_sec": 18.019
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "花小金井駅北口「リブロ」＆南口「ブルーベリー栽培発祥の地」標柱",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 88.59,
+      "speech_start_sec": 90.79,
+      "end_sec": 212.855,
+      "duration_sec": 124.265,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は西武新宿線・花小金井駅の北口と南口をぐるっと巡ります。北口の「リブロ 花小金井店」と、南口の「ブルーベリー栽培発祥の地」の標柱です。",
+          "start_sec": 90.79,
+          "end_sec": 103.193,
+          "duration_sec": 12.403
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、花小金井の駅前さんぽ！北口のいなげやさんの2階にあるリブロ花小金井店って、1階のスーパーと同じ夜11時まで開いているんでしたっけ？",
+          "start_sec": 103.193,
+          "end_sec": 115.417,
+          "duration_sec": 12.224
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春ちゃん、そこは要チェックだよ！花小金井1丁目の1階「いなげや花小金井駅前店」は朝9時半から夜11時、駐車場70台だけど、2階の「リブロ 花小金井店」は公式で朝9時半から夜9時半までの営業なんだ。",
+          "start_sec": 115.417,
+          "end_sec": 133.752,
+          "duration_sec": 18.335
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あっ、夜9時半までなんですね！教えてくれてよかったぁ。でも食品のお買い物のついでに、来年の手帳や防災の本、油性ペンも一緒に見られるのが便利ですね！",
+          "start_sec": 133.752,
+          "end_sec": 146.875,
+          "duration_sec": 13.123
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "本当に頼もしい駅前動線だよね。なお年末年始は短縮営業や休業になる場合もあるので、店頭や公式サイト、電話042-450-4600で事前確認すると安心だよ。",
+          "start_sec": 147.155,
+          "end_sec": 161.586,
+          "duration_sec": 14.431
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして南口に出ると、ロータリーに「ブルーベリー栽培発祥の地こだいら」の標柱が立っていますよね！横にはブルーベリーの木も植わっていて可愛いんです！",
+          "start_sec": 161.586,
+          "end_sec": 175.258,
+          "duration_sec": 13.672
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！1968年・昭和43年に、東京農工大学の故・岩垣駛夫教授の教えを受けた農家・島村速雄さんが花小金井南町で日本初の農産物栽培を始めた歴史を伝えているんだ。ムサビの学生さんがデザインした「ぶるべー」も描かれているよ。",
+          "start_sec": 175.258,
+          "end_sec": 195.955,
+          "duration_sec": 20.697
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬の今は葉を落としていますけど、春の白い花や夏の収穫が待ち遠しいですね！南口は標高65から70メートルほどの台地に中高層マンションも多いですし、岩城先生にお話を伺いましょう！",
+          "start_sec": 195.955,
+          "end_sec": 212.475,
+          "duration_sec": 16.52
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "岩城剛先生と学ぶ「長周期地震動」「盛り土・切り土」＆「応急危険度判定士」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 212.855,
+      "speech_start_sec": 215.355,
+      "end_sec": 472.7,
+      "duration_sec": 259.845,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは月曜テーマ「地震・建築・地盤」！耐震構造・地盤工学研究家の岩城剛先生をお迎えします。おはようございます！",
+          "start_sec": 215.355,
+          "end_sec": 226.022,
+          "duration_sec": 10.667
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おはようございます、岩城です！花小金井南町のマンションや台地の話題が出ましたね。今日は高層住宅の揺れと宅地地盤、さらに地震後の判定まで押さえましょう。",
+          "start_sec": 226.022,
+          "end_sec": 240.057,
+          "duration_sec": 14.035
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "先生、まず「長周期地震動」って、ゆ〜っくり揺れるならガタガタ激しい地震より安心ですよね？それに小平は超高層ビル街じゃないから、あまり関係ないですか？",
+          "start_sec": 240.057,
+          "end_sec": 253.905,
+          "duration_sec": 13.848
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "ははは、小春ちゃん、そこが大事なポイントなんだよ！長い定規の先端を指で弾くと大きくゆっくりしなるよね？長周期地震動は周期1.6秒から7.8秒といった長い揺れで遠くまで減衰しにくく、10階建て以上の中高層マンションでも上層階ほど大きく長く揺れ続けるんだ。",
+          "start_sec": 253.905,
+          "end_sec": 277.485,
+          "duration_sec": 23.58
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "震源から何百キロ離れていても、共振して何分も揺れることがあるんですよね。緊急地震速報のルールも変わったんでしたっけ？",
+          "start_sec": 277.805,
+          "end_sec": 286.912,
+          "duration_sec": 9.107
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "よく知ってるね平蔵くん！気象庁は2023年2月から「長周期地震動階級3以上」の予想でも緊急地震速報の警報を出すようになったんだ。階級3は立っているのが困難になりキャスター付き家具などが大きく動き、階級4では立てず、はわないと動けなくなり、固定していない家具の大半が大きく移動し倒れるものもあるんだよ。",
+          "start_sec": 286.912,
+          "end_sec": 310.466,
+          "duration_sec": 23.554
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "特に高層階で怖いのは「転倒」だけじゃなく「移動」です。キャスター付きワゴンや冷蔵庫、テーブルが床を数メートル滑って凶器になる。キャスターロックやストッパー、固定ベルトを併用し、エレベーターの閉じ込めにも備えましょう。",
+          "start_sec": 310.466,
+          "end_sec": 327.425,
+          "duration_sec": 16.959
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "家具が部屋の中を滑ってくるなんてゾッとします！キャスターのロック、今日すぐ確認します！続いて「盛り土・切り土の宅地地盤チェック」ですね！",
+          "start_sec": 327.765,
+          "end_sec": 340.769,
+          "duration_sec": 13.004
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平市は武蔵野台地でまっ平らなイメージなので、盛り土とか切り土のチェックはうちにはあんまり関係ないですよね？",
+          "start_sec": 340.769,
+          "end_sec": 351.095,
+          "duration_sec": 10.326
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "いやいや、平らに見えるまちこそ一度見ておこう！切り土は硬い元の地面を削った場所、盛り土は谷や斜面に土を盛った場所。硬いカステラにクリームをのせた境目のように、盛り土や境目は揺れや大雨でずれやすいんだ。",
+          "start_sec": 351.095,
+          "end_sec": 370.218,
+          "duration_sec": 19.123
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "東京都の「大規模盛土造成地マップ」で小平市は0箇所、また令和6年7月31日運用開始の「盛土規制法」では小平市全域が「宅地造成等工事規制区域」に指定されています。ただ、昔の用水跡や石神井川源流まわりの緩やかな谷、敷地内の小さな段差や擁壁は身近にあるんだよ。",
+          "start_sec": 370.218,
+          "end_sec": 394.505,
+          "duration_sec": 24.287
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "国土地理院の「重ねるハザードマップ」の「土地の特徴・成り立ち」や「地理院地図」の色別標高図・過去の空中写真でわが家の昔の地形を確かめ、擁壁のひび割れや水抜き穴の詰まりも見ておくと安心ですね。",
+          "start_sec": 394.825,
+          "end_sec": 412.997,
+          "duration_sec": 18.172
+        },
+        {
+          "index": 12,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昔の地図を見るの、自由研究みたいで面白そう！最後にもう一つ、「応急危険度判定士」の赤いステッカーって「全壊で罹災証明書が出ますよ」という意味でしたっけ？",
+          "start_sec": 412.997,
+          "end_sec": 427.535,
+          "duration_sec": 14.538
+        },
+        {
+          "index": 13,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "それも一番多い誤解なんだ！赤「危険」、黄「要注意」、緑「調査済」の3色ステッカーは、建築士などの登録ボランティア「応急危険度判定士」が無料で外観調査し、余震の二次災害から命を守るため「今入って安全か」を示すもの。生活再建の「罹災証明書」の調査とは別物で、赤でも全壊とは限らないし、勝手に剥がさないでね。",
+          "start_sec": 427.815,
+          "end_sec": 458.362,
+          "duration_sec": 30.547
+        },
+        {
+          "index": 14,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "無料調査なので便乗の有料点検に気をつけ、登録証や腕章を確認するのも大切ですね！岩城先生、今日も目からウロコの解説をありがとうございました！",
+          "start_sec": 458.362,
+          "end_sec": 472.32,
+          "duration_sec": 13.958
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年内最終平日週の窓口案内＆今夜のわが家チェック",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 472.7,
+      "speech_start_sec": 474.9,
+      "end_sec": 553.14,
+      "duration_sec": 80.44,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "家具の「移動」対策から昔の地図チェック、3色ステッカーの意味までスッキリ整理できました！おうちのキャスター付きワゴン、今すぐロックします！",
+          "start_sec": 474.9,
+          "end_sec": 487.56,
+          "duration_sec": 12.66
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さすが小春ちゃん！そして今日12月21日は年内最後の平日週のスタート。昨日発行の「市報こだいら」12月20日号でも案内されている通り、小平市役所や出張所の窓口は12月29日火曜から1月3日日曜まで休業です。",
+          "start_sec": 487.56,
+          "end_sec": 506.458,
+          "duration_sec": 18.898
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年内は12月28日月曜まで、年始は1月4日月曜からですね！12月25日金曜が納期限の固定資産税・都市計画税第3期など、手続きや証明書も早めに確認しておかなきゃ！",
+          "start_sec": 506.458,
+          "end_sec": 521.135,
+          "duration_sec": 14.677
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "うん、証明書コンビニ交付サービスのメンテナンスや年末年始の休止情報も小平市公式ホームページで事前に見ておくと安心だよ。今夜はスマホで「重ねるハザードマップ」を開いて、自宅の地形も親子でチェックしてみよう！",
+          "start_sec": 521.135,
+          "end_sec": 539.85,
+          "duration_sec": 18.715
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まずは今朝の路面凍結に気をつけて、ペンギン歩きで一歩ずつ慎重に！みなさんも温かい装いで安全に出かけてくださいね！",
+          "start_sec": 540.15,
+          "end_sec": 552.8,
+          "duration_sec": 12.65
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月22日（火・冬至）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 553.14,
+      "speech_start_sec": 555.34,
+      "end_sec": 657.11,
+      "duration_sec": 103.97,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①長周期地震動は階級3以上で緊急地震速報。中高層住宅は家具の転倒に加え「移動」も防ぐ。②小平は大規模盛土造成地0箇所でも、地理院地図や重ねるハザードマップで微地形と擁壁を点検。③応急危険度判定の赤・黄・緑は命を守る無料応急調査で、罹災証明とは別物です。",
+          "start_sec": 555.34,
+          "end_sec": 584.623,
+          "duration_sec": 29.283
+        },
+        {
+          "index": 1,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "第30回もぎっしり学びが詰まっていましたね！平蔵さん、明日12月22日・火曜日の予告をお願いします！",
+          "start_sec": 584.623,
+          "end_sec": 595.31,
+          "duration_sec": 10.687
+        },
+        {
+          "index": 2,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日12月22日、火曜日も朝7時からの平日10分レギュラー版。テーマは「気象・水害・都市河川」、ゲストは雨宮栞さんです！解説予定キーワードは「冬型の気圧配置・放射冷却と路面・水道管凍結の気象サイン」。明日は冬至で朝は氷点下の冷え込み予報なので、まさに必聴ですよ。",
+          "start_sec": 595.31,
+          "end_sec": 623.31,
+          "duration_sec": 28.0
+        },
+        {
+          "index": 3,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日が冬至で、しかも氷点下の快晴予報なんですね！雨宮栞さんに凍結のサインをしっかり教えてもらわなきゃ！",
+          "start_sec": 623.61,
+          "end_sec": 633.81,
+          "duration_sec": 10.2
+        },
+        {
+          "index": 4,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の参考リンクは番組公式サイトに掲載しています。冷たい空気と足元に気をつけて、また明日朝7時にお会いしましょう！",
+          "start_sec": 633.81,
+          "end_sec": 645.21,
+          "duration_sec": 11.4
+        },
+        {
+          "index": 5,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "いってらっしゃーい！あたたかい一週間を！",
+          "start_sec": 645.21,
+          "end_sec": 649.21,
+          "duration_sec": 4.0
+        }
+      ]
+    }
+  ]
+}
