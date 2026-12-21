@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第31回・2026-12-22（火曜日）朝7時号 ― 冬至の朝！彫刻の小径＆花小金井カフェ案内と、放射冷却・路面凍結・水道管＆ヒートアイランド解説",
+    "episode_date": "2026-12-22",
+    "episode_number": 31,
+    "output_filename": "kodaira_radio_20261222.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 17,
+    "total_duration_sec": 670.21,
+    "total_duration_formatted": "11:10",
+    "line_count": 38,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 17,
+      "flex_calls": 17,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2488,
+      "flex_output_tokens": 16076,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2488,
+      "total_output_tokens": 16076,
+      "estimated_list_usd": 0.145928,
+      "estimated_list_jpy": 23.06
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "冬至の快晴＆氷点下の朝！小平の天気と路面凍結チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 90.42,
+      "duration_sec": 90.42,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！12月22日、火曜日、朝7時になりました。「毎朝7時！こだいら防災＆まちラジオ」第31回！お相手は小春と、",
+          "start_sec": 5.0,
+          "end_sec": 18.678,
+          "duration_sec": 13.678
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！今日は二十四節気の「冬至」。国立天文台の暦では今朝5時50分に冬至を迎え、1年で一番昼が短い日ですね。",
+          "start_sec": 18.678,
+          "end_sec": 30.837,
+          "duration_sec": 12.159
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "真っ青な快晴なのに、息が真っ白でぶるっと震えちゃいました！今朝の小平は何度ですか？",
+          "start_sec": 30.837,
+          "end_sec": 39.738,
+          "duration_sec": 8.901
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "朝5時台の小平は快晴、なんとマイナス0.4度、湿度91パーセント、穏やかな風！一昨日・昨日の南岸低気圧による雪や雨が抜けて放射冷却で冷え込みました。日中は快晴で最高10.1度の予想です。",
+          "start_sec": 39.738,
+          "end_sec": 59.93,
+          "duration_sec": 20.192
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "マイナス0.4度！昨日濡れた道が凍ってそうですね。新たな地震は出ていませんか？",
+          "start_sec": 60.23,
+          "end_sec": 68.481,
+          "duration_sec": 8.251
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直近48時間で小平の揺れや全国震度4以上の新たな地震はありませんが、北海道・三陸沖後発地震注意情報は25日頃まで継続中です。今日は雨宮栞さんと「気象・水害・都市河川」を学びます。まずは小平のまちネタから！",
+          "start_sec": 68.481,
+          "end_sec": 90.06,
+          "duration_sec": 21.579
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "冬至アートさんぽ「彫刻の小径」＆花小金井・小平駅前のホッと一息カフェ",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 90.42,
+      "speech_start_sec": 92.62,
+      "end_sec": 250.645,
+      "duration_sec": 160.225,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "スッキリ晴れた冬至の日中、凍結が解けた時間帯におすすめしたいのが、狭山・境緑道の小平駅と花小金井駅のあいだに続く「齋藤素巖・彫刻の小径」です！",
+          "start_sec": 92.62,
+          "end_sec": 107.53,
+          "duration_sec": 14.91
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "緑道沿いにブロンズ像が並ぶ散歩道ですよね！冬の木漏れ日に映えて素敵だなあ。何作品あるんですか？",
+          "start_sec": 107.53,
+          "end_sec": 117.4,
+          "duration_sec": 9.87
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "16基・17作品が常時無料公開！昭和18年から亡くなるまで31年間を学園東町で過ごした彫刻家・齋藤素巖さんの遺族寄贈原型から鋳造され、人物像やカバ・イノシシ・仔牛・カッパなど多彩な像を、市民ボランティアと武蔵野美術大学の学生が年2回洗浄とワックスがけで守っています。",
+          "start_sec": 117.4,
+          "end_sec": 145.33,
+          "duration_sec": 27.93
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "みんなの愛情でツヤツヤなんですね！歩いたら花小金井6丁目のグリーンロード沿いにある「Cafe おいしい時間」で、12月限定の国産和栗のマロンケーキを食べたいなあ！",
+          "start_sec": 145.63,
+          "end_sec": 160.71,
+          "duration_sec": 15.08
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、そこは要チェック！花小金井駅南口徒歩約7分の「Cafe おいしい時間」は、ハンドドリップ珈琲やドライフラワー、愛犬同伴OKのテラス席が人気ですが、通常営業は木〜日曜の10時から16時で月・火・水は定休なんです。",
+          "start_sec": 160.71,
+          "end_sec": 181.748,
+          "duration_sec": 21.038
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さらに12月14日付の公式発表で、年内カフェ営業は一昨日20日で終了し、21日から31日は少し長めの年末年始休業入り。昨日21日から明日23日までは定休日に合わせて木の実や水引で作る「小さな和飾りワークショップ」開催中なので、カフェ利用は年明けの再開日を公式サイトやInstagramで確認しましょう。",
+          "start_sec": 181.748,
+          "end_sec": 209.86,
+          "duration_sec": 28.112
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "危なかったー！今日みたいに開いているお店で温まりたい時はどこがおすすめですか？",
+          "start_sec": 210.16,
+          "end_sec": 217.155,
+          "duration_sec": 6.995
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平駅南口すぐ、美園町1-6-1のグリーンプラザビル2階「永田珈琲店」がおすすめ！通常10時から20時の年中無休で、厚釜直火式自家焙煎の珈琲と別館「スペースこもれび」が親しまれています。美園町1-33-1は姉妹店「ぽえむ店」なので場所も確認を。ビル2階では階段や非常口の位置も意識しておくと安心ですよ。年末年始の営業は042-345-9733へ。",
+          "start_sec": 217.405,
+          "end_sec": 250.265,
+          "duration_sec": 32.86
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "雨宮栞さんと学ぶ「冬型の気圧配置・放射冷却・凍結サイン」＆「ヒートアイランド現象と短時間強雨」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 250.645,
+      "speech_start_sec": 253.145,
+      "end_sec": 492.78,
+      "duration_sec": 242.135,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは火曜テーマ「気象・水害・都市河川」！気象防災アドバイザーの雨宮栞さんです。栞さん、おはようございます！",
+          "start_sec": 253.145,
+          "end_sec": 263.33,
+          "duration_sec": 10.185
+        },
+        {
+          "index": 1,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "おはようございます！雨宮栞です。冬至の朝、教科書のような冷え込みですね！今日は冬の天気図と「放射冷却」、路面や水道管の凍結サイン、そして「ヒートアイランド現象と短時間強雨」を解説しましょう。",
+          "start_sec": 263.33,
+          "end_sec": 280.608,
+          "duration_sec": 17.278
+        },
+        {
+          "index": 2,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "栞さん、今朝みたいに雲ひとつない快晴って、曇りの朝よりお日様が出て暖かくなりそうなのに、どうしてこんなに寒いんですか？",
+          "start_sec": 280.608,
+          "end_sec": 291.338,
+          "duration_sec": 10.73
+        },
+        {
+          "index": 3,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "いい疑問ですね！夜から朝は逆で、雲は地面の熱を閉じ込める「お布団」の役目をするんです。雲のない快晴で風が弱いと、地面の熱が赤外線として宇宙へ逃げ続けます。これが「放射冷却」です。",
+          "start_sec": 291.338,
+          "end_sec": 307.525,
+          "duration_sec": 16.187
+        },
+        {
+          "index": 4,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "冬の天気図でよく聞く「西高東低・冬型の気圧配置」とはどうつながりますか？",
+          "start_sec": 307.825,
+          "end_sec": 314.868,
+          "duration_sec": 7.043
+        },
+        {
+          "index": 5,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "西にシベリア高気圧、東に低気圧が並ぶ「西高東低」では日本海側に大雪、関東など太平洋側に乾いた冷たい北西風が吹きます。そして低気圧が抜け高気圧に覆われ風が弱まった今朝のようなタイミングこそ、放射冷却がフル稼働するサインなんです。",
+          "start_sec": 314.868,
+          "end_sec": 336.975,
+          "duration_sec": 22.107
+        },
+        {
+          "index": 6,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "なるほど！じゃあ路面凍結も、予報の気温が0度以下になった時だけ気をつければ大丈夫ですか？",
+          "start_sec": 337.295,
+          "end_sec": 345.306,
+          "duration_sec": 8.011
+        },
+        {
+          "index": 7,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "そこが落とし穴！予報気温は地上1.5メートルで測りますが、むき出しの路面は放射冷却でそれより3度から5度ほど下がります。外気温が「プラス3度から5度以下」でも凍りうるんです。前日の雪や雨の後に黒く濡れて見えるだけの「ブラックアイスバーン」は、橋の上や交差点、北側日陰で特に危険ですよ。",
+          "start_sec": 345.306,
+          "end_sec": 371.16,
+          "duration_sec": 25.854
+        },
+        {
+          "index": 8,
+          "global_index": 22,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "プラス3度から5度で路面凍結サインですね！屋外の水道管はどうでしょう？",
+          "start_sec": 371.48,
+          "end_sec": 377.47,
+          "duration_sec": 5.99
+        },
+        {
+          "index": 9,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "東京都水道局の目安は最低気温「マイナス4度以下」ですが、北側日陰や風の当たる露出管はそれ以上でも要注意。保温材や毛布を巻いてヒモで縛り、防水にビニールテープを重ね巻きしておくと安心です。凍った時は蛇口を閉めて自然解凍を待つか、タオル越しに40度程度のぬるま湯をゆっくりかけてください。熱湯は破裂するので絶対NG！破裂時は止水バルブを閉め、三多摩管工事工業協同組合や東京都水道局お客さまセンターへ相談しましょう。",
+          "start_sec": 377.72,
+          "end_sec": 416.01,
+          "duration_sec": 38.29
+        },
+        {
+          "index": 10,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "熱湯厳禁ですね！あと栞さん、同じ東京でも都心より小平のほうが朝ぐっと冷える気がします。地球温暖化でどこも同じように暖かくなるんじゃないんですか？",
+          "start_sec": 416.33,
+          "end_sec": 429.964,
+          "duration_sec": 13.634
+        },
+        {
+          "index": 11,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "鋭い体感です！地球温暖化とは別に、都市部が郊外より高温になる「ヒートアイランド現象」があるからなんです。アスファルトの蓄熱、エアコンや車の人工排熱、高層ビルによる風通しの悪化が原因で、東京は100年あたり約3度と急上昇し、特に夜から明け方の最低気温に都心と郊外の差が出ます。",
+          "start_sec": 429.964,
+          "end_sec": 455.906,
+          "duration_sec": 25.942
+        },
+        {
+          "index": 12,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "緑が残る小平は冬に放射冷却で冷えやすい一方、夏はそのヒートアイランド現象が上昇気流を生み、東京湾の海風も都心で温められて多摩へ流れ込むことで、積乱雲が急発達する「短時間強雨」、ゲリラ豪雨の一因にもなるんです。冬は凍結、夏は短時間強雨、都市気候のクセを知って備えましょう！",
+          "start_sec": 455.906,
+          "end_sec": 481.47,
+          "duration_sec": 25.564
+        },
+        {
+          "index": 13,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬の冷え込みと夏のゲリラ豪雨がヒートアイランド現象で一気につながりました！栞さん、ありがとうございました！",
+          "start_sec": 481.81,
+          "end_sec": 492.4,
+          "duration_sec": 10.59
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "今朝の凍結対策＆市報こだいら12月20日号・年末の暮らしチェック",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 492.78,
+      "speech_start_sec": 494.98,
+      "end_sec": 575.64,
+      "duration_sec": 82.86,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝の小平は氷点下なので、小さな歩幅で靴裏全体をつける歩き方を心がけ、自転車や車の急ブレーキも避けましょう。日中は10度前後まで上がる寒暖差にも重ね着で対応してくださいね。",
+          "start_sec": 494.98,
+          "end_sec": 510.959,
+          "duration_sec": 15.979
+        },
+        {
+          "index": 1,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "橋の上や北側日陰、気をつけて歩きます！年末に向けた小平市のお知らせも教えてください！",
+          "start_sec": 510.959,
+          "end_sec": 518.763,
+          "duration_sec": 7.804
+        },
+        {
+          "index": 2,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「市報こだいら」12月20日号から3点！まず乾燥期こそ徹底したい「野外焼却・野焼き」の原則禁止。法律と都条例で禁止なので、落ち葉やごみは必ず分別収集へ。問合せは環境政策課、042-346-9536です。",
+          "start_sec": 518.763,
+          "end_sec": 537.53,
+          "duration_sec": 18.767
+        },
+        {
+          "index": 3,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "次に市役所・出張所窓口は12月29日火曜から1月3日日曜まで休業、年内最終は28日月曜、年始1月4日月曜開始。証明書コンビニ交付も年末年始や保守で臨時休止があるので公式HPで事前確認を。また2027年からの公共施設マネジメント推進計画等素案のパブリックコメントも案内中、担当は公共施設マネジメント課042-346-9557です。",
+          "start_sec": 537.81,
+          "end_sec": 575.3,
+          "duration_sec": 37.49
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月23日（水）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 575.64,
+      "speech_start_sec": 577.84,
+      "end_sec": 669.71,
+      "duration_sec": 94.07,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①快晴・弱風の夜から朝は放射冷却で急冷する。②路面凍結は外気温プラス3〜5度以下でブラックアイスバーン警戒、水道管はマイナス4度以下を目安に保温し凍結時は熱湯厳禁でぬるま湯解凍。③ヒートアイランド現象は冬の冷え込み差にも夏の短時間強雨にも関わる、の3点です！",
+          "start_sec": 577.84,
+          "end_sec": 606.319,
+          "duration_sec": 28.479
+        },
+        {
+          "index": 1,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬至の朝にぴったりの学びでした！平蔵さん、明日12月23日・水曜日の予告をお願いします！",
+          "start_sec": 606.319,
+          "end_sec": 615.27,
+          "duration_sec": 8.951
+        },
+        {
+          "index": 2,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日12月23日・水曜日は朝7時からの平日10分レギュラー版！テーマは「火災・電気・特殊消防機材」、ゲストは頼れる消防のプロ・火ノ原鉄平さんです！",
+          "start_sec": 615.27,
+          "end_sec": 630.12,
+          "duration_sec": 14.85
+        },
+        {
+          "index": 3,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おおっ、火ノ原さん！明日は「防炎品・カーテンや寝具の効果」や「火災の煙と一酸化炭素の危険性・低い姿勢での避難」を学べるんですよね！乾燥する冬こそ必聴ですね！",
+          "start_sec": 630.38,
+          "end_sec": 645.328,
+          "duration_sec": 14.948
+        },
+        {
+          "index": 4,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今夜はゆず湯や温かいカボチャで冬至をゆっくり楽しんでくださいね。参考リンクは番組公式サイトへ。それではまた明日朝7時に！",
+          "start_sec": 645.328,
+          "end_sec": 656.827,
+          "duration_sec": 11.499
+        },
+        {
+          "index": 5,
+          "global_index": 37,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "足元に気をつけて、あったかくしていってらっしゃーい！",
+          "start_sec": 656.827,
+          "end_sec": 661.81,
+          "duration_sec": 4.983
+        }
+      ]
+    }
+  ]
+}
