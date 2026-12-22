@@ -4,8 +4,8 @@
   "category": "gourmet_cafe",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-08",
-  "last_checked_at": "2026-12-08",
-  "last_check_note": "小平駅南口グリーンプラザビル2Fで営業中（10:00〜20:00・年中無休）｜厚釜直火式自家焙煎の名店",
+  "last_checked_at": "2026-12-22",
+  "last_check_note": "小平駅南口グリーンプラザ商店会公式（greenplaza.org/nagatacoffee.html）を再確認。小平市美園町1-6-1 グリーンプラザビル2F、営業時間10:00〜20:00・年中無休に変更なし（三が日等の短縮営業有無は店頭・電話確認推奨）。本日、公式外観・店内写真に基づく手描き水彩イラスト2枚（hero／feature_interior_counter）を新規登録。",
   "operating_status": "open",
   "operating_status_note": "営業中（10:00〜20:00／年中無休）。本店格の「永田珈琲（スペースこもれび併設）」所在地は小平市美園町1-6-1 小平駅南口グリーンプラザビル2F。姉妹店「ぽえむ店」が近隣の美園町1-33-1 2Fにある。",
   "official_urls": [
@@ -33,6 +33,26 @@
     ],
     "editor_note": "今回は美園町1-6-1のグリーンプラザビル2F（永田珈琲・スペースこもれび）と、美園町1-33-1の姉妹店（ぽえむ）の位置関係もきちんと整理できました。寒い日の駅前散歩のゴールに、直火焙煎の一杯をぜひ。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "永田珈琲店（小平駅南口本店）の入り口風景",
+      "caption": "グリーンプラザビル2階で長年愛される自家焙煎喫茶の入り口。赤い枠の扉と藍色のテーブルクロス、木樽のメニュー、窓越しに並ぶカップ棚が温かく迎えてくれます。",
+      "src": "assets/spots/nagata_coffee/hero.jpg",
+      "based_on": "小平駅南口グリーンプラザ商店会公式「永田珈琲」外観写真 (http://www.greenplaza.org/nagatacoffee2020a.jpg)",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "feature_interior_counter",
+      "kind": "feature",
+      "title": "名陶カップが並ぶ純喫茶のカウンター席",
+      "caption": "太い木製天井梁と温かな照明の下、壁一面の棚にコーヒーカップや焼き物がずらりと並ぶ落ち着いた店内。一人でも語らいでもゆったり過ごせる駅前2階の隠れ家です。",
+      "src": "assets/spots/nagata_coffee/feature_interior_counter.jpg",
+      "based_on": "小平駅南口グリーンプラザ商店会公式「永田珈琲」店内写真 (http://www.greenplaza.org/nagatacoffee2020b.jpg)",
+      "added_at": "2026-12-22"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_station_sc",

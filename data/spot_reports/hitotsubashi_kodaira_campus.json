@@ -4,13 +4,15 @@
   "category": "university_school",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-02",
-  "last_checked_at": "2026-12-02",
-  "last_check_note": "国立4大学合同『国際学生宿舎一橋寮』や運動施設の運用状況と一般行事（KODAIRA祭は国立開催）を公式確認",
+  "last_checked_at": "2026-12-22",
+  "last_check_note": "一橋大学公式（小平国際キャンパス・学生寮案内）およびISDAK公式を再確認。学園西町1-29-1の4大学合同国際学生宿舎（一橋寮）・運動施設としての運用状況に変更なし（年末冬季休業入り時期）。",
   "operating_status": "limited",
   "operating_status_note": "研究・宿舎・スポーツ拠点として運用中（一橋大学ほか国立4大学合同の国際学生宿舎・運動施設中心のため、一般向け常時開放やKODAIRA祭等の会場は国立キャンパス側）。",
   "official_urls": [
     "https://www.hit-u.ac.jp/guide/campus/kodaira.html",
-    "https://www.hit-u.ac.jp/"
+    "https://www.hit-u.ac.jp/",
+    "https://www.hit-u.ac.jp/shien/campuslife/apartment.html",
+    "https://isdak.info/"
   ],
   "curated_highlights": [
     "「一橋学園」の地名・駅名の由来にもなった名門大学のルーツ（1933年予科設置以来の歴史ある学園西町1-29-1のキャンパス）",
