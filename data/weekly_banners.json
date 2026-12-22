@@ -160,6 +160,61 @@
         }
       ],
       "updated_at": "2026-12-13T18:27:46+09:00"
+    },
+    {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "rel_path": "assets/weekly/2026-12-21.jpg",
+      "width": 1344,
+      "height": 756,
+      "spot_name": "遠渓山 平安院（山門・石畳参道と本堂）",
+      "season_label": "初冬〜師走・クリスマス＆大晦日",
+      "caption": "2026-12-21週｜遠渓山 平安院（冬晴れの山門から望む本堂と、年末に心を整える静かな石畳参道）",
+      "alt": "小春・平蔵と白川優子・岩城剛が冬晴れの朝に小平市仲町の遠渓山平安院の山門と石畳参道を訪れる番組バナーイラスト",
+      "selected_pattern": "B",
+      "selection_mode": "auto",
+      "candidates": [
+        {
+          "pattern": "A",
+          "spot_name": "西武新宿線・拝島線 小平駅 南口広場",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-21週｜小平駅 南口広場（師走の夕暮れに灯りがともる帰省・お出かけの玄関口）",
+          "alt": "小春・平蔵と星野創・出雲健太が12月下旬の夕暮れの小平駅南口広場に集まる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\gen_pattern_A.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\a_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\a_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.9（クリーム色パネルの時計塔・緑庇・左右の屋根付き階段オーバーパス・白駅舎・ダイヤ柄抜け壁・赤郵便ポスト・バスシェルター・緑アーチ屋根タクシー乗り場・白いタクシー・右奥ビルまで実写Wide/Detailに1:1一致）②実寸スケール9.6（時計塔約11m・ポスト約1.3mに対し中景2名と前景2名が自然な比率だが立ち位置がややロータリー舗装寄り）③キャスト同一性9.8（小春160cm・平蔵175cmが前景主役、星野・出雲が中景脇役、重複・ヘッドホン・指破綻なし）④季節・開館整合9.9（終日利用可、12月下旬16時頃のゴールデンアワー・冬木立・ほのかなイルミ灯りと冬服完備）⑤文字崩れゼロ10.0（駅名帯・右青看板・掲示板・時計盤をすべて無地/簡略化し崩れ文字ゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-21/pattern_A.jpg"
+        },
+        {
+          "pattern": "B",
+          "spot_name": "遠渓山 平安院（山門・石畳参道と本堂）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-21週｜遠渓山 平安院（冬晴れの山門から望む本堂と、年末に心を整える静かな石畳参道）",
+          "alt": "小春・平蔵と白川優子・岩城剛が冬晴れの朝に小平市仲町の遠渓山平安院の山門と石畳参道を訪れる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\gen_pattern_B.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\b_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\b_detail.jpg",
+          "qc_score": 9.9,
+          "qc_notes": "①建築再現度9.95（いぶし瓦葺き山門・木組み斗栱・横白線入り淡黄土漆喰塀と瓦笠木・左木製くぐり戸・庭石・御影石石畳参道に加え、開いた山門の奥にb_detail実写の白壁格子戸の本堂まで忠実再現）②実寸スケール9.9（塀高約2.2m・山門軒約3.0m・棟約5.0mに対し、前景の小春160cm・平蔵175cmと門内中景の白川・岩城全員が塀笠木より自然に低く収まる極めて正確な実寸遠近比）③キャスト同一性9.9（小春・平蔵が前景主役、白川優子・岩城剛が中景脇役、重複・ヘッドホン・指破綻なし）④季節・開館整合9.9（常時参拝可、12/24回『こころのケア』連動、冬木立の枝と石畳の落ち葉・常緑生け垣・澄んだ冬朝の斜光・防寒冬服が完璧に調和）⑤文字崩れゼロ10.0（右案内板・左防犯シール・奥の本堂扁額を完全撤去／無地化し文字要素ゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-21/pattern_B.jpg"
+        },
+        {
+          "pattern": "C",
+          "spot_name": "小平市役所（ガラス吹き抜け庁舎とケヤキ広場）",
+          "season_label": "初冬〜師走・クリスマス＆大晦日",
+          "caption": "2026-12-21週｜小平市役所（澄んだ冬空にそびえる本庁舎と年末開庁最終週のケヤキ並木）",
+          "alt": "小春・平蔵と結城美咲・雨宮栞・火ノ原鉄平が冬晴れの小平市役所前のケヤキ広場を訪れる番組バナーイラスト",
+          "source_path": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\gen_pattern_C.jpg",
+          "wide_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\c_wide.jpg",
+          "detail_ref": "C:\\Users\\katsunori\\Documents\\GitHub\\kb-radio\\.cache\\weekly_banners\\2026-12-21\\refs\\c_detail.jpg",
+          "qc_score": 9.8,
+          "qc_notes": "①建築再現度9.9（アーチ状くり抜きベージュタイル庁舎・上部縦スリット窓・格子状ガラス吹き抜け・斜めガラス庇・ダークグレー玄関キャノピー・左の白小屋・c_detailのブロンズ抽象彫刻まで実写に精密一致）②実寸スケール9.7（6階建庁舎約30m級・玄関キャノピー約4.5m・彫刻約2mに対し中景3名と前景2名がリアルなスケール比）③キャスト同一性9.7（小春・平蔵が前景主役、結城・雨宮・火ノ原の3名が中景脇役、重複・ヘッドホンなし、小春左手首が平蔵側へわずかに重なる軽微点のみ）④季節・開館整合9.8（12/28まで開庁週の冬晴れ昼・落葉ケヤキ並木と常緑植え込み・防寒冬服が調和）⑤文字崩れゼロ10.0（玄関キャノピーの市役所文字・バリケード・標識を完全撤去／無地化し崩れ文字ゼロ）",
+          "cached_path": ".cache/weekly_banners/2026-12-21/pattern_C.jpg"
+        }
+      ],
+      "updated_at": "2026-12-23T08:42:31+09:00"
     }
   ]
 }
