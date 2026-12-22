@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第32回・2026-12-23（水曜日）朝7時号 ― あじさい公園の冬さんぽ＆イブ前日ディナー案内！火ノ原鉄平と学ぶ防炎品・着衣着火＆煙と一酸化炭素の低い姿勢避難",
+    "episode_date": "2026-12-23",
+    "episode_number": 32,
+    "output_filename": "kodaira_radio_20261223.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 16,
+    "total_duration_sec": 628.7,
+    "total_duration_formatted": "10:29",
+    "line_count": 37,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 16,
+      "flex_calls": 16,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 2498,
+      "flex_output_tokens": 15044,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 2498,
+      "total_output_tokens": 15044,
+      "estimated_list_usd": 0.136645,
+      "estimated_list_jpy": 21.59
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "イブ前日の快晴の朝！小平の天気と熱血・火ノ原さん登場",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 81.91,
+      "duration_sec": 81.91,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月23日、水曜朝7時！「毎朝7時！こだいら防災＆まちラジオ」第32回、小春と、",
+          "start_sec": 5.0,
+          "end_sec": 17.94,
+          "duration_sec": 12.94
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！イブ前日の今朝5時台、小平市は快晴1.8度・湿度82パーセント。日中は最高11.9度・最低1.5度・降水確率15パーセントですが、明日24日のイブは雨98パーセント・最高15.1度予報ですよ。",
+          "start_sec": 17.94,
+          "end_sec": 39.366,
+          "duration_sec": 21.426
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日のイブは雨傘が必須ですね！直近48時間の対象地震は0件です。そして水曜テーマは「火災・電気・特殊消防機材」！元消防司令の火ノ原鉄平さんです！",
+          "start_sec": 39.366,
+          "end_sec": 54.64,
+          "duration_sec": 15.274
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "小平のみんな、おはよう！火ノ原鉄平だ！イブ前日のウキウキ気分を火事で壊させないよう、今日もビシッと「防炎品」と「煙からの避難」を叩き込むぞ！",
+          "start_sec": 54.9,
+          "end_sec": 68.822,
+          "duration_sec": 13.922
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "前半は美園町の「あじさい公園」冬さんぽと小川町2丁目のイブ前日ディナー案内、後半は火ノ原さんの熱血解説をお届けします。スタート！",
+          "start_sec": 68.822,
+          "end_sec": 81.55,
+          "duration_sec": 12.728
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "美園町「あじさい公園」冬さんぽ＆小川町2丁目イブ前日ディナー案内",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 81.91,
+      "speech_start_sec": 84.11,
+      "end_sec": 240.13,
+      "duration_sec": 158.22,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まずは美園町1-25-23の「あじさい公園」！小平駅南口から徒歩約5分、入場無料の癒やしスポットです。冬に歩くのも気持ちいいですよね！",
+          "start_sec": 84.11,
+          "end_sec": 97.235,
+          "duration_sec": 13.125
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "昭和48年開園・約2,800平方メートルで、小川用水や池、彫刻作品も点在します。実は一度、木が茂りすぎて日陰になりアジサイが全滅危機に陥ったんですが、平成8年12月から9年3月の「萌芽更新」で木を根元から伐って若返らせ、約30種・1,500株が見事に蘇ったんですよ。",
+          "start_sec": 97.235,
+          "end_sec": 123.289,
+          "duration_sec": 26.054
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "日差しを取り戻す「萌芽更新」、まさに武蔵野の知恵ですね！よーし、園内を歩いたら、お隣の「Cafe LAGURAS」でお茶して帰ろうっと！",
+          "start_sec": 123.289,
+          "end_sec": 136.61,
+          "duration_sec": 13.321
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春さん、ストップ！美園町1-24-14の「Cafe LAGURAS」は通常10時30分から16時ですが、水曜・木曜が定休日（祝日営業）なので今日12月23日はお休みです！金曜以降の営業や年末年始休みは公式サイトや電話042-344-7199で確認しましょうね。",
+          "start_sec": 136.87,
+          "end_sec": 162.68,
+          "duration_sec": 25.81
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あぶない！また水曜定休にぶつかるところでしたー！じゃあクリスマスのお食事を楽しめる小平のお店はどこがおすすめですか？",
+          "start_sec": 162.68,
+          "end_sec": 173.851,
+          "duration_sec": 11.171
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "青梅街道沿い・小川町2丁目の2軒がぴったり！まず小川町2-1847-1「ベーカリーレストランサンマルク 東京小平店」は通常9時から22時、ラストオーダー21時の年中無休。焼きたてパン食べ放題に加え、12月15日から25日のクリスマスコース実施店舗です。",
+          "start_sec": 173.851,
+          "end_sec": 198.12,
+          "duration_sec": 24.269
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "すぐそばの小川町2-1813はブランド1号店「イタリアン リゾート ペルティカ 小平店」！通常10時30分から23時、ラストオーダー22時で、全長約12メートル・48種以上のインペリアルドリンクバーが名物。12月25日までのクリスマス特別コース（税込5,390円から6,490円）は前日までの電話予約限定なので、空き状況や年末年始営業は両店へ事前確認を！",
+          "start_sec": 198.42,
+          "end_sec": 229.37,
+          "duration_sec": 30.95
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "最高ですね！外食先では非常口と誘導灯をさりげなくチェックしつつ、家族で年末の防災会議も開いちゃいましょう！",
+          "start_sec": 229.67,
+          "end_sec": 239.77,
+          "duration_sec": 10.1
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "火ノ原鉄平さんと学ぶ「防炎品・着衣着火」＆「煙と一酸化炭素からの低い姿勢避難」",
+      "bgm": "bgm_feature",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 240.13,
+      "speech_start_sec": 242.63,
+      "end_sec": 446.85,
+      "duration_sec": 206.72,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ水曜テーマ「火災・電気・特殊消防機材」！火ノ原さん、今日は「防炎品」と「火災の煙・一酸化炭素」を教えてください！",
+          "start_sec": 242.63,
+          "end_sec": 252.595,
+          "duration_sec": 9.965
+        },
+        {
+          "index": 1,
+          "global_index": 14,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "任せろ小春！キャンドルやイルミネーション、暖房が増える今こそ、火を広げない「防炎品」と命を奪う「煙の正体」を知れば生存率がグンと上がるぞ！",
+          "start_sec": 252.595,
+          "end_sec": 264.451,
+          "duration_sec": 11.856
+        },
+        {
+          "index": 2,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まず防炎カーテンや防炎寝具って、「防炎」だから火が当たっても絶対に焦げないし一切燃えない魔法の布ですよね？",
+          "start_sec": 264.451,
+          "end_sec": 273.557,
+          "duration_sec": 9.106
+        },
+        {
+          "index": 3,
+          "global_index": 16,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "ガハハ、よくぞ聞いた！実は「防炎」は絶対燃えない「不燃」とは別物だ。小さな火種に触れても燃え上がりにくく、火元を離せば自分で消える「自己消火性」があるんだよ。炎が天井へ広がるのを遅らせ、初期消火や避難の貴重な時間を稼ぐ頼もしい味方さ！",
+          "start_sec": 273.557,
+          "end_sec": 293.66,
+          "duration_sec": 20.103
+        },
+        {
+          "index": 4,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "マークも「防炎ラベル」と「防炎製品ラベル」の2種類があるんですよね？",
+          "start_sec": 293.98,
+          "end_sec": 299.827,
+          "duration_sec": 5.847
+        },
+        {
+          "index": 5,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "その通り！消防法上の「防炎物品」はカーテンやじゅうたん等で、高さ31メートル超・おおむね11階建て以上の高層マンションや飲食店・病院では、居住階を問わず「防炎ラベル」付きが義務だ。一方、寝具やエプロン・パジャマ等は日本防炎協会認定の「防炎製品ラベル」が目印！洗濯で性能が落ちる品もあるので取扱表示も確認してくれ。",
+          "start_sec": 299.827,
+          "end_sec": 326.657,
+          "duration_sec": 26.83
+        },
+        {
+          "index": 6,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "防炎エプロンは、冬の調理中に起きやすい「着衣着火」の対策にも直結しますね！",
+          "start_sec": 326.657,
+          "end_sec": 333.02,
+          "duration_sec": 6.363
+        },
+        {
+          "index": 7,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "まさに！住宅の着衣着火死傷事故は約8割がこんろ原因だ。袖の広い服やマフラーを避け、防炎エプロンを活用しよう。もし服に火がついたら、走ると風で燃え上がるから絶対走るな！止まる・床に倒れる・顔を覆って転がる「ストップ・ドロップ・アンド・ロール」で即消火し119番だ！",
+          "start_sec": 333.26,
+          "end_sec": 355.619,
+          "duration_sec": 22.359
+        },
+        {
+          "index": 8,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "走らず転がる、覚えました！次に火災の煙ですが、濡れハンカチで口を押さえれば一酸化炭素も全部ブロックできるから、落ち着いて歩いて逃げても大丈夫ですよね？",
+          "start_sec": 355.619,
+          "end_sec": 368.42,
+          "duration_sec": 12.801
+        },
+        {
+          "index": 9,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "おいおい小春、そこが一番危ない思い込みだ！濡れタオルはススや熱い空気から喉を守る助けにはなるが、無色無臭の猛毒・一酸化炭素ガス自体は水で完全には防げない！数回吸っただけで意識がもうろうとして動けなくなるぞ。",
+          "start_sec": 368.42,
+          "end_sec": 386.0,
+          "duration_sec": 17.58
+        },
+        {
+          "index": 10,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "しかも煙は横に秒速0.5から1メートル、階段など縦方向に秒速3から5メートルと走るより速く上昇し、天井から下に溜まる。濡れハンカチを過信せず、床近くの空気層を狙って四つんばい等の低い姿勢で壁伝いに、息を止めて一刻も早く外へ逃げるのが鉄則だ！",
+          "start_sec": 386.32,
+          "end_sec": 406.885,
+          "duration_sec": 20.565
+        },
+        {
+          "index": 11,
+          "global_index": 24,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "最後にクリスマスのキャンドルやイルミネーションのコツも教えてください！",
+          "start_sec": 406.885,
+          "end_sec": 412.883,
+          "duration_sec": 5.998
+        },
+        {
+          "index": 12,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "キャンドルはカーテンや紙飾りから離し不燃の皿で、少し離れる時も必ず消す！子どもやペットがいる家はLEDキャンドルも頼れるぞ。イルミネーションはタコ足配線やコード下敷きを避け、就寝・外出時は消灯かタイマー管理を徹底してくれ！楽しい聖夜を安全にな！",
+          "start_sec": 412.883,
+          "end_sec": 433.79,
+          "duration_sec": 20.907
+        },
+        {
+          "index": 13,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "防炎品の自己消火性も、濡れハンカチを過信しない低い姿勢の避難も一生モノの学びでした！火ノ原さん、ありがとうございました！",
+          "start_sec": 434.13,
+          "end_sec": 446.47,
+          "duration_sec": 12.34
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年末寒波・後発地震注意情報＆小平市の年末年始スケジュール確認",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 446.85,
+      "speech_start_sec": 449.05,
+      "end_sec": 524.26,
+      "duration_sec": 77.41,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "日々の防災チェックです。今朝の小平は1.8度から日中11.9度と寒暖差が大きく、明日24日のイブは雨予報。26日から27日頃は強い年末寒波で日本海側の大雪等も予想されるため、帰省予定の方は最新気象と冬装備を早めに確認しましょう。",
+          "start_sec": 449.05,
+          "end_sec": 470.487,
+          "duration_sec": 21.437
+        },
+        {
+          "index": 1,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "北海道・三陸沖後発地震注意情報もクリスマス頃まで続いていましたよね？",
+          "start_sec": 470.487,
+          "end_sec": 476.881,
+          "duration_sec": 6.394
+        },
+        {
+          "index": 2,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、12月25日・午後10時頃まで継続中ですので枕元の防寒着や持出し品確認を続けましょう。また「市報こだいら」12月20日号より、図書館や公民館など多くの文化教育施設は12月28日から1月4日休館、市役所・出張所・地域センター・スポーツ施設は12月29日から1月3日休業です。",
+          "start_sec": 476.881,
+          "end_sec": 503.02,
+          "duration_sec": 26.139
+        },
+        {
+          "index": 3,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "通常のごみ収集は12月29日火曜まで・年始1月4日月曜から再開です。歳末特別警戒シーズンですので、総務省消防庁「住宅防火 いのちを守る10のポイント」も家族で総点検してくださいね。",
+          "start_sec": 503.32,
+          "end_sec": 523.92,
+          "duration_sec": 20.6
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日12月24日（木）拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 524.26,
+      "speech_start_sec": 526.46,
+      "end_sec": 628.2,
+      "duration_sec": 103.94,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の防災ノートです。①防炎品は燃え広がりを遅らせ避難時間を稼ぐ味方、防炎ラベル・防炎製品ラベルを確認し着衣着火は走らず転がる。②煙は縦秒速3〜5メートルと速く、濡れハンカチでも一酸化炭素は防げないため低い姿勢で即避難。③キャンドルは離席時消火・LED活用、イルミネーションはタイマー管理を、の3点です！",
+          "start_sec": 526.46,
+          "end_sec": 558.22,
+          "duration_sec": 31.76
+        },
+        {
+          "index": 1,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "イブ前日にぴったりの3か条ですね！平蔵さん、明日12月24日・木曜日の予告をお願いします！",
+          "start_sec": 558.56,
+          "end_sec": 567.098,
+          "duration_sec": 8.538
+        },
+        {
+          "index": 2,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日12月24日・木曜日は、「年末年始の防火・帰省＆大掃除防災特集」（あと2日）に向けたカウントダウン特別コーナーを追加した約13分の拡大版！テーマは「災害医療・応急手当・こころのケア」、ゲストは白川優子さんです。",
+          "start_sec": 567.098,
+          "end_sec": 587.398,
+          "duration_sec": 20.3
+        },
+        {
+          "index": 3,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わーい約13分の拡大版！明日は「PFA・サイコロジカル・ファーストエイド／心理的応急処置」や「家族で話し合うこころの安心づくり」を白川さんと学べるんですよね！",
+          "start_sec": 587.398,
+          "end_sec": 602.386,
+          "duration_sec": 14.988
+        },
+        {
+          "index": 4,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "参考リンクや店舗連絡先は番組公式サイトへ。今日は寒暖差と明日の雨に備えつつ、火の用心で素敵な水曜日を！また明日朝7時に！",
+          "start_sec": 602.386,
+          "end_sec": 613.77,
+          "duration_sec": 11.384
+        },
+        {
+          "index": 5,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あじさい公園の冬さんぽも楽しみつつ、火の元よしでいってらっしゃーい！",
+          "start_sec": 614.02,
+          "end_sec": 620.3,
+          "duration_sec": 6.28
+        }
+      ]
+    }
+  ]
+}
