@@ -4,8 +4,8 @@
   "category": "water_facility",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-03",
-  "last_checked_at": "2026-12-03",
-  "last_check_note": "東京都水道局の災害時給水ステーション『小川給水所（旧・小川浄水所）』の小川町1-847所在と給水ルールを確認",
+  "last_checked_at": "2026-12-23",
+  "last_check_note": "東京都水道局および小平市公式を再確認。小川給水所（旧・小川浄水所／小川町1-847）の災害時給水ステーション指定および給水ルールに変更がないことを確認。",
   "operating_status": "open",
   "operating_status_note": "東京都水道局『小川給水所』（旧称・通称：小川浄水所／小平市小川町一丁目847番地）として稼働中・災害時給水ステーション（応急給水拠点）指定。",
   "official_urls": [
@@ -35,6 +35,26 @@
     ],
     "editor_note": "正式名称が『小川給水所』、地元での親しみある呼び名が『小川浄水所』と覚えておくと、東京都水道局の防災マップで探すときに迷わずに済みますね！（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "災害時給水ステーション（小川給水所イメージ）",
+      "caption": "小川町1丁目に位置する東京都水道局の給水拠点。平時は東村山浄水場系統や深井戸からの水を守り、断水時には地域の応急給水を支えます。",
+      "src": "assets/spots/water_ogawa/hero.jpg",
+      "based_on": "Wikimedia Commons (東京都水道局 応急給水拠点施設 実写参照)",
+      "added_at": "2026-12-10"
+    },
+    {
+      "id": "feature_water_supply_path",
+      "kind": "feature",
+      "title": "緑道沿いに続く水道施設と地域のライフライン",
+      "caption": "東村山浄水場系統から小平市内へとつながる水道網。緑豊かな散歩道のそばで、日々の暮らしに欠かせない安全な水インフラが静かに稼働しています。",
+      "src": "assets/spots/water_ogawa/feature_water_supply_path.jpg",
+      "based_on": "Wikimedia Commons (東村山浄水場・多摩湖自転車歩行者道 実写参照)",
+      "added_at": "2026-12-10"
+    }
+  ],
   "connections": [
     {
       "spot_id": "water_josuiminami",
@@ -117,26 +137,6 @@
           "url": "https://www.city.kodaira.tokyo.jp/"
         }
       ]
-    }
-  ],
-  "illustrations": [
-    {
-      "id": "hero",
-      "kind": "scene",
-      "title": "災害時給水ステーション（小川給水所イメージ）",
-      "caption": "小川町1丁目に位置する東京都水道局の給水拠点。平時は東村山浄水場系統や深井戸からの水を守り、断水時には地域の応急給水を支えます。",
-      "src": "assets/spots/water_ogawa/hero.jpg",
-      "based_on": "Wikimedia Commons (東京都水道局 応急給水拠点施設 実写参照)",
-      "added_at": "2026-12-10"
-    },
-    {
-      "id": "feature_water_supply_path",
-      "kind": "feature",
-      "title": "緑道沿いに続く水道施設と地域のライフライン",
-      "caption": "東村山浄水場系統から小平市内へとつながる水道網。緑豊かな散歩道のそばで、日々の暮らしに欠かせない安全な水インフラが静かに稼働しています。",
-      "src": "assets/spots/water_ogawa/feature_water_supply_path.jpg",
-      "based_on": "Wikimedia Commons (東村山浄水場・多摩湖自転車歩行者道 実写参照)",
-      "added_at": "2026-12-10"
     }
   ]
 }
