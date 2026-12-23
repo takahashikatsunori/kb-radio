@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第33回・2026-12-24（木曜日）朝7時号 ― イブに歩く仲町『平安院』＆天神町『延命寺』！白川優子と学ぶPFAこころのケア・止血固定・トリアージ＆大掃除防火特集",
+    "episode_date": "2026-12-24",
+    "episode_number": 33,
+    "output_filename": "kodaira_radio_20261224.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 23,
+    "total_duration_sec": 951.13,
+    "total_duration_formatted": "15:51",
+    "line_count": 47,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 23,
+      "flex_calls": 23,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3505,
+      "flex_output_tokens": 23021,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3505,
+      "total_output_tokens": 23021,
+      "estimated_list_usd": 0.208942,
+      "estimated_list_jpy": 33.01
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "クリスマスイブ朝7時のごあいさつ＆寒暖差・年末寒波・特別拡大版オープニング",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 90.71,
+      "duration_sec": 90.71,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月24日、木曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第33回、メリー・クリスマスイブ！小春です！",
+          "start_sec": 5.0,
+          "end_sec": 19.458,
+          "duration_sec": 14.458
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。午前5時台の小平は霧雨で5.6度・湿度96パーセント。今日は降水確率100パーセントですが、朝方までの雨のあと日中は回復傾向で最高15.6度、最低4.7度です。",
+          "start_sec": 19.458,
+          "end_sec": 37.531,
+          "duration_sec": 18.073
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "日中15.6度ならイブのお出かけも少しほっとできますね！明日のクリスマスは？",
+          "start_sec": 37.531,
+          "end_sec": 44.76,
+          "duration_sec": 7.229
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日25日は再び雨で最高6.5度へ9度近く急降下！さらに26日土曜〜27日日曜はこの冬一番の強い寒気による年末寒波で、日本海側を中心に警報級の大雪や暴風・大しけのおそれ。帰省予定の方は交通情報と冬装備の確認を！なお直近48時間の対象地震は0件、「北海道・三陸沖後発地震注意情報」は明日25日22時ごろまで継続中です。",
+          "start_sec": 45.0,
+          "end_sec": 76.167,
+          "duration_sec": 31.167
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "寒暖差と年末寒波に要注意ですね！今日は「年末年始の防火・帰省＆大掃除防災特集」までお届けする約13分の特別コーナー拡大版！ゆったり始めましょう！",
+          "start_sec": 76.167,
+          "end_sec": 90.37,
+          "duration_sec": 14.203
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "イブに心を静める仲町『平安院』＆天神町『延命寺』めぐり＆年末休館前メモ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 90.71,
+      "speech_start_sec": 92.91,
+      "end_sec": 318.95,
+      "duration_sec": 228.24,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「小平の暮らしとまち便り」！イブの今日は、静かに心を整えられる小平の古刹めぐり、仲町の「平安院」と天神町の「延命寺」をご紹介します。",
+          "start_sec": 92.91,
+          "end_sec": 108.101,
+          "duration_sec": 15.191
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "仲町の「平安院」は、青梅街道沿いで小平消防署のちょうど正面にあるお寺ですよね？",
+          "start_sec": 108.101,
+          "end_sec": 117.077,
+          "duration_sec": 8.976
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大正解！仲町676、青梅街道駅徒歩約4分・駐車場30台の臨済宗円覚寺派「遠渓山 平安院」です。元文4年・1739年に小川新田の菩提寺として創建され、ご本尊は釈迦如来。1人から個別予約できる「基礎からの坐禅会」は車椅子でも安心の「椅子坐禅」に対応し、写経・写仏や本堂ヨガ教室も人気です。",
+          "start_sec": 117.077,
+          "end_sec": 149.76,
+          "duration_sec": 32.683
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "椅子坐禅なら正座が苦手な私も安心！お正月の行事もありますか？",
+          "start_sec": 149.76,
+          "end_sec": 156.665,
+          "duration_sec": 6.905
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2027年1月1日の「新年元旦法要」は10時・13時・16時の3部制で申込・費用不要。10時は混むため分散参拝が呼びかけられ、お札と暦セット500円も頒布予定です。坐禅予約やお問合せは公式HPか042-344-3217へ。",
+          "start_sec": 156.905,
+          "end_sec": 183.265,
+          "duration_sec": 26.36
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "もう一軒、天神町3丁目の「延命寺」！境内を「大沼田用水」が流れて癒やされますよね！山門前の「延命寺庚申塔」の三猿って、普通に座って目・口・耳を隠す「見ざる・言わざる・聞かざる」ですよね？",
+          "start_sec": 183.265,
+          "end_sec": 205.35,
+          "duration_sec": 22.085
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ふふ、そこが延命寺ならではの驚きの見どころ！嘉永3年・1850年造立で市指定有形民俗文化財第1号の「延命寺庚申塔」の三猿は、ただ座っているのではなく、烏帽子と狩衣を着て扇や鈴、ご幣を持ち、口や顔・耳を隠しながらおめでたく「三番叟」を舞う、全国的にも大変珍しいお姿なんです！",
+          "start_sec": 205.61,
+          "end_sec": 234.377,
+          "duration_sec": 28.767
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、舞いながら隠す三猿なんですね！由緒とアクセス、年末休館メモも教えてください！",
+          "start_sec": 234.377,
+          "end_sec": 243.05,
+          "duration_sec": 8.673
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "天神町3-5-1、小平駅南口徒歩約13〜15分・西武バス「天神町二丁目」目の前で電話042-341-0449。真言宗豊山派「伽羅陀山 地蔵院 延命寺」は享保18年・1733年の野中新田開発で武蔵村山市中藤から引寺された古刹です。また第4木曜の今日は図書館・公民館・小平ふるさと村・平櫛田中彫刻美術館も開館日ですが、ふるさと村と平櫛田中彫刻美術館は12月27日〜1月5日、図書館・公民館・ルネこだいらは12月28日〜1月4日が休館、市役所窓口は12月29日〜1月3日休業、通常ごみ収集は12月29日火曜までで年始は1月4日月曜からです。",
+          "start_sec": 243.29,
+          "end_sec": 309.32,
+          "duration_sec": 66.03
+        },
+        {
+          "index": 9,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "休館前の静かな数日、お寺さんぽと図書館利用にぴったり！では白川優子さんをお迎えしましょう！",
+          "start_sec": 309.66,
+          "end_sec": 318.59,
+          "duration_sec": 8.93
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "白川優子さんと学ぶ『PFAこころのケア実践』『身近な道具の止血・固定』『4色トリアージ』",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 318.95,
+      "speech_start_sec": 321.45,
+      "end_sec": 577.95,
+      "duration_sec": 259.0,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 15,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "木曜専門コーナー！ゲストは災害看護・救護専門官で看護師・DMAT経験者の白川優子さんです！おはようございます！",
+          "start_sec": 321.45,
+          "end_sec": 332.61,
+          "duration_sec": 11.16
+        },
+        {
+          "index": 1,
+          "global_index": 16,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "小春さん、平蔵さん、小平のみなさん、おはようございます！白川優子です。イブの朝、大切な人の顔を思い浮かべながら、心も体もやさしく守る知恵をご一緒しましょうね。",
+          "start_sec": 332.61,
+          "end_sec": 348.64,
+          "duration_sec": 16.03
+        },
+        {
+          "index": 2,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "先週、小川東町の国立精神・神経医療研究センター（NCNP）が普及を担うWHO版「PFA・サイコロジカル・ファーストエイド」の3原則「見る・聴く・つなぐ」を伺いました。今日は実践編として、家族のこころの安心づくりを深掘りしたいです！",
+          "start_sec": 348.92,
+          "end_sec": 369.472,
+          "duration_sec": 20.552
+        },
+        {
+          "index": 3,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "もし地震でショックを受けている家族がいたら、まず「大丈夫、すぐ元気になるよ！」と励まして、怖かった体験を全部吐き出してもらった方がいいですよね？",
+          "start_sec": 369.472,
+          "end_sec": 382.34,
+          "duration_sec": 12.868
+        },
+        {
+          "index": 4,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "優しい気持ちは本当に素敵！ただPFAでは、その2つは「避けるべき対応」なんです。根拠のない「大丈夫」は気持ちを軽く見られたと感じさせますし、つらい記憶を時系列で根掘り葉掘り語らせる「心理的ディブリーフィング」は、かえって心の負担を強めてしまうんですよ。",
+          "start_sec": 382.58,
+          "end_sec": 407.29,
+          "duration_sec": 24.71
+        },
+        {
+          "index": 5,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ、逆効果なんですね！じゃあ実際にはどう寄り添えばいいんですか？",
+          "start_sec": 407.29,
+          "end_sec": 413.958,
+          "duration_sec": 6.668
+        },
+        {
+          "index": 6,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "「見る」で安全と急ぐケガを確認し、「聴く」では沈黙も尊重して「そばにいるよ」「お水どう？」と急かさず安心を整えます。そして「つなぐ」で毛布や情報、家族・医療へ結ぶ。専門カウンセリングをしようとせず、相手の回復力を信じて隣にいることが大切なんです。",
+          "start_sec": 413.958,
+          "end_sec": 438.08,
+          "duration_sec": 24.122
+        },
+        {
+          "index": 7,
+          "global_index": 22,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "イブの食卓で「離れてもここで待ち合わせ」「不安な時はこう合図しよう」と家族の「安心の合い言葉」を共有しておくと、いざという時の心の支えになりますね。",
+          "start_sec": 438.4,
+          "end_sec": 454.022,
+          "duration_sec": 15.622
+        },
+        {
+          "index": 8,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "その通り！あわせて覚えたい体の手当が「三角巾・ラップ・清潔なタオルを使った止血と固定」。大掃除のガラス割れや地震の出血の基本は「直接圧迫止血法」です。まずビニール袋や手袋で自分の手を覆って感染を防ぎ、清潔なガーゼやタオルを傷口に直接当てて手のひらで強く押さえ続けます。",
+          "start_sec": 454.022,
+          "end_sec": 482.31,
+          "duration_sec": 28.288
+        },
+        {
+          "index": 9,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "押さえたタオルに血がにじんできたら、新しいタオルに取り替えた方がいいですか？",
+          "start_sec": 482.63,
+          "end_sec": 489.164,
+          "duration_sec": 6.534
+        },
+        {
+          "index": 10,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "いい質問！剥がすと固まりかけた血が取れて再出血するので、剥がさず上から新しいタオルを重ねて両手で強く圧迫するのが鉄則です。食品用ラップは止血後の保護や包帯代わりに重宝しますよ。骨折疑いの時は段ボールや雑誌を「副子・添え木」にし、三角巾やタオルで上下を固定して腕なら吊りましょう。",
+          "start_sec": 489.164,
+          "end_sec": 513.065,
+          "duration_sec": 23.901
+        },
+        {
+          "index": 11,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "身近な道具が命を守るんですね！最後に大災害時の「トリアージと4色トリアージタッグ」もぜひ教えてください。",
+          "start_sec": 513.385,
+          "end_sec": 523.733,
+          "duration_sec": 10.348
+        },
+        {
+          "index": 12,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "多数の傷病者が出た時、限られた医療資源で最大の命を救う優先順位づけがトリアージです。「START法」で歩けるか・呼吸・循環・意識を30〜60秒ほどで判定し、最優先の重症が「赤」、待てる中等症が「黄」、歩ける軽症が「緑」、気道確保後も自発呼吸がない死亡群が「黒」の4色に分けます。",
+          "start_sec": 523.733,
+          "end_sec": 551.395,
+          "duration_sec": 27.662
+        },
+        {
+          "index": 13,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "一度「緑」や「黄」と決まったら、病院に着くまでずっと同じ色のままなんですか？",
+          "start_sec": 551.735,
+          "end_sec": 558.959,
+          "duration_sec": 7.224
+        },
+        {
+          "index": 14,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "大切な着眼点！容体は刻一刻と変わるので、現場・救護所・搬送先で何度も見直す「再トリアージ」を行います。小平市内の緊急医療救護所でも、みんながこの仕組みを知っておくと落ち着いた協力につながりますよ。",
+          "start_sec": 558.959,
+          "end_sec": 577.59,
+          "duration_sec": 18.631
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "年末年始の防火・帰省＆大掃除防災特集（あと2日）：コンセント清掃・家具固定・年末年始の医療案内",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 577.95,
+      "speech_start_sec": 580.15,
+      "end_sec": 774.295,
+      "duration_sec": 196.345,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは特別コーナー！「年末年始の防火・帰省＆大掃除防災特集」、週末の大掃除まであと2日です！",
+          "start_sec": 580.15,
+          "end_sec": 589.277,
+          "duration_sec": 9.127
+        },
+        {
+          "index": 1,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大掃除を防災点検に変える3本柱！まず1つ目はコンセントのホコリ清掃による「トラッキング現象」対策。冷蔵庫やテレビ裏の挿しっぱなしプラグにホコリと湿気が溜まると出火します。NITEや東京消防庁の呼びかけどおり、必ずプラグを抜いて乾いた布で拭き、焦げ・ひび割れ・グラつき・1500ワット超のタコ足・家具下敷きコード・住宅用火災警報器の点検ボタンを確認しましょう！",
+          "start_sec": 589.277,
+          "end_sec": 623.313,
+          "duration_sec": 34.036
+        },
+        {
+          "index": 2,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "必ずプラグを抜いて乾いた布！2つ目は家具固定確認ですね？",
+          "start_sec": 623.313,
+          "end_sec": 628.637,
+          "duration_sec": 5.324
+        },
+        {
+          "index": 3,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！東京消防庁の調査では地震の負傷者の約3〜5割が家具類の転倒・落下・移動が原因。大掃除で動かしたら突っ張り棒・L字金具・ベルトの緩みを締め直し、寝室やドア付近の安全も見直しましょう。",
+          "start_sec": 628.637,
+          "end_sec": 646.32,
+          "duration_sec": 17.683
+        },
+        {
+          "index": 4,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして3つ目は年末年始の医療機関・救急相談案内！12月29日〜1月3日に急に具合が悪くなったら？",
+          "start_sec": 646.62,
+          "end_sec": 658.02,
+          "duration_sec": 11.4
+        },
+        {
+          "index": 5,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "内科・小児科は学園東町・健康センター1階の「小平市医師会応急診療所」042-346-3706。今年5月から直接来所方式・現金のみですが、混雑時の制限等もあるため受診前確認が安心です。12月29日〜1月3日は昼9時〜17時、準夜は通常より1時間早い18時30分〜22時30分（受付18時15分〜22時15分）。マイナ保険証か資格確認書・医療証・お薬手帳を持参してくださいね。",
+          "start_sec": 658.26,
+          "end_sec": 701.825,
+          "duration_sec": 43.565
+        },
+        {
+          "index": 6,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井8丁目の「公立昭和病院」042-461-0052は一般外来が12月29日〜1月3日休診、救急は重症優先で通常対応ですが必ず事前電話を。9時〜17時の「休日歯科応急診療」も12月27日と29日〜1月3日に当番医があり、市報こだいらや歯科医師会HPを確認のうえ事前電話必須です。",
+          "start_sec": 702.145,
+          "end_sec": 733.745,
+          "duration_sec": 31.6
+        },
+        {
+          "index": 7,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "迷ったら24時間の「#7119」多摩042-521-2323、お子さんは「#8000」03-5285-8898へ！診療中の病院は電話案内「ひまわり」03-5272-0303や厚労省「医療情報ネット・ナビイ」で探せます。緊急時はためらわず119番！帰省前のガス元栓・ブレーカー確認もセットで安心ですね。",
+          "start_sec": 734.045,
+          "end_sec": 773.935,
+          "duration_sec": 39.89
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 774.295,
+      "speech_start_sec": 776.495,
+      "end_sec": 842.315,
+      "duration_sec": 68.02,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①PFA「見る・聴く・つなぐ」は安易な「大丈夫」や無理な聞き出しを避け沈黙も尊重、イブに家族の「安心の合い言葉」を共有。②大出血はビニール袋で保護しタオルで直接圧迫（にじんだら重ねる）、ラップ保護・副子と三角巾固定、容体で見直す4色トリアージを知っておく。",
+          "start_sec": 776.495,
+          "end_sec": 807.792,
+          "duration_sec": 31.297
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③大掃除はプラグを抜いて乾いた布でホコリ拭き＆家具固定点検！年末年始医療は応急診療所042-346-3706（準夜18時半〜）、公立昭和病院042-461-0052、#7119・#8000・ひまわり03-5272-0303・ナビイをメモに。",
+          "start_sec": 807.792,
+          "end_sec": 834.428,
+          "duration_sec": 26.636
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日メモした番号と家族の合い言葉を、冷蔵庫に貼ってしっかり備えます！",
+          "start_sec": 834.428,
+          "end_sec": 841.975,
+          "duration_sec": 7.547
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月25日（金曜・クリスマス）拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 842.315,
+      "speech_start_sec": 844.515,
+      "end_sec": 950.635,
+      "duration_sec": 108.32,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "白川さん、イブに心がじんわり温まる学びを本当にありがとうございました！",
+          "start_sec": 844.515,
+          "end_sec": 851.591,
+          "duration_sec": 7.076
+        },
+        {
+          "index": 1,
+          "global_index": 42,
+          "speaker": "guest",
+          "speaker_name": "白川 優子",
+          "text": "こちらこそ！今夜は大切な人と笑い合って、安心の合い言葉を交わしてくださいね。メリー・クリスマス！",
+          "start_sec": 851.591,
+          "end_sec": 861.296,
+          "duration_sec": 9.705
+        },
+        {
+          "index": 2,
+          "global_index": 43,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月25日・金曜日の予告！テーマは「食・備蓄・ライフライン」、ゲストは出雲健太さん！「年末年始の防火・帰省＆大掃除防災特集（あと1日）」のカウントダウン特別コーナーを追加した約13分拡大版でお届けします！",
+          "start_sec": 861.296,
+          "end_sec": 882.525,
+          "duration_sec": 21.229
+        },
+        {
+          "index": 3,
+          "global_index": 44,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、小川東町の大型ペット専門店「ペットフォレスト 小平店」（通常10時〜20時・年末年始短縮や美容室・ホテル受付は公式・042-312-3337要確認）で進める愛犬・愛猫のフード＆トイレ備蓄と、栄町の多摩変電所から受電し市内へ配電する「東京電力パワーグリッド 小平変電所」（小川町2丁目）を切り口にした冬の停電対策！解説予定は「ポータブル電源（リン酸鉄リチウムイオン）と折りたたみソーラーパネル」「停電時の冷蔵庫保冷術と冬のあったか備蓄」です。",
+          "start_sec": 882.785,
+          "end_sec": 928.175,
+          "duration_sec": 45.39
+        },
+        {
+          "index": 4,
+          "global_index": 45,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ペット備蓄にポータブル電源、楽しみすぎます！それでは素敵なクリスマスイブを！今日も笑顔でいってらっしゃーい！",
+          "start_sec": 928.475,
+          "end_sec": 937.492,
+          "duration_sec": 9.017
+        },
+        {
+          "index": 5,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "雨の朝と明日の冷え込みに気をつけて、穏やかに、いってらっしゃい！",
+          "start_sec": 937.492,
+          "end_sec": 942.835,
+          "duration_sec": 5.343
+        }
+      ]
+    }
+  ]
+}
