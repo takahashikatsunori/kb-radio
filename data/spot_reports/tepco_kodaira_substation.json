@@ -4,13 +4,14 @@
   "category": "power_energy",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-10",
-  "last_checked_at": "2026-12-10",
-  "last_check_note": "小平市小川町2丁目『東京電力PG 小平変電所』の所在自治体・送電系統と公式停電確認ルートを確認",
+  "last_checked_at": "2026-12-24",
+  "last_check_note": "東京電力パワーグリッド公式停電情報（東京都小平市エリア）を再確認。2026年12月24日時点で小平市内の停電情報はなく、小川町2丁目の小平変電所を含め通常通り安定稼働している。",
   "operating_status": "open",
   "operating_status_note": "24時間稼働中の配電用変電所（セキュリティ上の理由で一般構内立入不可。所在地は東京都小平市小川町2丁目、青梅街道駅南西付近）。",
   "official_urls": [
     "https://www.tepco.co.jp/pg/",
-    "https://teideninfo.tepco.co.jp/day/teiden/index-j.html"
+    "https://teideninfo.tepco.co.jp/day/teiden/index-j.html",
+    "https://teideninfo.tepco.co.jp/html/13/area/1321100.html"
   ],
   "curated_highlights": [
     "小平市栄町1丁目の多摩変電所（小平市内）から『小平線』等で受電し、市内の家庭や商店街へ配電する重要インフラ",
