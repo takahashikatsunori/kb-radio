@@ -4,8 +4,8 @@
   "category": "shrine_temple",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-11",
-  "last_checked_at": "2026-12-11",
-  "last_check_note": "享保18年引寺の古刹＆大沼田用水が流れる境内｜市指定有形民俗文化財第1号『延命寺庚申塔』を公式確認",
+  "last_checked_at": "2026-12-25",
+  "last_check_note": "延命寺公式サイト（kodaira-enmeiji.jp）を再確認。真言宗豊山派の寺院紹介・大沼田用水・市指定有形民俗文化財『延命寺庚申塔』等の案内に変更はなく、年末年始（除夜の鐘一般開放等）の公式告知ページは未掲載（外部イベントまとめサイトの記述のみでは断定せず）。今回、公式山門写真に基づくデフォルメイラストを新規追加。",
   "operating_status": "open",
   "operating_status_note": "小平市天神町3-5-1（真言宗豊山派）。境内参拝可能（電話 042-341-0449／西武バス「天神町二丁目」下車目の前・小平駅徒歩約15分）",
   "official_urls": [
@@ -36,6 +36,17 @@
     ],
     "editor_note": "三番叟を舞うお猿さんの庚申塔、見つけると思わず笑顔になりますよ。境内を流れる大沼田用水のせせらぎにも耳を澄ませてみてください。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "sanmon_scene",
+      "kind": "scene",
+      "title": "木々と山門が迎える延命寺の入り口",
+      "caption": "天神町の大沼田用水が流れる古刹・延命寺。季節の木々に包まれた立派な山門と石碑が、地域の静かな歴史を伝えます。",
+      "src": "assets/spots/enmeiji_tenjincho/sanmon_scene.jpg",
+      "based_on": "延命寺公式サイト掲載の山門写真（https://kodaira-enmeiji.jp/wp-content/uploads/2022/11/Salmon.jpg）をもとにデフォルメイラスト化",
+      "added_at": "2026-12-25"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_furusato_mura",

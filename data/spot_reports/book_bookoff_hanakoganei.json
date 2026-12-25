@@ -4,12 +4,13 @@
   "category": "pet_book_zakka",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-05",
-  "last_checked_at": "2026-12-05",
-  "last_check_note": "花小金井6丁目・小金井街道沿いで10〜22時通常営業中（駐車場46台・総合リユース取扱）",
+  "last_checked_at": "2026-12-25",
+  "last_check_note": "BOOKOFF公式サイトおよび花小金井店個別店舗ページ（shop20102.html）を再確認。所在地（小平市花小金井6-26-13）、通常営業時間（10:00〜22:00）、電話番号（042-460-8188）に変更なし。2026-2027年末年始の時短・休業有無は年度・店舗により変動するため、直前の公式店舗ページ・店舗確認を推奨（第三者ブログ等の過去事例では断定せず）。",
   "operating_status": "open",
   "operating_status_note": "通常営業中（10:00〜22:00、電話受付 11:00〜18:30、駐車場46台）。公式住所は小平市花小金井6-26-13。年末年始は時短営業等の場合あり。",
   "official_urls": [
-    "https://www.bookoff.co.jp/"
+    "https://www.bookoff.co.jp/",
+    "https://www.bookoff.co.jp/shop/shop20102.html"
   ],
   "curated_highlights": [
     "公式所在地は小平市花小金井6-26-13（花小金井駅北口徒歩約8分・小金井街道沿い）、駐車場46台を備える中型総合リユース店舗",
