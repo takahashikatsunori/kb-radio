@@ -1,0 +1,683 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第35回・2026-12-26（土曜日）朝7時号 ― 白梅学園・嘉悦大＆移転後初の年末を迎える「あすぴあ」共助特集！結城美咲と学ぶ『HUG』実践と災害ボランティアセンター・大掃除防火拡大版",
+    "episode_date": "2026-12-26",
+    "episode_number": 35,
+    "output_filename": "kodaira_radio_20261226.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 30,
+    "total_duration_sec": 1135.37,
+    "total_duration_formatted": "18:55",
+    "line_count": 57,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 30,
+      "flex_calls": 30,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 4212,
+      "flex_output_tokens": 27592,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 4212,
+      "total_output_tokens": 27592,
+      "estimated_list_usd": 0.250434,
+      "estimated_list_jpy": 39.57
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "年末土曜朝7時のごあいさつ＆昨日朝の揺れ・最強寒波・特別拡大版オープニング",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 150.97,
+      "duration_sec": 150.97,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月26日、土曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第35回！小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.748,
+          "duration_sec": 12.748
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です！今年も残り6日。今日は土曜15分特集に「年末年始の防火・帰省＆大掃除防災特集」を加えた約18分の超拡大版です！",
+          "start_sec": 17.748,
+          "end_sec": 31.692,
+          "duration_sec": 13.944
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わーい、18分超拡大版！今朝の小平は空気がキリッと冷たいですね！天気はどうなりますか？",
+          "start_sec": 31.692,
+          "end_sec": 40.257,
+          "duration_sec": 8.565
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "朝5時台は快晴・気温6.1度、湿度53パーセント、風は秒速約4メートル。ただ今日は雲が増え最高6.9度・最低0.8度、降水確率74パーセントと高めで、関東平地でも一時雨や雪の可能性があります。明日27日朝はマイナス1.7度の氷点下予想です。",
+          "start_sec": 40.257,
+          "end_sec": 64.16,
+          "duration_sec": 23.903
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ひゃあ、明朝は氷点下！日本海側の強い寒波も心配ですね？",
+          "start_sec": 64.44,
+          "end_sec": 69.229,
+          "duration_sec": 4.789
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、今日から明日にかけ今季最強寒波が流れ込み、北陸・近畿北部・山陰など日本海側はJPCZの影響で警報級の大雪、北海道は暴風雪・高潮に警戒です。高速の予防的通行止めも想定されるので、帰省の方は最新交通情報と冬タイヤ・チェーンを必ず確認してください。",
+          "start_sec": 69.229,
+          "end_sec": 91.226,
+          "duration_sec": 21.997
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "それと平蔵さん、昨日12月25日の朝、小平でも揺れましたよね！",
+          "start_sec": 91.226,
+          "end_sec": 96.725,
+          "duration_sec": 5.499
+        },
+        {
+          "index": 7,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい、昨日午前8時ちょうど頃、神奈川県東部でマグニチュード4.3、深さ約100キロの地震があり、千代田区大手町や町田市等で最大震度3、小平市小川町でも震度2を観測しました。津波の心配はありませんでした。また「北海道・三陸沖後発地震注意情報」の1週間特別注意期間は昨夜25日22時で終了しましたが、安全宣言ではありませんので日頃の備えを続けましょう。",
+          "start_sec": 96.725,
+          "end_sec": 127.59,
+          "duration_sec": 30.865
+        },
+        {
+          "index": 8,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "落ち着いて備えたいですね！そんな土曜のゲスト、地域防災コーディネーターの結城美咲さんです！おはようございます！",
+          "start_sec": 127.91,
+          "end_sec": 137.449,
+          "duration_sec": 9.539
+        },
+        {
+          "index": 9,
+          "global_index": 9,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "おはようございます、結城美咲です！昨日朝の揺れも年末の寒波も、地域のつながりがあると安心感が違いますよね。今日も小平の温かい共助の輪をお届けしましょう！",
+          "start_sec": 137.449,
+          "end_sec": 150.63,
+          "duration_sec": 13.181
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "学園×市民活動の共助特集！白梅学園・嘉悦大＆移転後初の年末を迎える「あすぴあ」",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 150.97,
+      "speech_start_sec": 153.17,
+      "end_sec": 455.57,
+      "duration_sec": 304.6,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ「小平の暮らしと季節さんぽ」！今日は小川町1丁目・花小金井南町・小川西町をめぐる「学園×市民活動の共助」特集です！",
+          "start_sec": 153.17,
+          "end_sec": 166.372,
+          "duration_sec": 13.202
+        },
+        {
+          "index": 1,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まずは西側、小川町1丁目の「白梅学園大学・短期大学」！鷹の台駅徒歩約13〜15分、国分寺駅北口から西武バス「白梅学園前」すぐ。2019年2月13日に小平市と包括連携協定を結び、保育・福祉の知見で地域を支えています。",
+          "start_sec": 166.372,
+          "end_sec": 190.315,
+          "duration_sec": 23.943
+        },
+        {
+          "index": 2,
+          "global_index": 12,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "今月12月5日土曜には『もしもの時も、いつもの時も、つながりの中で考える防災』をテーマに「白梅防災イベント2026『防災を考える一日』」が開かれたんですよ！自治会や小平井戸の会、小平市社会福祉協議会、こだいら災害ボランティアセンターサポーターズ、学生が集い、育てた野菜の炊き出しや渡辺元客員教授のペット防災講演が行われ、小平市長も視察に訪れたんです。",
+          "start_sec": 190.595,
+          "end_sec": 223.564,
+          "duration_sec": 32.969
+        },
+        {
+          "index": 3,
+          "global_index": 13,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわあ、大学に地域のみんなが集まって炊き出し！小平市のすごい車も展示されたんですよね？",
+          "start_sec": 223.564,
+          "end_sec": 231.665,
+          "duration_sec": 8.101
+        },
+        {
+          "index": 4,
+          "global_index": 14,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ええ、クラウドファンディングで導入され全国「災害派遣トイレネットワーク」にも参加する、小平市の災害用トイレトラック「みんな元気になるトイレ」です！電動昇降機・オムツ交換台付きの多機能トイレ1室と温水洗浄便座付き洋式個室4室を備えています。",
+          "start_sec": 231.905,
+          "end_sec": 254.534,
+          "duration_sec": 22.629
+        },
+        {
+          "index": 5,
+          "global_index": 15,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "さらに年明け2027年1月23日土曜14時からは、白梅学園大学子ども学研究所と並木公民館共催の公開講座「父親の視点から考える『家族の発達』〜子育て開始編〜」も予定。男性対象・定員10名、託児ありで申込締切1月13日。普段の子育て連携が福祉防災の力になるんです。",
+          "start_sec": 254.534,
+          "end_sec": 279.255,
+          "duration_sec": 24.721
+        },
+        {
+          "index": 6,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "託児おやつ代20円っていうのも温かいなあ！そして東の学園拠点が花小金井南町2丁目の「嘉悦大学」ですね！",
+          "start_sec": 279.535,
+          "end_sec": 290.07,
+          "duration_sec": 10.535
+        },
+        {
+          "index": 7,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井駅南口徒歩約10分の嘉悦大学も2019年6月に小平市と包括連携協定を締結。今年5月24日に陸上自衛隊小平駐屯地で開かれた「小平防災体験教室」では学生ボランティアがブース運営を元気に支援しました。なお嘉悦大学は12月25日〜1月3日休業で1月4日再開、同日と18日に大学院公開講座「経営戦略特論」を予定。白梅学園も冬期休業中のため各大学公式HPをご確認ください。",
+          "start_sec": 290.31,
+          "end_sec": 332.59,
+          "duration_sec": 42.28
+        },
+        {
+          "index": 8,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして3つ目が小川西町・小川駅西口徒歩1分！今年11月1日に複合施設「小川パレット」4・5階へ移転オープンした、小平市民活動支援センター「あすぴあ」です！",
+          "start_sec": 332.89,
+          "end_sec": 350.265,
+          "duration_sec": 17.375
+        },
+        {
+          "index": 9,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "市内のNPOやボランティア・防災サークルをつなぐ中核拠点ですよね。公民館や図書館と同じビルになり、多世代の交流が一気に広がっています。12月21日には最新「あすぴあ通信101号」も発行されて丸山センター長インタビューや来場者の声が載っていますし、2027年版ガイドブック『むすぶ』や部会員募集も進行中！連絡先は042-348-2104、第3木曜と年末年始12月28日〜1月4日が休館で、新年は1月5日火曜から開館しますよ。",
+          "start_sec": 350.525,
+          "end_sec": 396.355,
+          "duration_sec": 45.83
+        },
+        {
+          "index": 10,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小川パレットは9時〜22時、あすぴあ窓口は9時〜17時で、今日26日土曜と明日27日日曜が年内最終週末ですよね！じゃあ小平ふるさと村や平櫛田中彫刻美術館も明日27日まで開いていますよね？",
+          "start_sec": 396.635,
+          "end_sec": 416.523,
+          "duration_sec": 19.888
+        },
+        {
+          "index": 11,
+          "global_index": 21,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春ちゃん、そこは要注意！あすぴあ・図書館・公民館・ルネこだいらは明日27日まで開いて12月28日〜1月4日休館ですが、「小平ふるさと村」と「平櫛田中彫刻美術館」は今日26日が年内最終開館で、明日27日〜1月5日休館・1月6日再開なんです。",
+          "start_sec": 416.523,
+          "end_sec": 442.827,
+          "duration_sec": 26.304
+        },
+        {
+          "index": 12,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あっ、危ない！今日26日のうちに「あすぴあ」の通信101号や、ふるさと村・美術館の年内ラストをチェックしたいですね！",
+          "start_sec": 442.827,
+          "end_sec": 455.23,
+          "duration_sec": 12.403
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "結城美咲と深掘り！「避難所運営ゲーム（HUG）」実践と「災害ボランティアセンター」受援力",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 455.57,
+      "speech_start_sec": 457.77,
+      "end_sec": 762.215,
+      "duration_sec": 306.645,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "続いて結城美咲さんの専門解説コーナー！年の瀬の助け合い企画として「避難所運営ゲーム・HUG」の実践視点と、「災害ボランティアセンター・社協との連携」を深掘りします。",
+          "start_sec": 457.77,
+          "end_sec": 472.425,
+          "duration_sec": 14.655
+        },
+        {
+          "index": 1,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ハグ！2007年度に静岡県が開発した、避難所・運営・ゲームの頭文字に英語の「抱きしめる」を掛けたカードゲームですよね！",
+          "start_sec": 472.425,
+          "end_sec": 482.97,
+          "duration_sec": 10.545
+        },
+        {
+          "index": 2,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "バッチリ！基本1セット250枚で、持病や乳幼児・ペットなど多様な事情の「避難者カード」と、トイレ故障・発熱者発生・物資到着などの「イベントカード」にチームで次々対応する模擬体験なんです。",
+          "start_sec": 483.21,
+          "end_sec": 501.356,
+          "duration_sec": 18.146
+        },
+        {
+          "index": 3,
+          "global_index": 26,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "じゃあ体育館の図面に、来た人から奥の端っこへ隙間なく順番に並べれば、たくさん入れて満点ですよね！",
+          "start_sec": 501.356,
+          "end_sec": 510.721,
+          "duration_sec": 9.365
+        },
+        {
+          "index": 4,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "ふふっ、実はそれが一番の落とし穴！最初に「通路」「受付」「発熱・感染症の隔離室」「着替えや授乳のプライバシー区画」を決めずに詰め込むと、後から車いすの方や赤ちゃん連れ、妊産婦さんや食物アレルギーのある方が来た時に、動線も配慮も大混乱しちゃうんです。受付の段階で体調や必要な配慮をさりげなく聞き取る工夫も鍵なんですよ。",
+          "start_sec": 510.721,
+          "end_sec": 541.55,
+          "duration_sec": 30.829
+        },
+        {
+          "index": 5,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "なるほど、詰め込みではなく最初の「ゾーニング設計」が命なんですね。1つの絶対解がないからこそ話し合いが深まります。",
+          "start_sec": 541.83,
+          "end_sec": 551.448,
+          "duration_sec": 9.618
+        },
+        {
+          "index": 6,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "冬の避難所を想像してください。高熱が出た人は別室へ案内しトイレ動線も分ける。さらに「ペット連れ家族」と「動物アレルギーの人」が同時に来たらどうしましょう？",
+          "start_sec": 551.448,
+          "end_sec": 564.44,
+          "duration_sec": 12.992
+        },
+        {
+          "index": 7,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平市の避難所は補助犬を除きペット同室不可の「同行避難」だから、屋根付き屋外や別室にペット区画を分け、アレルギーの方とは出入口や風向きも配慮しますね！",
+          "start_sec": 564.72,
+          "end_sec": 579.533,
+          "duration_sec": 14.813
+        },
+        {
+          "index": 8,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "大正解！年末は帰省客や外国籍の方も来るので、やさしい日本語の案内、白梅学園の知見に通じる子どもの安心スペース、小平市のトイレトラックのような衛生配慮も重要。自分が安全なら在宅避難や分散避難を選び、要配慮者に席を譲る判断もHUGの大切な学びです。",
+          "start_sec": 579.533,
+          "end_sec": 603.629,
+          "duration_sec": 24.096
+        },
+        {
+          "index": 9,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "想像力が思いやりになるんですね！続いて「災害ボランティアセンター」と社協さんの連携も教えてください！",
+          "start_sec": 603.629,
+          "end_sec": 613.505,
+          "duration_sec": 9.876
+        },
+        {
+          "index": 10,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小平市と協定を結ぶ「小平市社会福祉協議会」（代表042-344-1217）が中核です。学園東町1丁目の小平市福祉会館4階にある「こだいらボランティアセンター」（電話042-346-1424）を母体に、市災害対策本部や東京都災害ボランティアセンターと連携して開設します。平時から災害ボランティアコーディネーター養成講座や運営シミュレーションを重ねて備えているんですよ。",
+          "start_sec": 613.745,
+          "end_sec": 649.025,
+          "duration_sec": 35.28
+        },
+        {
+          "index": 11,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "じゃあ大きな災害が起きたら、私、軍手とスコップを持ってすぐその日のうちに現場や市役所へ駆けつけます！それが一番喜ばれますよね？",
+          "start_sec": 649.305,
+          "end_sec": 661.275,
+          "duration_sec": 11.97
+        },
+        {
+          "index": 12,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "その優しい気持ちは最高ですが、発災直後に連絡なしに駆けつけるのは渋滞や二次災害、受け入れ負担になるためNG！最初は消防・警察などの人命救助が最優先。必ず自治体や社協の公式HPで開設と募集条件を確認してから動くのが鉄則です。",
+          "start_sec": 661.275,
+          "end_sec": 682.365,
+          "duration_sec": 21.09
+        },
+        {
+          "index": 13,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "開設後のセンターは、どんな手順で人と人をつなぐのでしょうか？",
+          "start_sec": 682.665,
+          "end_sec": 688.413,
+          "duration_sec": 5.748
+        },
+        {
+          "index": 14,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "4段階です。①被災者から家具片付け等のSOSを受ける「ニーズ受付と現地調査」、②保険や安全を確認する「ボランティア受付」、③力仕事や傾聴など適材適所で組む「マッチングと送り出し」、④次へ引き継ぐ「活動報告」。ここで「こだいら災害ボランティアセンターサポーターズ」や白梅・嘉悦の学生、あすぴあの団体が活躍するんです！",
+          "start_sec": 688.413,
+          "end_sec": 718.495,
+          "duration_sec": 30.082
+        },
+        {
+          "index": 15,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、大学もあすぴあも社協さんも一本の温かい糸でつながりました！",
+          "start_sec": 718.795,
+          "end_sec": 724.795,
+          "duration_sec": 6.0
+        },
+        {
+          "index": 16,
+          "global_index": 39,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "そして大切なのが「受援力（じゅえんりょく）」。助ける力だけでなく、困った時に「助けて」と声に出し支援を上手に受け取る力です。平時から社協やあすぴあを知るだけで、まちの受援力はぐっと育ちますよ。",
+          "start_sec": 724.795,
+          "end_sec": 742.795,
+          "duration_sec": 18.0
+        },
+        {
+          "index": 17,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市社協窓口と4階フードドライブは12月29日〜1月3日休業で年内最終は28日月曜。来年2月1日必着で『第33回心にしみる短詩』も募集中なので、ぜひチェックしてみてください。",
+          "start_sec": 743.075,
+          "end_sec": 761.875,
+          "duration_sec": 18.8
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "特別特集：年末年始の防火・帰省＆大掃除防災（期間中スペシャル）",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 762.215,
+      "speech_start_sec": 764.415,
+      "end_sec": 940.85,
+      "duration_sec": 178.635,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは期間中スペシャル！「年末年始の防火・帰省＆大掃除防災特集」です！今日から大掃除のおうちも多いですよね！",
+          "start_sec": 764.415,
+          "end_sec": 774.623,
+          "duration_sec": 10.208
+        },
+        {
+          "index": 1,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大掃除ついでの防火＆耐震チェック3つ！①必ずプラグを抜いて「乾いた布」でコンセントのホコリを拭きトラッキング火災を予防（濡れ雑巾は厳禁！）、家具の下敷きコードやタコ足配線、コンロ周りの油汚れも解消。②昨日朝の震度2を機に、家具を動かした後のL字金具や突っ張り棒の緩みと住宅用火災警報器の点検ボタンを確認です。",
+          "start_sec": 774.623,
+          "end_sec": 802.695,
+          "duration_sec": 28.072
+        },
+        {
+          "index": 2,
+          "global_index": 43,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "③帰省前の留守宅と移動チェック！不要プラグ抜き・ガス元栓確認・明日朝マイナス1.7度予想に向けた屋外水道管の保温に加え、車で帰省される方は最強寒波での立ち往生に備え、毛布や防寒具・モバイルバッテリー・飲み物・携帯トイレも車内に積んでおくと安心ですよ！",
+          "start_sec": 802.975,
+          "end_sec": 830.21,
+          "duration_sec": 27.235
+        },
+        {
+          "index": 3,
+          "global_index": 44,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "年末の窓口と医療も確認！通常ごみは12月29日火曜まで・年始1月4日月曜から、市役所・出張所は29日〜3日休業で年内最終28日月曜です。29日〜3日の急病は健康センター1階「小平市医師会応急診療所」042-346-3706へ。昼は9時〜17時＜受付16時45分まで＞、準夜は1時間前倒しで受付18時15分〜22時15分・診療18時30分〜22時30分、直接来所・現金のみ、マイナ保険証か資格確認書とお薬手帳持参です。",
+          "start_sec": 830.47,
+          "end_sec": 884.53,
+          "duration_sec": 54.06
+        },
+        {
+          "index": 4,
+          "global_index": 45,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "「公立昭和病院」042-461-0052は一般外来29日〜3日休診・救急は事前電話必須＜紹介状なし選定療養費7,700円＞、休日歯科当番医も事前電話を。迷ったら24時間「#7119」多摩042-521-2323、お子さんは「#8000」03-5285-8898＜土日祝・年末年始は朝8時〜翌朝8時＞、案内「ひまわり」03-5272-0303や厚労省「医療情報ネット・ナビイ」へ。緊急時は迷わず119番です！",
+          "start_sec": 884.83,
+          "end_sec": 935.91,
+          "duration_sec": 51.08
+        },
+        {
+          "index": 5,
+          "global_index": 46,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冷蔵庫のドアに貼っておけば家族みんな安心ですね！",
+          "start_sec": 936.23,
+          "end_sec": 940.55,
+          "duration_sec": 4.32
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 940.85,
+      "speech_start_sec": 943.05,
+      "end_sec": 1015.08,
+      "duration_sec": 74.23,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 47,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①避難所運営ゲーム「HUG」（静岡県開発・250枚）は詰め込み厳禁。最初に通路・受付・発熱隔離・プライバシー・ペット同行避難・アレルギー配慮のゾーニングを描く想像力が、在宅避難や衛生管理に活きます。",
+          "start_sec": 943.05,
+          "end_sec": 964.812,
+          "duration_sec": 21.762
+        },
+        {
+          "index": 1,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "②小平市災害ボランティアセンターは社協が協定で開設し、ニーズ調査→受付→マッチング→報告で動きます。無連絡の突撃はNGで公式募集を待ち、白梅・嘉悦・あすぴあ・サポーターズとつながって「受援力」を育てましょう。",
+          "start_sec": 964.812,
+          "end_sec": 985.02,
+          "duration_sec": 20.208
+        },
+        {
+          "index": 2,
+          "global_index": 49,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③昨日朝の震度2と最強寒波に備え、大掃除でコンセント清掃・家具固定・警報器点検を！医療は応急診療所042-346-3706、公立昭和病院042-461-0052、#7119、#8000、ひまわり、ナビイをメモ！",
+          "start_sec": 985.3,
+          "end_sec": 1007.554,
+          "duration_sec": 22.254
+        },
+        {
+          "index": 3,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "人のつながりと大掃除のひと手間で、心ぽかぽかの防災ノートが完成です！",
+          "start_sec": 1007.554,
+          "end_sec": 1014.76,
+          "duration_sec": 7.206
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月27日（日曜日）約18分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 1015.08,
+      "speech_start_sec": 1017.28,
+      "end_sec": 1134.87,
+      "duration_sec": 119.79,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 51,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "結城美咲さん、年の瀬に心温まる地域共助のお話をありがとうございました！",
+          "start_sec": 1017.28,
+          "end_sec": 1024.028,
+          "duration_sec": 6.748
+        },
+        {
+          "index": 1,
+          "global_index": 52,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "こちらこそ！今日の大掃除の合間にご近所さんと「良いお年を」と笑顔であいさつしてくださいね。それが一番の防災です！",
+          "start_sec": 1024.028,
+          "end_sec": 1034.825,
+          "duration_sec": 10.797
+        },
+        {
+          "index": 2,
+          "global_index": 53,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月27日・日曜日の予告！テーマは「防災テック・ハザードマップ・衛星・最新情報」、ゲストは星野創さん！日曜15分特集版に「年末年始の防火・帰省＆大掃除防災特集」当日の特別コーナーを追加した約18分拡大版でお届けします！",
+          "start_sec": 1034.825,
+          "end_sec": 1056.42,
+          "duration_sec": 21.595
+        },
+        {
+          "index": 3,
+          "global_index": 54,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは帰省・初詣前の直前チェック！約65ヘクタールの樹林と広域避難場所「都立小平霊園」（年末年始も散策・参拝7:30〜17:00可／管理事務所12/29〜1/3休・樹林型合葬施設12/29〜1/1閉鎖・1/2〜3臨時開放）の冬木立さんぽと、1月16・17日「第26回大沼公民館まつり」を控える大沼町エリア（公民館・図書館12/28〜1/4休館）を案内。2027年用年賀状の元日配達目安（12/27まで）や「汎用オフライン地図保存＆全国重ねるハザードマップ点検」も必聴です！",
+          "start_sec": 1056.68,
+          "end_sec": 1111.49,
+          "duration_sec": 54.81
+        },
+        {
+          "index": 4,
+          "global_index": 55,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年賀状もオフライン地図も明日チェックですね！それでは今日も寒さに負けない笑顔で、いってらっしゃーい！",
+          "start_sec": 1111.77,
+          "end_sec": 1121.332,
+          "duration_sec": 9.562
+        },
+        {
+          "index": 5,
+          "global_index": 56,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "雨具と防寒、安全な大掃除で素敵な土曜日を。いってらっしゃい！",
+          "start_sec": 1121.332,
+          "end_sec": 1127.07,
+          "duration_sec": 5.738
+        }
+      ]
+    }
+  ]
+}
