@@ -1,0 +1,713 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第36回・2026-12-27（日曜日）朝7時号 ― 広域避難場所「都立小平霊園」の冬木立＆年内最終開館の大沼町エリア！星野創と学ぶ汎用オフライン地図＆全国重ねるハザードマップ点検＋大掃除防火・年末年始医療拡大版",
+    "episode_date": "2026-12-27",
+    "episode_number": 36,
+    "output_filename": "kodaira_radio_20261227.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 25,
+    "total_duration_sec": 1148.07,
+    "total_duration_formatted": "19:08",
+    "line_count": 60,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 25,
+      "flex_calls": 25,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 4245,
+      "flex_output_tokens": 27934,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 4245,
+      "total_output_tokens": 27934,
+      "estimated_list_usd": 0.253528,
+      "estimated_list_jpy": 40.06
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "年末日曜朝7時のごあいさつ＆氷点下の小平天気・最強寒波・年賀状リマインド",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 151.83,
+      "duration_sec": 151.83,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年・令和8年12月27日、日曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第36回！小春です！",
+          "start_sec": 5.0,
+          "end_sec": 18.62,
+          "duration_sec": 13.62
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です！今年も残り5日。今日は日曜15分特集に「年末年始の防火・帰省＆大掃除防災特集」を加えた約18分の超拡大版でお送りします！",
+          "start_sec": 18.62,
+          "end_sec": 34.582,
+          "duration_sec": 15.962
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今朝は窓の外がキーンと真っ白に冷え込んでいますね！小平は氷点下ですか！？",
+          "start_sec": 34.582,
+          "end_sec": 42.243,
+          "duration_sec": 7.661
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大正解！朝5時台の小平は快晴でマイナス1.0度、湿度55パーセント、風は秒速約1メートル。今日はおおむね晴れ、最高6.8度・最低マイナス1.7度、降水確率2パーセント。明日28日も快晴で最高10.1度・最低マイナス1.3度、29日も快晴10.0度の見込みです。",
+          "start_sec": 42.243,
+          "end_sec": 69.91,
+          "duration_sec": 27.667
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "放射冷却の冬晴れですね！でも日本海側の大雪と帰省交通が心配です……。",
+          "start_sec": 70.19,
+          "end_sec": 77.008,
+          "duration_sec": 6.818
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい。今季最強寒波と「JPCZ（日本海寒帯気団収束帯）」で日本海側中心に警報級の大雪が続き、高速道路の予防的通行止めや車の立ち往生に最大級の警戒が必要です。帰省の方は冬用タイヤ・チェーン携行と最新の気象・交通情報の確認を徹底してください。",
+          "start_sec": 77.008,
+          "end_sec": 100.871,
+          "duration_sec": 23.863
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直近48時間の対象地震は1件、一昨日12月25日午前8時00分頃の神奈川県東部M4.3・深さ約100キロ・最大震度3で、小平市小川町は震度2、津波はありません。昨日から今朝は小平市の揺れも他地域の震度4以上もなく穏やかです。",
+          "start_sec": 100.871,
+          "end_sec": 123.33,
+          "duration_sec": 22.459
+        },
+        {
+          "index": 7,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ホッとしました！そして平蔵さん、今日12月27日は2027年用年賀状の「元日配達目安」の最終日ですよ！今年から12月20日引受開始・27日までに変わったんですよね！",
+          "start_sec": 123.61,
+          "end_sec": 140.671,
+          "duration_sec": 17.061
+        },
+        {
+          "index": 8,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "その通り！書きかけの方は今日中にポストへどうぞ。では年末あんしんウィーク最終日、張り切っていきましょう！",
+          "start_sec": 140.671,
+          "end_sec": 151.49,
+          "duration_sec": 10.819
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "広域避難場所「都立小平霊園」の冬木立＆年内最終開館の大沼町エリアめぐり",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 151.83,
+      "speech_start_sec": 154.03,
+      "end_sec": 466.38,
+      "duration_sec": 314.55,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平のまちトピック！今日は帰省・初詣前の直前チェックを兼ねて、市の北側境「都立小平霊園」と北東部の「大沼町エリア」へご案内しまーす！",
+          "start_sec": 154.03,
+          "end_sec": 167.336,
+          "duration_sec": 13.306
+        },
+        {
+          "index": 1,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まず小平駅北口から徒歩約5分の「都立小平霊園」。管理事務所は東村山市萩山町1-16-1ですが、総面積は約65ヘクタール・65万3,545平方メートルで、東村山市・小平市・東久留米市の3市にまたがり、約半分が雑木林や草地なんですよ。",
+          "start_sec": 167.336,
+          "end_sec": 190.521,
+          "duration_sec": 23.185
+        },
+        {
+          "index": 2,
+          "global_index": 11,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ケヤキや雑木林の冬木立が青空に映えて、冬鳥の声を聞きながら歩くのが気持ちいいんですよね！でも都立の施設だから、年末年始はお墓参りも閉門して入れないのかな？",
+          "start_sec": 190.521,
+          "end_sec": 206.045,
+          "duration_sec": 15.524
+        },
+        {
+          "index": 3,
+          "global_index": 12,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大丈夫！園内散策とお墓参りは年末年始も毎日できます。冬期10月から3月の正門開門は7時30分から17時、車両入場は16時30分まで。新青梅街道沿いの北口門などは閉鎖されるので正門からどうぞ。",
+          "start_sec": 206.285,
+          "end_sec": 226.27,
+          "duration_sec": 19.985
+        },
+        {
+          "index": 4,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お休みは管理事務所窓口が12月29日から1月3日まで休業で1月4日8時30分再開、電話は042-341-0050。また「樹林・樹木型合葬埋蔵施設」は12月29日から1月1日まで閉鎖、例年1月2日・3日は7時30分から16時30分目安で臨時開放されるので、最新情報は東京都公園協会「TOKYO霊園さんぽ」でご確認ください。",
+          "start_sec": 226.27,
+          "end_sec": 259.929,
+          "duration_sec": 33.659
+        },
+        {
+          "index": 5,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "園内は年末年始も17時まで歩けて、窓口と樹林型合葬施設だけ要確認ですね！しかも都立小平霊園は小平市防災マップの「広域避難場所」なんですよね？",
+          "start_sec": 259.929,
+          "end_sec": 274.655,
+          "duration_sec": 14.726
+        },
+        {
+          "index": 6,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そうです！大規模火災から命を守る広大な「延焼遮断帯」兼オープンスペース。お参り中に強い揺れが来たら、墓石やブロック塀から離れて広い園路や芝生へ退避するのが鉄則です。なお西武鉄道は12月30日から1月3日まで全線土休日ダイヤで、大みそかの終夜運転・終電延長はないのでご注意ください。",
+          "start_sec": 274.895,
+          "end_sec": 301.326,
+          "duration_sec": 26.431
+        },
+        {
+          "index": 7,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "続いて東の「大沼町エリア」へ！ここは地域を支える施設が2か所に分かれているんですよね？",
+          "start_sec": 301.326,
+          "end_sec": 309.444,
+          "duration_sec": 8.118
+        },
+        {
+          "index": 8,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！まず大沼町7-1-17の都営住宅1階に併設された「大沼公民館」と「大沼図書館」、共用駐車場21台のバリアフリー拠点です。大沼図書館は「市内在住者著作物」や全国8地域の「地方出版図書」の収集担当館で、DAISY図書や布の絵本も充実しています。",
+          "start_sec": 309.444,
+          "end_sec": 332.665,
+          "duration_sec": 23.221
+        },
+        {
+          "index": 9,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "地方出版の本でおうち旅気分も楽しそう！しかも大沼図書館と大沼公民館は、今日12月27日が年内最終開館日なんですよね！？",
+          "start_sec": 332.945,
+          "end_sec": 345.37,
+          "duration_sec": 12.425
+        },
+        {
+          "index": 10,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！明日12月28日から1月4日まで年末年始休館・1月5日再開なので、冬休みの本を借りるラストチャンスです。大沼図書館は今日10時から17時開館、電話042-342-2001。大沼公民館も部屋利用時間帯に開館、電話042-342-1888。一方、大沼町2-17-33の「大沼地域センター」電話042-343-9050は9時から22時・こども広場10時から18時でAED設置、第1・第3火曜（祝日は翌平日）と12月29日から1月3日休館なので明日28日まで開いています。",
+          "start_sec": 345.61,
+          "end_sec": 398.36,
+          "duration_sec": 52.75
+        },
+        {
+          "index": 11,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして年明け1月は大沼町で新春ダブルイベントが待ってるんですよね！",
+          "start_sec": 398.66,
+          "end_sec": 405.439,
+          "duration_sec": 6.779
+        },
+        {
+          "index": 12,
+          "global_index": 21,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2027年1月16日土曜・17日日曜の10時から15時に大沼公民館で「第26回大沼公民館まつり」を開催！申込不要で、16日は11時からのバリトン名曲コンサート、ケイキ・フラ、人形劇、錦城高校吹奏楽部、10時から正午の健康チェック。17日は小平第六中学校筝曲部や七小放課後こども教室、薬事相談会や展示が楽しめます。",
+          "start_sec": 405.439,
+          "end_sec": 437.486,
+          "duration_sec": 32.047
+        },
+        {
+          "index": 13,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "同じ1月16日11時から16時30分・受付10時45分からは、大沼地域センターと公園で「きみのあそびば～新春！こだいらで初遊び！～」も無料・申込不要！ダンボール工作にコダレンジャーショー、大沼図書館の「絵本のへや」も1月13日11時から11時20分予定で、年明けが楽しみですね！",
+          "start_sec": 437.486,
+          "end_sec": 466.04,
+          "duration_sec": 28.554
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "星野創さんと学ぶ！帰省・旅行先で使う汎用オフライン地図保存＆全国重ねるハザードマップ点検",
+      "bgm": "bgm_feature",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 466.38,
+      "speech_start_sec": 468.88,
+      "end_sec": 764.035,
+      "duration_sec": 297.655,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここからは日曜15分特集「防災テック・ハザードマップ・衛星・最新情報」！防災テック＆GISエンジニアの星野創さんをお迎えしています。おはようございます！",
+          "start_sec": 468.88,
+          "end_sec": 481.56,
+          "duration_sec": 12.68
+        },
+        {
+          "index": 1,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "おはようございます、星野創です！今朝の澄んだ空は宇宙の測位衛星から電波を受け取るのに最高ですね！先週はスミッシング対策やメディカルIDをお話ししましたが、今日は帰省・初詣旅行の直前スペシャルです！",
+          "start_sec": 481.56,
+          "end_sec": 497.91,
+          "duration_sec": 16.35
+        },
+        {
+          "index": 2,
+          "global_index": 25,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日のテーマは「帰省・旅行先で使う汎用オフライン地図保存＆全国重ねるハザードマップ点検」！普段は小平市防災マップを見ていても、実家や旅先って土地勘がなくてドキドキします！",
+          "start_sec": 498.19,
+          "end_sec": 515.885,
+          "duration_sec": 17.695
+        },
+        {
+          "index": 3,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "まさにそこ！小平を離れると、海沿いは津波、山沿いは土砂や雪崩、川沿いは洪水とリスクが一変します。出発前のデジタル旅支度、ステップ1は国土交通省・国土地理院の「重ねるハザードマップ」です！住所や駅名を入れるだけで全国の洪水・土砂・高潮・津波を一括確認できます。",
+          "start_sec": 515.885,
+          "end_sec": 542.74,
+          "duration_sec": 26.855
+        },
+        {
+          "index": 4,
+          "global_index": 27,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "星野さん、帰省前に特に重ねて見てほしいおすすめのレイヤーはありますか？",
+          "start_sec": 543.02,
+          "end_sec": 549.095,
+          "duration_sec": 6.075
+        },
+        {
+          "index": 5,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "イチオシは「地形分類」と「道路防災情報」の2つ！まず「地形分類」で土地の成り立ちを見ると、低地・旧河道・後背湿地は水が溜まりやすく液状化にも注意、台地でも崖沿いは土砂警戒、盛土地は揺れに留意と、想定外リスクまで読み解けます。",
+          "start_sec": 549.095,
+          "end_sec": 568.535,
+          "duration_sec": 19.44
+        },
+        {
+          "index": 6,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "そして「道路防災情報」は車帰省に必須！大雪や大雨で立ち往生を防ぐ「予防的通行規制区間」、落石等の「事前通行規制区間」、アンダーパスなどの「道路冠水想定箇所」が一目で分かります。同じサイトの「わがまちハザードマップ」で帰省先自治体の避難所も調べ、通信途絶に備えてスクショ保存と紙メモの二重化をしておきましょう！",
+          "start_sec": 568.535,
+          "end_sec": 595.265,
+          "duration_sec": 26.73
+        },
+        {
+          "index": 7,
+          "global_index": 30,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "なるほど、地図の履歴書と道路リスクをスクショ＆紙メモですね！じゃあステップ2の「オフライン地図」も教えてください！Googleマップを事前保存すれば、圏外でも避難所まで徒歩ナビで案内してくれますよね？",
+          "start_sec": 595.565,
+          "end_sec": 613.59,
+          "duration_sec": 18.025
+        },
+        {
+          "index": 8,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "あはは小春さん、そこが一番多い落とし穴なんです！Googleマップはプロフィールから「オフライン マップ」「自分の地図を選択」で保存すると、圏外でも現在地表示・地図閲覧・車のナビは使えます。でも公式仕様上、徒歩・自転車・公共交通の経路検索はオフライン不可なんです！しかも原則30日の有効期限があり、期限15日以内のWi-Fi接続で自動更新される仕組みです。",
+          "start_sec": 613.59,
+          "end_sec": 645.676,
+          "duration_sec": 32.086
+        },
+        {
+          "index": 9,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "えーっ！車でしかオフラインナビができないんですか！？今日聞いてよかったー！",
+          "start_sec": 645.676,
+          "end_sec": 652.345,
+          "duration_sec": 6.669
+        },
+        {
+          "index": 10,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "一方、iPhoneのiOS 17以降の標準Appleマップなら、アカウントから「オフラインマップ」を事前保存しておけば、圏外でも車だけでなく徒歩・自転車・公共交通のターンバイターン経路案内まで使えて、一律の短期期限もなく自動アップデートされますよ！",
+          "start_sec": 652.585,
+          "end_sec": 671.574,
+          "duration_sec": 18.989
+        },
+        {
+          "index": 11,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "iPhoneの方は両方に保存すれば盤石ですし、Googleマップ派の方も地図と現在地ピンは見られるので、出発前に徒歩ルートをスクショしておけば安心ですね。",
+          "start_sec": 671.574,
+          "end_sec": 683.365,
+          "duration_sec": 11.791
+        },
+        {
+          "index": 12,
+          "global_index": 35,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "でも圏外や機内モードなのに、どうして地図の青い現在地ピンは動くんですか？不思議！",
+          "start_sec": 683.625,
+          "end_sec": 690.683,
+          "duration_sec": 7.058
+        },
+        {
+          "index": 13,
+          "global_index": 36,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "大好物の質問きたっ！あ、照れますね。米GPSや日本の「みちびき」を総称する「GNSS（全地球航法衛星システム）」の受信は携帯回線とは別で、宇宙の衛星から微弱な電波を受信専用でキャッチするため、圏外でも機内モードでも測位自体は生き続けるんです！",
+          "start_sec": 690.683,
+          "end_sec": 712.034,
+          "duration_sec": 21.351
+        },
+        {
+          "index": 14,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ただし普段は基地局やWi-Fi補助の「A-GPS」で数秒測位しますが、完全オフラインでは衛星軌道データを自力で集める「コールドスタート」になり、測位に数分〜十数分かかることも。「故障だ！」と慌てず、都立小平霊園の園路のように空が開けた屋外で少し待ってくださいね。",
+          "start_sec": 712.034,
+          "end_sec": 735.149,
+          "duration_sec": 23.115
+        },
+        {
+          "index": 15,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "「コールドスタート」を知っていれば落ち着いて待てますね！最後にもう1つ、帰省前のスマホ設定はありますか？",
+          "start_sec": 735.149,
+          "end_sec": 744.325,
+          "duration_sec": 9.176
+        },
+        {
+          "index": 16,
+          "global_index": 39,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "ステップ3として「Yahoo!防災速報」の「現在地連動通知」をオンにし、最大3地点の地域登録枠に「小平の自宅」を残しつつ必要なら帰省先も登録しましょう！旅先の警報と留守宅の異変を同時に見守れて安心ですよ！",
+          "start_sec": 744.565,
+          "end_sec": 763.715,
+          "duration_sec": 19.15
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "【特別拡大コーナー】年末年始の防火・帰省＆大掃除防災特集",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 764.035,
+      "speech_start_sec": 766.235,
+      "end_sec": 953.525,
+      "duration_sec": 189.49,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここからは3分拡大の特別コーナー「年末年始の防火・帰省＆大掃除防災特集」！今日の大掃除や帰省準備の仕上げに、星野さんとも一緒に防火・家具固定・年末年始医療を総点検しましょう。",
+          "start_sec": 766.235,
+          "end_sec": 782.514,
+          "duration_sec": 16.279
+        },
+        {
+          "index": 1,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冷蔵庫やテレビの裏のコンセント、1年分のホコリがもこもこですよね！濡れ雑巾でサッと拭いちゃおうかな？",
+          "start_sec": 782.514,
+          "end_sec": 791.869,
+          "duration_sec": 9.355
+        },
+        {
+          "index": 2,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ストップ小春さん、濡れ雑巾はNG！ホコリと湿気で発火する「トラッキング火災」の元です。必ずプラグを抜いて乾いた布で拭き、コード下敷きや住宅用火災警報器のボタンも点検しましょう。",
+          "start_sec": 791.869,
+          "end_sec": 808.335,
+          "duration_sec": 16.466
+        },
+        {
+          "index": 3,
+          "global_index": 43,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "大掃除で家具を動かしたら「家具転対策」も！東京消防庁の調査では地震時の負傷原因の約3割〜5割が家具類の転倒・落下・移動です。L字金具・突っ張り棒・粘着マットの緩みを締め直し、玄関や廊下に物を置かないでくださいね。",
+          "start_sec": 808.615,
+          "end_sec": 830.666,
+          "duration_sec": 22.051
+        },
+        {
+          "index": 4,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "留守前は不要なプラグ抜きとガス元栓確認！氷点下が続くから水道管凍結も要注意ですね。",
+          "start_sec": 830.666,
+          "end_sec": 839.195,
+          "duration_sec": 8.529
+        },
+        {
+          "index": 5,
+          "global_index": 45,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "都水道局の目安は最低気温マイナス4度以下ですが、強風の日陰は保温材で対策し、万一凍っても熱湯厳禁・タオル越しにぬるま湯で！続いて12月29日から1月3日の医療・救急窓口です。",
+          "start_sec": 839.435,
+          "end_sec": 861.748,
+          "duration_sec": 22.313
+        },
+        {
+          "index": 6,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "内科・小児科は健康センター内「小平市医師会応急診療所」042-346-3706。直接来所・現金のみ、マイナ保険証か資格確認書とお薬手帳持参。昼は9時〜17時・受付16時45分まで、29日〜3日の準夜は1時間前倒しで受付18時15分〜22時15分・診療18時30分〜22時30分。明日28日と1月4日は準夜のみです。",
+          "start_sec": 861.748,
+          "end_sec": 902.015,
+          "duration_sec": 40.267
+        },
+        {
+          "index": 7,
+          "global_index": 47,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "「公立昭和病院」042-461-0052は一般外来29日〜3日休診・救急は事前電話必須で紹介状なし選定療養費あり。休日歯科当番医は9時〜17時で事前電話を。迷ったら24時間「#7119」多摩042-521-2323、お子さんは「#8000」03-5285-8898、案内「ひまわり」03-5272-0303、帰省先でも全国検索できる厚労省「医療情報ネット・ナビイ」へ。緊急時は迷わず119番です！",
+          "start_sec": 902.315,
+          "end_sec": 944.715,
+          "duration_sec": 42.4
+        },
+        {
+          "index": 8,
+          "global_index": 48,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ナビイなら帰省先の病院も探せて心強い！スマホと紙メモの両方に控えます！",
+          "start_sec": 945.015,
+          "end_sec": 953.205,
+          "duration_sec": 8.19
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年末施設・ごみ日程チェック＆小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 953.525,
+      "speech_start_sec": 955.725,
+      "end_sec": 1065.285,
+      "duration_sec": 111.76,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 49,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日12月27日時点の小平市年末年始カレンダーです！小平ふるさと村と平櫛田中彫刻美術館は本日から1月5日休館。図書館・公民館・ルネこだいら・あすぴあは今日が年内最終開館で明日28日〜1月4日休館。市役所・出張所・大沼地域センターは29日〜3日休業、通常ごみは29日火曜まで・年始1月4日月曜再開です！",
+          "start_sec": 955.725,
+          "end_sec": 988.955,
+          "duration_sec": 33.23
+        },
+        {
+          "index": 1,
+          "global_index": 50,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①出発前に国土地理院「重ねるハザードマップ」で地形分類と道路防災情報を、「わがまちハザードマップ」で避難所を確認し、スクショと紙メモで二重保存。",
+          "start_sec": 988.955,
+          "end_sec": 1007.785,
+          "duration_sec": 18.83
+        },
+        {
+          "index": 2,
+          "global_index": 51,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "②Wi-Fi下でオフライン地図を事前保存！Googleマップは車ナビ可・徒歩不可・原則30日期限、iOS 17以降のAppleマップは徒歩経路も対応。圏外GNSSはコールドスタートで数分待ち、Yahoo!防災速報の現在地連動＋3地点登録をオンに！",
+          "start_sec": 1008.065,
+          "end_sec": 1034.073,
+          "duration_sec": 26.008
+        },
+        {
+          "index": 3,
+          "global_index": 52,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③大掃除でコンセント乾拭き・家具固定・警報器点検を！急病は応急診療所042-346-3706、公立昭和病院042-461-0052、#7119、#8000、ひまわり、ナビイを控えて安心の年越しを！",
+          "start_sec": 1034.073,
+          "end_sec": 1054.795,
+          "duration_sec": 20.722
+        },
+        {
+          "index": 4,
+          "global_index": 53,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日の地域共助に今日のデジタル旅支度が加わって、年末あんしんウィーク最強の防災ノートが完成です！",
+          "start_sec": 1054.795,
+          "end_sec": 1064.945,
+          "duration_sec": 10.15
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月28日（月曜日）約13分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 1065.285,
+      "speech_start_sec": 1067.485,
+      "end_sec": 1147.575,
+      "duration_sec": 82.29,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 54,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "星野創さん、目からウロコのオフライン地図とハザードマップ術、ありがとうございました！",
+          "start_sec": 1067.485,
+          "end_sec": 1076.259,
+          "duration_sec": 8.774
+        },
+        {
+          "index": 1,
+          "global_index": 55,
+          "speaker": "guest",
+          "speaker_name": "星野 創",
+          "text": "こちらこそ！出発前にWi-Fiの下で地図をポチッと保存して、温かく安全な年末を。良いお年を！",
+          "start_sec": 1076.259,
+          "end_sec": 1085.869,
+          "duration_sec": 9.61
+        },
+        {
+          "index": 2,
+          "global_index": 56,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月28日・月曜日の予告です！テーマは「地震・建築・地盤」、ゲストは岩城剛さん！さらに「年末年始の防火・帰省＆大掃除防災特集」当日の特別コーナーを追加した約13分拡大版でお届けします！",
+          "start_sec": 1085.869,
+          "end_sec": 1105.715,
+          "duration_sec": 19.846
+        },
+        {
+          "index": 3,
+          "global_index": 57,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日の解説予定キーワードは「応急危険度判定士」と「年末大掃除＆帰省先でできる住まいの耐震チェック総まとめ」！年内最終平日・仕事納めの日にも役立つ実践チェックをお届けします。",
+          "start_sec": 1105.975,
+          "end_sec": 1121.773,
+          "duration_sec": 15.798
+        },
+        {
+          "index": 4,
+          "global_index": 58,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年賀状も大沼図書館もオフライン地図も今日のうちにスッキリ済ませましょー！それでは氷点下に負けない笑顔で、いってらっしゃーい！",
+          "start_sec": 1121.773,
+          "end_sec": 1133.162,
+          "duration_sec": 11.389
+        },
+        {
+          "index": 5,
+          "global_index": 59,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "暖かくして、火の用心と安全な帰省準備で素敵な日曜日を。いってらっしゃい！",
+          "start_sec": 1133.162,
+          "end_sec": 1139.775,
+          "duration_sec": 6.613
+        }
+      ]
+    }
+  ]
+}
