@@ -1,11 +1,10 @@
-"""Generate the ~15-minute technical roundtable script with Koharu, Heizo, and AI Orchestrator Neon-san."""
+"""Generate the renewed technical roundtable script with Koharu, Heizo, and AI Orchestrator Neon-san."""
 
 from __future__ import annotations
 
 import argparse
 import json
 import os
-import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -30,147 +29,110 @@ from live_feeds import get_verified_kodaira_links
 TECH_TALK_DIR = DATA_DIR / "tech_talk"
 TECH_EPISODE_PATH = TECH_TALK_DIR / "episode.json"
 DEFAULT_NEON_VOICE = "Rasalgethi"
+TECH_TALK_OUTPUT_FILENAME = "kodaira_radio_tech_talk_neon_v2.mp3"
 
 TECH_FACT_BRIEFING = """
-## リポジトリ実測・技術仕様（発言の正確性のため厳守）
-1. **システム全体像（AIオーケストレーション）**
+## 最新システム仕様（発言の正確性のため厳守／内部ファイル名・パス名は絶対に出さず役割通称で呼ぶこと）
+1. **3つの自動運行サイクル（AIオーケストレーション）**
    - 番組名: 『毎朝7時！こだいら防災＆まちラジオ』（東京都小平市向け）
-   - リポジトリ構成: `config/`（設定ファイル群）、`data/`（記憶・編成データ）、`episodes/`（日別台本・タイムライン）、`src/`（Python制作スクリプト群）、`.github/workflows/`（自動実行設定）、`docs/`（公開用Webポータル・MP3）
-   - 実行エンジン: Python 3.12+（主要ライブラリ: `google-genai`, `requests`, `jpholiday`, `numpy`, `imageio-ffmpeg`, `edge-tts`, `python-dotenv`）
+   - 実行エンジン: Python 3.12+ ／ 主軸オーケストレーション: Antigravity ローカル自動運行司令塔
+   - 3サイクル構成: ①毎朝の放送制作ライン、②毎晩19:00の2階層スポット巡回取材ライン、③毎週の編集長編成＆実写アンカー季節バナー制作ライン。
 
-2. **ステップ1: 情報収集・カレンダー判定・記憶システム**
-   - `src/live_feeds.py`:
-     - **Open-Meteo API** (`https://api.open-meteo.com/v1/forecast`): 小平市中心座標（緯度 `35.7285`、経度 `139.4775`、タイムゾーン `Asia/Tokyo`）を指定し、現在の気温・湿度・風速・天気コードと3日分の予報・降水確率を取得。APIキー不要のオープンAPI。
-     - **P2P地震情報（P2PQuake）JSON API v2** (`https://api.p2pquake.net/v2/history?codes=551`): 直近48時間の地震情報を取得。関東・東京で**震度4以上**、全国で**震度5弱以上**、または津波注意報・警報がある場合は、自動的に4分延長の緊急防災特集コーナー（`special_feature`）を発動する安全設計。
-   - `src/schedule_calendar.py`:
-     - **`jpholiday`ライブラリ**: 日本の国民の祝日・振替休日を自動判定し、平日約10分（目標約3,200文字）から土日祝15分拡大版（目標約4,800文字）へ自動切り替え。最大尺上限は1,260秒（21分）に設定しAPI日次上限（RPD）を安全に守る。
-     - `config/special_days.json`: 1/17、3/11、9/1防災の日などの記念日や小平市イベントの数日前からカウントダウン特集を追加し、前日のエンディング予告（`resolve_tomorrow_preview`）も自動生成。
-     - `config/program_schedule.json`: 事前編成カレンダー（SSOT）。リスナーやプロデューサーのリクエスト（`locked: true` や `special_request`）を最優先で反映。
-   - 重複防止と成長の記憶:
-     - `data/knowledge_log.json`: 毎回の学び（「防災ノート」）と「小平発見」を蓄積し、小春と平蔵の連続成長ストーリーに反映。
-     - `data/topic_history.json`: 小平の地域トピックは**直近28日間**、7人の曜日別専門家の解説キーワードは**過去90日間（約3か月）**の重複をプログラム側（`_is_keyword_covered`）で自動チェック＆回避。
+2. **ステップ1: ライブ情報・小平優先地震フィルタ・127スポット台帳**
+   - **Open-Meteo API**: 小平市中心座標（緯度 `35.7285`、経度 `139.4775`、`Asia/Tokyo`）で現在気象と3日予報を取得。寒暖差9℃以上や湿度45%以下で注意喚起を自動生成。
+   - **P2PQuake API v2（小平優先フィルタ）**: 直近48時間の地震履歴から「小平市で揺れを観測した地震（震度1以上・震度不問）」と「他地域の最大震度4以上／津波警報・注意報」のみを抽出。同一地震の速報重複は詳細報に統合。関東震度4以上／全国震度5弱以上／津波時は+4分の緊急防災特集を自動発動。
+   - **jpholiday**: 日本の祝日・振替休日を自動判定し、平日約10分（約3,200字）から土日祝15分拡大版（約4,800字）へ自動切替（上限21分）。記念日＆イベント台帳・事前編成カレンダー台帳（固定リクエスト優先）・前日予告も連動。
+   - **3層重複ガード**: 日常話題28日、7人の曜日別専門家の解説キーワード90日、さらに **21ジャンル・127か所の「小平スポット台帳」** は90日クールダウン＆季節・エリア均等配分。
 
-3. **ステップ2: 3段階ハイブリッドAI制作パイプライン (`src/generate_episode.py` & `src/plan_weekly_editorial.py`)**
-   - **Phase A（調査・リアルタイム検証）**: **`gemini-4-hydrogen`** + **Google Search Grounding**（`tools=[{"google_search": {}}]`、`thinking_level=MEDIUM`）で小平市の最新イベント・行政情報・災害ニュースをリアルタイム検索し、臨時拡大特集の要否も判定。
-   - **Phase B（台本執筆）**: **`gemini-4-neon`** が **`response_mime_type="application/json"`（JSON構造化出力）** を使い、コーナー構成（オープニング、まちネタ、専門家トーク、防災チェック、エンディング等）と全セリフを生成。
-     - 各セリフは **表示用 `text`**（タグなし自然な日本語）と **音声合成用 `tts_text`**（難読地名をひらがな化、`<laugh>`, `<chuckle>`, `<giggle>`, `<short pause>` の感情タグ入り、英語略語はカタカナ読みに開く）および英語の演技指示 **`style`**・発話後の間 **`pause_after`** に分離。
-   - **Phase C（ファクトチェック＆自動校閲）**: **`gemini-4-hydrogen`** + Google検索が校閲責任者として台本全行・リンク・防災ノートを検査。特に「前年イベントの混同」や数値基準（耐震基準年、胸骨圧迫回数、備蓄量など）を裏取りし、問題箇所だけピンポイントで書き換える **`=== FACT_CHECK_JSON ===`** 修正パッチを生成・適用する。
-     - 小春の「初心者としての素朴な勘違いや質問」は、直後のターンで平蔵や専門家が正しく訂正・補足していれば演出として活かすユニークな校閲ルールも実装。
-   - **週1回 編集長AI (`src/plan_weekly_editorial.py`)**: 毎週日曜昼に `gemini-4-hydrogen`（2週間先行リサーチ）＋ `gemini-4-neon`（編成企画）で週間テーマ軸（`weekly_arc`）と編集長ワクワク特集を組み、`data/editorial_plan.json` に週単位でマージ保存。
+3. **ステップ2: 毎晩19:00 一次ソース巡回取材 ＆「小平スポット取材手帳」**
+   - 営業・イベント変動が多い高頻度グループ45か所（毎日10件・約4〜5日周期）と、公園・史跡・インフラ等の低頻度グループ82か所（毎日5件・約16日周期）の2階層ローテーション。
+   - Pass 1 巡回調査 → Pass 2 一次発表だけで裏取りの二段階検証。市役所・施設公式・公式SNSのみを採用し、低信頼まとめブログを自動ブロック、未確認の噂は隔離。
+   - 変化がない日は記事を水増しせず「確認チェックイン」として最終確認日だけ更新。
+   - 取材手帳には読み物エッセイ、双方向スポット接続、過去放送回リンクを蓄積し、複数回取材の蓄積から長期特集の種を自動検出。
 
-4. **ステップ3: 音声合成・数式BGM・プロ品質音響マスタリング (`src/build_radio.py` & `src/bgm_synth.py`)**
-   - **音声合成エンジン**: **`gemini-3.8-flash-tts`**（`client.interactions.create` マルチスピーカーAPI、オフラインフォールバックとして `edge-tts` も搭載）。
-     - 1回のAPIリクエストで最大2話者・4ターン・420文字までに分割（`_group_lines_into_blocks`）。同じブロックは **`SHA-256`** ハッシュで `.cache/tts_gemini/` にキャッシュし再ビルド時のAPI消費を節約。
-     - ステレオ定位（パンニング）：小春をほんの少し左（`-0.10`）、平蔵をほんの少し右（`+0.10`）、ゲストを中央（`0.0`）に配置してスタジオの対話感を演出。各発話はサンプリング周波数44.1kHzへ変換し、無音トリミング後にRMS音量を `-20 dBFS` に均一化。
-   - **BGM・ジングル完全自前合成 (`src/bgm_synth.py`)**: 外部の著作権音源に頼らず、**NumPy** の純粋な数式（サイン波の倍音合成、指数減衰・ADSRエンベロープ、ハミング窓付きFIRローパスフィルタ、マルチタップ・ステレオリバーブ）で、エレキピアノやベル音、温かいパッドコードの7曲（`opening_jingle`, `stinger`, `guest_jingle`, `outro_jingle`, `bgm_warm`, `bgm_news`, `bgm_feature`）をゼロから生成。BGMは声の帯域とぶつからないよう `4,200 Hz` でローパス処理。
-   - **先読みダッキング＆ブロードキャストマスタリング (`src/build_radio.py`)**:
-     - スピーチ区間を検出して **0.16秒先読み（Lookahead）** し、人が話し始める直前にBGM音量を `0.36` から `0.11` へ滑らかに下げる自動ダッキング（Attack `0.25s`, Release `0.65s`）を実行。
-     - 最後に **FFmpeg** で `70 Hz` ハイパスフィルタ（不要な低域ノイズ除去）とラウドネス正規化 **`loudnorm=I=-16:TP=-1.5:LRA=11`**（ポッドキャスト世界標準 **-16 LUFS**）をかけ、`112 kbps` ステレオMP3として書き出し、全セリフの開始・終了秒数が入った `manifest.json` を同時生成。
+4. **ステップ3: 二刀流の台本制作 ＆ 厳格品質バリデーションゲート**
+   - **通常運行**: Antigravity ローカル制作ライン（Web検索リサーチ→JSON掛け合い執筆→独立ファクトチェック）。
+   - **手動・バックアップ経路**: クラウド3段階ハイブリッドAPI（Phase A `Gemini 4 Hydrogen` + Google Search Grounding → Phase B `Gemini 4 Neon` JSON構造化出力 → Phase C `Gemini 4 Hydrogen` 再監査＆ピンポイント修正パッチ）。
+   - 週1回の編集長AIプランナーが2週間先を調査して週間テーマ軸とワクワク特集を設計。
+   - 共通の厳格品質ゲート: コーナー構成・文字数枠・**漢字比率10%以上ガード**（全文ひらがな化による抑揚崩れ防止）・感情タグ20個以上・ト書きゼロ・全リンクHTTPS確認・90日スポット重複警告。
+   - 難読地名・施設名・英略語だけピンポイントでかな開きし、小春の初心者ならではのボケ・質問は直後に訂正があれば演出として保護。
 
-5. **ステップ4: 静的Webポータル＆同期台本プレーヤー (`src/build_site.py`)**
-   - データベースやサーバー不要の **静的サイトジェネレーター**。`docs/` 配下に `index.html`, `calendar.html`, `archive.html`, `cast.html`, `characters.html`, `tech.html`, 各話ページを生成。
-   - 台本・タイムライン・関連リンクなどのJSONデータをHTML内の `<script type="application/json">` に直接埋め込むため、GitHub Pages上だけでなくPCローカルで `docs/index.html` をダブルクリック（`file://`）してもCORSエラーなしでそのまま再生可能。
-   - JavaScriptが `<audio>` 要素の `timeupdate` イベントを監視し、現在再生中の秒数に一致するセリフをハイライト・自動スクロールし、セリフタップで `audio.currentTime` へ即座にシーク。
+5. **ステップ4: 声の演技（flexティアTTS）・数式BGM・音響DSP**
+   - `Gemini 3.8 Flash TTS` マルチスピーカーAPI（最大2話者・4ターン・420文字ブロック分割、200文字超長文はソロ分離）。
+   - **`flex` ティア優先**（コスト節約）→混雑・非対応時は **`standard` ティア自動フォールバック**。ハードウォッチドッグ＋失敗時の**適応的ブロック分割＆再結合（Adaptive Split）**＋日次上限時の即時停止。
+   - 全ブロックを `SHA-256` ハッシュで音声キャッシュ保管庫に保存。ステレオ定位（小春 `-0.10`、平蔵 `+0.10`、ゲスト `0.0`）、RMS `-20 dBFS` 均一化。
+   - NumPy数式プロシージャル音源（外部音源ダウンロードゼロ・著作権フリー7曲・`4,200 Hz` ローパス）。
+   - `0.16秒` 先読みサイドチェインダッキング（`0.36` → `0.11`）、FFmpeg `70 Hz` ハイパス＆`-16 LUFS` 正規化、`112 kbps` ステレオMP3出力。出演者9人全員の自己紹介ボイスも同卓で制作。
 
-6. **ステップ5: クラウド自動放送局 (`GitHub Actions` + `GitHub Pages` + `GitHub Secrets`)**
-   - サーバーを24時間借りるのではなく、GitHubの仮想マシンを必要なときだけ起動するサーバーレス自動化。
-   - APIキー（`GEMINI_API_KEY`）は公開リポジトリには絶対置かず、暗号化された **GitHub Secrets** から実行時だけ環境変数へ安全に注入（ローカル用 `.env` も `.gitignore` で完全除外）。
-   - 日次ワークフロー（`.github/workflows/daily-radio.yml`）は、GitHub Actionsの無料枠cron混雑による遅延対策として **日本時間 朝05:17（メイン）** と **朝06:13（バックアップ）** の2段構え＋「すでに当日のJSONとMP3があれば何もしない」冪等（べきとう）設計に強化。
-   - 生成完了後、GitHub Actionsボットが自動で `git commit & push` し、`actions/upload-pages-artifact` と `actions/deploy-pages` で7時前にGitHub Pagesへ公開。日曜昼12:17には編集長AIワークフロー（`.github/workflows/weekly-editorial.yml`）も稼働し、カレンダーを最新化する。
+6. **ステップ5: 実写アンカーAIイラスト ＆ 独自防災タウンマップ2段階地図**
+   - 週次季節バナー: 12か月季節プロファイル＋Wikimedia Commons等の実写全景＆細部写真＋不変の「9人基準キャスト参照シート」の**厳密3枚参照** → A/B/C 3案 → **5軸目視QC**（建築再現度・実寸スケール・人物同一性・季節/開館整合・文字崩れゼロ）→ 週次季節バナー台帳へ永久アーカイブ。
+   - スポット水彩イラスト: 手描き水彩＋セピア細ペン線画統一、文字化けゼロルール、完全直列＋18秒インターバルでクォータ保護。
+   - 独自防災地図: OpenStreetMap＋小平市防災タウンマップ基盤の `512px Retina XYZタイル` を `WGS84` → `Webメルカトル` 座標変換でステッチングし、2倍スーパーサンプリング描画で広域（zoom 14・500m）と詳細（zoom 17・100m）のPNG地図を全127スポット自動生成。
+
+7. **ステップ6: サーバー不要の多機能ポータル ＆ ハイブリッド自動配信運用**
+   - HTML内にJSONデータを丸ごと埋め込み、CORS制限を回避してGitHub Pages公開でもPC直開き（オフライン）でも同期再生・検索が可能。
+   - ポータル構成: 最新回プレーヤー、シンプル聴取ページ、小平スポット取材手帳（127単独記事）、放送カレンダー、過去回検索、出演者紹介（9人肖像＋音声）、手書き風・防災ノート、各回OGP付きSNSシェア専用ページ（Web Share API・LINE/X対応）。
+   - 運用: Antigravity ローカル定時運行を主軸に、更新を GitHub へ送ると GitHub Pages 自動公開ワークフローが即デプロイ。クラウド側の定期実行cronは停止し、手動・バックアップ専用ワークフローとして待機。
 """
 
 
 def build_tech_talk_prompt(characters: dict[str, Any], neon_voice: str) -> str:
-    """Build prompt for Gemini 4 Neon to script the ~15-min tech roundtable."""
+    """Build prompt for Gemini 4 Neon to script the renewed ~21-min tech roundtable."""
     koharu = characters["hosts"]["koharu"]
     heizo = characters["hosts"]["heizo"]
 
     return f"""あなたは「毎朝7時！こだいら防災＆まちラジオ」の構成作家です。
-番組のリスナーから「このラジオが技術的にどのような仕組みで作られているのか知りたい！小春・平蔵・そしてAIオーケストレーターの『ネオンさん』の3人で対談する解説音声を作ってほしい」というリクエストが届きました。
+リスナーに向けて、最新アーキテクチャへ進化した番組の裏側を、小春・平蔵・AIオーケストレーター「ネオンさん」の3人が楽しく分かりやすく語る**約21分（上限30分以内・表示テキスト合計 6,500〜7,800文字）**の特別解説対談台本JSONを生成してください。
 
-以下の条件・実測技術データをもとに、**約15分間（表示テキスト合計 4,700〜5,200文字、目標 4,950文字）** の特別解説対談ラジオ台本JSONを生成してください。
+## 厳守ルール
+- **リポジトリ内のファイル名・パス名・拡張子（`.py`, `.json`, `.yml`, `.html` など）や内部コード名は絶対に書かないこと**。役割から付けた分かりやすい日本語通称（例：ライブ情報収集係、番組編成エンジン、小平127スポット台帳、巡回取材・検証マネージャー、台本制作・校閲エンジン、編集長AIプランナー、音声合成＆音響マスタリング卓、数式BGMシンセサイザー、防災地図レンダラー、静的ポータル生成エンジン、GitHub Pages自動公開ワークフロー等）で呼ぶこと。
+- **公開技術名は正確に使うこと**（`Python`, `Antigravity`, `GitHub`, `GitHub Actions`, `GitHub Pages`, `GitHub Secrets`, `Gemini 4 Hydrogen`, `Gemini 4 Neon`, `Gemini 3.8 Flash TTS`, `Google Search Grounding`, `Open-Meteo`, `P2PQuake API v2`, `jpholiday`, `NumPy`, `FFmpeg`, `SHA-256`, `JSON`, `HTML`, `CSS`, `JavaScript`, `MP3`, `PNG`, `OGP`, `Web Share API`, `Wikimedia Commons`, `OpenStreetMap`, `XYZタイル`, `Retina`, `WGS84`, `Webメルカトル`, `-16 LUFS`, `-20 dBFS`, `flex`ティア / `standard`ティア, `CORS`, `CI/CD`）。
+- **2話者ブロック最適化**: 連続セリフは「最大2話者・4ターン・420文字」で合成されるため、同じコーナー内では「小春⇄ネオン」「平蔵⇄ネオン」「小春⇄平蔵」の2〜4往復ペアで自然に並べること。各 `tts_text` は **200文字未満** に収めること。
+- **`text` にはタグを入れない。`tts_text` は通常の漢字を残しつつ（漢字比率12%以上）、難読地名・施設名・英略語・小数/マイナス数値だけかな・カタカナ読みに開き、`<laugh>`, `<chuckle>`, `<giggle>`, `<short pause>`, `<breath>` を豊富に入れること。ト書き禁止。**
 
-## 1. 出演キャラクター（`speaker` は必ず `koharu`, `heizo`, `guest` のみ使用）
+## 出演キャラクター（`speaker` は必ず `koharu`, `heizo`, `guest` のみ使用）
 - `koharu`（小春）: {koharu['personality']}
-  → 本回では技術・プログラミング初心者のリスナー代表として、「APIってレストランで言うと何ですか？」「プログラムが勝手にニュースを読むってどうやるの？」「BGMって人が弾いてるんじゃないんですか！？」とワクワク驚きながら素朴な疑問を投げかけ、ネオンさんや平蔵のたとえ話に「あー！なるほど！」と笑顔で納得する役どころ。
 - `heizo`（平蔵）: {heizo['personality']}
-  → 本回では進行役＆整理担当として、小春の素朴な疑問にやさしく相槌を打ちつつ、ネオンさんの専門的な説明を「つまりポイントは3つですね」「小平市民のみなさんにとって安心なのはここですね」と分かりやすくまとめる。
-- `guest`（ネオン／AIオーケストレーター・`gemini_voice`: `{neon_voice}`）:
-  → この番組の制作システム全体を設計し、複数のAIモデルやデータ取得・音声合成・公開自動化を指揮する「AIオーケストレーター」。親しみやすく知的で、少しユーモアがあり、専門用語（API、JSON、グラウンディング、ハルシネーション、プロシージャル音源、ダッキング、LUFS、静的サイト、CI/CD、cron、Secrets等）を一つひとつ「オーケストラの指揮者」「レストランの注文票」「レシピカード」「音響ミキサー」などの身近なたとえと背景技術解説を交えて、正確かつ具体的に噛み砕いて説明してくれる頼もしい技術パートナー。
+- `guest`（ネオン／AIオーケストレーター・`gemini_voice`: `{neon_voice}`）: 親しみやすく知的でユーモアがあり、専門用語を身近なたとえで噛み砕く頼もしい技術パートナー。
 
-## 2. 構成の重要方針（正確性 ＋ 初心者へのわかりやすさ）
-- **技術的に正確・具体的**: 実在するファイル名・モデル名・API名・数値（`gemini-4-hydrogen`, `gemini-4-neon`, `gemini-3.8-flash-tts`, `Open-Meteo`, `P2PQuake v2`, `jpholiday`, `NumPy`, `FFmpeg`, `-16 LUFS`, `0.16秒先読みダッキング`, `28日/90日重複防止`, `GitHub Actions`, `GitHub Secrets`, `05:17/06:13 JST` など）を正確に織り込むこと。
-- **背景技術も丁寧に解説**: 「そもそもAPIとは何か」「なぜ検索（Grounding）なしだとAIが嘘をつく（ハルシネーション）ことがあるのか」「JSONという決まった形式にすることでプログラムがどう動けるのか」「なぜBGMを外部ダウンロードせず数学のサイン波から作っているのか」「なぜサーバーを借りずにGitHub Pagesとファイル埋め込みJSONで動かせるのか」「なぜAPIキーをGitHub Secretsに隠すのか」など、初心者が「なるほど、そういう仕組みなのか！」と腹落ちする背景解説を全コーナーに必ず入れること。
-- **文字数ボリューム**: 全セリフの `text` 合計文字数を **必ず 4,600〜5,300文字（目標 4,950文字）** に収めること。1セリフあたり75〜160文字程度でテンポ良く掛け合い、全体で55〜70セリフ程度にすると約15分にぴったり収まります。
+## 8コーナー構成（＋リラックスBGMブレイク3回・音声聴き比べ実験付き／30分以内）
+1. `opening` (`opening_jingle` / `bgm_warm`): リニューアル開局！ネオンさんと巡る最新アップデート
+2. `data_and_spots` (`guest_jingle` / `bgm_news`): ステップ1：天気・小平優先の地震フィルタ＆127スポット台帳
+3. `spot_patrol` (`stinger` / `bgm_feature` / `outro_jingle: "relax_break"`): ステップ2：毎日19時の一次ソース巡回取材と実在スポット裏話（ブレイク①付き）
+4. `script_and_editorial` (`stinger` / `bgm_news`): ステップ3：二刀流台本制作・週次編集長の具体例＆品質ゲート
+5. `tts_and_audio_dsp` (`stinger` / `bgm_warm`): ステップ4：声の演技（flexティア・分割復旧）＆数式BGM
+6. `tts_live_demo` (`stinger` / `bgm_feature` / `outro_jingle: "relax_break"`): 特別実験：かな開き＆感情表現あり／なし 音声聴き比べ！（`tts_solo: true` で4本独立合成・ブレイク②付き）
+7. `visuals_and_maps` (`stinger` / `bgm_warm` / `outro_jingle: "relax_break"`): ステップ5：実写アンカーAIイラスト＆防災タウンマップ独自地図（ブレイク③付き）
+8. `portal_and_ending` (`stinger` / `bgm_warm` / `outro_jingle: "outro_jingle"`): ステップ6：多機能ポータル・SNSシェア・自動配信＆まとめ（APIキーの話は含めない）
 
-## 3. セグメント構成（必ず以下の6コーナー構成）
-1. `id: "opening"` / `intro_jingle: "opening_jingle"` / `bgm: "bgm_warm"` / `outro_jingle: null`
-   - タイトル例：「特別編開局！AIオーケストレーター・ネオンさんって誰？」（目標 ~650文字）
-   - 挨拶（朝でも昼でも聴ける特別編のあいさつ）、番組の裏側大公開の宣言、ゲストのネオンさん呼び込み（小春＆平蔵）、そもそも「AIオーケストレーション」とは何か（1つのAIに丸投げするのではなく、適材適所の専門家AI・ツール・プログラムを指揮者のように連携させる仕組み）を解説。
-2. `id: "data_and_research"` / `intro_jingle: "guest_jingle"` / `bgm: "bgm_news"` / `outro_jingle: null`
-   - タイトル例：「ステップ1：毎朝の天気・地震・小平の話題をどうやって集めるの？」（目標 ~950文字）
-   - 「API（エーピーアイ）とは何か」（アプリ同士がデータをやり取りするレストランの注文票・窓口のたとえ）、`Open-Meteo`（小平市の緯度経度 `35.7285, 139.4775`）、`P2PQuake v2`（震度4以上で自動緊急特集）、`jpholiday`（祝日自動15分拡大）、`data/knowledge_log.json`・`topic_history.json`（28日ローカル＆90日専門家重複防止）、事前編成カレンダー `config/program_schedule.json` を解説。
-3. `id: "script_and_factcheck"` / `intro_jingle: "stinger"` / `bgm: "bgm_feature"` / `outro_jingle: null`
-   - タイトル例：「ステップ2：3段階ハイブリッドAIと『嘘をつかない』自動校閲」（目標 ~1,000文字）
-   - なぜAIモデルを使い分けるのか：Phase A 調査（`gemini-4-hydrogen` + Google Search Groundingでハルシネーション対策）、Phase B 台本執筆（`gemini-4-neon` のJSON構造化出力：`text`と`tts_text`の分離）、Phase C 自動ファクトチェック＆外科的パッチ（`gemini-4-hydrogen` + Google検索で前年日付の混同や防災数値を裏取り、さらに小春の初心者ならではのボケ・質問は直後の訂正があれば演出として残す設計！）、日曜日の編集長AI（`plan_weekly_editorial.py`）。
-4. `id: "tts_and_audio_dsp"` / `intro_jingle: "stinger"` / `bgm: "bgm_warm"` / `outro_jingle: null`
-   - タイトル例：「ステップ3：声の演技とNumPy数式BGM・プロ音響マスタリングの秘密」（目標 ~1,000文字）
-   - `gemini-3.8-flash-tts` のマルチスピーカー合成（`<laugh>` などの感情タグ・`style`演技指示・2話者/4ターン/420文字ブロック分割と `SHA-256` キャッシュ・ステレオ左右パンニング）、`bgm_synth.py` による **NumPy数式プロシージャル音源**（著作権クリア＋サイン波の足し算と倍音、声と被らない4,200Hzローパス）、`build_radio.py` の **0.16秒先読みサイドチェインダッキング** と **FFmpeg `-16 LUFS` ブロードキャスト・マスタリング**、`manifest.json` タイムライン生成を分かりやすく噛み砕いて解説。
-5. `id: "web_and_automation"` / `intro_jingle: "stinger"` / `bgm: "bgm_news"` / `outro_jingle: null`
-   - タイトル例：「ステップ4：サーバー不要の同期サイトと毎朝自動放送局のしくみ」（目標 ~850文字）
-   - `build_site.py` が作る静的サイト（`docs/`）と「HTMLの中にJSONを直接埋め込むのでGitHub PagesでもPCローカルでもすぐ動く設計」、`<audio>` の `timeupdate` イベントによる台本ハイライト＆タップシーク、CI/CDと **GitHub Actions**（`daily-radio.yml` の朝5:17メイン＋6:13バックアップと生成済みスキップの冪等設計、日曜12:17の編集長AI、**GitHub Secrets** でのAPIキー保護）。
-6. `id: "ending"` / `intro_jingle: "stinger"` / `bgm: "bgm_warm"` / `outro_jingle: "outro_jingle"`
-   - タイトル例：「今日のまとめ＆番組カレンダー・技術解説ページのご案内」（目標 ~500文字）
-   - 平蔵が今日の学びを「ポイントは3つ」で整理、ネオンさんからの温かいメッセージ（技術はすべて小平の朝の暮らしと安心を届けるための道具）、新しくなった放送カレンダーページや技術解説ページへの案内、3人そろっての明るい締め！
-
-## 4. Gemini 3.8 Flash TTS 音声合成最適化ルール（超重要！！）
-- **2話者ブロック厳守**: `build_radio.py` は連続するセリフを「最大2話者・4ターン・420文字」のブロックにまとめて `gemini-3.8-flash-tts` へ送ります。3人が1ターンずつ入れ替わる（小春→平蔵→ネオン→小春→平蔵→ネオン…）と1ターンごとにAPIリクエストが増えてしまうため、**同じコーナー内では「小春 ⇄ ネオン」「平蔵 ⇄ ネオン」「小春 ⇄ 平蔵」のような2人ずつの2〜4往復ペア**が自然に連なるように話者を並べてください（全体で22〜30ブロック程度になるのが理想）。
-- **`text`（画面表示用）**: `<laugh>` 等のタグは絶対に入れないこと。英語・ファイル名・技術用語は正確な表記（`Open-Meteo`, `JSON`, `NumPy`, `-16 LUFS`, `GitHub Actions` 等）で書くこと。
-- **`tts_text`（音声読み上げ用）**:
-  - **重要**: 英語の略語・ライブラリ名・ファイル名・専門用語・記号は、`gemini-3.8-flash-tts` が日本語として自然に美しく発音できるよう、`tts_text` 内で **必ずカタカナ・かな読みに開く** こと！
-    例：`API`→`エーピーアイ`、`JSON`→`ジェイソン`、`TTS`→`ティーティーエス`、`LLM`→`エルエルエム`、`DSP`→`ディーエスピー`、`LUFS`→`ラフス`、`dBFS`→`デシベルエフエス`、`HTML`→`エイチティーエムエル`、`CSS`→`シーエスエス`、`JavaScript`→`ジャバスクリプト`、`CI/CD`→`シーアイ・シーディー`、`GitHub Actions`→`ギットハブ・アクションズ`、`GitHub Pages`→`ギットハブ・ページズ`、`GitHub Secrets`→`ギットハブ・シークレッツ`、`Open-Meteo`→`オープンメテオ`、`P2PQuake`→`ピーツーピークエイク`、`jpholiday`→`ジェイピーホリデー`、`NumPy`→`ナムパイ`、`FFmpeg`→`エフエフエムペグ`、`SHA-256`→`シャーニーゴーロク`、`cron`→`クーロン`、`MP3`→`エムピースリー`、`Hz`→`ヘルツ`、`kHz`→`キロヘルツ`、`gemini-4-hydrogen`→`ジェミニ・フォー・ハイドロジェン`、`gemini-4-neon`→`ジェミニ・フォー・ネオン`、`gemini-3.8-flash-tts`→`ジェミニ・サンテンハチ・フラッシュ・ティーティーエス`、`episode.json`→`エピソード・ドット・ジェイソン`、`build_radio.py`→`ビルド・ラジオ・ドット・パイ`、`bgm_synth.py`→`ビージーエム・シンセ・ドット・パイ`、`build_site.py`→`ビルド・サイト・ドット・パイ`、`小平`→`こだいら`、数値の小数点やマイナス（`-16`→`マイナスじゅうろく`、`0.16秒`→`れいてんいちろくびょう`、`35.7285`→`さんじゅうごてん ななにーはちご`）。
-  - 笑い・相槌・自然な間合いのため、`<laugh>`, `<chuckle>`, `<giggle>`, `<short pause>`, `<breath>` を自然な位置にバランスよく入れること。
-  - 演技ト書き（「明るく：」など）は `tts_text` には絶対に書かず、英語の `style` フィールドに書くこと。
-
-## 5. 技術詳細ブリーフィング
+## 技術詳細ブリーフィング
 {TECH_FACT_BRIEFING}
 
-## 6. 出力JSONスキーマ（厳密にこのJSONのみ出力）
+## 出力JSONスキーマ（厳密にこのJSONのみ出力）
 {{
-  "subtitle": "特別解説対談 ― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』ができるまで",
+  "subtitle": "特別解説対談（最新版）― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』の最新アーキテクチャ",
   "keywords_featured": [
-    "AIオーケストレーション",
-    "ハイブリッドAI & 自動ファクトチェック",
-    "Gemini 3.8 Flash TTS & NumPy数式BGM",
-    "先読みダッキング & -16 LUFS",
-    "静的Webポータル & GitHub Actions"
+    "3サイクルAIオーケストレーション",
+    "127スポット台帳 & 毎晩19時一次ソース巡回",
+    "ローカル二刀流制作 & 品質バリデーションゲート",
+    "flexティアTTS & NumPy数式BGM",
+    "実写3枚参照5軸QC & 独自防災タウンマップ地図",
+    "OGP付きSNSシェア & 静的ポータル"
   ],
   "learned_notes": {{
     "learned_points": [
-      "情報収集（API・祝日判定）→3段階AI台本＆校閲→音声・BGM合成→静的サイト公開までがプログラムで一気通貫に連携していること",
-      "調査と校閲に検索付きのHydrogen、執筆にNeon、音声に3.8 Flash TTSを使い分けるハイブリッド構成で正確さと楽しさを両立していること",
-      "BGMはNumPyの数式からゼロから作り、0.16秒先読みダッキングと-16 LUFSマスタリングでラジオらしい聴きやすさを実現していること"
+      "要点1",
+      "要点2",
+      "要点3"
     ],
-    "kodaira_discovery": "最先端のAIオーケストレーションや自動化の仕組みすべてが、『毎朝7時に小平の街の魅力とやさしい防災を届ける』という一つの目的のために組み合わさっていること。"
+    "kodaira_discovery": "技術すべてが小平の街の魅力とやさしい防災を届けるための道具であること。"
   }},
   "references": [
     {{
-      "category": "AI制作パイプライン",
-      "title": "3フェーズ制作＆自動校閲",
-      "detail": "Phase A (gemini-4-hydrogen + Google検索) → Phase B (gemini-4-neon JSON執筆) → Phase C (gemini-4-hydrogen 自動ファクトチェック)",
-      "contact": "src/generate_episode.py"
-    }},
-    {{
-      "category": "音声・音響DSP",
-      "title": "マルチスピーカーTTS ＆ 数式BGM",
-      "detail": "gemini-3.8-flash-tts + NumPyプロシージャル音源 + 0.16秒先読みダッキング + FFmpeg -16 LUFSマスタリング",
-      "contact": "src/build_radio.py / src/bgm_synth.py"
-    }},
-    {{
-      "category": "配信・自動化",
-      "title": "静的ポータル ＆ GitHub Actions",
-      "detail": "JSON埋め込み型HTML (GitHub Pages / ローカル両対応) + 毎日05:17/06:13 JST自動編成＆日曜12:17編集長AI",
-      "contact": "src/build_site.py / .github/workflows/"
+      "category": "編成・取材サイクル",
+      "title": "3層重複ガード＆毎晩19時 2階層巡回取材",
+      "detail": "Open-Meteo・P2PQuake小平優先フィルタ・jpholiday・小平127スポット台帳・二段階一次ソース検証",
+      "contact": "番組編成エンジン / 巡回取材・検証マネージャー"
     }}
   ],
   "segments": [
@@ -183,8 +145,8 @@ def build_tech_talk_prompt(characters: dict[str, Any], neon_voice: str) -> str:
       "lines": [
         {{
           "speaker": "koharu",
-          "text": "画面表示用の台本テキスト（タグなし）",
-          "tts_text": "かな読みと<laugh>等を含むTTS用テキスト",
+          "text": "画面表示用テキスト（タグなし）",
+          "tts_text": "読み上げ用テキスト（漢字維持＋難読のみかな＋<laugh>等）",
           "style": "bright, cheerful, smiling Japanese morning radio host",
           "pause_after": 0.34
         }}
@@ -244,8 +206,8 @@ def assemble_tech_episode(
     }
 
     segments = raw_generated.get("segments") or []
-    if len(segments) < 5:
-        raise ValueError(f"Expected >=5 segments, got {len(segments)}")
+    if len(segments) < 6:
+        raise ValueError(f"Expected >=6 segments, got {len(segments)}")
 
     allowed_speakers = {"koharu", "heizo", "guest"}
     cleaned_segments: list[dict[str, Any]] = []
@@ -285,35 +247,38 @@ def assemble_tech_episode(
                 }
             )
 
-    if total_chars < 3500:
+    if total_chars < 4500:
         raise ValueError(f"Generated tech talk script too short ({total_chars} chars)")
 
+    today_str = datetime.now(JST).strftime("%Y-%m-%d")
     return {
         "meta": {
             "title": "毎朝7時！こだいら防災＆まちラジオ",
             "subtitle": raw_generated.get("subtitle")
-            or "特別解説対談 ― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』ができるまで",
-            "episode_date": "2026-11-23",
+            or "特別解説対談（最新版）― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』の最新アーキテクチャ",
+            "episode_date": today_str,
             "episode_slug": "tech-talk-neon",
             "episode_number": 0,
-            "episode_label": "技術解説対談スペシャル",
+            "episode_label": "技術解説対談スペシャル（最新版）",
             "is_tech_special": True,
-            "weekday": "monday",
-            "weekday_ja": "月曜日",
-            "is_weekend": False,
-            "is_holiday": True,
-            "holiday_name": "勤労感謝の日",
-            "edition_label": "特別解説対談（約15分）",
-            "theme_name": "番組制作アーキテクチャ＆AIオーケストレーション解説",
-            "theme_badge": "技術解説スペシャル：小春×平蔵×AIオーケストレーター ネオン",
-            "target_duration_sec": 900,
-            "output_filename": "kodaira_radio_tech_talk_neon.mp3",
+            "weekday": "saturday",
+            "weekday_ja": "土曜日",
+            "is_weekend": True,
+            "is_holiday": False,
+            "holiday_name": "",
+            "edition_label": "特別解説対談（最新版・約21分）",
+            "theme_name": "最新アーキテクチャ・AIオーケストレーション＆地域メディア化解説",
+            "theme_badge": "技術解説スペシャル（最新版）：小春×平蔵×AIオーケストレーター ネオン",
+            "target_duration_sec": 1245,
+            "output_filename": TECH_TALK_OUTPUT_FILENAME,
             "kodaira_topics": [
-                "AIオーケストレーション全体設計",
-                "Open-Meteo・P2PQuake・jpholiday連携",
-                "Hydrogen × Neon 3段階制作＆自動校閲",
-                "Gemini 3.8 Flash TTS・NumPy数式BGM・-16 LUFS",
-                "静的ポータル＆GitHub Actions自動化",
+                "毎朝・毎晩・毎週の3サイクル AIオーケストレーション",
+                "小平優先地震フィルタ・127スポット台帳・90日クールダウン",
+                "毎晩19時の2階層一次ソース巡回取材と取材手帳",
+                "Antigravityローカル制作×3段階ハイブリッドAPI・品質ゲート",
+                "flexティアTTS・適応的分割復旧・NumPy数式BGM・-16 LUFS",
+                "実写3枚参照AIアート5軸QC＆独自防災タウンマップ2段階地図",
+                "静的ポータル・OGPシェア・GitHub Pages自動公開",
             ],
             "models": {
                 "script": script_model,
@@ -327,16 +292,17 @@ def assemble_tech_episode(
             "name": "ネオン",
             "reading": "ねおん",
             "title": "AIオーケストレーター（番組の全体設計・AI連携の指揮者）",
-            "theme": "番組制作のしくみ＆AIオーケストレーション技術解説",
+            "theme": "番組制作の最新アーキテクチャ＆AIオーケストレーション技術解説",
             "voice_name": neon_voice,
-            "personality": "複数のAIモデルやデータ取得・音声合成・公開自動化を指揮者のようにまとめ上げるAIオーケストレーター。難しい技術も身近なたとえで楽しく紐解きます。",
+            "personality": "複数のAIモデルやデータ取得・巡回取材・音声合成・実写アンカーアート・公開自動化を指揮者のようにまとめ上げるAIオーケストレーター。難しい技術も身近なたとえで楽しく紐解きます。",
             "keywords_featured": raw_generated.get("keywords_featured")
             or [
-                "AIオーケストレーション",
-                "ハイブリッドAI & 自動ファクトチェック",
-                "Gemini 3.8 Flash TTS & NumPy数式BGM",
-                "先読みダッキング & -16 LUFS",
-                "静的Webポータル & GitHub Actions",
+                "3サイクルAIオーケストレーション",
+                "127スポット台帳 & 毎晩19時一次ソース巡回",
+                "ローカル二刀流制作 & 品質バリデーションゲート",
+                "flexティアTTS & NumPy数式BGM",
+                "実写3枚参照5軸QC & 独自防災タウンマップ地図",
+                "OGP付きSNSシェア & 静的ポータル",
             ],
         },
         "links": get_verified_kodaira_links()[:4],
@@ -351,7 +317,7 @@ def assemble_tech_episode(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate ~15-min technical explanation script with Neon-san")
+    parser = argparse.ArgumentParser(description="Generate renewed technical explanation script with Neon-san")
     parser.add_argument("--force", action="store_true", help="Overwrite existing data/tech_talk/episode.json")
     parser.add_argument("--model", default=DEFAULT_SCRIPT_MODEL, help="Gemini model for scripting (default: gemini-4-neon)")
     parser.add_argument("--neon-voice", default=DEFAULT_NEON_VOICE, help=f"Gemini TTS voice for Neon-san (default: {DEFAULT_NEON_VOICE})")
@@ -369,6 +335,7 @@ def main() -> None:
     if args.dry_run:
         print("=== DRY RUN TECH TALK GENERATOR ===")
         print(f"Target output : {TECH_EPISODE_PATH}")
+        print(f"Audio output  : {TECH_TALK_OUTPUT_FILENAME}")
         print(f"Script model  : {args.model}")
         print(f"Neon TTS voice: {args.neon_voice}")
         print(f"Prompt chars  : {len(prompt)}")
@@ -380,7 +347,7 @@ def main() -> None:
         sys.exit(1)
 
     client = genai.Client(api_key=api_key)
-    print(f"Generating ~15-min technical roundtable script via {args.model} (Neon voice={args.neon_voice})...")
+    print(f"Generating renewed technical roundtable script via {args.model} (Neon voice={args.neon_voice})...")
     resp = client.models.generate_content(
         model=args.model,
         contents=prompt,
@@ -392,7 +359,7 @@ def main() -> None:
 
     TECH_TALK_DIR.mkdir(parents=True, exist_ok=True)
     TECH_EPISODE_PATH.write_text(
-        json.dumps(episode, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(episode, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     total_lines = sum(len(s["lines"]) for s in episode["segments"])
     total_chars = sum(len(l["text"]) for s in episode["segments"] for l in s["lines"])

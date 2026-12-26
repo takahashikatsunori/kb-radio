@@ -1,28 +1,46 @@
 {
   "meta": {
     "title": "毎朝7時！こだいら防災＆まちラジオ",
-    "subtitle": "特別解説対談 ― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』ができるまで",
-    "episode_date": "2026-11-23",
+    "subtitle": "特別解説対談（最新版）― 小春・平蔵・AIオーケストレーター ネオンさんが語る『こだいら防災＆まちラジオ』の最新アーキテクチャ（音声比較実験・ブレイクBGMつき）",
+    "episode_date": "2026-12-26",
     "episode_number": 0,
-    "output_filename": "kodaira_radio_tech_talk_neon.mp3",
+    "output_filename": "kodaira_radio_tech_talk_neon_v2.mp3",
     "tts_engine": "gemini",
     "tts_model": "gemini-3.8-flash-tts",
-    "tts_requests": 18,
-    "total_duration_sec": 819.35,
-    "total_duration_formatted": "13:39",
-    "line_count": 60
+    "tts_service_tier": "flex",
+    "tts_requests": 35,
+    "total_duration_sec": 1551.05,
+    "total_duration_formatted": "25:51",
+    "line_count": 107,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 33,
+      "api_calls": 2,
+      "flex_calls": 2,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 77,
+      "flex_output_tokens": 544,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 77,
+      "total_output_tokens": 544,
+      "estimated_list_usd": 0.004934,
+      "estimated_list_jpy": 0.78
+    }
   },
   "segments": [
     {
       "id": "opening",
-      "title": "特別編開局！AIオーケストレーター・ネオンさんって誰？",
+      "title": "リニューアル開局！ネオンさんと巡る最新アップデート",
       "bgm": "bgm_warm",
       "intro_jingle": "opening_jingle",
       "outro_jingle": null,
       "start_sec": 0.0,
       "speech_start_sec": 5.0,
-      "end_sec": 107.1,
-      "duration_sec": 107.1,
+      "end_sec": 159.93,
+      "duration_sec": 159.93,
       "lines": [
         {
           "index": 0,
@@ -103,591 +121,1087 @@
           "start_sec": 95.553,
           "end_sec": 106.65,
           "duration_sec": 11.097
+        },
+        {
+          "index": 8,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "前回の技術解説からまだ1か月ほどですが、この番組の仕組みは驚くほど進化しましたよね。今日は最新完全版として、実例たっぷりで紹介していただけますか？",
+          "start_sec": 107.1,
+          "end_sec": 119.888,
+          "duration_sec": 12.788
+        },
+        {
+          "index": 9,
+          "global_index": 9,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "お任せください！今日は毎晩19時の巡回取材で見つけた小平の実在スポットの裏話や、編集長AIが組んだ週次テーマの実例、さらには私と小春さんの「声の聴き比べ実験」までご用意しています。",
+          "start_sec": 119.888,
+          "end_sec": 135.655,
+          "duration_sec": 15.767
+        },
+        {
+          "index": 10,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっ、聴き比べ実験まであるんですか！少し盛りだくさんになりそうなので、途中でリラックスBGMを流してひと息入れる時間も作りましょうか。",
+          "start_sec": 135.655,
+          "end_sec": 147.392,
+          "duration_sec": 11.737
+        },
+        {
+          "index": 11,
+          "global_index": 11,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "大賛成です！特製のリラックスBGMを3回挟みますので、お茶でも片手に、毎朝・毎晩・毎週まわる3つのサイクルをゆっくり楽しんでいきましょう！",
+          "start_sec": 147.392,
+          "end_sec": 159.48,
+          "duration_sec": 12.088
         }
       ]
     },
     {
-      "id": "data_and_research",
-      "title": "ステップ1：毎朝の天気・地震・小平の話題をどうやって集めるの？",
+      "id": "data_and_spots",
+      "title": "ステップ1：天気・小平優先の地震フィルタ＆127スポット台帳",
       "bgm": "bgm_news",
       "intro_jingle": "guest_jingle",
       "outro_jingle": null,
-      "start_sec": 107.1,
-      "speech_start_sec": 109.6,
-      "end_sec": 272.27,
-      "duration_sec": 165.17,
+      "start_sec": 159.93,
+      "speech_start_sec": 162.43,
+      "end_sec": 365.88,
+      "duration_sec": 205.95,
       "lines": [
         {
           "index": 0,
-          "global_index": 8,
+          "global_index": 12,
           "speaker": "heizo",
           "speaker_name": "平蔵",
           "text": "ではステップ1から伺いましょう。毎朝、小平市の天気や地震情報、それに地域の話題まで、プログラムはどうやって最新データを集めているんですか？",
-          "start_sec": 109.6,
-          "end_sec": 122.371,
+          "start_sec": 162.43,
+          "end_sec": 175.201,
           "duration_sec": 12.771
         },
         {
           "index": 1,
-          "global_index": 9,
+          "global_index": 13,
           "speaker": "guest",
           "speaker_name": "ネオン",
           "text": "ここで活躍するのが「API」という仕組みです。天気はOpen-Meteoに小平市の中心座標、緯度35.7285、経度139.4775を伝えて、現在の気温や3日分の予報を自動で受け取っています。",
-          "start_sec": 122.371,
-          "end_sec": 140.14,
+          "start_sec": 175.201,
+          "end_sec": 192.97,
           "duration_sec": 17.769
         },
         {
           "index": 2,
-          "global_index": 10,
+          "global_index": 14,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "待ってください！よく聞く「API」って、結局なんなんですか？レストランとか、身近なものに例えるとどんな感じなんでしょう？",
-          "start_sec": 140.48,
-          "end_sec": 151.863,
-          "duration_sec": 11.383
+          "text": "おっ、Open-Meteoで小平市の座標をピンポイント指定してるんですね！あの、よく聞く「API」って、レストランとかに例えるとどんな感じなんでしたっけ？",
+          "start_sec": 193.31,
+          "end_sec": 206.345,
+          "duration_sec": 13.035
         },
         {
           "index": 3,
-          "global_index": 11,
-          "speaker": "guest",
-          "speaker_name": "ネオン",
-          "text": "いい質問ですね。APIはレストランの「注文票と受け渡し窓口」のようなものです。番組プログラムが「小平の天気をください」と決まった書式で注文すると、厨房にあたる外部サーバーが必要なデータだけを届けてくれます。",
-          "start_sec": 151.863,
-          "end_sec": 171.405,
-          "duration_sec": 19.542
-        },
-        {
-          "index": 4,
-          "global_index": 12,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "あー！なるほど！人間が毎回サイトを見に行かなくても、プログラム同士が注文票でやり取りしてるんですね。地震の情報も同じ仕組みなんですか？",
-          "start_sec": 171.405,
-          "end_sec": 184.117,
-          "duration_sec": 12.712
-        },
-        {
-          "index": 5,
-          "global_index": 13,
-          "speaker": "guest",
-          "speaker_name": "ネオン",
-          "text": "はい、地震はP2PQuake v2のAPIで直近48時間を確認しています。関東や東京で震度4以上、全国で震度5弱以上、または津波警報などがあると、自動で4分延長の緊急防災特集を発動する安全設計です。",
-          "start_sec": 184.117,
-          "end_sec": 202.9,
-          "duration_sec": 18.783
-        },
-        {
-          "index": 6,
-          "global_index": 14,
-          "speaker": "heizo",
-          "speaker_name": "平蔵",
-          "text": "いざという時に自動で緊急特集に切り替わるのは心強いですね。それに、平日は約10分なのに、土日祝になると自動で15分拡大版になるのも賢いなと思っていました。",
-          "start_sec": 203.26,
-          "end_sec": 214.803,
-          "duration_sec": 11.543
-        },
-        {
-          "index": 7,
           "global_index": 15,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "そこはjpholidayというライブラリが日本の祝日や振替休日を自動判定しているんです。さらに事前編成カレンダーのconfig/program_schedule.jsonを最優先で読み込み、リスナーリクエストも反映します。",
-          "start_sec": 214.803,
-          "end_sec": 231.444,
-          "duration_sec": 16.641
+          "text": "APIはレストランの「注文票と受け渡し窓口」です。「小平の天気をください」と決まった書式で頼むと、気温や湿度、3日分の予報がJSON形式で1秒以内に返ってきます。",
+          "start_sec": 206.345,
+          "end_sec": 220.057,
+          "duration_sec": 13.712
         },
         {
-          "index": 8,
+          "index": 4,
           "global_index": 16,
-          "speaker": "heizo",
-          "speaker_name": "平蔵",
-          "text": "しかも、僕たちの「防災ノート」や過去の話題をしっかり覚えていますよね。同じ小平ネタや防災解説が何度もかぶらない工夫もあるんですか？",
-          "start_sec": 231.444,
-          "end_sec": 241.189,
-          "duration_sec": 9.745
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あー、注文票だと思えばわかりやすい！ちなみに地震情報も同じですよね？日本じゅうの小さい揺れまで全部話したら、小平のパン屋さんを紹介する時間がなくなっちゃいませんか？",
+          "start_sec": 220.057,
+          "end_sec": 233.938,
+          "duration_sec": 13.881
         },
         {
-          "index": 9,
+          "index": 5,
           "global_index": 17,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "ええ、data/knowledge_log.jsonに毎回の学びを蓄積し、topic_history.jsonで小平の話題は直近28日間、専門家の解説キーワードは過去90日間の重複を自動チェックして避けているんです。",
-          "start_sec": 241.189,
-          "end_sec": 257.38,
-          "duration_sec": 16.191
+          "text": "まさにそこが工夫ポイントです！P2PQuake API v2で直近48時間を取り、「小平市が揺れた地震（震度不問）」と「他地域の震度4以上や津波情報」だけに絞る小平優先フィルタを入れたんです。",
+          "start_sec": 233.938,
+          "end_sec": 250.19,
+          "duration_sec": 16.252
         },
         {
-          "index": 10,
+          "index": 6,
           "global_index": 18,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "なるほど！ステップ1のポイントは「APIで最新の天気と地震を取り、祝日判定と28日・90日の記憶で毎朝新鮮な土台を作っている」ということですね。",
-          "start_sec": 257.73,
-          "end_sec": 271.82,
-          "duration_sec": 14.09
+          "text": "同じ地震の速報と詳細報が続けて届くのも自動で1件にまとめて、関東震度4以上や全国5弱以上なら4分延長の緊急特集を発動するんですよね。放送尺を守りながら安心も確保していますね。",
+          "start_sec": 250.54,
+          "end_sec": 265.888,
+          "duration_sec": 15.348
+        },
+        {
+          "index": 7,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "はい！さらに祝日判定ライブラリのjpholidayが、土日だけでなく国民の祝日も15分拡大版へ自動切替します。事前編成カレンダー台帳や記念日のカウントダウン予告も連動しているんですよ。",
+          "start_sec": 265.888,
+          "end_sec": 282.117,
+          "duration_sec": 16.229
+        },
+        {
+          "index": 8,
+          "global_index": 20,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして話題をぐっと広げてくれたのが、21ジャンル・127か所の「小平スポット台帳」ですね！社寺や農園だけでなく、浄水施設や変電所、工場や大学まで入っていますよね。",
+          "start_sec": 282.117,
+          "end_sec": 296.407,
+          "duration_sec": 14.29
+        },
+        {
+          "index": 9,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "はい！たとえるなら「毎日のおかずがかぶらないお弁当のローテーション表」です。日常ネタ28日・専門家用語90日に加え、スポットも90日クールダウンして季節とエリアのバランスを取ります。",
+          "start_sec": 296.407,
+          "end_sec": 312.46,
+          "duration_sec": 16.053
+        },
+        {
+          "index": 10,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お弁当のローテーション表！つまり毎朝、天気と地震をちゃんと確認して、昨日とおかずがかぶらないみたいに、小平127か所から今日のお出かけ先を選んでるってことだよね？",
+          "start_sec": 312.81,
+          "end_sec": 328.422,
+          "duration_sec": 15.612
+        },
+        {
+          "index": 11,
+          "global_index": 23,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そうだね、わかりやすい！しかも小平に関係ない小さな揺れは省いてくれるから、その分だけ小平の街の魅力や暮らしの知恵に時間をたっぷり使えるのが嬉しいよね。",
+          "start_sec": 328.422,
+          "end_sec": 342.878,
+          "duration_sec": 14.456
+        },
+        {
+          "index": 12,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おかげで毎回「えっ、こんな場所もあったんだ！」って新鮮に驚けるんだね。実は私も台本を開くのが毎朝楽しみで仕方ないんだー！",
+          "start_sec": 342.878,
+          "end_sec": 354.443,
+          "duration_sec": 11.565
+        },
+        {
+          "index": 13,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平って本当に奥深い街だよね。では次は、その127か所を毎晩こっそり調べている「巡回取材」の裏側を聞いてみようか！",
+          "start_sec": 354.443,
+          "end_sec": 365.43,
+          "duration_sec": 10.987
         }
       ]
     },
     {
-      "id": "script_and_factcheck",
-      "title": "ステップ2：3段階ハイブリッドAIと『嘘をつかない』自動校閲",
+      "id": "spot_patrol",
+      "title": "ステップ2：毎日19時の一次ソース巡回取材と実在スポット裏話",
       "bgm": "bgm_feature",
       "intro_jingle": "stinger",
-      "outro_jingle": null,
-      "start_sec": 272.27,
-      "speech_start_sec": 274.47,
-      "end_sec": 435.2,
-      "duration_sec": 162.93,
+      "outro_jingle": "relax_break",
+      "start_sec": 365.88,
+      "speech_start_sec": 368.08,
+      "end_sec": 605.86,
+      "duration_sec": 239.98,
       "lines": [
         {
           "index": 0,
-          "global_index": 19,
+          "global_index": 26,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "材料が集まったら、いよいよ台本作りですね！プログラムが勝手にニュースを読んで台本を書くって、1つのAIが一気にやってるんですか？",
-          "start_sec": 274.47,
-          "end_sec": 284.281,
-          "duration_sec": 9.811
+          "text": "ネオンさん、毎晩7時になると小平の街を巡回してるって聞いたんですけど……もしかして懐中電灯を持って夜の公園を歩いてるんですか！？",
+          "start_sec": 368.08,
+          "end_sec": 379.194,
+          "duration_sec": 11.114
         },
         {
           "index": 1,
-          "global_index": 20,
+          "global_index": 27,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "いいえ、ここがこだわりの3段階ハイブリッド構成です。AIは自分の記憶だけで答えると、もっともらしく嘘をつく「ハルシネーション」が起きることがあるため、まずPhase Aで調査専用のAIが動きます。",
-          "start_sec": 284.281,
-          "end_sec": 299.305,
-          "duration_sec": 15.024
+          "text": "ふふ、気持ちは毎日歩いていますよ！実際は「巡回取材・検証マネージャー」が毎晩19時に、公式ページや自治体発表を順番にチェックして回る定時パトロールなんです。",
+          "start_sec": 379.194,
+          "end_sec": 392.74,
+          "duration_sec": 13.546
         },
         {
           "index": 2,
-          "global_index": 21,
+          "global_index": 28,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "ハルシネーション！AIのうっかり作り話のことですよね。それをどうやって防いでいるんですか？",
-          "start_sec": 299.305,
-          "end_sec": 306.203,
-          "duration_sec": 6.898
+          "text": "127か所を2つのグループに分けてるんでしたっけ？どうやって順番を決めているんですか？",
+          "start_sec": 392.74,
+          "end_sec": 400.207,
+          "duration_sec": 7.467
         },
         {
           "index": 3,
-          "global_index": 22,
+          "global_index": 29,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "Phase Aではgemini-4-hydrogenにGoogle検索を連携させる「グラウンディング」を使い、小平市の最新イベントや防災ニュースをリアルタイムに裏取りします。確かな事実メモを作ってから次へ渡すんです。",
-          "start_sec": 306.203,
-          "end_sec": 322.76,
-          "duration_sec": 16.557
+          "text": "はい！営業やイベントがよく動く高頻度45か所は毎日10件で約4〜5日周期、公園や史跡など安定82か所は毎日5件で約16日周期。街のベテラン記者が、変化がなければ「異常なし」のスタンプを押す感覚です。",
+          "start_sec": 400.207,
+          "end_sec": 417.4,
+          "duration_sec": 17.193
         },
         {
           "index": 4,
-          "global_index": 23,
+          "global_index": 30,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "調べてから書く、まさに取材記者と放送作家の分業ですね。ではPhase Bの執筆担当が、ネオンさんと同じ名前を持つモデルなんですか？",
-          "start_sec": 323.12,
-          "end_sec": 333.687,
-          "duration_sec": 10.567
+          "text": "なるほど、変化がない日は記事を水増しせず最終確認日だけを更新する「確認チェックイン」方式ですね。ところで、実際の巡回取材で見つけた印象的な発見や、噂を正した事例ってありますか？",
+          "start_sec": 417.76,
+          "end_sec": 432.895,
+          "duration_sec": 15.135
         },
         {
           "index": 5,
-          "global_index": 24,
+          "global_index": 31,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "そうです！Phase Bではgemini-4-neonが、JSONという決まった形式の構造化出力で台本を書きます。レシピカードのように項目が決まっているからプログラムが迷わず読めて、表示用のtextと読み上げ用のtts_textも分離できます。",
-          "start_sec": 333.687,
-          "end_sec": 353.52,
-          "duration_sec": 19.833
+          "text": "たくさんありますよ！象徴的なのが「小平天然温泉 テルメ小川」です。一部の非公式ブログ等に閉館と誤認しかねない記述がありましたが、公式サイトの通常営業や冬季メニュー、第2水曜定休を一次確認して除外したんです。",
+          "start_sec": 432.895,
+          "end_sec": 450.611,
+          "duration_sec": 17.716
         },
         {
           "index": 6,
-          "global_index": 25,
+          "global_index": 32,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "画面には正確な英語や記号を出して、音声側にはひらがな読みや感情の合図を入れるわけですね。でも、さらにPhase Cのチェックもあるとか。",
-          "start_sec": 353.52,
-          "end_sec": 364.575,
-          "duration_sec": 11.055
+          "text": "おおっ、まさに二段階の一次ソース検証と低信頼ブログのブロックが活きましたね！年末年始の12月31日から1月3日が休日料金になる案内まで確認できていたんですよね。",
+          "start_sec": 450.611,
+          "end_sec": 464.37,
+          "duration_sec": 13.759
         },
         {
           "index": 7,
-          "global_index": 26,
+          "global_index": 33,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "はい、Phase Cは自動ファクトチェックです。再びgemini-4-hydrogenがGoogle検索で台本全行を検査し、前年イベントの日付混同や防災の数値基準を裏取りして、問題箇所だけ外科的パッチで修正します。",
-          "start_sec": 364.575,
-          "end_sec": 381.97,
-          "duration_sec": 17.395
+          "text": "その通りです！もう一つ熱い追跡事例が「おふろの王様 花小金井店」。約20年ぶり・約8か月の改装休館から、12月9日のリニューアルオープン、新設ラウンジや駐車場混雑注意、さらに冬至の『ゆずの浮かべ湯』や『クリスマス風呂』まで4回連続で追いかけています。",
+          "start_sec": 464.37,
+          "end_sec": 485.87,
+          "duration_sec": 21.5
         },
         {
           "index": 8,
-          "global_index": 27,
+          "global_index": 34,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "えっ、すごい厳重！でもちょっと待ってください。私、番組でよく初心者ならではのボケや勘違いを言っちゃうんですけど、あれも全部消されちゃうんですか？",
-          "start_sec": 382.33,
-          "end_sec": 393.698,
-          "duration_sec": 11.368
+          "text": "わあ、私も気になってたスポットばっかり！ほかにも最近の取材で見つけた、お散歩したくなるニュースってありますか？",
+          "start_sec": 486.23,
+          "end_sec": 495.479,
+          "duration_sec": 9.249
         },
         {
           "index": 9,
-          "global_index": 28,
+          "global_index": 35,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "ふふ、安心してください。小春さんの素朴な勘違いや質問でも、すぐ次のターンで平蔵さんや専門家が正しく訂正していれば、リスナーさんの理解を助ける演出として残す特別な校閲ルールを入れているんです。",
-          "start_sec": 393.698,
-          "end_sec": 408.698,
-          "duration_sec": 15.0
+          "text": "ええ！「こもれびの足湯」では冬至の無料『ゆず湯』だけでなく、2027年2月23日の『早春まつり』、みかん湯や甘酒・国立音大生のミニ演奏会まで先取りキャッチしました！",
+          "start_sec": 495.479,
+          "end_sec": 509.269,
+          "duration_sec": 13.79
         },
         {
           "index": 10,
-          "global_index": 29,
+          "global_index": 36,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "わあ、よかったー！私のうっかり発言もちゃんと番組の味として公認されてるんですね！ちなみに、1週間分の流れもAIが考えてるんですか？",
-          "start_sec": 408.698,
-          "end_sec": 418.961,
-          "duration_sec": 10.263
+          "text": "えーっ！2月のお祭りまで！？私、甘いお汁粉とかみかん湯って聞いただけでぽかぽかしてきました！",
+          "start_sec": 509.269,
+          "end_sec": 517.005,
+          "duration_sec": 7.736
         },
         {
           "index": 11,
-          "global_index": 30,
+          "global_index": 37,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "ええ、毎週日曜のお昼にplan_weekly_editorial.pyという編集長AIが起動し、2週間先までリサーチして週間テーマ軸や特集を企画しています。これで毎日つながりのある番組になるんですよ。",
-          "start_sec": 418.961,
-          "end_sec": 434.75,
-          "duration_sec": 15.789
+          "text": "ほかにも「東京都薬用植物園」のソシンロウバイの季節記録更新や年末年始連続休園、「GAS MUSEUM がす資料館」の企画展閉幕と年末年始サイト停止、「小平ふるさと村」の1食500円『小平糧うどん』が年明けは1月16・17日営業で2月は休止、なんて細かな情報も全部記録しています。",
+          "start_sec": 517.005,
+          "end_sec": 540.38,
+          "duration_sec": 23.375
+        },
+        {
+          "index": 12,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "すごいよね、平蔵さん！「小平糧うどん、2月はお休み」とか「テルメ小川、実は元気に営業中！」って、もうAIっていうより小平愛あふれる地元記者さんみたいじゃない？",
+          "start_sec": 540.76,
+          "end_sec": 553.647,
+          "duration_sec": 12.887
+        },
+        {
+          "index": 13,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "本当にそうだね。しかも「おふろの王様 花小金井店」や「ガスミュージアム」みたいに何度も取材が積み重なると、番組でじっくり語る「長期特集の種」として自動で見つかるんだよ。",
+          "start_sec": 553.647,
+          "end_sec": 567.349,
+          "duration_sec": 13.702
+        },
+        {
+          "index": 14,
+          "global_index": 40,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "しかも「小平スポット取材手帳」の記事どうしが徒歩圏や歴史でつながってるから、読んでるだけで小平をひとまわりお散歩した気分になっちゃうんだよね！",
+          "start_sec": 567.349,
+          "end_sec": 578.931,
+          "duration_sec": 11.582
+        },
+        {
+          "index": 15,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さて、ここまで情報たっぷりだったので、ここでひと息入れましょう！ネオンさん特製のリラックスBGMを12秒ほど流しますので、肩の力を抜いて、お茶でも飲みながらゆっくりどうぞ。",
+          "start_sec": 578.931,
+          "end_sec": 592.96,
+          "duration_sec": 14.029
+        }
+      ]
+    },
+    {
+      "id": "script_and_editorial",
+      "title": "ステップ3：二刀流台本制作・週次編集長の具体例＆品質ゲート",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 605.86,
+      "speech_start_sec": 608.06,
+      "end_sec": 801.81,
+      "duration_sec": 195.95,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 42,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ふぅ〜っ、今のリラックスBGM、カフェで深呼吸してるみたいで心地よかったですね！頭がスッキリしたところで、いよいよ台本作りのお話ですね。",
+          "start_sec": 608.06,
+          "end_sec": 618.025,
+          "duration_sec": 9.965
+        },
+        {
+          "index": 1,
+          "global_index": 43,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "リフレッシュできましたか？台本作りは「取材記者・放送作家・厳しい校閲デスクの三役リレー」です。普段はAntigravityのローカル制作ラインが、Web検索・執筆・独立校閲まで一気通貫で担当します。",
+          "start_sec": 618.025,
+          "end_sec": 632.534,
+          "duration_sec": 14.509
+        },
+        {
+          "index": 2,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "予備のクラウド経路は3段階ハイブリッド構成なんでしたっけ？それぞれのモデルが違う仕事をしているのが面白いんですよね！",
+          "start_sec": 632.534,
+          "end_sec": 641.034,
+          "duration_sec": 8.5
+        },
+        {
+          "index": 3,
+          "global_index": 45,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "そうなんです。記憶だけで書くとハルシネーションが起きやすいので、Phase AはGemini 4 HydrogenとGoogle Search Groundingで調査、Phase BはGemini 4 NeonがJSON台本を執筆、Phase Cは再びHydrogenが全行を再監査して修正パッチを当てます。",
+          "start_sec": 641.034,
+          "end_sec": 663.75,
+          "duration_sec": 22.716
+        },
+        {
+          "index": 4,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "どちらの経路を通っても最後に「厳格品質バリデーションゲート」があって、文字数枠・感情タグ20個以上・HTTPS確認・90日重複警告、それに漢字比率10%以上ガードを通過するんですよね。そして僕はもう一つ、毎週の「編集長AIプランナー」のセンスが大好きなんですよ。",
+          "start_sec": 664.11,
+          "end_sec": 685.986,
+          "duration_sec": 21.876
+        },
+        {
+          "index": 5,
+          "global_index": 47,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "ありがとうございます！毎週2週間先まで季節行事やイベントを調べて週間テーマを組むんですが、たとえば最近の実際のテーマをいくつかご紹介しましょう。",
+          "start_sec": 685.986,
+          "end_sec": 698.01,
+          "duration_sec": 12.024
+        },
+        {
+          "index": 6,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっ、ぜひ聞かせてください！リスナーさんも「あの週か！」と思い出せるかもしれませんね。",
+          "start_sec": 698.01,
+          "end_sec": 705.19,
+          "duration_sec": 7.18
+        },
+        {
+          "index": 7,
+          "global_index": 49,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "11月30日週は『工場・植物園・足湯・書店まで！小平の隠れ魅力＆初冬じたくウィーク』、12月7日週は『イルミ輝く学園から新装温泉・武蔵野うどんまで！師走の小平めぐり＆年末あんしん支度ウィーク』でした。",
+          "start_sec": 705.19,
+          "end_sec": 721.89,
+          "duration_sec": 16.7
+        },
+        {
+          "index": 8,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわあ、タイトルだけでワクワクする！しかも津田塾大学のイルミネーションとか、おふろの王様とか、ちゃんとその週の旬の話題が入ってるんですよね！",
+          "start_sec": 722.24,
+          "end_sec": 733.223,
+          "duration_sec": 10.983
+        },
+        {
+          "index": 9,
+          "global_index": 51,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "さらに12月14日週は鈴木稲荷神社の漆喰鏝絵や石神井川源流・クリスマスマルシェを巡りつつ消火器点検や171伝言ダイヤルを学ぶ総仕上げウィーク！『地下25mの大冒険！ふれあい下水道館と鷹の台パンさんぽで知る小平の水のヒミツ』のようなワクワク特集も組みました。",
+          "start_sec": 733.223,
+          "end_sec": 753.305,
+          "duration_sec": 20.082
+        },
+        {
+          "index": 10,
+          "global_index": 52,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わかるー！「下水道館を探検して、焼きたてパンを食べて、いつの間にか水害対策まで覚えちゃう」って、すごく小平のラジオっぽいよね！",
+          "start_sec": 753.305,
+          "end_sec": 763.19,
+          "duration_sec": 9.885
+        },
+        {
+          "index": 11,
+          "global_index": 53,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "本当にそうだね。硬い防災マニュアルだと身構えてしまうけど、毎週のテーマ軸があるから「今週は冬至とクリスマスと帰省支度か」と自然に暮らしと防災がつながるんだよね。",
+          "start_sec": 763.51,
+          "end_sec": 778.209,
+          "duration_sec": 14.699
+        },
+        {
+          "index": 12,
+          "global_index": 54,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "しかも、私が初心者ならではの素朴な勘違いを言っても、すぐ後に平蔵さんや専門家が優しく訂正してくれれば校閲で消されないんだよね！安心しておしゃべりできるよー。",
+          "start_sec": 778.209,
+          "end_sec": 792.54,
+          "duration_sec": 14.331
+        },
+        {
+          "index": 13,
+          "global_index": 55,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それが小春さんの魅力だからね。さて、ここからはいよいよ「声と音楽と音作り」の秘密に迫りましょう！",
+          "start_sec": 792.54,
+          "end_sec": 801.36,
+          "duration_sec": 8.82
         }
       ]
     },
     {
       "id": "tts_and_audio_dsp",
-      "title": "ステップ3：声の演技とNumPy数式BGM・プロ音響マスタリングの秘密",
+      "title": "ステップ4：声の演技（flexティア・分割復旧）＆数式BGM",
       "bgm": "bgm_warm",
       "intro_jingle": "stinger",
       "outro_jingle": null,
-      "start_sec": 435.2,
-      "speech_start_sec": 437.4,
-      "end_sec": 592.695,
-      "duration_sec": 157.495,
+      "start_sec": 801.81,
+      "speech_start_sec": 804.01,
+      "end_sec": 944.64,
+      "duration_sec": 142.83,
       "lines": [
         {
           "index": 0,
-          "global_index": 31,
+          "global_index": 56,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "台本が完成したら、ステップ3は声と音の制作ですね。僕たちの掛け合いや笑い声まで自然に再現しているのは、どんな仕組みなんですか？",
-          "start_sec": 437.4,
-          "end_sec": 447.854,
-          "duration_sec": 10.454
+          "text": "台本ができたら、ステップ4は声と音の制作ですね。僕たちの自然な掛け合いはどんな技術で生まれているんですか？",
+          "start_sec": 804.01,
+          "end_sec": 812.006,
+          "duration_sec": 7.996
         },
         {
           "index": 1,
-          "global_index": 32,
+          "global_index": 57,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "音声合成にはgemini-3.8-flash-ttsを使っています。笑い声などの感情タグと英語のstyle演技指示を渡し、最大2話者・4ターン・420文字のブロックに分けて会話ごと生成します。",
-          "start_sec": 447.854,
-          "end_sec": 463.784,
-          "duration_sec": 15.93
+          "text": "音声合成はGemini 3.8 Flash TTSを使っています。最大2話者・4ターン・420文字のブロックにまとめて合成し、SHA-256ハッシュで音声キャッシュ保管庫に保存。同じブロックは何度ビルドしても再利用するんです。",
+          "start_sec": 812.006,
+          "end_sec": 829.053,
+          "duration_sec": 17.047
         },
         {
           "index": 2,
-          "global_index": 33,
+          "global_index": 58,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "会話ブロック単位で作るから相槌のテンポが自然なんですね。しかも再ビルド時に無駄を減らす工夫や、音の立体感の仕掛けもあるとか。",
-          "start_sec": 463.784,
-          "end_sec": 474.072,
-          "duration_sec": 10.288
+          "text": "しかも最近はコスト面も安定性もさらに強化されたんですよね？flexティア優先と、失敗したときの復旧機能でしたか。",
+          "start_sec": 829.053,
+          "end_sec": 837.501,
+          "duration_sec": 8.448
         },
         {
           "index": 3,
-          "global_index": 34,
+          "global_index": 59,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "ええ、ブロックごとにSHA-256ハッシュでキャッシュ保存し、同じセリフは再利用します。さらにステレオ配置で小春さんを少し左、平蔵さんを少し右にパンニングして、スタジオの対話感を演出しているんです。",
-          "start_sec": 474.072,
-          "end_sec": 490.5,
-          "duration_sec": 16.428
+          "text": "はい！低コストなflexティアを優先して呼び、混雑や非対応時は自動でstandardティアへ切替。応答が固まらないようハードウォッチドッグで見張り、失敗時はブロックを半分に分けて合成し直す「適応的ブロック分割結合」で復旧します。",
+          "start_sec": 837.501,
+          "end_sec": 854.7,
+          "duration_sec": 17.199
         },
         {
           "index": 4,
-          "global_index": 35,
+          "global_index": 60,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "わあ、本当に向かい合って喋ってるみたいに聞こえるわけだ！あの、もう一つ気になってたんですけど、番組のBGMって人が弾いてるんじゃないんですか！？",
-          "start_sec": 490.86,
-          "end_sec": 502.385,
-          "duration_sec": 11.525
+          "text": "わあ、頼もしい！あ、もう一つ気になってたんですけど、さっき流れたカフェみたいなリラックスBGMも、実はプログラムが数式で作ってるんですか！？",
+          "start_sec": 855.06,
+          "end_sec": 866.867,
+          "duration_sec": 11.807
         },
         {
           "index": 5,
-          "global_index": 36,
+          "global_index": 61,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "実はbgm_synth.pyが、NumPyの数式だけでゼロから作曲・合成しているんです！外部音源をダウンロードしない「プロシージャル音源」だから、著作権の心配が一切ないんですよ。",
-          "start_sec": 502.385,
-          "end_sec": 516.633,
-          "duration_sec": 14.248
+          "text": "大当たり！NumPyの数式でサイン波に倍音やソフトリバーブを足して、オープニングからブレイクBGMまで全曲ゼロから作曲しているんです。外部音源をダウンロードしないから、著作権の心配も一切ありません。",
+          "start_sec": 866.867,
+          "end_sec": 883.566,
+          "duration_sec": 16.699
         },
         {
           "index": 6,
-          "global_index": 37,
+          "global_index": 62,
           "speaker": "koharu",
           "speaker_name": "小春",
-          "text": "えーっ！数式から音楽ができるんですか！？数学のサイン波みたいなやつを足し算すると、あんな温かいエレキピアノの音になるんですか？",
-          "start_sec": 516.633,
-          "end_sec": 526.718,
-          "duration_sec": 10.085
+          "text": "えーっ！高校数学のサイン波から、あんな優しいエレキピアノやベルの音ができちゃうなんて魔法みたいです！声と音楽を混ぜるところにも秘密があるんですか？",
+          "start_sec": 883.566,
+          "end_sec": 895.879,
+          "duration_sec": 12.313
         },
         {
           "index": 7,
-          "global_index": 38,
+          "global_index": 63,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "まさにその通りです！サイン波に倍音を足して音の減衰やリバーブを計算しています。しかも人の声とぶつからないよう、4,200Hzでローパス処理をかけて優しい響きに整えているんです。",
-          "start_sec": 526.718,
-          "end_sec": 540.805,
-          "duration_sec": 14.087
+          "text": "そこは「名司会者の隣にいるプロ音響ミキサー」の技です！話し出す0.16秒前からBGMを0.36から0.11へスッと下げる先読みサイドチェインダッキングをかけ、4,200 Hzローパスで声の居場所も空けています。",
+          "start_sec": 895.879,
+          "end_sec": 913.59,
+          "duration_sec": 17.711
         },
         {
           "index": 8,
-          "global_index": 39,
+          "global_index": 64,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "聞きやすさで言うと、僕たちが話し始めるとBGMがスッと下がって、話し終わると戻りますよね。あれもプログラムが自動で操作してるんですか？",
-          "start_sec": 541.165,
-          "end_sec": 551.631,
-          "duration_sec": 10.466
+          "text": "そして小春さんを少し左、僕を少し右、ゲストさんを中央にパン定位して、RMSマイナス20 dBFSに均一化。最後にFFmpegで70 Hz以下のノイズを切り、ポッドキャスト標準のマイナス16 LUFSに仕上げるんですね。",
+          "start_sec": 913.95,
+          "end_sec": 932.468,
+          "duration_sec": 18.518
         },
         {
           "index": 9,
-          "global_index": 40,
+          "global_index": 65,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "はい、build_radio.pyが音声区間を0.16秒先読みしてBGMを下げる「先読みサイドチェインダッキング」を実行します。話し始める一瞬前にスッと下がるから、プロの音響ミキサーのように聴こえるんです。",
-          "start_sec": 551.631,
-          "end_sec": 567.72,
-          "duration_sec": 16.089
+          "text": "さらに同じ音響卓で、出演者9人全員の自己紹介ボイスも作りました！それではお待たせしました、次のコーナーは特別企画「声の聴き比べ実験」です！",
+          "start_sec": 932.468,
+          "end_sec": 944.19,
+          "duration_sec": 11.722
+        }
+      ]
+    },
+    {
+      "id": "tts_live_demo",
+      "title": "特別実験：かな開き＆感情表現あり／なし 音声聴き比べ！",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": "relax_break",
+      "start_sec": 944.64,
+      "speech_start_sec": 946.84,
+      "end_sec": 1126.745,
+      "duration_sec": 182.105,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 66,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "やったー！私が実験台になって、同じセリフでどれくらい聞こえ方が変わるのか試してみるコーナーですね！まずは実験①「かな開き」あり・なしの比較です！",
+          "start_sec": 946.84,
+          "end_sec": 958.596,
+          "duration_sec": 11.756
+        },
+        {
+          "index": 1,
+          "global_index": 67,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "同じ画面テキストでも、あえてかな開きせずに生テキストのまま読ませるとどうなるか。まずは「かな開きなし」のバージョンを聴いてみましょう。どうぞ！",
+          "start_sec": 958.596,
+          "end_sec": 970.19,
+          "duration_sec": 11.594
+        },
+        {
+          "index": 2,
+          "global_index": 68,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "【実験①A・かな開きなし】小平市の平櫛田中彫刻美術館と、XRAINやWGS84のデータを確認しました！",
+          "start_sec": 970.69,
+          "end_sec": 978.815,
+          "duration_sec": 8.125
+        },
+        {
+          "index": 3,
+          "global_index": 69,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おお〜、やっぱり難しい固有名詞や英略語はそのままだと読み方が揺れたり、ぎこちなくなりやすいですね。「小平市」が別の読みになったり、「平櫛田中」がうまく読めないこともあるんですよ。",
+          "start_sec": 979.365,
+          "end_sec": 994.912,
+          "duration_sec": 15.547
+        },
+        {
+          "index": 4,
+          "global_index": 70,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "では次に、普通の漢字は残したまま、難読地名と英略語だけをピンポイントで開いた本番仕様を聴いてみましょう。どうぞ！",
+          "start_sec": 994.912,
+          "end_sec": 1004.695,
+          "duration_sec": 9.783
+        },
+        {
+          "index": 5,
+          "global_index": 71,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "【実験①B・かな開き最適化】小平市の平櫛田中彫刻美術館と、XRAINやWGS84のデータを確認しました！",
+          "start_sec": 1005.195,
+          "end_sec": 1014.135,
+          "duration_sec": 8.94
+        },
+        {
+          "index": 6,
+          "global_index": 72,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、聴き比べてみると雲泥の差ですね！すっと耳に入ってくるし、漢字も残しているからイントネーションも自然。全文ひらがなにしすぎると単語の切れ目が消えちゃうんですもんね！",
+          "start_sec": 1014.685,
+          "end_sec": 1028.693,
+          "duration_sec": 14.008
+        },
+        {
+          "index": 7,
+          "global_index": 73,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "さあ、次は実験②「感情表現」のあり・なしです！タグも演技指示も抜いたフラットな読み方と、笑いタグや温かい演技指示を入れた本番仕様を比べます。まずは感情表現なしから、どうぞ！",
+          "start_sec": 1028.693,
+          "end_sec": 1043.035,
+          "duration_sec": 14.342
+        },
+        {
+          "index": 8,
+          "global_index": 74,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "【実験②A・感情表現なし】わあ、小平ふるさと村の小平糧うどん、コシがあっておいしいですね！朝から元気が出ます！",
+          "start_sec": 1043.535,
+          "end_sec": 1053.82,
+          "duration_sec": 10.285
+        },
+        {
+          "index": 9,
+          "global_index": 75,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわっ、ちょっと待って！これ私ですよね！？なんだか真顔で食べてて、うどんの湯気まで冷めちゃいそうなテンションなんですけどー！",
+          "start_sec": 1054.37,
+          "end_sec": 1065.281,
+          "duration_sec": 10.911
         },
         {
           "index": 10,
-          "global_index": 41,
+          "global_index": 76,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "0.16秒の先読みですか！最後に、スマホでもイヤホンでもちょうどいい音量に整える仕上げ工程もあるんですよね？",
-          "start_sec": 567.72,
-          "end_sec": 576.155,
-          "duration_sec": 8.435
+          "text": "同じ言葉なのに、感情が抜けるとまるで別の番組みたいですね。ではいよいよ、笑いタグと温かい演技指示を入れた「感情表現あり」の本番仕様をどうぞ！",
+          "start_sec": 1065.281,
+          "end_sec": 1077.6,
+          "duration_sec": 12.319
         },
         {
           "index": 11,
-          "global_index": 42,
+          "global_index": 77,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "【実験②B・感情表現あり】わあ、小平ふるさと村の小平糧うどん、コシがあっておいしいですね！朝から元気が出ます！",
+          "start_sec": 1078.1,
+          "end_sec": 1089.175,
+          "duration_sec": 11.075
+        },
+        {
+          "index": 12,
+          "global_index": 78,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "きゃー！同じ声、同じセリフなのに、本当に湯気と笑顔が見えるみたいに変わりましたね！ネオンさん、これぞAIオーケストレーションの魔法ですね！",
+          "start_sec": 1089.725,
+          "end_sec": 1101.785,
+          "duration_sec": 12.06
+        },
+        {
+          "index": 13,
+          "global_index": 79,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "ええ、仕上げにFFmpegで70Hz以下の低域ノイズをカットし、ポッドキャスト標準の-16 LUFSにマスタリングしてMP3を書き出します。同時に全セリフの秒数が入ったmanifest.jsonも作ります。",
-          "start_sec": 576.155,
-          "end_sec": 592.245,
-          "duration_sec": 16.09
+          "text": "喜んでいただけて嬉しいです！たくさん笑ったところで、ここで2回目のリラックスBGMブレイクです。深呼吸しながら、ゆっくりお聴きくださいね。",
+          "start_sec": 1101.785,
+          "end_sec": 1113.845,
+          "duration_sec": 12.06
         }
       ]
     },
     {
-      "id": "web_and_automation",
-      "title": "ステップ4：サーバー不要の同期サイトと毎朝自動放送局のしくみ",
-      "bgm": "bgm_news",
+      "id": "visuals_and_maps",
+      "title": "ステップ5：実写アンカーAIイラスト＆防災タウンマップ独自地図",
+      "bgm": "bgm_warm",
       "intro_jingle": "stinger",
-      "outro_jingle": null,
-      "start_sec": 592.695,
-      "speech_start_sec": 594.895,
-      "end_sec": 727.775,
-      "duration_sec": 135.08,
+      "outro_jingle": "relax_break",
+      "start_sec": 1126.745,
+      "speech_start_sec": 1128.945,
+      "end_sec": 1365.98,
+      "duration_sec": 239.235,
       "lines": [
         {
           "index": 0,
-          "global_index": 43,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "音声とタイムラインができたら、いよいよリスナーさんに届けるステップ4ですね！これって大きなサーバーを借りてウェブサイトを動かしているんですか？",
-          "start_sec": 594.895,
-          "end_sec": 605.266,
-          "duration_sec": 10.371
+          "global_index": 80,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ひと息つきましたね。ここからは、聴くだけでなく「見て楽しめる」番組ビジュアルと地図の仕組みです！最近の週次季節バナー、本当に小平の街そのもので驚きますよね。",
+          "start_sec": 1128.945,
+          "end_sec": 1142.574,
+          "duration_sec": 13.629
         },
         {
           "index": 1,
-          "global_index": 44,
+          "global_index": 81,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "いいえ、サーバーもデータベースも不要です。build_site.pyがdocsフォルダにHTML一式を書き出す「静的サイト」構成なので、GitHub Pagesからそのまま軽快に配信できます。",
-          "start_sec": 605.266,
-          "end_sec": 619.289,
-          "duration_sec": 14.023
+          "text": "ありがとうございます！秘訣は「実写アンカー方式」です。たとえるならスケッチ旅行に「引き写真・寄り写真・メンバー集合写真」の厳密3点セットだけを持っていくような工夫なんです。",
+          "start_sec": 1142.574,
+          "end_sec": 1157.6,
+          "duration_sec": 15.026
         },
         {
           "index": 2,
-          "global_index": 45,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "サーバーがいらないってすごいですね！しかも聴きながら台本が自動で光って、セリフをタップするとその場所にジャンプできるのがすごく便利です！",
-          "start_sec": 619.289,
-          "end_sec": 629.223,
-          "duration_sec": 9.934
+          "global_index": 82,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "なるほど！参考画像が多すぎると逆にAIが迷ってしまうから、Wikimedia Commonsなどの実写2枚と不変の「9人基準キャスト参照シート」の厳密3枚に絞るんですね。",
+          "start_sec": 1157.6,
+          "end_sec": 1172.452,
+          "duration_sec": 14.852
         },
         {
           "index": 3,
-          "global_index": 46,
+          "global_index": 83,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "台本とタイムラインのJSONをHTML内に直接埋め込んでいるので、GitHub Pagesでもパソコンで直接開いてもエラーなく動き、audio要素のtimeupdateイベントが再生位置と台本を同期させます。",
-          "start_sec": 629.223,
-          "end_sec": 644.415,
-          "duration_sec": 15.192
+          "text": "その通りです！12か月季節プロファイルで服装や植生も合わせ、毎週A・B・Cの3案を制作。①建築再現度②実寸スケール③人物の同一性④季節と開館の整合⑤文字崩れゼロ、の5軸目視QCで最高評価の1枚を選びます。",
+          "start_sec": 1172.452,
+          "end_sec": 1190.275,
+          "duration_sec": 17.823
         },
         {
           "index": 4,
-          "global_index": 47,
-          "speaker": "heizo",
-          "speaker_name": "平蔵",
-          "text": "ネット環境だけでなくローカルでも動く設計なんですね。そして毎朝すごいなと思うのが、誰かが早起きしてボタンを押さなくても、朝7時に番組が届く仕組みです。",
-          "start_sec": 644.775,
-          "end_sec": 657.382,
-          "duration_sec": 12.607
+          "global_index": 84,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "これまでの季節バナーも、小平神明宮のケヤキ参道とか、平櫛田中彫刻美術館の数寄屋門、小平駅南口広場のクリスマス夕暮れとか、どれも素敵だったんですよね！特にルネこだいら前の丸ポスト、圧倒的な迫力でした！",
+          "start_sec": 1190.635,
+          "end_sec": 1207.579,
+          "duration_sec": 16.944
         },
         {
           "index": 5,
-          "global_index": 48,
+          "global_index": 85,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "そこを支えるのがCI/CDとGitHub Actionsです。daily-radio.ymlの設定に従い、日本時間の朝05:17に仮想マシンが自動起動して、取材からサイト公開まで全自動で行います。",
-          "start_sec": 657.382,
-          "end_sec": 673.856,
-          "duration_sec": 16.474
+          "text": "お目が高いですね！あの丸ポストは高さ約2.8メートル・重さ約1.2トンで、実は本体が水道管、上ぶたが中華なべでできているんです。身長175センチの平蔵さんより約1メートル高くそびえる実寸比まで採点しているんですよ。",
+          "start_sec": 1207.579,
+          "end_sec": 1225.892,
+          "duration_sec": 18.313
         },
         {
           "index": 6,
-          "global_index": 49,
-          "speaker": "heizo",
-          "speaker_name": "平蔵",
-          "text": "朝5時17分！きりのいい00分を避けているのは混雑対策ですよね。もし通信エラーなどで失敗しても、ちゃんと7時に間に合う仕掛けがあるんですか？",
-          "start_sec": 673.856,
-          "end_sec": 685.623,
-          "duration_sec": 11.767
+          "global_index": 86,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ええっ！上ぶたが中華なべ！？すごーい！それと取材手帳の手描き水彩イラストも、もう150枚を超えてましたよね。看板の文字がぐにゃってなってないのがきれいで好きなんです！",
+          "start_sec": 1225.892,
+          "end_sec": 1240.098,
+          "duration_sec": 14.206
         },
         {
           "index": 7,
-          "global_index": 50,
+          "global_index": 87,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "鋭いですね、まさにcronの混雑回避です！さらに06:13にもバックアップ実行を仕込み、生成済みならスキップする冪等設計にしています。日曜12:17の編集長AIも同じ仕組みで稼働しますよ。",
-          "start_sec": 685.623,
-          "end_sec": 701.425,
-          "duration_sec": 15.802
+          "text": "はい、手描き水彩＋セピア細ペン線画で統一し、看板の擬似文字は描かない「文字化けゼロルール」を徹底しています。さらに並列実行せず1枚ずつ完全直列で18秒空け、利用枠制限に備える安全ペースで制作しています。",
+          "start_sec": 1240.098,
+          "end_sec": 1257.385,
+          "duration_sec": 17.287
         },
         {
           "index": 8,
-          "global_index": 51,
+          "global_index": 88,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "それからセキュリティ面も気になります。公開リポジトリだと、AIを使うための大切なAPIキーが外から見えてしまわないか心配ですよね。",
-          "start_sec": 701.775,
-          "end_sec": 712.559,
-          "duration_sec": 10.784
+          "text": "そして、取材手帳のページを開くと毎回ワクワクするのが、「広域」と「詳細」の2種類の地図ですね。あれはどうやって作っているんですか？",
+          "start_sec": 1257.735,
+          "end_sec": 1268.727,
+          "duration_sec": 10.992
         },
         {
           "index": 9,
-          "global_index": 52,
+          "global_index": 89,
           "speaker": "guest",
           "speaker_name": "ネオン",
-          "text": "大切なポイントです。APIキーはコードに絶対書かず、暗号化されたGitHub Secretsという金庫に隠しています。実行する瞬間だけ環境変数として安全に渡されるので安心ですよ。",
-          "start_sec": 712.559,
-          "end_sec": 727.325,
-          "duration_sec": 14.766
+          "text": "OpenStreetMapと小平市防災タウンマップ基盤の512ピクセルRetina XYZタイルを、高精細パズルのように緯度経度の設計図通りにピタッと貼り合わせています。WGS84からWebメルカトル座標へ厳密変換する防災地図レンダラーです。",
+          "start_sec": 1268.727,
+          "end_sec": 1289.19,
+          "duration_sec": 20.463
+        },
+        {
+          "index": 10,
+          "global_index": 90,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2倍スーパーサンプリングで鮮明なピンや方位記号、実測縮尺バーを描いて、広域zoom 14（500m）と詳細zoom 17（100m）のPNG地図を127スポットすべて自動生成しているんですよね。",
+          "start_sec": 1289.19,
+          "end_sec": 1305.595,
+          "duration_sec": 16.405
+        },
+        {
+          "index": 11,
+          "global_index": 91,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ねっ、平蔵さん！丸ポストのリアルな高さも、2段階の防災地図も、どっちも「ちゃんと小平の街を歩く人の目線」で作られてるのがすごく伝わるよね！",
+          "start_sec": 1305.935,
+          "end_sec": 1318.164,
+          "duration_sec": 12.229
+        },
+        {
+          "index": 12,
+          "global_index": 92,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そうだね。広域マップで駅との位置関係をつかんで、詳細マップで周囲の道や建物まで確かめられるから、休日のお散歩にも、いざという時の避難確認にも頼もしいよね。",
+          "start_sec": 1318.164,
+          "end_sec": 1331.811,
+          "duration_sec": 13.647
+        },
+        {
+          "index": 13,
+          "global_index": 93,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あー、お散歩の相棒にぴったりだー！しかも週次バナーは永久保存だから、過去回を開くとあの週の季節の景色がまた見られるのもロマンがあるよね！",
+          "start_sec": 1331.811,
+          "end_sec": 1343.863,
+          "duration_sec": 12.052
+        },
+        {
+          "index": 14,
+          "global_index": 94,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いよいよ次は最後のコーナーです。その前に、3回目のリラックスBGMでゆったりひと息つきましょう。どうぞ！",
+          "start_sec": 1343.863,
+          "end_sec": 1353.08,
+          "duration_sec": 9.217
         }
       ]
     },
     {
-      "id": "ending",
-      "title": "今日のまとめ＆番組カレンダー・技術解説ページのご案内",
+      "id": "portal_and_ending",
+      "title": "ステップ6：多機能ポータル・SNSシェア・自動配信＆まとめ",
       "bgm": "bgm_warm",
       "intro_jingle": "stinger",
       "outro_jingle": "outro_jingle",
-      "start_sec": 727.775,
-      "speech_start_sec": 729.975,
-      "end_sec": 818.854,
-      "duration_sec": 91.08,
+      "start_sec": 1365.98,
+      "speech_start_sec": 1368.18,
+      "end_sec": 1550.55,
+      "duration_sec": 184.57,
       "lines": [
         {
           "index": 0,
-          "global_index": 53,
-          "speaker": "heizo",
-          "speaker_name": "平蔵",
-          "text": "いやあ、裏側を知ると毎朝の放送が何倍も面白くなりますね！今日のまとめは3つ。APIと記憶の土台、3段階ハイブリッドAIと自動校閲、そして数式BGMと自動放送局です！",
-          "start_sec": 729.975,
-          "end_sec": 744.188,
-          "duration_sec": 14.213
+          "global_index": 95,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ、いよいよラストコーナーですね！音声もイラストも地図も127記事もあるのに、これって大きなデータベースや24時間動いてるサーバーはいらないんですか？",
+          "start_sec": 1368.18,
+          "end_sec": 1380.79,
+          "duration_sec": 12.61
         },
         {
           "index": 1,
-          "global_index": 54,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "私、最初は「技術って難しそう」と思ってたんですけど、ネオンさんのたとえ話のおかげで「なるほど！」ってすごくワクワクしました！",
-          "start_sec": 744.188,
-          "end_sec": 754.934,
-          "duration_sec": 10.746
+          "global_index": 96,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "いらないんです！たとえるなら「料理とレシピカードを1つのお弁当箱に詰めて持ち歩ける」静的ポータル構成です。HTMLの中にJSONデータを丸ごと埋め込むから、CORS制限を回避してネットでもPC直開きでも動きます。",
+          "start_sec": 1380.79,
+          "end_sec": 1398.379,
+          "duration_sec": 17.589
         },
         {
           "index": 2,
-          "global_index": 55,
-          "speaker": "guest",
-          "speaker_name": "ネオン",
-          "text": "そう言ってもらえて嬉しいです。いろんな技術を使っていますが、すべては「毎朝7時に小平の街の魅力とやさしい防災を安心して届ける」ための道具なんです。これからも裏方として支えていきますね。今日はありがとうございました！",
-          "start_sec": 755.284,
-          "end_sec": 773.862,
-          "duration_sec": 18.578
+          "global_index": 97,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お弁当箱！しかも「シンプル聴取ページ」なら聴くことだけに集中できるし、「防災ノート」は手書き罫線に文字がピタッと揃ってて日記みたいに愛着わくんですよね。LINEで友達に送れるのも最高です！",
+          "start_sec": 1398.379,
+          "end_sec": 1413.976,
+          "duration_sec": 15.597
         },
         {
           "index": 3,
-          "global_index": 56,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "ネオンさん、素敵なメッセージありがとうございます！リスナーの皆さん、今日の仕組みを図解でじっくり読めるページも新しくできたんですよね？",
-          "start_sec": 773.862,
-          "end_sec": 785.494,
-          "duration_sec": 11.632
+          "global_index": 98,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "はい！各回専用のOGP付きシェアページを自動生成し、スマホではWeb Share APIのOS標準共有シートを優先起動。LINEやXからでも、その回の季節バナー付きで開いてすぐ再生できます。",
+          "start_sec": 1413.976,
+          "end_sec": 1429.74,
+          "duration_sec": 15.764
         },
         {
           "index": 4,
-          "global_index": 57,
+          "global_index": 99,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "はい！番組サイトに新しく加わった「技術解説ページ」と、これからの特集予定が一目でわかる「放送カレンダー」ページも、ぜひ覗いてみてください。",
-          "start_sec": 785.814,
-          "end_sec": 796.392,
-          "duration_sec": 10.578
+          "text": "そして全体の自動運行も、今はAntigravityのローカル定時運行を主軸にして、毎朝・毎晩19時・毎週の3サイクルを回し、完成した公開ポータル一式をGitHubへ送るだけなんですよね。",
+          "start_sec": 1430.09,
+          "end_sec": 1444.661,
+          "duration_sec": 14.571
         },
         {
           "index": 5,
-          "global_index": 58,
-          "speaker": "koharu",
-          "speaker_name": "小春",
-          "text": "これからも小平の美味しい話題と、いざという時に役立つ防災情報を毎朝元気にお届けしますよ！",
-          "start_sec": 796.392,
-          "end_sec": 803.137,
-          "duration_sec": 6.745
+          "global_index": 100,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "そうです！更新が届くとGitHub Pages自動公開ワークフローが即座にデプロイしてくれます。クラウド側の定期実行cronはお休みさせて、いざという時の手動・バックアップ専用にしているんですよ。",
+          "start_sec": 1444.661,
+          "end_sec": 1460.015,
+          "duration_sec": 15.354
         },
         {
           "index": 6,
-          "global_index": 59,
+          "global_index": 101,
           "speaker": "heizo",
           "speaker_name": "平蔵",
-          "text": "それでは皆さん、今日も笑顔で、安全で素敵な一日をお過ごしください！また明日の朝7時にお会いしましょう！",
-          "start_sec": 803.137,
-          "end_sec": 810.954,
-          "duration_sec": 7.817
+          "text": "いやあ、本当に濃くて楽しい時間でしたね！今日のまとめは大きく3つ。①毎朝・毎晩・毎週の3サイクルと実在スポット巡回取材、②二刀流制作・flexティア音響・聴き比べ実験、③実写3枚参照アートと独自防災地図・お弁当箱ポータルです！",
+          "start_sec": 1460.015,
+          "end_sec": 1477.72,
+          "duration_sec": 17.705
+        },
+        {
+          "index": 7,
+          "global_index": 102,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "私、今日は特に「声の聴き比べ実験」と「丸ポストの上ぶたが中華なべ」って話が衝撃で、明日誰かに絶対話しちゃいそうです！裏側を知ると番組が何倍も好きになりますね！",
+          "start_sec": 1478.08,
+          "end_sec": 1492.357,
+          "duration_sec": 14.277
+        },
+        {
+          "index": 8,
+          "global_index": 103,
+          "speaker": "guest",
+          "speaker_name": "ネオン",
+          "text": "そう言ってもらえて感無量です！どんな最新技術も、すべては「小平の街の魅力とやさしい防災を、楽しく安心して届ける」ための道具なんです。これからも指揮者として裏から支えていきますね。今日はありがとうございました！",
+          "start_sec": 1492.357,
+          "end_sec": 1511.153,
+          "duration_sec": 18.796
+        },
+        {
+          "index": 9,
+          "global_index": 104,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ネオンさん、ありがとうございました！リスナーの皆さんも、ぜひ「シンプル聴取ページ」や「小平スポット取材手帳」、「防災ノート」をゆっくり覗いてみてくださいね！",
+          "start_sec": 1511.153,
+          "end_sec": 1525.25,
+          "duration_sec": 14.097
+        },
+        {
+          "index": 10,
+          "global_index": 105,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "このページの下にも、7枚のわかりやすい図解と詳しい解説がまとまっていますので、あわせてお楽しみください。",
+          "start_sec": 1525.59,
+          "end_sec": 1534.145,
+          "duration_sec": 8.555
+        },
+        {
+          "index": 11,
+          "global_index": 106,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "それではまた明日も朝7時にお会いしましょう！「毎朝7時！こだいら防災＆まちラジオ」でしたー！バイバーイ！",
+          "start_sec": 1534.145,
+          "end_sec": 1542.7,
+          "duration_sec": 8.555
         }
       ]
     }

@@ -1186,18 +1186,25 @@ def build_episode(
 
             seg_speech_end_smp = cursor_smp
             bgm_name = seg.get("bgm")
+            outro_name = seg.get("outro_jingle")
             if bgm_name and bgm_name in bgm_buffers:
                 bed_end_smp = seg_speech_end_smp + int(0.8 * SAMPLE_RATE)
-                if seg.get("outro_jingle"):
+                if outro_name == "relax_break":
+                    bed_end_smp = max(bgm_bed_start_smp, seg_speech_end_smp + int(0.45 * SAMPLE_RATE))
+                elif outro_name:
                     bed_end_smp = max(bgm_bed_start_smp, seg_speech_end_smp - int(1.5 * SAMPLE_RATE))
                 bgm_placements.append((bgm_bed_start_smp, bed_end_smp, bgm_name))
 
-            outro_name = seg.get("outro_jingle")
             if outro_name and outro_name in bgm_buffers:
                 outro = bgm_buffers[outro_name]
-                outro_start_smp = max(0, seg_speech_end_smp - int(3.2 * SAMPLE_RATE))
-                jingle_placements.append((outro_start_smp, outro, 0.72))
-                cursor_smp = max(cursor_smp, outro_start_smp + outro.shape[0] + int(0.4 * SAMPLE_RATE))
+                if outro_name == "relax_break":
+                    break_start_smp = seg_speech_end_smp + int(0.45 * SAMPLE_RATE)
+                    jingle_placements.append((break_start_smp, outro, 0.78))
+                    cursor_smp = break_start_smp + outro.shape[0] + int(0.55 * SAMPLE_RATE)
+                else:
+                    outro_start_smp = max(0, seg_speech_end_smp - int(3.2 * SAMPLE_RATE))
+                    jingle_placements.append((outro_start_smp, outro, 0.72))
+                    cursor_smp = max(cursor_smp, outro_start_smp + outro.shape[0] + int(0.4 * SAMPLE_RATE))
 
             timeline_segments.append(
                 {

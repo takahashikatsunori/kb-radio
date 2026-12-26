@@ -32,7 +32,7 @@ from site_spots_page import (
     render_spot_detail_page,
     render_spots_index_page,
 )
-from site_tech_page import render_tech_page
+from site_tech_page import export_tech_demo_clips, render_tech_page
 
 JST = timezone(timedelta(hours=9))
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -56,6 +56,7 @@ JINGLE_LABELS = {
     "stinger": "コーナー切替チャイム",
     "guest_jingle": "ゲスト登場ファンファーレ（guest_jingle）",
     "outro_jingle": "エンディングテーマ",
+    "relax_break": "リラックス・ブレイクBGM（約12秒のひと息タイム）",
 }
 
 
@@ -195,7 +196,9 @@ def _build_estimated_manifest(episode: dict[str, Any]) -> dict[str, Any]:
             )
             global_idx += 1
 
-        if seg.get("outro_jingle"):
+        if seg.get("outro_jingle") == "relax_break":
+            cursor += 12.5
+        elif seg.get("outro_jingle"):
             cursor += 6.5
 
         segs_out.append(
@@ -231,9 +234,17 @@ def _build_estimated_manifest(episode: dict[str, Any]) -> dict[str, Any]:
 def _load_episode_bundle(ep_dir: Path) -> dict[str, Any]:
     episode = _load_json(ep_dir / "episode.json")
     manifest_path = ep_dir / "manifest.json"
+    actual_line_count = sum(len(s.get("lines") or []) for s in (episode.get("segments") or []))
     if manifest_path.exists():
         manifest = _load_json(manifest_path)
-        manifest["meta"]["estimated"] = False
+        mf_meta = manifest.get("meta") or {}
+        if (
+            mf_meta.get("output_filename") != episode["meta"].get("output_filename")
+            or mf_meta.get("line_count") != actual_line_count
+        ):
+            manifest = _build_estimated_manifest(episode)
+        else:
+            manifest["meta"]["estimated"] = False
     else:
         manifest = _build_estimated_manifest(episode)
 
@@ -301,7 +312,9 @@ def generate_script_md(bundle: dict[str, Any]) -> None:
             lines_out.append("")
         for item in seg["lines"]:
             lines_out.append(f"- **[{fmt_tc(item['start_sec'])}] {item['speaker_name']}**：{item['text']}")
-        if seg.get("outro_jingle"):
+        if seg.get("outro_jingle") == "relax_break":
+            lines_out.extend(["", f"> ♪ ブレイクBGM: {JINGLE_LABELS.get(seg['outro_jingle'], seg['outro_jingle'])}"])
+        elif seg.get("outro_jingle"):
             lines_out.extend(["", f"> ♪ エンディング: {JINGLE_LABELS.get(seg['outro_jingle'], seg['outro_jingle'])}"])
         lines_out.append("")
 
@@ -2123,11 +2136,11 @@ def _render_archive_page(
       <div class="panel-body" style="display:flex; flex-direction:row; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.65rem;">
         <div style="font-size:0.85rem; min-width:220px; flex:1 1 260px;">
           <strong>📅 今後の放送予定や番組の仕組みもチェック！</strong>
-          <div style="color:var(--muted); font-size:0.8rem;">専門家解説テーマの事前カレンダーや、約15分の制作裏話対談も公開中です。</div>
+          <div style="color:var(--muted); font-size:0.8rem;">専門家解説テーマの事前カレンダーや、制作裏話の特別解説対談も公開中です。</div>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
           <a class="btn-link" href="calendar.html">放送内容カレンダー →</a>
-          <a class="btn-link" style="background:#0891b2;" href="tech.html#audio-talk">技術解説・15分対談 →</a>
+          <a class="btn-link" style="background:#0891b2;" href="tech.html#audio-talk">技術解説・特別対談 →</a>
         </div>
       </div>
     </div>
@@ -3203,6 +3216,34 @@ def build_site() -> None:
         ),
         encoding="utf-8",
     )
+    spots_list = [
+        sp for sp in (kodaira_spots.get("spots") or []) if isinstance(sp, dict) and sp.get("id")
+    ]
+    tech_live_stats = {
+        "episode_count": len(bundles),
+        "spot_count": len(spots_list),
+        "category_count": len(kodaira_spots.get("categories") or []),
+        "high_patrol_count": sum(1 for s in spots_list if s.get("patrol_tier") == "high"),
+        "low_patrol_count": sum(1 for s in spots_list if s.get("patrol_tier") != "high"),
+        "dossier_count": sum(1 for d in spot_reports.values() if d.get("entries")),
+        "patrol_entry_count": sum(len(d.get("entries") or []) for d in spot_reports.values()),
+        "illustration_count": sum(len(d.get("illustrations") or []) for d in spot_reports.values()),
+        "mapped_spot_count": sum(
+            1 for d in spot_reports.values() if (d.get("location") or {}).get("maps")
+        ),
+        "weekly_banner_count": len((weekly_banners or {}).get("entries") or []),
+        "cast_intro_count": len((intros_manifest or {}).get("entries") or []),
+        "knowledge_count": len((knowledge_log or {}).get("entries") or []),
+    }
+    tech_demo_clips = (
+        export_tech_demo_clips(
+            tech_episode=tech_bundle["episode"],
+            gemini_cache_dir=ROOT_DIR / ".cache" / "tts_gemini",
+            out_dir=DOCS_AUDIO_DIR / "tech_demos",
+        )
+        if tech_bundle
+        else {}
+    )
     (DOCS_DIR / "tech.html").write_text(
         render_tech_page(
             tech_bundle=tech_bundle,
@@ -3213,9 +3254,11 @@ def build_site() -> None:
                 "",
                 "tech",
                 page_h1="番組のしくみ・技術解説",
-                subhead="小春・平蔵・AIオーケストレーター ネオンさんが徹底解説（約15分対談＋図解）",
+                subhead="小春・平蔵・AIオーケストレーター ネオンさんが最新構成を徹底解説（特別対談＋図解）",
             ),
             safe_json_fn=_safe_json_for_html,
+            live_stats=tech_live_stats,
+            demo_clips=tech_demo_clips,
         ),
         encoding="utf-8",
     )

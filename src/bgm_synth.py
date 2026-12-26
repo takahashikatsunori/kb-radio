@@ -519,6 +519,53 @@ def _build_outro_jingle(path: Path) -> None:
     _finalize_and_write(path, buf, target_dbfs=-4.0, sr=sr)
 
 
+def _build_relax_break(path: Path) -> None:
+    """Build ~11.5s calming cafe-style interlude BGM (Fmaj9 -> Em7 -> Dm9 -> Cmaj9)."""
+    sr = SAMPLE_RATE
+    total_sec = 11.5
+    buf = np.zeros((int(total_sec * sr), 2), dtype=np.float64)
+    beat = 60.0 / 72.0  # unhurried, relaxing tempo
+
+    chords = [
+        (0.0, [53, 57, 60, 64, 67], 41, 3.2),   # Fmaj9
+        (3.0, [52, 55, 59, 62, 67], 40, 3.2),   # Em7
+        (6.0, [50, 53, 57, 60, 64], 38, 3.2),   # Dm9
+        (9.0, [48, 52, 55, 59, 62], 36, 4.6),   # Cmaj9
+    ]
+    for b_pos, midis, bass_m, dur in chords:
+        t0 = b_pos * beat
+        _place_chunk(buf, int(t0 * sr), _synth_pad_chord(midis, dur, amp=0.13, sr=sr))
+        _place_chunk(buf, int(t0 * sr), _pan_stereo(_synth_bass_note(bass_m, dur * 0.92, vel=0.52, sr=sr), 0.0))
+        for j, m in enumerate(midis):
+            ep = _pan_stereo(_synth_ep_note(m + 12 if j == len(midis) - 1 else m, dur * 0.95, vel=0.46, sr=sr), -0.24 + 0.12 * j)
+            _place_chunk(buf, int((t0 + j * 0.09) * sr), ep)
+
+    # Delicate celesta/bell droplets to help listeners exhale and reset
+    droplets = [
+        (1.2, 79, 0.44, -0.28),
+        (2.1, 76, 0.38, 0.22),
+        (4.2, 74, 0.42, -0.16),
+        (5.2, 76, 0.36, 0.26),
+        (7.2, 72, 0.42, -0.20),
+        (8.1, 74, 0.38, 0.18),
+        (9.8, 76, 0.46, -0.10),
+        (10.6, 79, 0.42, 0.14),
+        (11.4, 83, 0.34, 0.0),
+    ]
+    for b_pos, midi, vel, pan in droplets:
+        t_sec = b_pos * beat
+        if t_sec < total_sec - 0.6:
+            _place_chunk(buf, int(t_sec * sr), _pan_stereo(_synth_bell_note(midi, 2.2, vel=vel, sr=sr), pan))
+
+    buf = _soft_reverb(buf, sr=sr, wet=0.38, decay=0.60)
+    buf = _lowpass_fir(buf, 4800.0, sr)
+    fade_in = int(1.0 * sr)
+    fade_out = int(2.4 * sr)
+    buf[:fade_in] *= np.linspace(0.0, 1.0, fade_in)[:, None]
+    buf[-fade_out:] *= (np.linspace(1.0, 0.0, fade_out)[:, None]) ** 1.3
+    _finalize_and_write(path, buf, target_dbfs=-4.8, sr=sr)
+
+
 def ensure_bgm_assets(cache_dir: Path) -> dict[str, Path]:
     """Generate (or reuse cached) FM radio jingle and BGM WAV assets."""
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -533,9 +580,22 @@ def ensure_bgm_assets(cache_dir: Path) -> dict[str, Path]:
         "bgm_news": cache_dir / "bgm_news.wav",
         "bgm_feature": cache_dir / "bgm_feature.wav",
         "outro_jingle": cache_dir / "outro_jingle.wav",
+        "relax_break": cache_dir / "relax_break.wav",
     }
 
-    if current_version == BGM_ASSET_VERSION and all(p.exists() and p.stat().st_size > 1000 for p in assets.values()):
+    core_keys = (
+        "opening_jingle",
+        "stinger",
+        "guest_jingle",
+        "bgm_warm",
+        "bgm_news",
+        "bgm_feature",
+        "outro_jingle",
+    )
+    if current_version == BGM_ASSET_VERSION and all(assets[k].exists() and assets[k].stat().st_size > 1000 for k in core_keys):
+        if not (assets["relax_break"].exists() and assets["relax_break"].stat().st_size > 1000):
+            print("Generating relax_break interlude BGM asset...")
+            _build_relax_break(assets["relax_break"])
         return assets
 
     print("Generating FM radio BGM & jingle assets...")
@@ -579,6 +639,7 @@ def ensure_bgm_assets(cache_dir: Path) -> dict[str, Path]:
         style="feature",
     )
     _build_outro_jingle(assets["outro_jingle"])
+    _build_relax_break(assets["relax_break"])
 
     version_file.write_text(BGM_ASSET_VERSION, encoding="utf-8")
     return assets
