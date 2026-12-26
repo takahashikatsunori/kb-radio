@@ -4,8 +4,8 @@
   "category": "water_facility",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-06",
-  "last_checked_at": "2026-12-06",
-  "last_check_note": "津田二号水源（津田町3-39-3／市立津田公園応急給水槽）など市内災害時給水ステーションの一次情報を確認",
+  "last_checked_at": "2026-12-26",
+  "last_check_note": "東京都水道局公式「災害時給水ステーション（給水拠点）一覧」および小平市公式防災資料を再確認。市立津田公園（100m³小規模応急給水槽）・津田二号水源・小川給水所・上水南給水所および市内小中学校飲料貯水槽等の体制に変更なし。",
   "operating_status": "open",
   "operating_status_note": "常時稼働・東京都水道局の給水拠点（地震・断水時に応急給水ステーションを開設、容器持参）",
   "official_urls": [

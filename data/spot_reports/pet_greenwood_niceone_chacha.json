@@ -4,8 +4,8 @@
   "category": "pet_book_zakka",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-06",
-  "last_checked_at": "2026-12-06",
-  "last_check_note": "天神町『Green Wood』『ちゃちゃ』・新小平『ナイスワン』3店の公式HPと冬期営業時間・所在地を照合確認",
+  "last_checked_at": "2026-12-26",
+  "last_check_note": "Green Wood公式HP（12〜3月は冬期10:00〜17:00・木金定休）・ナイスワン公式HP（10:00〜18:00）・ペットショップちゃちゃ公式HP（10:00〜19:00・水曜定休・年末年始ホテル+500円ハイシーズン設定）を再確認し、前回から変更なし。本日Green Wood屋根付きドッグランのヒーローイラストを追加登録。",
   "operating_status": "open",
   "operating_status_note": "各店営業中（Green Wood：12〜3月は10:00〜17:00・木金定休／ナイスワン：10:00〜18:00・利用前電話推奨／ちゃちゃ：10:00〜19:00・水曜定休※一部媒体で20:00表記あり）",
   "official_urls": [
@@ -35,6 +35,17 @@
     ],
     "editor_note": "Green Woodは12月から冬時間（〜17:00）に変わるのでお気をつけて！ペットの防災グッズや連絡先の見直しもぜひこの機会に。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "屋根付き人工芝ドッグランで元気に遊ぶ犬たち（Green Wood）",
+      "caption": "半透明のアール型屋根と人工芝を備えた天神町の屋根付きドッグラン。雨の日や寒い冬でも愛犬と安心して過ごせる地域の交流拠点です。",
+      "src": "assets/spots/pet_greenwood_niceone_chacha/hero.jpg",
+      "based_on": "https://mimi-greenwood.com/（公式トップページ ドッグラン外観写真）",
+      "added_at": "2026-12-26"
+    }
+  ],
   "connections": [
     {
       "spot_id": "pet_forest_kodaira",
