@@ -4,12 +4,13 @@
   "category": "gourmet_cafe",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-07",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "正確な所在地は花小金井8-26-19（武蔵野神社隣）｜木曜定休・昼営業と名物「鍋焼きうどん」を確認",
+  "last_checked_at": "2026-12-27",
+  "last_check_note": "小平市・観光協会の武蔵野うどん関連情報および店舗基本データベースを再確認し、花小金井8-26-19（木曜定休・昼営業）での営業継続と閉店・移転情報がないことを確認。なお年末年始の特別休業日程はWeb上に公式告知がないため、来店前の電話確認（042-461-6945）が望ましい。",
   "operating_status": "open",
   "operating_status_note": "通常営業中（11:00〜15:00頃・L.O.14:15頃 ※麺切れ次第終了の場合あり／木曜定休／駐車場あり）。所在地は東京都小平市花小金井8-26-19（旧表記：花小金井5-462、武蔵野神社すぐ隣）",
   "official_urls": [
-    "https://tabelog.com/tokyo/A1328/A132804/13016182/"
+    "https://tabelog.com/tokyo/A1328/A132804/13016182/",
+    "https://kodaira-tourism.com/"
   ],
   "curated_highlights": [
     "花小金井の武蔵野神社門前（花小金井8-26-19）で長年親しまれる老舗の手打ちうどん店",

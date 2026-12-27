@@ -4,8 +4,8 @@
   "category": "company_factory",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-13",
-  "last_checked_at": "2026-12-13",
-  "last_check_note": "喜平町2丁目の『関東管区警察学校』を一次情報で確認｜1948年小平開校の幹部養成機関と広域防災上の位置づけ",
+  "last_checked_at": "2026-12-27",
+  "last_check_note": "関東管区警察局公式サイト（関東管区警察学校紹介ページおよびアクセスマップPDF）を再確認し、所在地（小平市喜平町2-5-1）・施設運用および一般非公開の案内に変更がないことを確認。",
   "operating_status": "open",
   "operating_status_note": "教育訓練機関として通常運用中（一般公開施設ではないため通常時の見学・立ち入りは不可）。所在地は東京都小平市喜平町2-5-1。",
   "official_urls": [
@@ -33,6 +33,17 @@
     ],
     "editor_note": "一橋学園のあたりを歩くと、玉川上水の緑と一緒に大きな教育・研修施設が並んでいるのが小平らしい風景ですよね。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "喜平町2丁目の関東管区警察学校 正門",
+      "caption": "豊かな緑と重厚な石門柱が印象的な関東管区警察学校（小平市喜平町）の風景イラスト",
+      "src": "assets/spots/kanto_police_school/hero.jpg",
+      "based_on": "https://www.kanto.npa.go.jp/about/syoukai05-6.html",
+      "added_at": "2026-12-27"
+    }
+  ],
   "connections": [
     {
       "spot_id": "suzuki_kamijuku_kominkan",
