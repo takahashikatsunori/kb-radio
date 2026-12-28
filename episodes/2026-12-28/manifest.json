@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第37回・2026-12-28（月曜日）朝7時号 ― 御用納めに訪ねる喜平町2丁目の国の防災研修ゾーン！岩城剛と深掘りする応急危険度判定＆年末・帰省先耐震総点検＋大掃除防火・年末年始医療拡大版",
+    "episode_date": "2026-12-28",
+    "episode_number": 37,
+    "output_filename": "kodaira_radio_20261228.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 21,
+    "total_duration_sec": 881.37,
+    "total_duration_formatted": "14:41",
+    "line_count": 51,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 18,
+      "api_calls": 3,
+      "flex_calls": 3,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 343,
+      "flex_output_tokens": 2274,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 343,
+      "total_output_tokens": 2274,
+      "estimated_list_usd": 0.020637,
+      "estimated_list_jpy": 3.26
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "御用納めの氷点下快晴！今朝の天気・帰省の寒波警戒と最新地震チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 77.91,
+      "duration_sec": 77.91,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月28日、月曜日、朝7時になりました。「毎朝7時！こだいら防災＆まちラジオ」第37回！小春と、",
+          "start_sec": 5.0,
+          "end_sec": 18.158,
+          "duration_sec": 13.158
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！今日は令和8年の御用納め、年内最終開庁日ですね。今朝5時台の小平は快晴、マイナス0.9度、湿度67パーセントとキリッと冷えています。",
+          "start_sec": 18.158,
+          "end_sec": 32.755,
+          "duration_sec": 14.597
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "二日続けて氷点下のピカピカ快晴！吐く息が真っ白ですね！日中は暖かくなりますか？",
+          "start_sec": 32.755,
+          "end_sec": 40.773,
+          "duration_sec": 8.018
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日も快晴で降水確率0パーセント、最高9.7度、最低マイナス1.2度と寒暖差が10度以上！服装で調整を。日本海側や北日本は大雪後の路面凍結に注意、三が日頃にも再寒波の予報があり帰省やUターンは道路気象も確認を！",
+          "start_sec": 40.773,
+          "end_sec": 62.36,
+          "duration_sec": 21.587
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "直近48時間、小平が揺れた地震や全国震度4以上の地震はなく穏やかです！今日は「年末年始の防火・帰省＆大掃除防災特集」付き約13分拡大版でお届けします！",
+          "start_sec": 62.66,
+          "end_sec": 77.55,
+          "duration_sec": 14.89
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "御用納めに巡る喜平町2丁目の国の防災研修ゾーン＆年末窓口・コンビニ交付注意",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 77.91,
+      "speech_start_sec": 80.11,
+      "end_sec": 267.05,
+      "duration_sec": 189.14,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今週は「御用納めから令和9年の初春へ！年越しあんしんウィーク」！平蔵さん、今日はどこへ行きましょう？",
+          "start_sec": 80.11,
+          "end_sec": 90.492,
+          "duration_sec": 10.382
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "日本のインフラ復旧と広域安全の人材を育てる、喜平町2丁目の「国の専門教育ゾーン」を周辺散歩道から訪ねましょう！一橋学園駅徒歩約6分、喜平町2-2-1にあるのが「国土交通大学校 小平本校」です。",
+          "start_sec": 90.492,
+          "end_sec": 110.424,
+          "duration_sec": 19.932
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "国土交通省の大学校が小平に！大学生が通うキャンパスなんですか？",
+          "start_sec": 110.424,
+          "end_sec": 116.861,
+          "duration_sec": 6.437
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "名前は大学校だけど、全国の国や自治体職員が集まり河川・道路・建築・測量・GISや災害復旧を学ぶ国の研修機関なんだ。1957年の建設研修所、1965年の建設大学校を経て、2001年省庁再編で今の名称になったんだよ。",
+          "start_sec": 116.861,
+          "end_sec": 138.87,
+          "duration_sec": 22.009
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "全国の災害復旧のプロが喜平町で学んでるなんてカッコいい！一般の人も見学できますか？",
+          "start_sec": 139.17,
+          "end_sec": 147.596,
+          "duration_sec": 8.426
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "通常時は関係者以外の構内立入不可なんだ。でも一般向けにオンライン公開講座「ウェブフォーラム」を開いていて、今年2026年8月27日の第8回では水循環や「ハザードマップの正しい利活用」が語られたよ。",
+          "start_sec": 147.596,
+          "end_sec": 167.738,
+          "duration_sec": 20.142
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "お隣、玉川上水北側の喜平町2-5-1には「関東管区警察学校」も！1947年1月創設で来年2027年1月が80周年、1948年3月に小平の旧陸軍経理学校跡地へ移転開校し、1954年に現名称になりました。",
+          "start_sec": 167.738,
+          "end_sec": 188.29,
+          "duration_sec": 20.552
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "こちらも通常立入不可だけど、玉川上水沿いから豊かな木々を眺められるんですね！",
+          "start_sec": 188.29,
+          "end_sec": 196.1,
+          "duration_sec": 7.81
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！皇宮警察や警視庁、関東10県警察の幹部養成と管区機動隊訓練を担い、大規模災害時の広域対応・BCP拠点の一翼も担う頼もしい存在なんだよ。",
+          "start_sec": 196.35,
+          "end_sec": 211.316,
+          "duration_sec": 14.966
+        },
+        {
+          "index": 9,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして御用納めの今日、市役所と東部・西部出張所は年内最終日！明日29日〜1月3日はお休みで、4日再開ですね！",
+          "start_sec": 211.316,
+          "end_sec": 222.861,
+          "duration_sec": 11.545
+        },
+        {
+          "index": 10,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "戸籍の届出は閉庁中も市役所北側通用口で預かります。大注意はマイナンバーカードの「証明書コンビニ交付サービス」と庁舎・出張所の交付機！今夜12月28日午後11時〜1月4日午前6時30分までメンテ休止なので、必要な方は今日のうちに！",
+          "start_sec": 222.861,
+          "end_sec": 247.234,
+          "duration_sec": 24.373
+        },
+        {
+          "index": 11,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今夜11時から止まるんですね！図書館・公民館・ルネこだいら・あすぴあは今日から1月4日まで、小平ふるさと村と平櫛田中彫刻美術館も1月5日まで休館中！さあ、岩城先生をお呼びしましょう！",
+          "start_sec": 247.234,
+          "end_sec": 266.69,
+          "duration_sec": 19.456
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "岩城剛先生と深掘り！「応急危険度判定士」と年末・帰省先の耐震チェック総まとめ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 267.05,
+      "speech_start_sec": 269.55,
+      "end_sec": 546.815,
+      "duration_sec": 279.765,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "月曜テーマ「地震・建築・地盤」！耐震構造・地盤工学研究家の岩城剛先生です。おはようございます！",
+          "start_sec": 269.55,
+          "end_sec": 278.656,
+          "duration_sec": 9.106
+        },
+        {
+          "index": 1,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おはようございます、岩城です！年内最終月曜の今日は「応急危険度判定士」の詳しい見方と、大掃除・帰省先の実家でできる「住まいの耐震チェック総まとめ」をお届けします！",
+          "start_sec": 278.656,
+          "end_sec": 294.35,
+          "duration_sec": 15.694
+        },
+        {
+          "index": 2,
+          "global_index": 19,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "先週も少し出た赤・黄・緑のステッカーですね！もし実家に「赤」が貼られたら、強制的に取り壊し決定なんですか？",
+          "start_sec": 294.35,
+          "end_sec": 304.619,
+          "duration_sec": 10.269
+        },
+        {
+          "index": 3,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "いやいや小春ちゃん、そこが一番大事なんだ！応急危険度判定は大地震の数日以内に東京都など登録の建築士ボランティア「判定員」が無料で外観目視調査し、余震による倒壊・落下から命を守る仕組み。赤は「危険・立入危険」、黄は「要注意」、緑は「調査済・一応使用可」だよ。",
+          "start_sec": 304.619,
+          "end_sec": 329.42,
+          "duration_sec": 24.801
+        },
+        {
+          "index": 4,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "例えるなら応急危険度判定は救急現場の「トリアージ」、支援金や減税に使う「罹災証明書」は後日自治体職員などが室内まで詳しく調べる「精密な診断書」なんだ。赤即全壊・解体決定じゃないし、緑でも内部が傷む場合があるんだよ。",
+          "start_sec": 329.74,
+          "end_sec": 349.921,
+          "duration_sec": 20.181
+        },
+        {
+          "index": 5,
+          "global_index": 22,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "トリアージと診断書、納得です！小平市は建築指導課が窓口で、ステッカーは剥がさず、悪質有料点検を避けるため登録証と腕章を確認ですね。足元の宅地や擁壁が傷んだ場合はどうなるんですか？",
+          "start_sec": 349.921,
+          "end_sec": 366.707,
+          "duration_sec": 16.786
+        },
+        {
+          "index": 6,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "いい質問だ！建物とは別に、地震や豪雨で傷んだ宅地や擁壁の二次災害を防ぐ「被災宅地危険度判定」も東京都や自治体で整備されているんだ。建物と地面、二重の目で命を守るんだよ。",
+          "start_sec": 366.707,
+          "end_sec": 382.55,
+          "duration_sec": 15.843
+        },
+        {
+          "index": 7,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "心強いですね！続いて大掃除や帰省先の実家でできる「住まいの耐震チェック総まとめ」、まず何から見ましょう？",
+          "start_sec": 382.85,
+          "end_sec": 392.63,
+          "duration_sec": 9.78
+        },
+        {
+          "index": 8,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "日本建築防災協会の「誰でもできるわが家の耐震診断」だよ！全10問・10点満点で、10点ひとまず安心、8〜9点専門家に相談、7点以下は早めに専門家へ！帰省先では1問目の「建築年」、1981年5月以前の旧耐震か、接合部金物や壁バランスが強化された2000年基準以前かをさりげなく確かめよう。",
+          "start_sec": 392.63,
+          "end_sec": 419.525,
+          "duration_sec": 26.895
+        },
+        {
+          "index": 9,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市でも木造住宅の耐震診断や改修の補助があり、必ず契約・着工前に建築指導課・構造設備担当042-312-1145へ事前相談が必要です。外回りのチェックポイントは？",
+          "start_sec": 419.845,
+          "end_sec": 439.45,
+          "duration_sec": 19.605
+        },
+        {
+          "index": 10,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "2つ！①基礎・外壁のひび割れは、幅0.3ミリ未満の「ヘアークラック」は経過観察目安、0.3ミリ以上（名刺や紙3〜4枚が入る幅）の「構造クラック」やサビ汁・傾きはDIY厳禁で専門家へ！②ブロック塀は高さ2.2m以下、厚さ10cm以上（2m超は15cm以上）、高さ1.2m超なら長さ3.4m以下ごとに控え壁があるか確認だ！",
+          "start_sec": 439.73,
+          "end_sec": 472.44,
+          "duration_sec": 32.71
+        },
+        {
+          "index": 11,
+          "global_index": 28,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平市には道路に面した高さ1メートル以上の危険なブロック塀撤去に、費用の9割（1メートルあたり1万5千円限度・上限30万円）などの改善補助もあります。こちらも契約前に建築指導課042-312-1145へ！",
+          "start_sec": 472.76,
+          "end_sec": 493.896,
+          "duration_sec": 21.136
+        },
+        {
+          "index": 12,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "先生、家の中の家具固定ですが、賃貸の突っ張り棒って倒れてこないよう家具の「手前側」に立てるのが一番強いですよね？",
+          "start_sec": 493.896,
+          "end_sec": 505.5,
+          "duration_sec": 11.604
+        },
+        {
+          "index": 13,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "おっと逆だよ小春ちゃん！突っ張り棒は家具の「奥側・壁際」の頑丈な位置に立てるのが基本。手前だと天板がたわみ外れやすいんだ。最強は間柱へネジ止めするL字金具、賃貸では「奥の壁際に突っ張り棒＋手前底面に耐震マットやストッパー」のセット使いを！寝室に背の高いタンスは巨大なドミノの横に寝るようなものだから配置も見直そう！",
+          "start_sec": 505.76,
+          "end_sec": 536.942,
+          "duration_sec": 31.182
+        },
+        {
+          "index": 14,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "巨大なドミノの横はイヤですー！突っ張り棒は奥の壁際、足元の手前に耐震マット！バッチリ覚えました！",
+          "start_sec": 536.942,
+          "end_sec": 546.475,
+          "duration_sec": 9.533
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "特別コーナー「年末年始の防火・帰省＆大掃除防災特集」",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 546.815,
+      "speech_start_sec": 549.015,
+      "end_sec": 711.765,
+      "duration_sec": 164.95,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここからは3分拡大の特別コーナー「年末年始の防火・帰省＆大掃除防災特集」！大掃除で家具を動かす今こそ防火と耐震のダブル点検です。",
+          "start_sec": 549.015,
+          "end_sec": 560.775,
+          "duration_sec": 11.76
+        },
+        {
+          "index": 1,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冷蔵庫やテレビの裏の綿ボコリ、濡れ雑巾でコンセントごとキュッと拭けばピカピカですよね？",
+          "start_sec": 560.775,
+          "end_sec": 568.676,
+          "duration_sec": 7.901
+        },
+        {
+          "index": 2,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ストップ！水拭きは絶対NGだよ！ホコリと湿気で火花が出る「トラッキング火災」の元なんだ。必ずプラグを抜いて「乾いた布」で乾拭き！コード傷みやタコ足配線を確認し、住宅用火災警報器のテストボタンも押しておこうね。",
+          "start_sec": 568.676,
+          "end_sec": 587.785,
+          "duration_sec": 19.109
+        },
+        {
+          "index": 3,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "東京消防庁の調査で地震負傷の約3〜5割は家具類の転倒・落下・移動が原因。大掃除後は固定器具の緩みを締め直し、帰省前はガス元栓と水道管凍結対策、さらに小平市の感震ブレーカー購入費補助もぜひ検討を！",
+          "start_sec": 588.085,
+          "end_sec": 608.484,
+          "duration_sec": 20.399
+        },
+        {
+          "index": 4,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして明日12月29日〜1月3日の急病時に備える医療窓口も確認したいです！",
+          "start_sec": 608.484,
+          "end_sec": 616.265,
+          "duration_sec": 7.781
+        },
+        {
+          "index": 5,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "学園東町1-19-12の「小平市医師会応急診療所」042-346-3706は29日〜3日の昼間受付9:00〜16:45、準夜受付は前倒しの18:15〜22:15。電話予約廃止のため直接来所、現金のみなのでマイナ保険証か資格確認書・医療証・お薬手帳を持参ください。",
+          "start_sec": 616.515,
+          "end_sec": 651.265,
+          "duration_sec": 34.75
+        },
+        {
+          "index": 6,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井8-1-1「公立昭和病院」042-461-0052は29日〜3日一般外来休診、救急は重症優先・必ず事前電話を（紹介状なし加算料あり）。休日歯科当番医は9〜17時で事前電話確認を。迷ったら24時間#7119（多摩042-521-2323）、お子さん#8000（年末年始8時〜翌8時・03-5285-8898）、ひまわり03-5272-0303、全国検索の厚労省「医療情報ネット・ナビイ」へ！緊急時は迷わず119番です！",
+          "start_sec": 651.565,
+          "end_sec": 700.635,
+          "duration_sec": 49.07
+        },
+        {
+          "index": 7,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "現金と保険証、お薬手帳に#7119とナビイ！冷蔵庫にメモして安心の年越しにします！",
+          "start_sec": 700.955,
+          "end_sec": 711.425,
+          "duration_sec": 10.47
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年末ごみ最終日リマインド＆小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 711.765,
+      "speech_start_sec": 713.965,
+      "end_sec": 787.565,
+      "duration_sec": 75.8,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "最終リマインド！証明書コンビニ交付は今夜11時〜1月4日朝6時30分休止。通常ごみ収集は明日12月29日火曜まで（30日〜3日休み・1月4日再開）です。",
+          "start_sec": 713.965,
+          "end_sec": 730.127,
+          "duration_sec": 16.162
+        },
+        {
+          "index": 1,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①応急危険度判定の赤・黄・緑は命を守る無料トリアージで罹災証明書とは別物。剥がさず登録証・腕章を確認し、被災宅地危険度判定も知っておく。",
+          "start_sec": 730.127,
+          "end_sec": 747.352,
+          "duration_sec": 17.225
+        },
+        {
+          "index": 2,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "②「誰でもできるわが家の耐震診断」10項目で1981年・2000年基準を確認し、0.3mm以上のクラックやブロック塀も点検。補助は契約前に建築指導課042-312-1145へ！",
+          "start_sec": 747.352,
+          "end_sec": 766.065,
+          "duration_sec": 18.713
+        },
+        {
+          "index": 3,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③家具固定はL字金具、賃貸は「壁側奥の突っ張り棒＋手前耐震マット」。コンセント乾拭きと年末年始医療窓口メモで安心の年越しを！",
+          "start_sec": 766.065,
+          "end_sec": 779.25,
+          "duration_sec": 13.185
+        },
+        {
+          "index": 4,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "家の中も外回りも行政手続きも、御用納めの朝にまるっと整いました！",
+          "start_sec": 779.53,
+          "end_sec": 787.225,
+          "duration_sec": 7.695
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月29日（火曜日）約13分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 787.565,
+      "speech_start_sec": 789.765,
+      "end_sec": 880.87,
+      "duration_sec": 93.305,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 45,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "岩城剛先生、年内最後の月曜日に心強い耐震総点検をありがとうございました！",
+          "start_sec": 789.765,
+          "end_sec": 798.297,
+          "duration_sec": 8.532
+        },
+        {
+          "index": 1,
+          "global_index": 46,
+          "speaker": "guest",
+          "speaker_name": "岩城 剛",
+          "text": "こちらこそ！大掃除のついでに家の外と中を見渡して、来年も岩のように安心な住まいを育てましょう。良いお年を！",
+          "start_sec": 798.297,
+          "end_sec": 810.859,
+          "duration_sec": 12.562
+        },
+        {
+          "index": 2,
+          "global_index": 47,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月29日・火曜日の予告です！テーマは「気象・水害・都市河川」、ゲストは雨宮栞さん！さらに「年末年始の防火・帰省＆大掃除防災特集」当日の特別コーナーを追加した約13分拡大版でお届けします！",
+          "start_sec": 810.859,
+          "end_sec": 833.85,
+          "duration_sec": 22.991
+        },
+        {
+          "index": 3,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "通常ごみ収集の年内最終日の朝は、小川町1丁目の古刹「小川寺」と、お隣・立川市幸町で多摩川原水を送り清流復活の起点ともなる「東京都水道局 小平監視所」周辺を巡り水道管凍結予防もご紹介！解説キーワードは「年末年始の寒波・大雪情報の見方と帰省・お出かけ気象チェック」です！",
+          "start_sec": 834.11,
+          "end_sec": 858.437,
+          "duration_sec": 24.327
+        },
+        {
+          "index": 4,
+          "global_index": 49,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お仕事も大掃除もスッキリ仕上げましょー！快晴の空に負けない笑顔で、いってらっしゃーい！",
+          "start_sec": 858.437,
+          "end_sec": 866.302,
+          "duration_sec": 7.865
+        },
+        {
+          "index": 5,
+          "global_index": 50,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "寒暖差に気をつけて実りある御用納めを。また明日朝7時に、いってらっしゃい！",
+          "start_sec": 866.302,
+          "end_sec": 873.07,
+          "duration_sec": 6.768
+        }
+      ]
+    }
+  ]
+}
