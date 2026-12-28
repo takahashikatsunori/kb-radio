@@ -4,8 +4,8 @@
   "category": "monument_art",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-07",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "1968年発祥の歴史を伝える花小金井駅南口ロータリーの標柱と「ぶるべー」の由来を市公式確認",
+  "last_checked_at": "2026-12-28",
+  "last_check_note": "小平市公式FAQ（faq/014/014809.html、更新日2024年6月25日）およびこだいら観光まちづくり協会（kodaira-tourism.com/blueberry/）を再確認し、花小金井駅南口ロータリー内の記念標柱・植栽の案内に変更なしを確認。",
   "operating_status": "open",
   "operating_status_note": "花小金井駅南口ロータリー内に常設展示（24時間見学可能・屋外）",
   "official_urls": [
@@ -33,6 +33,17 @@
     ],
     "editor_note": "小平市公式FAQと観光協会の公式ページで1968年発祥の経緯や「ぶるべー」誕生の由来を一次確認しました。南口から島村ブルーベリー園方面へ歩く出発点にもぴったりです。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "花小金井駅南口・ブルーベリー栽培発祥の地の木製標柱と植栽",
+      "caption": "1968年の商業栽培発祥の歴史を伝える花小金井駅南口ロータリーの木製標柱とブルーベリーの植え込み。駅前ロータリーの時計塔と街並みを見守る小平のシンボルです。",
+      "src": "assets/spots/blueberry_origin_monument/hero.jpg",
+      "based_on": "小平市公式FAQ・こだいら観光まちづくり協会公式写真",
+      "added_at": "2026-12-28"
+    }
+  ],
   "connections": [
     {
       "spot_id": "shimamura_blueberry_farm",

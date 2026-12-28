@@ -4,8 +4,8 @@
   "category": "shopping",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-23",
-  "last_checked_at": "2026-12-23",
-  "last_check_note": "KSC『小平ダイニング』冬限定ビール『柚子のウィンターヴァイツェン』3年連続受賞・2027年1月提供を発表",
+  "last_checked_at": "2026-12-28",
+  "last_check_note": "KSC公式（ksc50.com）、グリーンプラザ商店会公式（greenplaza.org、2026/12/22更新）、小平ダイニング公式（kodaira-dining.net/nenmatsu-nenshi/）を再確認。小平ダイニングの年内12/30まで＆1/2〜『大感謝祭』（初しぼり・1月提供開始の『柚子のウィンターヴァイツェン』）と商店街の通常営業・既存テナント構成に変更なし。",
   "operating_status": "open",
   "operating_status_note": "小平駅前ショッピングセンター（KSC）・グリーンプラザ商店会ともに各店舗ごとの営業（統一休館日はなし）。小平ダイニングは12/30まで＆1/2(12時〜)営業（1/2〜元日しぼり新酒＋2027年1月〜受賞クラフトビール提供予定）、小平駅前いしかわ内科クリニック12/29〜1/3休診、グリーンプラザ歯科12/27〜1/6休診。",
   "official_urls": [
@@ -14,7 +14,8 @@
     "https://kodaira-dining.net/",
     "https://kodaira-clinic.com/news/#news0",
     "https://gp-dent.jp/",
-    "https://kodaira-dining.net/1%e6%9c%882%e6%97%a5%e3%80%9c%e7%b8%81%e8%b5%b7%e3%81%ae%e8%89%af%e3%81%84%e6%97%a5%e6%9c%ac%e9%85%92%e3%81%8c%e7%99%bb%e5%a0%b4%ef%bc%81/"
+    "https://kodaira-dining.net/1%e6%9c%882%e6%97%a5%e3%80%9c%e7%b8%81%e8%b5%b7%e3%81%ae%e8%89%af%e3%81%84%e6%97%a5%e6%9c%ac%e9%85%92%e3%81%8c%e7%99%bb%e5%a0%b4%ef%bc%81/",
+    "https://kodaira-dining.net/nenmatsu-nenshi/"
   ],
   "curated_highlights": [
     "西武新宿線・拝島線 小平駅南口徒歩30秒に広がる昭和レトロな『小平駅前ショッピングセンター（KSC）』と『グリーンプラザ商店会』",

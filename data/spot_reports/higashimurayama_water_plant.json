@@ -4,8 +4,8 @@
   "category": "water_facility",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-07",
-  "last_checked_at": "2026-12-07",
-  "last_check_note": "日量126.5万㎥の処理能力・小水力発電・朝霞との原水連絡管を都水道局公式確認（所在地は隣接・東村山市美住町）",
+  "last_checked_at": "2026-12-28",
+  "last_check_note": "東京都水道局公式『浄水施設の紹介』（waterworks.metro.tokyo.lg.jp/suidojigyo/gaiyou/shisetsu）を再確認し、日量126.5万立方メートルの施設能力・小水力発電・朝霞浄水場との原水連絡管や所在地（東村山市美住町2-20-235）に変更がないこと、一般向け見学会の新規募集掲載がないことを確認。",
   "operating_status": "open",
   "operating_status_note": "東京都水道局の基幹浄水場として24時間稼働中（※所在地は小平市北側隣接の「東京都東村山市美住町2-20-235（236）」）",
   "official_urls": [
@@ -33,6 +33,17 @@
     ],
     "editor_note": "所在地は小平市ではなく北隣の「東京都東村山市美住町2-20-235（236）」であることを市境確認のうえ明記しました。"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "東京都水道局 東村山浄水場正門と応急給水拠点の冬景色",
+      "caption": "小平市北側すぐ隣（東村山市美住町）から水道水を届ける東村山浄水場の正門アプローチと白い管理本館。災害時給水ステーション（応急給水拠点）としての役割も担う基幹施設です。",
+      "src": "assets/spots/higashimurayama_water_plant/hero.jpg",
+      "based_on": "Wikimedia Commons (File:Tokyo_Metropolitan_Government_Bureau_of_Waterworks_Higashimurayama_Purification_Plant.jpg)",
+      "added_at": "2026-12-28"
+    }
+  ],
   "connections": [
     {
       "spot_id": "kodaira_kanshisyo",
