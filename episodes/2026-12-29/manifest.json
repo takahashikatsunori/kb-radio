@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第38回・2026-12-29（火曜日）朝7時号 ― 通常ごみ年内最終日に辿る小川寺＆小平監視所の水と開拓さんぽ！雨宮栞と読み解く早期天候情報・今後の雪・予防的通行止め＋大掃除防火＆年末年始医療拡大版",
+    "episode_date": "2026-12-29",
+    "episode_number": 38,
+    "output_filename": "kodaira_radio_20261229.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 20,
+    "total_duration_sec": 863.4,
+    "total_duration_formatted": "14:23",
+    "line_count": 51,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 20,
+      "flex_calls": 20,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3386,
+      "flex_output_tokens": 20847,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3386,
+      "total_output_tokens": 20847,
+      "estimated_list_usd": 0.189316,
+      "estimated_list_jpy": 29.91
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "年末快晴の大掃除日和！今朝の天気・大晦日の雨＆寒波見通しと地震チェック",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 76.535,
+      "duration_sec": 76.535,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月29日、火曜日、朝7時になりました。「毎朝7時！こだいら防災＆まちラジオ」第38回！小春と、",
+          "start_sec": 5.0,
+          "end_sec": 17.536,
+          "duration_sec": 12.536
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵です！今年もあと3日ですね。今朝5時台の小平は快晴、1.8度、湿度69パーセントと爽やかな冬晴れです。",
+          "start_sec": 17.536,
+          "end_sec": 27.917,
+          "duration_sec": 10.381
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "氷点下から少し和らいでピカピカ快晴！大掃除が進みそうですね！大晦日までの天気は？",
+          "start_sec": 27.917,
+          "end_sec": 35.752,
+          "duration_sec": 7.835
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日は快晴・降水確率0パーセント、最高10.5度・最低1.8度！明日30日も晴れ時々曇りで最高9.2度・最低0.8度ですが、31日大晦日は弱いにわか雨の予報で降水確率96パーセント！外掃除は今日・明日が狙い目です。",
+          "start_sec": 35.752,
+          "end_sec": 56.71,
+          "duration_sec": 20.958
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "全国では大晦日〜年明けに日本海側中心の強い寒波と大雪の見通し！直近48時間の対象地震は0件で穏やかです。今日も「年末年始の防火・帰省＆大掃除防災特集」付き約13分拡大版でお届けします！",
+          "start_sec": 57.01,
+          "end_sec": 76.175,
+          "duration_sec": 19.165
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "通常ごみ年内最終日！小川寺＆小平監視所で辿る小平西部の開拓と水のルーツ",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 76.535,
+      "speech_start_sec": 78.735,
+      "end_sec": 265.27,
+      "duration_sec": 188.735,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 5,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まず暮らし情報！今日12月29日火曜は、小平の資源と通常ごみ収集の年内最終日！年始は1月4日月曜から再開です！",
+          "start_sec": 78.735,
+          "end_sec": 90.216,
+          "duration_sec": 11.481
+        },
+        {
+          "index": 1,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "市役所・出張所・地域センターは今日29日〜1月3日休業、証明書コンビニ交付も1月4日朝6時30分まで休止中。図書館・公民館・ルネこだいら・あすぴあは4日まで、小平ふるさと村と平櫛田中彫刻美術館は5日まで休館ですよ。",
+          "start_sec": 90.216,
+          "end_sec": 112.552,
+          "duration_sec": 22.336
+        },
+        {
+          "index": 2,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ平蔵さん、年の瀬の冬晴れさんぽは小平のどこへ行きましょう？",
+          "start_sec": 112.552,
+          "end_sec": 119.023,
+          "duration_sec": 6.471
+        },
+        {
+          "index": 3,
+          "global_index": 8,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平西部の開拓と水のルーツへ！まずは青梅街道沿い、小川町1-733の古刹「醫王山 小川寺」です。西武バス・都営バス「小川寺前」徒歩約2分、東大和市駅からは徒歩約15〜19分ですよ。",
+          "start_sec": 119.023,
+          "end_sec": 137.81,
+          "duration_sec": 18.787
+        },
+        {
+          "index": 4,
+          "global_index": 9,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "えっ！「小川寺」って「おがわでら」じゃなくて「しょうせんじ」と読むんですね！どんな歴史があるんですか？",
+          "start_sec": 138.09,
+          "end_sec": 149.302,
+          "duration_sec": 11.212
+        },
+        {
+          "index": 5,
+          "global_index": 10,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、臨済宗円覚寺派でご本尊は薬師瑠璃光如来。明暦2年・1656年に小川村開拓の名主・小川九郎兵衛が江戸市ヶ谷の月桂寺住職を招いて創建した、小平のはじまりを伝える名刹なんだ。",
+          "start_sec": 149.302,
+          "end_sec": 168.427,
+          "duration_sec": 19.125
+        },
+        {
+          "index": 6,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平成11年再建の立派な山門に阿吽の仁王像！境内には市指定史跡「小川九郎兵衛墓」と、貞享3年・1686年鋳造の市指定有形文化財「小川寺梵鐘」が伝わっています。戦時中の金属供出の時代を乗り越え、340年後の今も受け継がれている古鐘だよ。",
+          "start_sec": 168.427,
+          "end_sec": 193.928,
+          "duration_sec": 25.501
+        },
+        {
+          "index": 7,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "340年前の鐘が今も！毎年3月2日には門前で「だるま市」も開かれるんですね！もう一つの水の名所は？",
+          "start_sec": 193.928,
+          "end_sec": 204.7,
+          "duration_sec": 10.772
+        },
+        {
+          "index": 8,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "玉川上水駅南口徒歩約5分の「東京都水道局 小平監視所」です。構内は通常一般非公開ですが、周辺の玉川上水緑道から概観を見学できます。",
+          "start_sec": 204.95,
+          "end_sec": 218.483,
+          "duration_sec": 13.533
+        },
+        {
+          "index": 9,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "名前に「小平」とあるから、もちろん小平市内にあるんですよね？",
+          "start_sec": 218.483,
+          "end_sec": 224.728,
+          "duration_sec": 6.245
+        },
+        {
+          "index": 10,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それが実は小平市西端すぐ隣の「立川市幸町6丁目」なんだよ！羽村取水堰から約12キロ流れた多摩川原水を沈砂池と除塵機で処理し、地下導水管「砂川線」で約4キロ北東の東村山浄水場へ送る水道網の要衝なんだ。",
+          "start_sec": 224.728,
+          "end_sec": 245.34,
+          "duration_sec": 20.612
+        },
+        {
+          "index": 11,
+          "global_index": 16,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "野火止用水の分岐点であり、昭和40年の淀橋浄水場廃止で途絶えた下流へ高度処理水を放流する「清流復活事業」の起点でもあります！では冬の水と寒波のスペシャリスト、雨宮栞さんをお呼びしましょう！",
+          "start_sec": 245.34,
+          "end_sec": 264.91,
+          "duration_sec": 19.57
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "雨宮栞さんと読み解く！年末年始の寒波・大雪情報の見方と帰省・雪道支度",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 265.27,
+      "speech_start_sec": 267.77,
+      "end_sec": 524.45,
+      "duration_sec": 259.18,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 17,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "火曜テーマ「気象・水害・都市河川」！気象防災アドバイザーの雨宮栞さんです。おはようございます！",
+          "start_sec": 267.77,
+          "end_sec": 276.414,
+          "duration_sec": 8.644
+        },
+        {
+          "index": 1,
+          "global_index": 18,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "おはようございます、雨宮栞です！年内最後の火曜日は「年末年始の寒波・大雪情報の見方と帰省・お出かけ気象チェック」、3つの時間軸で読み解きましょう！",
+          "start_sec": 276.414,
+          "end_sec": 289.841,
+          "duration_sec": 13.427
+        },
+        {
+          "index": 2,
+          "global_index": 19,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わーい！まず帰省や初詣の1〜2週間前に見るべき気象庁の情報ってなんですか？",
+          "start_sec": 289.841,
+          "end_sec": 296.646,
+          "duration_sec": 6.805
+        },
+        {
+          "index": 3,
+          "global_index": 20,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "ステップ1は気象庁「早期天候情報」です！原則毎週月・木曜に発表され、6日後〜14日後の5日間平均気温や降雪量が平年を大きく超える確率30パーセント以上で出る、10年に一度レベルの早めの備えサインなんですよ。",
+          "start_sec": 296.646,
+          "end_sec": 315.59,
+          "duration_sec": 18.944
+        },
+        {
+          "index": 4,
+          "global_index": 21,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まさに今年の年末年始から年明け寒波でも、北日本や北陸・長野北部・群馬北部などの日本海側や山沿いに大雪の早期天候情報が出ていますね！日程調整や冬装備の最初の手がかりになります。",
+          "start_sec": 315.91,
+          "end_sec": 332.152,
+          "duration_sec": 16.242
+        },
+        {
+          "index": 5,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "次はステップ2、「大雪注意報」や「大雪警報」！東京でも雪国みたいに30センチくらい積もらないと警報にはならないんですよね？",
+          "start_sec": 332.152,
+          "end_sec": 343.54,
+          "duration_sec": 11.388
+        },
+        {
+          "index": 6,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "小春さん、そこが都会の雪の落とし穴！小平市を含む東京都・多摩北部の基準は、12時間降雪の深さが「5センチ」で大雪注意報、「10センチ」で大雪警報です。雪に不慣れな東京では数センチでも交通麻痺や転倒が起きるから、基準がずっと低いんですよ。",
+          "start_sec": 343.8,
+          "end_sec": 365.779,
+          "duration_sec": 21.979
+        },
+        {
+          "index": 7,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "さらに今年2026年5月29日から気象庁「新たな防災気象情報」が運用開始されたのも注目！大雨や土砂・河川・高潮はレベル番号付きになり、大雪警報・注意報は従来名が続きますが、旧「顕著な大雪に関する気象情報」が「気象防災速報（短時間大雪）」へ整理されました。",
+          "start_sec": 365.779,
+          "end_sec": 389.435,
+          "duration_sec": 23.656
+        },
+        {
+          "index": 8,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「気象防災速報（短時間大雪）」が出たら除雪が追いつかない猛烈な雪のサインですね！そして出発直前のステップ3は？",
+          "start_sec": 389.435,
+          "end_sec": 399.68,
+          "duration_sec": 10.245
+        },
+        {
+          "index": 9,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "気象庁ホームページの「今後の雪」です！24時間前からの実況と6時間先まで1時間ごとの降雪量・積雪深を約5キロメッシュ地図で見られ、1時間ごとに更新。出発前にルート上の雪の強さをピンポイント確認できます！",
+          "start_sec": 399.94,
+          "end_sec": 418.53,
+          "duration_sec": 18.59
+        },
+        {
+          "index": 10,
+          "global_index": 27,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "車での帰省は国交省や高速道路会社の「予防的通行止め」にも注意！大規模な立ち往生を防ぐため、雪の本格化前に高速と並行直轄国道を同時に止めます。無理な運転は控え、やむを得ない時は溝50パーセント以上の冬用タイヤ＋チェーン携行（チェーン規制時はスタッドレスでも必須）、スコップや防寒食料水も積んでくださいね。",
+          "start_sec": 418.53,
+          "end_sec": 446.323,
+          "duration_sec": 27.793
+        },
+        {
+          "index": 11,
+          "global_index": 28,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平でも雨の後の冷え込みや数センチの雪で歩道がツルツルになりますよね。滑らないためには、ポケットに手を入れて大股でサッと渡り切るのがコツですよね？",
+          "start_sec": 446.323,
+          "end_sec": 459.76,
+          "duration_sec": 13.437
+        },
+        {
+          "index": 12,
+          "global_index": 29,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "うふふ、小春さん、ぜんぶ逆ですよー！ポケットに手を入れると転倒時に頭や顔を強打して大ケガのもと。リュックで両手を空け手袋・帽子を着用、溝の深い靴や滑り止めで、歩幅を小さく重心をやや前に足裏全体で踏む「ペンギン歩き」が鉄則！横断歩道の白線や歩道橋・階段は降雪後数日も要注意です。",
+          "start_sec": 460.01,
+          "end_sec": 488.125,
+          "duration_sec": 28.115
+        },
+        {
+          "index": 13,
+          "global_index": 30,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "屋外水道管も東京都水道局の目安・マイナス4度以下、風当たりや日陰はそれ以上でも凍るので保温材＋防水テープで防寒を！凍ったら熱湯厳禁、蛇口を閉めタオル越しに40度前後のぬるま湯、破損時はメーターボックスの元栓を閉めましょう。",
+          "start_sec": 488.125,
+          "end_sec": 510.74,
+          "duration_sec": 22.615
+        },
+        {
+          "index": 14,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "早期天候情報、多摩北部は5センチ注意報・10センチ警報、気象防災速報、今後の雪にペンギン歩き！冬の安心レベルがグッと上がりました！",
+          "start_sec": 511.04,
+          "end_sec": 524.11,
+          "duration_sec": 13.07
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "特別コーナー「年末年始の防火・帰省＆大掃除防災特集」",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 524.45,
+      "speech_start_sec": 526.65,
+      "end_sec": 675.315,
+      "duration_sec": 150.865,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ここからは3分拡大の特別コーナー「年末年始の防火・帰省＆大掃除防災特集」！通常ごみ最終日の今日は大掃除と帰省準備のピークですね。",
+          "start_sec": 526.65,
+          "end_sec": 537.958,
+          "duration_sec": 11.308
+        },
+        {
+          "index": 1,
+          "global_index": 33,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "家電裏のコンセントはプラグを抜いて乾拭きでトラッキング火災防止！住宅用火災警報器のテストボタンと家具固定の緩みも確認ですね！",
+          "start_sec": 537.958,
+          "end_sec": 548.913,
+          "duration_sec": 10.955
+        },
+        {
+          "index": 2,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "平蔵さん！帰省で留守にするなら、冷蔵庫も抜いてブレーカーを丸ごと全部落とせば火事の心配ゼロですよね？",
+          "start_sec": 548.913,
+          "end_sec": 557.747,
+          "duration_sec": 8.834
+        },
+        {
+          "index": 3,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おっと小春ちゃん待った！冷蔵庫を止めると中身が傷み水漏れするし、冬は給湯器の凍結防止ヒーターまで切れると配管が凍結・破裂するおそれがあるんだ！使わない家電のプラグを抜き、ガス元栓と暖房オフを徹底しようね。",
+          "start_sec": 557.747,
+          "end_sec": 575.77,
+          "duration_sec": 18.023
+        },
+        {
+          "index": 4,
+          "global_index": 36,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "年明け寒波と留守が重なると給湯器凍結が増えるので通電維持は大切！東京消防庁の調査で地震負傷の約3〜5割を占める家具類の固定もぜひ点検してくださいね。",
+          "start_sec": 576.07,
+          "end_sec": 592.373,
+          "duration_sec": 16.303
+        },
+        {
+          "index": 5,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして今日29日〜1月3日の医療体制！学園東町1-19-12「小平市医師会応急診療所」042-346-3706は昼間受付9時〜16時45分、準夜受付は前倒しの18時15分〜22時15分。直接来所・現金のみ、マイナ保険証か資格確認書・医療証・お薬手帳を持参ください。",
+          "start_sec": 592.373,
+          "end_sec": 621.455,
+          "duration_sec": 29.082
+        },
+        {
+          "index": 6,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井8-1-1「公立昭和病院」042-461-0052は3日まで一般外来休診、救急は重症優先・必ず事前電話（紹介状なし加算料あり）。休日歯科当番医は9〜17時で事前電話を。迷ったら24時間#7119（多摩042-521-2323）、お子さん#8000（年末年始8時〜翌8時・03-5285-8898）、ひまわり03-5272-0303、全国検索の「医療情報ネット・ナビイ」、緊急時は119番です！",
+          "start_sec": 621.775,
+          "end_sec": 666.175,
+          "duration_sec": 44.4
+        },
+        {
+          "index": 7,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日からの医療体制と帰省の電源切り分け！冷蔵庫のメモとスマホにバッチリ保存します！",
+          "start_sec": 666.495,
+          "end_sec": 674.975,
+          "duration_sec": 8.48
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年末ごみ最終日リマインド＆小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 675.315,
+      "speech_start_sec": 677.515,
+      "end_sec": 761.835,
+      "duration_sec": 86.52,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "最終リマインド！通常ごみ収集は今日29日まで・年始1月4日再開。市役所休業＆コンビニ交付休止中、31日は雨予報なので外掃除は今日・明日がおすすめです。",
+          "start_sec": 677.515,
+          "end_sec": 693.207,
+          "duration_sec": 15.692
+        },
+        {
+          "index": 1,
+          "global_index": 41,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①帰省・初詣前は「早期天候情報（6〜14日先）」→「大雪注意報・警報（多摩北部は12時間5cm・10cm）＆気象防災速報（短時間大雪）」→「今後の雪（6時間先5kmメッシュ）」と予防的通行止めを確認！",
+          "start_sec": 693.207,
+          "end_sec": 716.85,
+          "duration_sec": 23.643
+        },
+        {
+          "index": 2,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "②雪や凍結路面は両手フリー・手袋・深い溝の靴で「ペンギン歩き」。屋外水道管はマイナス4度以下目安で保温、凍ったら熱湯厳禁で40度前後のぬるま湯！",
+          "start_sec": 716.85,
+          "end_sec": 731.915,
+          "duration_sec": 15.065
+        },
+        {
+          "index": 3,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "③大掃除のコンセント乾拭き・家具固定再点検・帰省前の電源切り分けと、29日〜3日の医療窓口（応急診療所・公立昭和病院・#7119・#8000・ひまわり・ナビイ）を家族で共有！",
+          "start_sec": 732.175,
+          "end_sec": 752.103,
+          "duration_sec": 19.928
+        },
+        {
+          "index": 4,
+          "global_index": 44,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "空のサインも足元の備えも、おうちの防火と医療も、これで年越し準備パーフェクトです！",
+          "start_sec": 752.103,
+          "end_sec": 761.495,
+          "duration_sec": 9.392
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日12月30日（水曜日）約13分拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 761.835,
+      "speech_start_sec": 764.035,
+      "end_sec": 862.905,
+      "duration_sec": 101.07,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 45,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "雨宮栞さん、年内最後の火曜日に心強い冬の気象ガイドをありがとうございました！",
+          "start_sec": 764.035,
+          "end_sec": 772.077,
+          "duration_sec": 8.042
+        },
+        {
+          "index": 1,
+          "global_index": 46,
+          "speaker": "guest",
+          "speaker_name": "雨宮 栞",
+          "text": "こちらこそ！年末年始は空模様と交通情報を味方につけて、温かく安全な年越しをお迎えくださいね。良いお年を！",
+          "start_sec": 772.077,
+          "end_sec": 783.081,
+          "duration_sec": 11.004
+        },
+        {
+          "index": 2,
+          "global_index": 47,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月30日・水曜日の予告です！テーマは「火災・電気・特殊消防機材」、ゲストは火ノ原鉄平さん！さらに「年末年始の防火・帰省＆大掃除防災特集」当日の特別コーナーを追加した約13分拡大版でお届けします！",
+          "start_sec": 783.081,
+          "end_sec": 804.455,
+          "duration_sec": 21.374
+        },
+        {
+          "index": 3,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "西武鉄道などが土休日ダイヤ期間（12/30〜1/3・大晦日終夜運転なし）に入る明日は、総ケヤキ造り茅葺き四脚門と境内秋葉社を持つ御幸町「海岸寺」と、新年1月10日始動予定の大沼町「FC東京 小平グラウンド」周辺を巡る文化財防火＆街角消防水利さんぽ！解説は「サーモグラフィカメラ（熱画像直視装置）」と「可搬消防ポンプと街角の消火栓・防火水槽」です！",
+          "start_sec": 804.715,
+          "end_sec": 837.695,
+          "duration_sec": 32.98
+        },
+        {
+          "index": 4,
+          "global_index": 49,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年内最終のごみ出しと大掃除、快晴パワーで張り切っていきましょー！笑顔で、いってらっしゃーい！",
+          "start_sec": 837.975,
+          "end_sec": 846.448,
+          "duration_sec": 8.473
+        },
+        {
+          "index": 5,
+          "global_index": 50,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "防寒と水分補給も忘れずに、気持ちよく年の瀬を整えましょう。また明日朝7時に、いってらっしゃい！",
+          "start_sec": 846.448,
+          "end_sec": 855.105,
+          "duration_sec": 8.657
+        }
+      ]
+    }
+  ]
+}
