@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第39回・2026-12-30（水曜日）朝7時号 ― 海岸寺の茅葺き山門＆FC東京小平グラウンド周辺の歳末防火さんぽ！火ノ原鉄平と深掘りする熱画像直視装置・可搬消防ポンプ＆大掃除防火拡大版",
+    "episode_date": "2026-12-30",
+    "episode_number": 39,
+    "output_filename": "kodaira_radio_20261230.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 22,
+    "total_duration_sec": 860.59,
+    "total_duration_formatted": "14:21",
+    "line_count": 45,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 22,
+      "flex_calls": 22,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3312,
+      "flex_output_tokens": 20742,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3312,
+      "total_output_tokens": 20742,
+      "estimated_list_usd": 0.188334,
+      "estimated_list_jpy": 29.76
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "年末30日の朝！西武線休日ダイヤ入り＆大晦日〜元日の冬の嵐警戒",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 106.1,
+      "duration_sec": 106.1,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おはようございます！2026年12月30日、水曜日の朝7時。「毎朝7時！こだいら防災＆まちラジオ」第39回、小春です！",
+          "start_sec": 5.0,
+          "end_sec": 17.928,
+          "duration_sec": 12.928
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です。今年もあと2日！今日も「年末年始の防火・帰省＆大掃除防災特集」入りの約13分拡大版でお届けします。",
+          "start_sec": 17.928,
+          "end_sec": 31.952,
+          "duration_sec": 14.024
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今朝5時台の小平は快晴1.9度、湿度73パーセント！今日は晴れ時々曇り、最高8.8度・最低1.0度で降水確率0パーセントです！",
+          "start_sec": 31.952,
+          "end_sec": 45.757,
+          "duration_sec": 13.805
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ただ明日大晦日は低気圧接近で小平も雨の予報、元日にかけ低気圧が急速に発達し強い冬型になる見込みです。全国的に警報級の暴風や暴風雪、日本海側で大雪と交通障害のおそれがあるので、帰省や外出前に最新情報を必ず確認してください。",
+          "start_sec": 45.757,
+          "end_sec": 69.86,
+          "duration_sec": 24.103
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日が年末ラストの晴れの大掃除日和ですね！ちなみに直近48時間で小平有感や全国震度4以上の地震はなし。でも今日からダイヤやごみが変わりますよね？",
+          "start_sec": 70.18,
+          "end_sec": 83.945,
+          "duration_sec": 13.765
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう！今日12月30日から1月3日まで西武鉄道は全線土曜・休日ダイヤ、大晦日の終夜運転・終電延長もなし。小平市の通常ごみ収集も今日から1月3日まで休止です。今日は歴史文化財の防火と街角の消防水利を巡る年末さんぽへ出かけましょう！",
+          "start_sec": 83.945,
+          "end_sec": 105.74,
+          "duration_sec": 21.795
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "御幸町・海岸寺の茅葺き山門＆大沼町・FC東京小平グラウンド周辺さんぽ",
+      "bgm": "bgm_local",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 106.1,
+      "speech_start_sec": 108.3,
+      "end_sec": 286.89,
+      "duration_sec": 180.79,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 6,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まずは御幸町318番地、すぐ南側に玉川上水が流れる小金井橋近くの古刹「瑞雲山 海岸寺」へ！",
+          "start_sec": 108.3,
+          "end_sec": 119.708,
+          "duration_sec": 11.408
+        },
+        {
+          "index": 1,
+          "global_index": 7,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井駅や武蔵小金井駅から西武バス「小金井橋」徒歩約3〜4分。臨済宗妙心寺派で本尊は聖観世音菩薩、元文元年・1736年に鈴木新田開発に伴い秩父・三峯山から引寺されたお寺です。",
+          "start_sec": 119.708,
+          "end_sec": 142.017,
+          "duration_sec": 22.309
+        },
+        {
+          "index": 2,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "入り口の茅葺き屋根の山門、圧巻ですね！軒先の丸いカーブが美しい！",
+          "start_sec": 142.017,
+          "end_sec": 150.13,
+          "duration_sec": 8.113
+        },
+        {
+          "index": 3,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「蓑甲（みのこ）」と呼ばれる曲線だね。天明3年・1783年頃建立と伝わる総ケヤキ造りの茅葺き四脚門で、平成元年3月1日に小平市指定有形文化財第7号に指定。令和5年度、2023年7月から翌年3月に建築以来初の半解体修理を終え、修理中には江戸当時の墨書も見つかりました。こだいらデジタルアーカイブで3Dビューアと調査報告書も公開されています。",
+          "start_sec": 150.39,
+          "end_sec": 185.77,
+          "duration_sec": 35.38
+        },
+        {
+          "index": 4,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "3Dでも見られるんですね！あれ、境内に小さなお社もありますよ？",
+          "start_sec": 186.09,
+          "end_sec": 192.676,
+          "duration_sec": 6.586
+        },
+        {
+          "index": 5,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "文化2年・1805年11月に鈴木新田の住民たちの「秋葉講」が建立した「秋葉社」だよ！火伏せの神様として200年以上前から地域ぐるみで火災除けを祈ってきた歴史がここに息づいているんだ。",
+          "start_sec": 192.676,
+          "end_sec": 212.008,
+          "duration_sec": 19.332
+        },
+        {
+          "index": 6,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "火伏せの神様に手を合わせて、次は大沼町3丁目「FC東京 小平グラウンド」周辺へ！青赤の街ですね〜！",
+          "start_sec": 212.008,
+          "end_sec": 222.417,
+          "duration_sec": 10.409
+        },
+        {
+          "index": 7,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "大沼町3-14-1、東京ガス武蔵野苑内です。小平駅徒歩約20分、西武バス「錦城高校前」下車徒歩約1分。12月21日〜1月9日はウィンターブレイク中で静かですが、新年は2027年1月10日日曜午前10時から始動予定と発表されています！",
+          "start_sec": 222.417,
+          "end_sec": 247.06,
+          "duration_sec": 24.643
+        },
+        {
+          "index": 8,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "1月10日始動で17日〜30日は沖縄・糸満キャンプ！10日の見学とふれあいは会員の事前抽選150名限定で、流行状況で変更の場合も。一般駐車場・駐輪場なし、車やバイク来場・近隣無断駐車厳禁、選手在場時の撮影・SNS投稿禁止も大事なルールですね！",
+          "start_sec": 247.38,
+          "end_sec": 270.601,
+          "duration_sec": 23.221
+        },
+        {
+          "index": 9,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "完璧！こうして御幸町や大沼町を歩くと、街角の赤い消防標識やマンホールも目に入りますよね。では水曜日の熱血ゲストをお迎えして、特殊消防機材と消防水利を深掘りしましょう！",
+          "start_sec": 270.601,
+          "end_sec": 286.53,
+          "duration_sec": 15.929
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "火ノ原鉄平の歳末消防点検：熱画像直視装置の真実＆可搬ポンプ・防火水槽ルール",
+      "bgm": "bgm_feature",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 286.89,
+      "speech_start_sec": 289.39,
+      "end_sec": 498.805,
+      "duration_sec": 211.915,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "元消防司令・防火防災アドバイザーの火ノ原鉄平さんです！おはようございます！",
+          "start_sec": 289.39,
+          "end_sec": 297.183,
+          "duration_sec": 7.793
+        },
+        {
+          "index": 1,
+          "global_index": 17,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "おはよう、火ノ原鉄平だ！茅葺き山門に秋葉社、大沼町さんぽと年末に熱いぞ！今日は「サーモグラフィカメラ」と「可搬消防ポンプ・消防水利」の奥義を語ろう！",
+          "start_sec": 297.183,
+          "end_sec": 312.77,
+          "duration_sec": 15.587
+        },
+        {
+          "index": 2,
+          "global_index": 18,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まずは12月9日にも触れた「サーモグラフィカメラ」、現場では「熱画像直視装置」ですね。どんな仕組みで煙の中を見るんですか？",
+          "start_sec": 313.09,
+          "end_sec": 323.716,
+          "duration_sec": 10.626
+        },
+        {
+          "index": 3,
+          "global_index": 19,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "物体が出す目に見えない「赤外線」をセンサーで捉え、高温を白や赤、低温を青や黒へ色分け表示するんだ！煙で一寸先も見えない真っ暗な室内でも、床の隅でうずくまる要救助者の体温や炎の芯がくっきり浮かび上がる、命を救う頼もしい相棒だぞ！",
+          "start_sec": 323.716,
+          "end_sec": 343.4,
+          "duration_sec": 19.684
+        },
+        {
+          "index": 4,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "すごい！じゃあX線みたいに、壁の向こうや窓ガラスの奥の火も、そのまま透けて見えちゃうんですね！",
+          "start_sec": 343.72,
+          "end_sec": 352.796,
+          "duration_sec": 9.076
+        },
+        {
+          "index": 5,
+          "global_index": 21,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "ハッハッハ、そこが大事な落とし穴だ小春ちゃん！透視カメラじゃなく「表面温度」を測る装置なんだ。壁裏や茅葺き屋根の残り火「熾火」は、熱が表面へ伝わって温まることで察知する。厚い断熱材の裏は見落とすこともあるから、一部を開けて目視する「開口」確認と併用するんだぜ！",
+          "start_sec": 352.796,
+          "end_sec": 377.9,
+          "duration_sec": 25.104
+        },
+        {
+          "index": 6,
+          "global_index": 22,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さらに窓ガラスには「反射のワナ」もあるんですよね？",
+          "start_sec": 378.24,
+          "end_sec": 382.612,
+          "duration_sec": 4.372
+        },
+        {
+          "index": 7,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "その通り！一般的な窓ガラスは遠赤外線をほぼ通さず鏡のように跳ね返す。ガラス越しの奥は測れない上、自分の体温や背後の炎が映り込んで火点と錯覚する虚像が出るんだ。限界まで知ってこそプロの道具だぞ！",
+          "start_sec": 382.612,
+          "end_sec": 399.4,
+          "duration_sec": 16.788
+        },
+        {
+          "index": 8,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "深い〜！2つ目は「可搬消防ポンプと街角の消火栓・防火水槽」！12月16日に習いました、消火栓は水道直結、防火水槽は断水時も使える40トン以上の独立貯水、D級ポンプは細い路地で毎分130リットル以上放水ですよね！",
+          "start_sec": 399.74,
+          "end_sec": 422.379,
+          "duration_sec": 22.639
+        },
+        {
+          "index": 9,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "お見事だ！今日はその「40立方メートル」、4万リットルの根拠を教えよう。総務省消防庁「消防水利の基準」では、毎分1立方メートル、放水2口分を「連続40分以上」続けられる水量として40立方メートル以上と定めているんだ。",
+          "start_sec": 422.379,
+          "end_sec": 445.665,
+          "duration_sec": 23.286
+        },
+        {
+          "index": 10,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "赤地に白文字の「防火水槽 40㎥」標識や、足元の直径約60センチの吸管投入口マンホールが目印。地震で断水しても全9分団の小平市消防団が可搬消防ポンプで吸水・中継送水してくれますね。",
+          "start_sec": 445.985,
+          "end_sec": 465.673,
+          "duration_sec": 19.688
+        },
+        {
+          "index": 11,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "あ、火ノ原さん、駐車禁止標識に「休日を除く」とあれば、年末年始のお休みの日は消火栓の横に停めてもいいんですか？",
+          "start_sec": 465.673,
+          "end_sec": 477.705,
+          "duration_sec": 12.032
+        },
+        {
+          "index": 12,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "絶対ダメだ！道路交通法第45条で、消火栓や防火水槽の吸水口・出入口・消防器具置場から「5メートル以内」は年中無休の法定駐車禁止！補助標識の例外は効かない。消防団も今まさに歳末特別警戒中だ、命の水の前は絶対空けてくれよな！",
+          "start_sec": 477.965,
+          "end_sec": 498.445,
+          "duration_sec": 20.48
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "特別特集：年末年始の防火・帰省＆大掃除防災チェック＆医療窓口",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 498.805,
+      "speech_start_sec": 501.005,
+      "end_sec": 654.405,
+      "duration_sec": 155.6,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "続いて特別コーナー「年末年始の防火・帰省＆大掃除防災特集」！晴れの今日やりたい大掃除防火チェックです！家電裏のコンセント、こびりついたホコリはウェットティッシュで拭くとピカピカですよね？",
+          "start_sec": 501.005,
+          "end_sec": 518.731,
+          "duration_sec": 17.726
+        },
+        {
+          "index": 1,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "ストップ小春ちゃん！コンセントに水分は厳禁だ！ウェットティッシュの水分や洗剤が残ると逆に漏電・トラッキング火災を招くぞ。必ずプラグを抜いて「乾いた布」で乾拭き一択！家具下敷きコードや住宅用火災警報器のボタン点検・10年交換目安も今日確認しよう！",
+          "start_sec": 518.731,
+          "end_sec": 541.985,
+          "duration_sec": 23.254
+        },
+        {
+          "index": 2,
+          "global_index": 31,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "動かした家具のL字金具や突っ張り棒の締め直しも忘れずにね。帰省時は不要プラグ・ガス元栓・暖房オフを徹底しつつ、冷蔵庫や給湯器の凍結防止機能（追いだき付きは循環金具の上5センチ以上水を張る）の電源まで落とさないよう注意！お餅も小さく切りよく噛んで、安全に年を越しましょう。",
+          "start_sec": 542.325,
+          "end_sec": 570.745,
+          "duration_sec": 28.42
+        },
+        {
+          "index": 3,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "年末年始1月3日までの急病窓口もメモ！学園東町1-19-12・健康センター1階「小平市医師会応急診療所」は内科・小児科、電話042-346-3706ですね。",
+          "start_sec": 570.745,
+          "end_sec": 587.165,
+          "duration_sec": 16.42
+        },
+        {
+          "index": 4,
+          "global_index": 33,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "予約不要で直接来所・現金のみ、マイナ保険証等とお薬手帳持参で、昼間受付9時〜16時45分、準夜は前倒しで受付18時15分〜22時15分・診療18時30分〜22時30分。花小金井8-1-1の公立昭和病院、電話042-461-0052は一般外来休診、救急は必ず事前電話で、紹介状なし加算料がかかります。",
+          "start_sec": 587.445,
+          "end_sec": 624.335,
+          "duration_sec": 36.89
+        },
+        {
+          "index": 5,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "休日歯科当番医は9時〜17時で事前電話と市公式確認を。迷ったら24時間の#7119（多摩042-521-2323）、お子様は年末年始8時〜翌8時の#8000、ひまわり03-5272-0303、全国検索「ナビイ」、緊急時は迷わず119番です！",
+          "start_sec": 624.335,
+          "end_sec": 654.045,
+          "duration_sec": 29.71
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "年末30日の暮らしガイド＆新春1月9日・小平市消防団出初式",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 654.405,
+      "speech_start_sec": 656.605,
+      "end_sec": 724.365,
+      "duration_sec": 69.96,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 35,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "暮らしガイドです。12月30日〜1月3日は通常ごみ収集休止、年始は1月4日月曜から。燃えやすいごみや段ボールを屋外放置すると放火の的になりやすいので、収集日まで室内等で安全保管してくださいね。",
+          "start_sec": 656.605,
+          "end_sec": 676.278,
+          "duration_sec": 19.673
+        },
+        {
+          "index": 1,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "市役所・出張所・地域センターは1月3日まで、コンビニ交付は1月4日朝6時半まで休止、図書館・公民館・ルネこだいら・あすぴあは1月4日まで、小平ふるさと村と平櫛田中彫刻美術館は1月5日まで休館中。そして新春のお楽しみは？",
+          "start_sec": 676.278,
+          "end_sec": 698.615,
+          "duration_sec": 22.337
+        },
+        {
+          "index": 2,
+          "global_index": 37,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "2027年1月9日土曜10時〜正午、小平駅南口ロータリーで「令和9年 小平市消防団出初式」！申込不要で分列行進、都立小平高校吹奏楽部演奏、11時頃の一斉放水、消防少年団演技も！8時〜13時頃は交通規制、荒天時はルネこだいら中ホールです。",
+          "start_sec": 698.895,
+          "end_sec": 724.005,
+          "duration_sec": 25.11
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日大晦日・白川優子さん拡大版の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 724.365,
+      "speech_start_sec": 726.565,
+      "end_sec": 860.095,
+      "duration_sec": 135.73,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "火ノ原さん、今年最後の水曜も熱い消防の奥義をありがとうございました！",
+          "start_sec": 726.565,
+          "end_sec": 733.505,
+          "duration_sec": 6.94
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "guest",
+          "speaker_name": "火ノ原 鉄平",
+          "text": "こちらこそ！コンセントは乾拭き、防火水槽の前5メートルは空ける！良い大晦日を、火の用心でな！",
+          "start_sec": 733.505,
+          "end_sec": 742.895,
+          "duration_sec": 9.39
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の3行防災ノートです。①熱画像直視装置は表面温度で隠れ火を探すがガラス反射等の限界もあり開口確認が要。②防火水槽40立方メートルは連続40分放水の基準、周囲5メートル以内は休日も駐車禁止。③大掃除はプラグを抜き乾拭き、大晦日〜元日の冬の嵐と医療窓口も確認！",
+          "start_sec": 743.215,
+          "end_sec": 773.346,
+          "duration_sec": 30.131
+        },
+        {
+          "index": 3,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日12月31日木曜・大晦日も「年末年始の防火・帰省＆大掃除防災特集」を追加した約13分拡大版！テーマは「災害医療・応急手当・こころのケア」、ゲストは白川優子さんです！",
+          "start_sec": 773.346,
+          "end_sec": 792.815,
+          "duration_sec": 19.469
+        },
+        {
+          "index": 4,
+          "global_index": 42,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日のまちネタは、宝暦5年創建で明日23時〜元日2時頃に年越し参拝特別対応（みかん配布・お守りやおみくじ・書置き御朱印限定30体、駐車場なし・防寒と懐中電灯携行推奨）がある回田町「回田氷川神社」と、肉汁うどんで愛される大沼町「手打ちうどん よしふじ」（通常木曜定休・年末年始は公式Instagramや電話042-332-0522確認推奨）！専門トークは「三角巾・ラップ・清潔なタオルを使った止血と固定」「DMAT（災害派遣医療チーム）とトリアージの基礎知識」です。",
+          "start_sec": 793.115,
+          "end_sec": 840.725,
+          "duration_sec": 47.61
+        },
+        {
+          "index": 5,
+          "global_index": 43,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "晴れ間の今日、安全に大掃除を進めてくださいね。お相手は小春と、",
+          "start_sec": 841.045,
+          "end_sec": 846.518,
+          "duration_sec": 5.473
+        },
+        {
+          "index": 6,
+          "global_index": 44,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "平蔵でした！また明日の朝7時にお会いしましょう。いってらっしゃい！",
+          "start_sec": 846.518,
+          "end_sec": 852.345,
+          "duration_sec": 5.827
+        }
+      ]
+    }
+  ]
+}
