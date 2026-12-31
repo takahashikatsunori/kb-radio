@@ -4,8 +4,8 @@
   "category": "orchard_farm",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-13",
-  "last_checked_at": "2026-12-13",
-  "last_check_note": "小平駅北口徒歩圏の『美園フルーツファーム』を一次情報で確認｜根圏制御栽培のブルーベリー・小平なし・キウイ",
+  "last_checked_at": "2026-12-31",
+  "last_check_note": "美園フルーツファーム公式サイト（misono.tokyo）およびJA東京むさし関連情報を再確認。冬季は収穫・つみとりオフシーズン（通常9:00〜17:00・毎週日曜定休、来園や発送は事前電話042-341-6286推奨）で前回から変更なし。",
   "operating_status": "seasonal",
   "operating_status_note": "季節営業（営業時間9:00〜17:00・毎週日曜定休／電話042-341-6286）。12月中旬現在はブルーベリー（6〜8月）・小平なし（8〜10月）・キウイ（11月頃）のつみとりシーズン外の冬期にあたり、直売・発送等の有無は事前電話確認推奨。",
   "official_urls": [
@@ -35,6 +35,17 @@
     ],
     "editor_note": "小平駅北口から歩いて数分で、梨棚やブルーベリー畑に出会えるのが小平の素敵なところ！夏の摘み取りシーズンも待ち遠しいですね。（小春＆平蔵）"
   },
+  "illustrations": [
+    {
+      "id": "hero",
+      "kind": "scene",
+      "title": "梨棚に実る小平なしと美園フルーツファームの果実園",
+      "caption": "小平駅北口から歩いて約5〜6分の美園町2丁目。低い梨棚の下に黄金色の小平なしが実り、初夏にはブルーベリー、秋にはキウイも楽しめる都市型果樹園です。",
+      "src": "assets/spots/misono_fruit_farm/hero.jpg",
+      "based_on": "https://misono.tokyo/ (main-top-01-3.jpg)",
+      "added_at": "2026-12-31"
+    }
+  ],
   "connections": [
     {
       "spot_id": "station_kodaira",
