@@ -1,0 +1,683 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第41回・2027-01-01（金曜日）朝7時号 ― 令和9年元日約18分拡大版！花小金井『手打ちうどん 平作』＆島村ブルーベリー園・鈴木町『ベンズファーム』と、能登半島地震3年の節目に家族で始めるフェーズフリー備蓄＆お正月ライフライン初点検",
+    "episode_date": "2027-01-01",
+    "episode_number": 41,
+    "output_filename": "kodaira_radio_20270101.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 28,
+    "total_duration_sec": 1132.23,
+    "total_duration_formatted": "18:52",
+    "line_count": 57,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 28,
+      "flex_calls": 28,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 4326,
+      "flex_output_tokens": 27536,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 4326,
+      "total_output_tokens": 27536,
+      "estimated_list_usd": 0.249987,
+      "estimated_list_jpy": 39.5
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "新年のご挨拶・元日の小平天気と冬の嵐・能登半島地震3年の節目",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 156.13,
+      "duration_sec": 156.13,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平のみなさん、あけましておめでとうございます！令和9年、2027年1月1日・金曜日、元日の朝7時！「毎朝7時！こだいら防災＆まちラジオ」第41回、小春と！",
+          "start_sec": 5.0,
+          "end_sec": 20.657,
+          "duration_sec": 15.657
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "あけましておめでとうございます、平蔵です！本年も小平の安心を毎朝お届けします。今朝は祝日「元日」15分拡大版に編集長ワクワク特集を加えた約18分の新春スペシャルです！",
+          "start_sec": 20.657,
+          "end_sec": 37.318,
+          "duration_sec": 16.661
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "やったあ、元日からたっぷり18分！昨日の大晦日に白川優子さんと家具固定や止血を学んで、ばっちり新年を迎えましたよ！",
+          "start_sec": 37.318,
+          "end_sec": 48.76,
+          "duration_sec": 11.442
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "頼もしいね！まず今朝の気象です。小平市の5時台は晴れ時々曇り、4.2度、湿度87パーセント、風速2.6キロ。大晦日からの雨の名残で今日は弱い霧雨や雲も残り降水確率は最大80パーセント、最高14.1度、最低0.2度と寒暖差が大きくなります。",
+          "start_sec": 49.02,
+          "end_sec": 72.227,
+          "duration_sec": 23.207
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "最高14.1度って聞くと、ぽかぽかのお正月かなあって思っちゃいますけど、風や寒波も心配なんですよね？",
+          "start_sec": 72.227,
+          "end_sec": 81.978,
+          "duration_sec": 9.751
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、今日から1月4日頃にかけて強い冬型の気圧配置となり、北日本から西日本の日本海側を中心に警報級の大雪や暴風、暴風雪、Uターンを含む交通乱れに厳重警戒です。小平でも風が強まり、明日2日は快晴ながら朝マイナス1.2度、3日もマイナス0.5度まで急降下するので、防寒と交通確認をしっかりと。",
+          "start_sec": 81.978,
+          "end_sec": 110.06,
+          "duration_sec": 28.082
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "直近48時間の放送対象地震は1件、おととい12月30日午前11時14分頃の青森県津軽北部、マグニチュード4.9、最大震度4で津波はなく小平市の揺れもなし。そして今日2027年1月1日は、2024年元日16時10分発生の令和6年能登半島地震から丸3年の節目です。",
+          "start_sec": 110.38,
+          "end_sec": 140.809,
+          "duration_sec": 30.429
+        },
+        {
+          "index": 7,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "もう3年ですね……。被災地のみなさんの歩みに心を寄せつつ、元日の教訓を忘れずに、今日は小平の食卓から前向きに備えを始めましょう！",
+          "start_sec": 140.809,
+          "end_sec": 155.79,
+          "duration_sec": 14.981
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "新春・小平の食と農めぐり！花小金井『手打ちうどん 平作』＆島村ブルーベリー園・鈴木町『ベンズファーム』",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 156.13,
+      "speech_start_sec": 158.33,
+      "end_sec": 412.83,
+      "duration_sec": 256.7,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは小平のまちネタ！令和9年元日の朝は、花小金井8丁目・花小金井南町1丁目・鈴木町1丁目をめぐって「小平の食と農の伝統」から新年の備蓄初めをしますよ！",
+          "start_sec": 158.33,
+          "end_sec": 174.075,
+          "duration_sec": 15.745
+        },
+        {
+          "index": 1,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まず青梅街道沿い、花小金井8丁目26の19の老舗「手打ちうどん 平作」さん！駐車場ありで、通常は11時から15時頃、ラストオーダー14時15分頃、麺切れ終了あり、毎週木曜定休です。細めでしなやかなコシと滑らかな喉越しの麺、そして海老天・お餅・タケノコ・伊達巻き・かまぼこ・卵がぎっしりの冬名物「鍋焼きうどん」が大人気なんだよ。",
+          "start_sec": 174.335,
+          "end_sec": 206.645,
+          "duration_sec": 32.31
+        },
+        {
+          "index": 2,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわあ、お餅にタケノコに伊達巻きまで入った鍋焼きうどん、お正月のごちそうみたい！年始の営業は要注意ですよね？",
+          "start_sec": 206.945,
+          "end_sec": 216.232,
+          "duration_sec": 9.287
+        },
+        {
+          "index": 3,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "うん、年始はお正月休みや変則営業の場合があるし、鍋焼きは注文後に丁寧に作られるから、訪問前に必ず電話、042-461-6945で確認してね。さて、今日のお雑煮や鍋焼きで大活躍する「お餅」だけど、元日だからこそ気をつけたいのがのど詰まりなんだ。",
+          "start_sec": 216.232,
+          "end_sec": 237.042,
+          "duration_sec": 20.81
+        },
+        {
+          "index": 4,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "でも焼きたてや煮たお餅って柔らかくてぷにぷにだから、大きめに頬張ってモグモグすれば平気じゃないのかな〜？",
+          "start_sec": 237.042,
+          "end_sec": 245.985,
+          "duration_sec": 8.943
+        },
+        {
+          "index": 5,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それが一番危ないんだ、小春ちゃん。東京消防庁でも餅の窒息事故は1月が年間最多で、救急搬送の約9割が65歳以上の高齢者、小さなお子さんも要注意。お餅は冷めると硬くなり粘着性が増して気道を塞ぎやすいんだよ。予防は4つ！①食べる前にお茶や汁物でのどを潤す、②一口大より小さく切る、③急がずよく噛む、④家族で見守る。",
+          "start_sec": 246.225,
+          "end_sec": 277.196,
+          "duration_sec": 30.971
+        },
+        {
+          "index": 6,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冷めるとくっつきやすくなるんですね！もし詰まらせちゃった時はどうすればいいんですか？",
+          "start_sec": 277.196,
+          "end_sec": 285.642,
+          "duration_sec": 8.446
+        },
+        {
+          "index": 7,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "のどを押さえる「チョークサイン」や声が出ない時は、周囲に119番と応援を頼みつつ、救助者が1人で意識があるなら異物除去を最優先！咳ができるなら強く咳をさせ、できなければ前傾姿勢で両肩甲骨の間を手のひらの付け根で4〜5回力強く叩く「背部叩打法」、反応がなくなったら直ちに心肺蘇生法へ切り替えよう。",
+          "start_sec": 285.642,
+          "end_sec": 315.205,
+          "duration_sec": 29.563
+        },
+        {
+          "index": 8,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "しっかり覚えました！さあ次は花小金井南町1丁目と鈴木町1丁目の農園スポットですね！",
+          "start_sec": 315.525,
+          "end_sec": 323.77,
+          "duration_sec": 8.245
+        },
+        {
+          "index": 9,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "花小金井南町1丁目10の13「島村ブルーベリー園」は、1968年・昭和43年に東京農工大学の故・岩垣駛夫教授の指導を受けた島村速雄さんが、日本で初めて農産物としての商業栽培を始めた歴史農園！生果摘み取りや直売は7月中旬〜8月下旬頃の夏期限定で今は休眠・剪定期だけど、無農薬・無添加の手作りジャムは通年販売なんだ（年始は事前確認）。都市農地そのものも災害時の延焼遮断帯や保水空間になるんだよ。",
+          "start_sec": 324.01,
+          "end_sec": 363.99,
+          "duration_sec": 39.98
+        },
+        {
+          "index": 10,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして鈴木町1丁目464の観光農園「ベンズファーム」さん！花摘み、ブルーベリー、トウモロコシ、秋のサツマイモ掘りにトレーラー喫茶室まであるんですよね！",
+          "start_sec": 364.31,
+          "end_sec": 378.881,
+          "duration_sec": 14.571
+        },
+        {
+          "index": 11,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そう、トレーラー喫茶室は通常10時〜16時、月曜と雨天定休で店頭のノボリ旗が営業の目印。ただし例年冬期から春先4月頃までは冬季休業期間に入り喫茶室も農園に準じるから、春先の再開は公式HPやInstagramとノボリ旗を確認してね。",
+          "start_sec": 378.881,
+          "end_sec": 401.222,
+          "duration_sec": 22.341
+        },
+        {
+          "index": 12,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "乾麺うどん、手作りジャム、サツマイモや根菜……小平の食と農の伝統って、そのまま日常の保存知恵につながってるんですね！",
+          "start_sec": 401.222,
+          "end_sec": 412.49,
+          "duration_sec": 11.268
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "金曜テーマ「食・備蓄・ライフライン」出雲健太さんと学ぶ！能登半島地震3年の教訓と元日の備蓄アップデート",
+      "bgm": "bgm_warm",
+      "intro_jingle": "guest_jingle",
+      "outro_jingle": null,
+      "start_sec": 412.83,
+      "speech_start_sec": 415.33,
+      "end_sec": 721.135,
+      "duration_sec": 308.305,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 21,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "さあ金曜テーマ「食・備蓄・ライフライン」！新春最初のゲストはライフライン防災研究家の出雲健太さんです！あけましておめでとうございます！",
+          "start_sec": 415.33,
+          "end_sec": 428.645,
+          "duration_sec": 13.315
+        },
+        {
+          "index": 1,
+          "global_index": 22,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "小春さん、平蔵さん、小平のみなさん、あけましておめでとうございます！出雲健太です。平作さんの鍋焼きうどんに島村さんのジャム、ベンズファームさんのサツマイモ、聞いてるだけでお腹が鳴りましたよ！",
+          "start_sec": 428.645,
+          "end_sec": 447.525,
+          "duration_sec": 18.88
+        },
+        {
+          "index": 2,
+          "global_index": 23,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今年も「おいしい防災コンビ」全開ですね！今日2027年1月1日は能登半島地震から丸3年、そして去年11月に国の「防災庁」が発足してから最初の元日です。",
+          "start_sec": 447.525,
+          "end_sec": 462.43,
+          "duration_sec": 14.905
+        },
+        {
+          "index": 3,
+          "global_index": 24,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "はい。2024年元日の能登半島地震では最大震度7とともに最大約11万戸が断水し、食・熱源・トイレが長く止まりました。防災庁の始動で事前防災が進む今、家族が揃う元日に楽しく備えをアップデートしましょう！",
+          "start_sec": 462.71,
+          "end_sec": 482.578,
+          "duration_sec": 19.868
+        },
+        {
+          "index": 4,
+          "global_index": 25,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まず1つ目のキーワード「ローリングストックとフェーズフリー」。お正月ならではの活かし方を教えてください。",
+          "start_sec": 482.578,
+          "end_sec": 492.91,
+          "duration_sec": 10.332
+        },
+        {
+          "index": 5,
+          "global_index": 26,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "普段食べて買い足すローリングストックと、日常と非常時の垣根をなくすフェーズフリー。実はおせち料理自体が、火を止めても日持ちする先人のフェーズフリーなんです！乾麺うどん、地元ブルーベリージャム、サツマイモやじゃがいも・玉ねぎなど日持ち根菜を多めに回すだけで災害時のごちそうになります。目安は最低3日・推奨7日分で、東京都の「東京備蓄ナビ」なら飲料水1人1日3リットルや帰省家族が増えた日の必要量もすぐ試算できますよ。",
+          "start_sec": 493.15,
+          "end_sec": 527.94,
+          "duration_sec": 34.79
+        },
+        {
+          "index": 6,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おせちが元祖フェーズフリーなんて素敵！では2つ目、「カセットコンロとボンベの適正備蓄本数・使用期限」も教えてください！",
+          "start_sec": 528.26,
+          "end_sec": 538.621,
+          "duration_sec": 10.361
+        },
+        {
+          "index": 7,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "日本ガス石油機器工業会の目安は、ボンベが製造後約7年以内、コンロ本体は約10年で買い替えです。未使用でもゴムパッキンが劣化しますからね。ボンベ底面の8桁が製造年月日なので、2020年1月以前なら今年2027年が7年目安。備蓄は農林水産省ガイドで1人1週間約6本、4人家族なら約24本が基準です。",
+          "start_sec": 538.621,
+          "end_sec": 564.437,
+          "duration_sec": 25.816
+        },
+        {
+          "index": 8,
+          "global_index": 29,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "なるほど、ボンベ7年・コンロ10年・1人6本！あ、冬の寒い部屋で火が弱くなったら、ボンベをストーブのそばやお湯で温めれば元気になりますよね？",
+          "start_sec": 564.437,
+          "end_sec": 576.73,
+          "duration_sec": 12.293
+        },
+        {
+          "index": 9,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ストップ小春さん、それは破裂・爆発の危険がある絶対NG行動です！冬に火力が落ちるのは、通常のノルマルブタン（沸点約マイナス0.5度）が10度以下で気化しにくくなり5度以下で極端に弱くなる「ドロップダウン現象」。対策は①バーナー熱を缶へ伝える「ヒートパネル」付きコンロ、②沸点約マイナス11.7度の「イソブタン」配合の寒冷地・パワータイプボンベ併用、③冷たい床置きを避け手のひらで軽く包む程度にすること！保管も湿気と40度以上を避けましょう。",
+          "start_sec": 576.97,
+          "end_sec": 611.59,
+          "duration_sec": 34.62
+        },
+        {
+          "index": 10,
+          "global_index": 31,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ひゃあ、お湯やストーブは絶対ダメで、ヒートパネルとイソブタンが正解なんですね！聞いてよかったあ！",
+          "start_sec": 611.91,
+          "end_sec": 621.182,
+          "duration_sec": 9.272
+        },
+        {
+          "index": 11,
+          "global_index": 32,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そして3つ目のキーワードは能登半島地震3年の最大の教訓、「携帯トイレ・凝固剤」です。",
+          "start_sec": 621.182,
+          "end_sec": 629.295,
+          "duration_sec": 8.113
+        },
+        {
+          "index": 12,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "能登では上下水道の破損で水洗トイレが止まり、トイレを我慢して水分や食事を控えた結果、脱水やエコノミークラス症候群など災害関連死のリスクが高まりました。トイレは命を守るライフラインなんです。",
+          "start_sec": 629.535,
+          "end_sec": 647.169,
+          "duration_sec": 17.634
+        },
+        {
+          "index": 13,
+          "global_index": 34,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "でも浴槽に水をためてあれば、断水してもバケツでザバーッと流して水洗トイレを使えるんじゃないですか？",
+          "start_sec": 647.169,
+          "end_sec": 656.362,
+          "duration_sec": 9.193
+        },
+        {
+          "index": 14,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "小春さん、それも地震直後はNG！見えない排水管が壊れていると、マンションの上階から流した汚水が下の階で逆流して溢れてしまいます。安全確認まで絶対に流さず、洋式便器に袋と凝固剤をセットする携帯トイレを使ってください。",
+          "start_sec": 656.362,
+          "end_sec": 676.435,
+          "duration_sec": 20.073
+        },
+        {
+          "index": 15,
+          "global_index": 36,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "東京都防災や日本トイレ研究所の推奨は、1人1日5回、個人差を見込んで5〜7回を最低3日・できれば7日分で1人35〜49回分。4人家族なら最低140回分と防臭袋が目安ですね。",
+          "start_sec": 676.735,
+          "end_sec": 695.872,
+          "duration_sec": 19.137
+        },
+        {
+          "index": 16,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "その通り！小平市内にはおおむね半径2キロ圏内に小川浄水所、上水南浄水所、津田二号水源、100立方メートルの応急給水槽を備えた市立津田公園などの給水拠点があります。水を運ぶポリタンク・リュックと携帯トイレの両輪で備えましょう！",
+          "start_sec": 695.872,
+          "end_sec": 720.795,
+          "duration_sec": 24.923
+        }
+      ]
+    },
+    {
+      "id": "special_feature",
+      "title": "【編集長ワクワク特集】令和9年元日・能登半島地震3年の節目に家族で始める！小平の恵みフェーズフリー備蓄＆お正月ライフライン初点検",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 721.135,
+      "speech_start_sec": 723.335,
+      "end_sec": 855.995,
+      "duration_sec": 134.86,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ここからは編集長ワクワク特集！「令和9年元日・能登半島地震3年の節目に家族で始める！小平の恵みフェーズフリー備蓄＆お正月ライフライン初点検」！",
+          "start_sec": 723.335,
+          "end_sec": 737.185,
+          "duration_sec": 13.85
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "家族が集まる元日に15分で楽しくできる「お正月ライフライン初点検・4ステップ」を実践ガイドします！出雲さん、ステップ1からどうぞ！",
+          "start_sec": 737.185,
+          "end_sec": 749.865,
+          "duration_sec": 12.68
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ステップ1「おせち＆小平の恵みローリング棚チェック」！乾麺うどん、地元ブルーベリージャム、サツマイモなど日持ち根菜、飲料水1人1日3リットル分の期限を家族で確認し、近いものは三が日のランチに食べて1月4日以降に買い足しましょう！",
+          "start_sec": 750.105,
+          "end_sec": 771.487,
+          "duration_sec": 21.382
+        },
+        {
+          "index": 3,
+          "global_index": 41,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "おせちに飽きた頃に乾麺うどんやジャムトースト、最高ですね！ステップ2は？",
+          "start_sec": 771.487,
+          "end_sec": 778.239,
+          "duration_sec": 6.752
+        },
+        {
+          "index": 4,
+          "global_index": 42,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "ステップ2「カセットボンベ底面8桁＆コンロ10年チェック」！お鍋ついでにコンロ側面の10年目安、ボンベ底面8桁の7年目安とサビを確認。ヒートパネル有無や冬用イソブタン缶も見て定位置を決めます！",
+          "start_sec": 778.239,
+          "end_sec": 796.245,
+          "duration_sec": 18.006
+        },
+        {
+          "index": 5,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "ゲーム感覚で家族みんなでチェックできるね！ステップ3はトイレの定位置確認かな？",
+          "start_sec": 796.525,
+          "end_sec": 803.916,
+          "duration_sec": 7.391
+        },
+        {
+          "index": 6,
+          "global_index": 44,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "大正解！ステップ3「携帯トイレ1人35〜49回分＆防臭袋の定位置共有とお試し装着」！暗闇でも出せるトイレ棚や廊下収納に置き場所を共有し、今日1回だけ実際に便器へ袋をかぶせる予行演習をすると、いざという時の焦りがゼロになりますよ！",
+          "start_sec": 803.916,
+          "end_sec": 825.521,
+          "duration_sec": 21.605
+        },
+        {
+          "index": 7,
+          "global_index": 45,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そしてステップ4「電気・ガス・水の元栓＆ブレーカー家族ツアー」！分電盤・感震ブレーカー、水道メーター横の止水栓、ガスメーター復帰ボタンをみんなで指差し確認し、小平市防災マップの給水拠点もスマホに保存すれば完璧です！",
+          "start_sec": 825.521,
+          "end_sec": 845.8,
+          "duration_sec": 20.279
+        },
+        {
+          "index": 8,
+          "global_index": 46,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "家族と笑顔で点検した記憶が一番の防災力になります。令和9年をおいしく、しなやかに備える1年にしましょう！",
+          "start_sec": 845.8,
+          "end_sec": 855.655,
+          "duration_sec": 9.855
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "元日の暮らし＆医療窓口案内・小春＆平蔵の「今日の3行防災ノート」",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 855.995,
+      "speech_start_sec": 858.195,
+      "end_sec": 1013.715,
+      "duration_sec": 157.72,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 47,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "三が日の暮らし案内です。市役所・出張所・通常ごみ収集は1月3日まで休み・1月4日再開、証明書コンビニ交付も4日朝6時30分再開。図書館・公民館・ルネこだいら・あすぴあは5日、小平ふるさと村・平櫛田中彫刻美術館は6日再開、西武鉄道は3日まで土休日ダイヤ。1月9日土曜10時〜正午には小平駅南口ロータリーで「令和9年小平市消防団出初式」（荒天時ルネこだいら中ホール）も予定です。",
+          "start_sec": 858.195,
+          "end_sec": 896.885,
+          "duration_sec": 38.69
+        },
+        {
+          "index": 1,
+          "global_index": 48,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "1月3日までの急病窓口は、学園東町「小平市医師会応急診療所」042-346-3706（直接来所・現金のみ、昼受付9時〜16時45分、準夜診療18時30分〜22時30分・受付18時15分〜22時15分）、公立昭和病院042-461-0052（救急は事前電話必須）。今日元日の休日歯科当番医（9時〜17時・要事前電話）は小川町「みはら歯科」042-343-1814です。迷ったら#7119（多摩042-521-2323）、#8000、ひまわり03-5272-0303、ナビイ、緊急時は119番へ！",
+          "start_sec": 897.185,
+          "end_sec": 961.595,
+          "duration_sec": 64.41
+        },
+        {
+          "index": 2,
+          "global_index": 49,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "「今日の3行防災ノート」！①餅の窒息は1月最多。水分で潤し小さく切ってよく噛み見守り、詰まれば背部叩打法。乾麺・ジャム・根菜の小平の恵みでローリングストック＆東京備蓄ナビ。②ボンベ約7年・コンロ約10年・1人1週約6本。冬はヒートパネル＋イソブタンでドロップダウン対策、火やお湯の加温厳禁。③能登3年の教訓を活かす携帯トイレ1人35〜49回分と断水時流さないルール、三が日医療窓口を確認！",
+          "start_sec": 961.915,
+          "end_sec": 1002.545,
+          "duration_sec": 40.63
+        },
+        {
+          "index": 3,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お餅を小さく切って食べたら、ボンベ8桁チェックと携帯トイレお試し装着、元日のミッション完了させます！",
+          "start_sec": 1002.825,
+          "end_sec": 1013.375,
+          "duration_sec": 10.55
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング＆明日1月2日（土曜15分特集版）の予告",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 1013.715,
+      "speech_start_sec": 1015.915,
+      "end_sec": 1131.73,
+      "duration_sec": 118.015,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 51,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "出雲さん、令和9年の幕開けにおいしい備えと命を守る知恵をありがとうございました！",
+          "start_sec": 1015.915,
+          "end_sec": 1024.643,
+          "duration_sec": 8.728
+        },
+        {
+          "index": 1,
+          "global_index": 52,
+          "speaker": "guest",
+          "speaker_name": "出雲 健太",
+          "text": "こちらこそ！今年もおいしい防災ごはんで盛り上がりましょう。どうぞ温かく安全な元日を！",
+          "start_sec": 1024.643,
+          "end_sec": 1033.808,
+          "duration_sec": 9.165
+        },
+        {
+          "index": 2,
+          "global_index": 53,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2027年1月2日・土曜日の予告！明日は【土曜日の15分特集版】でお届けします！テーマは「地域コミュニティ・避難所運営・ペット・福祉防災」、ゲストは結城美咲さんです！",
+          "start_sec": 1033.808,
+          "end_sec": 1052.355,
+          "duration_sec": 18.547
+        },
+        {
+          "index": 3,
+          "global_index": 54,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日は愛犬・愛猫と暮らす小平のペットコミュニティ拠点めぐり！小金井街道沿いで年中無休・動物病院（火水休診）併設の「ペットの専門店コジマ 花小金井店」（花小金井4-4-12・土日祝10時〜20時※三が日の各受付時間は店舗042-461-0601確認推奨）、屋根付き人工芝ドッグランを備えた天神町「DogHotel＆Cafe Green Wood」（冬期10時〜17時・木金定休・新規ホテル予約中止中）＆「ペットショップ ちゃちゃ」、新小平駅前「NICE ONE」の地域ネットワークを紹介し、年明けの愛犬散歩や地域交流への備えをお届けします！",
+          "start_sec": 1052.615,
+          "end_sec": 1099.145,
+          "duration_sec": 46.53
+        },
+        {
+          "index": 4,
+          "global_index": 55,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日の土曜15分特集版も楽しみ！2027年も笑顔と安心の小平でスタート！今年もよろしくお願いします！いってらっしゃーい！",
+          "start_sec": 1099.445,
+          "end_sec": 1112.562,
+          "duration_sec": 13.117
+        },
+        {
+          "index": 5,
+          "global_index": 56,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "寒暖差と強い風、お餅の食べ方にも気をつけて穏やかな元日を。本年もよろしくお願いします。いってらっしゃい！",
+          "start_sec": 1112.562,
+          "end_sec": 1123.93,
+          "duration_sec": 11.368
+        }
+      ]
+    }
+  ]
+}
