@@ -4,14 +4,15 @@
   "category": "gourmet_cafe",
   "patrol_tier": "low",
   "last_researched_at": "2026-12-14",
-  "last_checked_at": "2026-12-14",
-  "last_check_note": "初回取材：学園東町3-12-6（あかしあ通り）で日曜定休・120〜130種超の多彩なパンと市イベント連携を確認",
+  "last_checked_at": "2027-01-01",
+  "last_check_note": "小平商工会『こだいらネット』およびこだいら観光まちづくり協会を再確認し、学園東町3-12-6・日曜定休・120〜130種の店舗情報に変更がないことを確認。なお直営系『ブーランジェリーエミュウ』（所沢・清瀬等）は12/31〜1/3休業だが小平店はのれん分け独立店舗のため、年末年始・臨時休業は店舗電話（042-345-6464）等での確認が確実。",
   "operating_status": "open",
   "operating_status_note": "営業中（日曜定休。地域商工会情報では7:00〜20:00、一部グルメ情報では平日7:30〜19:00・土曜7:00〜19:00の記載もあるため最新時間は現地・電話確認推奨）。所在地は小平市学園東町3-12-6。",
   "official_urls": [
     "https://www.kodaira-net.jp/kd3083132/",
     "https://www.city.kodaira.tokyo.jp/event/files/124563/124563/att_0000001.pdf",
-    "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/shokuhin-todokede"
+    "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/shokuhin-todokede",
+    "https://kodaira-tourism.com/"
   ],
   "curated_highlights": [
     "小平商工会『こだいらネット』等で確認された学園東町3-12-6（あかしあ通り沿い）の地域密着ベーカリー",

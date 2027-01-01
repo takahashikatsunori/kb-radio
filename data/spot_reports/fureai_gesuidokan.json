@@ -4,8 +4,8 @@
   "category": "museum_garden",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-27",
-  "last_checked_at": "2026-12-27",
-  "last_check_note": "12/27公開「1月のイベントカレンダー」で1/16工作講座・生きもの展等を発表｜年末年始は12/27〜1/5休館（1/6再開）",
+  "last_checked_at": "2027-01-01",
+  "last_check_note": "小平市ふれあい下水道館公式サイトおよびお知らせ一覧を直接確認し、前回（12/27）確認した年末年始休館（12/27〜1/5、1/6(水)10:00開館再開）および1月イベントカレンダー（1/16学習講座、1/19〜31小平いきもの展、〜2/7マンホール蓋写真展）から新規追加・変更がないことを確認。",
   "operating_status": "open",
   "operating_status_note": "通常開館10:00〜16:00（入館無料・月曜休館）。公式告知により2026年12月27日（日）〜2027年1月5日（火）は年末年始休館、年始は2027年1月6日（水）10:00より開館再開。",
   "official_urls": [
@@ -16,7 +16,8 @@
     "https://kodaira-sewer.jp/news/2812",
     "https://kodaira-sewer.jp/news/2901",
     "https://kodaira-sewer.jp/news/2897",
-    "https://kodaira-sewer.jp/events/2857"
+    "https://kodaira-sewer.jp/events/2857",
+    "https://kodaira-sewer.jp/cat/news"
   ],
   "curated_highlights": [
     "下水道普及率100%達成を記念して開館した、地下25mの本物の下水道管の中に入れる日本唯一の体験施設",

@@ -4,13 +4,14 @@
   "category": "museum_garden",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-05",
-  "last_checked_at": "2026-12-27",
-  "last_check_note": "小平市公式ページを再確認し、開館スケジュール（水・土・日・祝 10:00〜16:00、入館無料）および年末年始休館（2026年12月27日〜2027年1月5日、年始は1月6日(水)開館）に変更がないことを確認。",
+  "last_checked_at": "2027-01-01",
+  "last_check_note": "小平市公式（鈴木遺跡資料館案内・イベント一覧）を再確認し、通常の開館条件（水・土・日・祝 10:00〜16:00、入館無料）および年末年始休館（12/27〜1/5）から変更がないことを確認。年明けは1月6日（水）10:00より開館再開。",
   "operating_status": "open",
   "operating_status_note": "開館日：水曜・土曜・日曜・祝日 10:00〜16:00（入館無料）／休館日：月・火・木・金曜（祝休日の場合は開館）、年末年始（2026年12月27日〜2027年1月5日）",
   "official_urls": [
     "https://www.city.kodaira.tokyo.jp/kurashi/001/001374.html",
-    "https://www.city.koganei.lg.jp/"
+    "https://www.city.koganei.lg.jp/",
+    "https://www.city.kodaira.tokyo.jp/event/"
   ],
   "curated_highlights": [
     "2021年（令和3年）3月に国の史跡に指定された「鈴木遺跡」の出土品を展示する無料資料館",
