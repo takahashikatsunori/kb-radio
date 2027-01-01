@@ -1,0 +1,670 @@
+{
+  "meta": {
+    "title": "毎朝7時！こだいら防災＆まちラジオ",
+    "subtitle": "第42回・2027-01-02（土曜日）朝7時号 ― 新春ペットコミュニティめぐり！花小金井コジマ＆天神町Green Wood・ちゃちゃ・小川町ナイスワンと結城美咲『HUG』ペットゾーニング特集",
+    "episode_date": "2027-01-02",
+    "episode_number": 42,
+    "output_filename": "kodaira_radio_20270102.mp3",
+    "tts_engine": "gemini",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_service_tier": "flex",
+    "tts_requests": 22,
+    "total_duration_sec": 937.75,
+    "total_duration_formatted": "15:38",
+    "line_count": 57,
+    "tts_usage": {
+      "requested_service_tier": "flex",
+      "cache_hits": 0,
+      "api_calls": 22,
+      "flex_calls": 22,
+      "standard_calls": 0,
+      "flex_fallbacks": 0,
+      "flex_input_tokens": 3555,
+      "flex_output_tokens": 22766,
+      "standard_input_tokens": 0,
+      "standard_output_tokens": 0,
+      "thought_tokens": 0,
+      "total_input_tokens": 3555,
+      "total_output_tokens": 22766,
+      "estimated_list_usd": 0.206672,
+      "estimated_list_jpy": 32.65
+    }
+  },
+  "segments": [
+    {
+      "id": "opening",
+      "title": "お正月2日目のごあいさつ・今朝の氷点下快晴と全国Uターン寒波警戒",
+      "bgm": "bgm_warm",
+      "intro_jingle": "opening_jingle",
+      "outro_jingle": null,
+      "start_sec": 0.0,
+      "speech_start_sec": 5.0,
+      "end_sec": 118.585,
+      "duration_sec": 118.585,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 0,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小平のみなさん、おはようございます！令和9年、2027年1月2日・土曜日、朝7時！「毎朝7時！こだいら防災＆まちラジオ」第42回、小春と！",
+          "start_sec": 5.0,
+          "end_sec": 18.085,
+          "duration_sec": 13.085
+        },
+        {
+          "index": 1,
+          "global_index": 1,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "おはようございます、平蔵です！お正月2日目の土曜日、今朝は「土日15分特集版」でたっぷりお届けしますよ。",
+          "start_sec": 18.085,
+          "end_sec": 27.947,
+          "duration_sec": 9.862
+        },
+        {
+          "index": 2,
+          "global_index": 2,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "昨日は元日に出雲健太さんとローリングストックとライフライン初点検を学んで、気合ばっちりで新年をスタートできました！今朝はキーンと冷えますね！",
+          "start_sec": 27.947,
+          "end_sec": 41.222,
+          "duration_sec": 13.275
+        },
+        {
+          "index": 3,
+          "global_index": 3,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今朝5時台の小平市は快晴、マイナス1.1度、湿度56パーセント、風速4.6キロ。今日2日は快晴で降水確率0パーセント、最高8.7度・最低マイナス1.3度と寒暖差が大きくなります。",
+          "start_sec": 41.222,
+          "end_sec": 58.1,
+          "duration_sec": 16.878
+        },
+        {
+          "index": 4,
+          "global_index": 4,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "うわあ、マイナス1.1度！でも気持ちのいい青空ですね！明日や、1月4日の仕事始めも晴れそうですか？",
+          "start_sec": 58.4,
+          "end_sec": 67.766,
+          "duration_sec": 9.366
+        },
+        {
+          "index": 5,
+          "global_index": 5,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "明日3日はおおむね晴れで最高7.2度・最低マイナス0.8度、4日月曜も快晴で朝マイナス1.7度の見込み。ただ全国は強い冬型と寒波で、日本海側や山沿いを中心に警報級の大雪や暴風雪が続いています。",
+          "start_sec": 67.766,
+          "end_sec": 86.114,
+          "duration_sec": 18.348
+        },
+        {
+          "index": 6,
+          "global_index": 6,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "Uターン移動と重なり、高速道路や並行国道の「予防的通行止め」や鉄道・航空便の遅延や運休の恐れも。移動予定の方は最新情報を確認し、予定変更や冬用タイヤ・チェーンの徹底を。なお、直近48時間の放送対象地震は0件です。",
+          "start_sec": 86.114,
+          "end_sec": 106.375,
+          "duration_sec": 20.261
+        },
+        {
+          "index": 7,
+          "global_index": 7,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "Uターンされるみなさん、安全第一で！それではお正月2日目の土曜特集、小平の心強いペットコミュニティめぐりから出発しましょう！",
+          "start_sec": 106.375,
+          "end_sec": 118.225,
+          "duration_sec": 11.85
+        }
+      ]
+    },
+    {
+      "id": "kodaira_life",
+      "title": "新春ペットコミュニティ拠点めぐり！花小金井4丁目＆天神町・新小平の4スポット",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 118.585,
+      "speech_start_sec": 120.785,
+      "end_sec": 350.125,
+      "duration_sec": 231.54,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 8,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今朝のまちネタは、愛犬・愛猫と暮らす方に心強い「小平ペットコミュニティ拠点めぐり」！花小金井4丁目、天神町1丁目、新小平駅前を巡ります！",
+          "start_sec": 120.785,
+          "end_sec": 134.261,
+          "duration_sec": 13.476
+        },
+        {
+          "index": 1,
+          "global_index": 9,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "まずは花小金井4丁目4の12、小金井街道沿いの「ペットの専門店コジマ 花小金井店」！共用無料駐車場60台を備え、フードや用品、トリミング、ホテル、ほいくえんに動物病院までそろう総合拠点だよ。",
+          "start_sec": 134.261,
+          "end_sec": 153.088,
+          "duration_sec": 18.827
+        },
+        {
+          "index": 2,
+          "global_index": 10,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "ショップは年中無休で土日祝は10時から20時ですよね？でも併設の「コジマ花小金井動物病院」は、今日1月2日の三が日はお休み中ですよね？",
+          "start_sec": 153.088,
+          "end_sec": 166.366,
+          "duration_sec": 13.278
+        },
+        {
+          "index": 3,
+          "global_index": 11,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "それがね、小春さん！通常は火・水休診だけど、大晦日から今日1月2日土曜まで午前9時半から12時半と午後3時から5時の短縮診療で開いているんだ！午後ネット予約は13時から17時、明日3日からは通常の午後3時半から6時に戻ります。",
+          "start_sec": 166.366,
+          "end_sec": 188.76,
+          "duration_sec": 22.394
+        },
+        {
+          "index": 4,
+          "global_index": 12,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "わあ、三が日に診てもらえるなんて心強い！お正月の急病時に知っているだけで安心ですね！",
+          "start_sec": 189.08,
+          "end_sec": 197.172,
+          "duration_sec": 8.092
+        },
+        {
+          "index": 5,
+          "global_index": 13,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "病院は電話042-469-4111、店舗は042-461-0601。ショップは年中無休でほいくえん・ホテルは19時までだけど、三が日はトリミングやお手入れ受付が休止・変則になる場合があるので事前電話確認してね。",
+          "start_sec": 197.172,
+          "end_sec": 217.4,
+          "duration_sec": 20.228
+        },
+        {
+          "index": 6,
+          "global_index": 14,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "続いて天神町1丁目と小川町2丁目の地域密着3軒へ！まずは天神町1丁目17の17「DogHotel＆Cafe Green Wood」さん！",
+          "start_sec": 217.4,
+          "end_sec": 230.501,
+          "duration_sec": 13.101
+        },
+        {
+          "index": 7,
+          "global_index": 15,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "雨や寒い冬でも愛犬が思いきり走れる、屋根付き人工芝ドッグランが自慢！30分300円から使えて、オゾンペットシャワーのセルフシャンプー利用なら30分無料なんだよ。駐車場は3台分。",
+          "start_sec": 230.501,
+          "end_sec": 247.455,
+          "duration_sec": 16.954
+        },
+        {
+          "index": 8,
+          "global_index": 16,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "冬の遊び場に最高ですね！じゃあ今度の連休に向けて、初めてでもすぐホテルの宿泊予約を入れられるんですね？",
+          "start_sec": 247.755,
+          "end_sec": 258.087,
+          "duration_sec": 10.332
+        },
+        {
+          "index": 9,
+          "global_index": 17,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "そこも注意点！自宅兼店舗で手厚く預かる人気店のため、現在公式HPで「新規のホテル予約は中止中」なんだ。12月から3月は冬期営業10時から17時で木・金定休、カフェはマナーベルト着用必須。年始営業も含め電話042-347-1269で確認を。",
+          "start_sec": 258.087,
+          "end_sec": 282.195,
+          "duration_sec": 24.108
+        },
+        {
+          "index": 10,
+          "global_index": 18,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "確認しておいてよかったあ！同じ天神町1丁目にもう一軒ありますよね？",
+          "start_sec": 282.195,
+          "end_sec": 288.881,
+          "duration_sec": 6.686
+        },
+        {
+          "index": 11,
+          "global_index": 19,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "天神町1丁目11の6・星ビル1階、青梅街道沿いの「ペットショップ ちゃちゃ」！自家繁殖の子犬販売やトリミング、ホテルを営み、通常10時から19時・水曜定休。年始は今日1月2日から営業開始の案内だよ。トリミング再開日は電話042-346-7858で確認してね。",
+          "start_sec": 288.881,
+          "end_sec": 315.015,
+          "duration_sec": 26.134
+        },
+        {
+          "index": 12,
+          "global_index": 20,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "そして小川町2丁目1949の3、JR武蔵野線・新小平駅徒歩約1分の「ペットショップ NICE ONE（ナイスワン）」さんも、通いやすい犬専門サロンですね！",
+          "start_sec": 315.335,
+          "end_sec": 329.657,
+          "duration_sec": 14.322
+        },
+        {
+          "index": 13,
+          "global_index": 21,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "サンハイツ新小平1階で通常10時から18時、電話042-341-8411。三が日の営業や定休は来店前に電話確認を。こうして普段から通う地域拠点が、そのまま災害時のペット防災につながるんだ。結城美咲さんと深掘りしよう！",
+          "start_sec": 329.657,
+          "end_sec": 349.745,
+          "duration_sec": 20.088
+        }
+      ]
+    },
+    {
+      "id": "guest_talk",
+      "title": "結城美咲さんと深掘り！「HUG」で考える避難所のペットゾーニング＆地域共助",
+      "bgm": "bgm_feature",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 350.125,
+      "speech_start_sec": 352.325,
+      "end_sec": 574.63,
+      "duration_sec": 224.505,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 22,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "土曜日の専門家ゲスト、地域防災コーディネーターの結城美咲さんです！あけましておめでとうございます！",
+          "start_sec": 352.325,
+          "end_sec": 360.477,
+          "duration_sec": 8.152
+        },
+        {
+          "index": 1,
+          "global_index": 23,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "あけましておめでとうございます、結城美咲です！先週の白梅学園やあすぴあの共助に続き、新年初の土曜日は、人もペットも笑顔で助かる「HUG×ペット防災」を深掘りしましょう！",
+          "start_sec": 360.477,
+          "end_sec": 374.453,
+          "duration_sec": 13.976
+        },
+        {
+          "index": 2,
+          "global_index": 24,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "まずは素朴な疑問！「ペット同行避難」って、地震の時にワンちゃんやネコちゃんと体育館へ行って、同じお部屋で一緒に寝られるんですよね？",
+          "start_sec": 374.453,
+          "end_sec": 385.268,
+          "duration_sec": 10.815
+        },
+        {
+          "index": 3,
+          "global_index": 25,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "小春さん、そこが一番誤解されやすいポイント！環境省の「人とペットの災害対策ガイドライン」でも小平市の方針でも、「同行避難」は「ペットと一緒に安全な場所まで逃げること」で、同じ室内で暮らす「同室避難」とは違うんです。",
+          "start_sec": 385.268,
+          "end_sec": 403.07,
+          "duration_sec": 17.802
+        },
+        {
+          "index": 4,
+          "global_index": 26,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "避難所には動物アレルギーの方や苦手な方も来ますからね。小平市でも身体障害者補助犬を除き飼い主と同じ屋内では過ごせず、屋外や別スペースでのケージ管理が原則です。",
+          "start_sec": 403.41,
+          "end_sec": 418.762,
+          "duration_sec": 15.352
+        },
+        {
+          "index": 5,
+          "global_index": 27,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "なるほど！そこで静岡県開発の「避難所運営ゲーム・HUG（ハグ）」の考え方が生きてくるんですね！",
+          "start_sec": 418.762,
+          "end_sec": 427.895,
+          "duration_sec": 9.133
+        },
+        {
+          "index": 6,
+          "global_index": 28,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "大正解！HUGには「犬猫を連れた人」「アレルギーの人」「鳴き声の相談」といったカードがあり、ペット対応に特化した「ペット版HUG」も活用されています。ゾーニングの要は3つです！",
+          "start_sec": 428.175,
+          "end_sec": 444.765,
+          "duration_sec": 16.59
+        },
+        {
+          "index": 7,
+          "global_index": 29,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "1つ目と2つ目はどんな視点になりますか？",
+          "start_sec": 444.765,
+          "end_sec": 448.536,
+          "duration_sec": 3.771
+        },
+        {
+          "index": 8,
+          "global_index": 30,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "1つ目は「動線と風向きの分離」。アレルギーの方が通る玄関や居住区の風上を避け、毛や臭いが流れにくい屋根付き屋外や独立別室を選びます。2つ目は今朝マイナス1.1度のような真冬の「寒さ対策」のジレンマ！",
+          "start_sec": 448.536,
+          "end_sec": 467.2,
+          "duration_sec": 18.664
+        },
+        {
+          "index": 9,
+          "global_index": 31,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "冬の屋外テントでは底冷えで小型犬や高齢ペットが危険です。ケージ下に段ボールや断熱マットを敷き、毛布や防風シートで覆い、極寒の夜間は風除室へ移せるかなど、平時からHUGで決めておくことが命を守ります。",
+          "start_sec": 467.2,
+          "end_sec": 485.865,
+          "duration_sec": 18.665
+        },
+        {
+          "index": 10,
+          "global_index": 32,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今朝の寒さを思うと切実ですね……。3つ目は何ですか？",
+          "start_sec": 486.205,
+          "end_sec": 491.221,
+          "duration_sec": 5.016
+        },
+        {
+          "index": 11,
+          "global_index": 33,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "3つ目は「飼い主の会」による自主運営！避難所スタッフは人の対応で手一杯だからこそ、飼い主同士が当番制で清掃や排泄物処理、鳴き声への配慮を助け合う仕組みが周囲の理解を生むんです。",
+          "start_sec": 491.221,
+          "end_sec": 508.2,
+          "duration_sec": 16.979
+        },
+        {
+          "index": 12,
+          "global_index": 34,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "小平でも「NPO法人ぶるーべりー愛犬ふぁみりー協会」がペット防災講座や避難所準備に関わっていますし、先ほどのGreen Woodのドッグランやコジマ、ちゃちゃ、ナイスワンで普段から顔見知りになることが「飼い主の会」の土台ですね！",
+          "start_sec": 508.54,
+          "end_sec": 526.296,
+          "duration_sec": 17.756
+        },
+        {
+          "index": 13,
+          "global_index": 35,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "まさに！普段のドッグランやサロン通いで他の人や犬に慣れる「社会化」が避難先の無駄吠えを防ぎます。さらにハードタイプのクレート内でおやつをあげて「安心な自分の部屋」と覚える「クレートトレーニング」も今日からぜひ！",
+          "start_sec": 526.296,
+          "end_sec": 542.65,
+          "duration_sec": 16.354
+        },
+        {
+          "index": 14,
+          "global_index": 36,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "クレートをお気に入りの秘密基地にするんですね！備蓄はどのくらい必要ですか？",
+          "start_sec": 542.97,
+          "end_sec": 549.699,
+          "duration_sec": 6.729
+        },
+        {
+          "index": 15,
+          "global_index": 37,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "避難所にペット用品はないので、環境省の目安はフードと水を「最低5日分、できれば7日分」、療法食や薬はさらに多めに。トイレ用品やワクチン記録も揃え、迷子札・鑑札と最新情報登録済みマイクロチップの二重対策を！自宅が安全なら「在宅避難」が一番負担が少ないことも覚えておいてね。",
+          "start_sec": 549.699,
+          "end_sec": 574.25,
+          "duration_sec": 24.551
+        }
+      ]
+    },
+    {
+      "id": "daily_bousai",
+      "title": "正月三が日は『171』体験中！1月2日の医療窓口と1月4日からの再開・新春行事",
+      "bgm": "bgm_news",
+      "intro_jingle": "stinger",
+      "outro_jingle": null,
+      "start_sec": 574.63,
+      "speech_start_sec": 576.83,
+      "end_sec": 762.465,
+      "duration_sec": 187.835,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 38,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "続いて「暮らしの防災チェック」！お正月2日目の安否確認と、三が日の医療・暮らし情報です。",
+          "start_sec": 576.83,
+          "end_sec": 584.657,
+          "duration_sec": 7.827
+        },
+        {
+          "index": 1,
+          "global_index": 39,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "「災害用伝言ダイヤル171」って、大地震が起きてから初めてかければいいんですよね？お正月はお休み中かな？",
+          "start_sec": 584.657,
+          "end_sec": 593.907,
+          "duration_sec": 9.25
+        },
+        {
+          "index": 2,
+          "global_index": 40,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "いえいえ逆だよ小春さん！NTTの「171」と文字の「web171」は、まさに「正月三が日」、1月1日0時から明日3日24時までが公式の体験利用期間中！NTT固定電話等からは通話料無料、携帯等は各社規定を確認してね。",
+          "start_sec": 593.907,
+          "end_sec": 612.94,
+          "duration_sec": 19.033
+        },
+        {
+          "index": 3,
+          "global_index": 41,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "局番なしの171で録音「1」、再生「2」、キー電話番号を入れて30秒以内。文字100字のweb171とも連携できるので、今日・明日のうちに「愛犬も元気だよ！」と家族で試しておくと本番で慌てませんよ。",
+          "start_sec": 613.26,
+          "end_sec": 632.511,
+          "duration_sec": 19.251
+        },
+        {
+          "index": 4,
+          "global_index": 42,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "今日まさに試せるんですね！お正月ごはんのあと家族で練習します！三が日の医療窓口もお願いします。",
+          "start_sec": 632.511,
+          "end_sec": 641.65,
+          "duration_sec": 9.139
+        },
+        {
+          "index": 5,
+          "global_index": 43,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "本日1月2日土曜の小平市休日歯科当番医は、学園東町2丁目5の17「ほしデンタルクリニック」、電話042-347-1110、9時から17時。変更もあるため必ず事前電話をしてから受診してください。",
+          "start_sec": 641.91,
+          "end_sec": 663.33,
+          "duration_sec": 21.42
+        },
+        {
+          "index": 6,
+          "global_index": 44,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "内科・小児科は明日3日まで、学園東町1丁目「小平市医師会応急診療所」電話042-346-3706が直接来所・現金のみで昼診療9時から17時（受付終了は早まるため最新確認を）、準夜は前倒しで18時30分から22時30分・受付18時15分から22時15分。公立昭和病院（042-461-0052）は救急事前電話必須。迷ったら24時間「#7119」、小児「#8000」、ひまわりや医療情報ネット「ナビイ」へ。",
+          "start_sec": 663.63,
+          "end_sec": 712.89,
+          "duration_sec": 49.26
+        },
+        {
+          "index": 7,
+          "global_index": 45,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "市役所やごみ収集の再開日と、来週末の新春イベントも教えてください！",
+          "start_sec": 713.23,
+          "end_sec": 718.465,
+          "duration_sec": 5.235
+        },
+        {
+          "index": 8,
+          "global_index": 46,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "1月4日月曜から市役所・出張所・通常ごみ収集が再開し、コンビニ交付は朝6時半再開！図書館・公民館は5日火曜、文化美術施設は6日水曜再開、西武鉄道は3日まで土休日ダイヤです。来週末は9日土曜10時から小平駅南口ロータリーで「令和9年小平市消防団出初式」、10日日曜9時受付で市役所発着約8キロの「第47回新春歩け歩けのつどい」も予定！乾燥と寒さが続くので暖房の火の元と、愛犬散歩の防寒も忘れずに。",
+          "start_sec": 718.705,
+          "end_sec": 762.085,
+          "duration_sec": 43.38
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "防災ノートまとめ＆明日は約18分拡大版！星野創さんと新春シェアサイクル＆オフラインGPS特集",
+      "bgm": "bgm_warm",
+      "intro_jingle": "stinger",
+      "outro_jingle": "outro_jingle",
+      "start_sec": 762.465,
+      "speech_start_sec": 764.665,
+      "end_sec": 937.255,
+      "duration_sec": 174.79,
+      "lines": [
+        {
+          "index": 0,
+          "global_index": 47,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "お別れの時間です！結城さん、HUGのペットゾーニングから飼い主の会、クレートトレーニングまでありがとうございました！",
+          "start_sec": 764.665,
+          "end_sec": 774.617,
+          "duration_sec": 9.952
+        },
+        {
+          "index": 1,
+          "global_index": 48,
+          "speaker": "guest",
+          "speaker_name": "結城 美咲",
+          "text": "楽しかったです！小平のみなさん、地域のお店やドッグランのつながりを大切に、人もペットも笑顔の令和9年にしていきましょうね！",
+          "start_sec": 774.617,
+          "end_sec": 785.085,
+          "duration_sec": 10.468
+        },
+        {
+          "index": 2,
+          "global_index": 49,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "今日の「防災ノート」3行まとめ！①ペットの同行避難は安全へ一緒に逃げることで、小平市の避難所は原則別スペース管理。HUG視点で風向き・防寒・飼い主の会を考えよう。②普段の社会化とクレート慣れ、5〜7日分の備蓄、迷子札＋マイクロチップ、安全な在宅避難を。③三が日は171体験中！本日の休日歯科当番医は「ほしデンタルクリニック」です。",
+          "start_sec": 785.385,
+          "end_sec": 822.765,
+          "duration_sec": 37.38
+        },
+        {
+          "index": 3,
+          "global_index": 50,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日2027年1月3日・日曜日の予告です！明日は【日曜日の15分特集版】に、ワクワク特集「新春シェアサイクル初乗り＆仕事始め前チェック！スマホのオフラインGPS地図と自転車・徒歩移動あんしんガイド」を追加した【約18分拡大版】でお届けします！",
+          "start_sec": 823.105,
+          "end_sec": 845.017,
+          "duration_sec": 21.912
+        },
+        {
+          "index": 4,
+          "global_index": 51,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "テーマは「防災テック・ハザードマップ・衛星・最新情報」、ゲストは星野創さん！まちネタは澄んだ冬空の「多摩湖サイクリング＆小平まち歩きレンタル周遊」初乗りと新春カフェ初めだよ！",
+          "start_sec": 845.017,
+          "end_sec": 860.771,
+          "duration_sec": 15.754
+        },
+        {
+          "index": 5,
+          "global_index": 52,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "市内各駅ポートのシェアサイクル「HELLO CYCLING」でフラットな武蔵野台地を巡る冬ライドのコツ！接続先公園の貸自転車は3月1日まで改装休止中なのも要チェックですね！",
+          "start_sec": 860.771,
+          "end_sec": 876.345,
+          "duration_sec": 15.574
+        },
+        {
+          "index": 6,
+          "global_index": 53,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "さらに、正月休業明けで明日朝9時から通常再開する鈴木町1丁目の「コナズ珈琲 小平店」（屋外テラス愛犬同伴可）と、1月5日再開の「天神グラウンド」（1月4日まで休場）もご案内！仕事始めや10日の「第47回新春歩け歩けのつどい」に向け、災害時の自転車ルールと圏外でも使えるオフラインGPS地図キャッシュ確認を星野さんと実践します。",
+          "start_sec": 876.605,
+          "end_sec": 906.938,
+          "duration_sec": 30.333
+        },
+        {
+          "index": 7,
+          "global_index": 54,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "明日の約18分拡大版も楽しみですね！それでは平蔵さん、今日も青空の下で素敵な土曜日を！",
+          "start_sec": 906.938,
+          "end_sec": 914.94,
+          "duration_sec": 8.002
+        },
+        {
+          "index": 8,
+          "global_index": 55,
+          "speaker": "heizo",
+          "speaker_name": "平蔵",
+          "text": "はい！防寒ばっちりで、愛犬・愛猫との冬散歩や171体験も楽しんでくださいね。お相手は平蔵と！",
+          "start_sec": 914.94,
+          "end_sec": 923.5,
+          "duration_sec": 8.56
+        },
+        {
+          "index": 9,
+          "global_index": 56,
+          "speaker": "koharu",
+          "speaker_name": "小春",
+          "text": "小春でした！お正月2日目も、あたたかく元気にいってらっしゃーい！",
+          "start_sec": 923.5,
+          "end_sec": 929.455,
+          "duration_sec": 5.955
+        }
+      ]
+    }
+  ]
+}
