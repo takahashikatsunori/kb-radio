@@ -4,8 +4,8 @@
   "category": "community_space",
   "patrol_tier": "high",
   "last_researched_at": "2026-12-28",
-  "last_checked_at": "2026-12-28",
-  "last_check_note": "花小金井図書館は本日12/28〜1/4休館｜年明け1/14『絵本のへや』・1/16公共施設マネジメント市民説明会を開催予定",
+  "last_checked_at": "2027-01-02",
+  "last_check_note": "小平市立図書館公式トップおよび2027年1月カレンダー（viewer/calendar-monthly.html）を再確認。年末年始休館（12/28〜1/4）を経て1月5日(火)開館、1/6(水)・20(水)『おはなし会（花小金井）』、1/14(木)『絵本のへや』（1/7予約開始）、1/16(土)公共施設マネジメント市民説明会、1月休館日（毎週金曜・第3木曜1/21）のスケジュールに変更なし。",
   "operating_status": "open",
   "operating_status_note": "花小金井図書館は2026年12月28日(月)〜2027年1月4日(月)年末年始特別整理休館中、東部出張所等一般窓口は12月29日〜1月3日休業。新年は出張所1月4日(月)、図書館1月5日(火)開館。2027年1月は1/6定例おはなし会、1/14『絵本のへや』（1/7予約開始）、1/16公共施設マネジメント市民説明会を実施予定。",
   "official_urls": [
@@ -14,7 +14,8 @@
     "https://www.city.kodaira.tokyo.jp/event/130/130984.html",
     "https://www.city.kodaira.tokyo.jp/kurashi/002/002590.html",
     "https://library.kodaira.ed.jp/viewer/info.html?id=48",
-    "https://www.city.kodaira.tokyo.jp/event/131/131059.html"
+    "https://www.city.kodaira.tokyo.jp/event/131/131059.html",
+    "https://library.kodaira.ed.jp/viewer/calendar-monthly.html"
   ],
   "curated_highlights": [
     "花小金井駅北口から徒歩約3分（小平市花小金井1-8-1）に、市民センター・花小金井図書館・東部出張所が一体で集積",

@@ -4,12 +4,14 @@
   "category": "water_facility",
   "patrol_tier": "low",
   "last_researched_at": "2026-11-28",
-  "last_checked_at": "2026-12-16",
-  "last_check_note": "東京都水道局公式ページを再確認。所在地が小平市西端すぐ隣の東京都立川市幸町6丁目であること、羽村取水堰〜小平監視所（約12km）の現役水道原水導水路終端および東村山浄水場送水・野火止用水分岐・清流復活事業（1986年8月通水開始）起点としての役割に変更なし。特別公開等の新規イベント告知なし。",
+  "last_checked_at": "2027-01-02",
+  "last_check_note": "東京都水道局公式『東京水道名所 玉川上水』および『清流復活事業』PDFを再確認。物理所在地が小平市西端すぐ隣の東京都立川市幸町6-36-4であること、羽村取水堰〜小平監視所（約12km）の現役水道原水導水終端・東村山浄水場（砂川線）送水および野火止用水分岐・清流復活起点の役割に変更なし。",
   "operating_status": "limited",
   "operating_status_note": "東京都水道局管理の取水・監視施設（構内一般非公開・周辺玉川上水緑道から概観見学可）",
   "official_urls": [
-    "https://www.waterworks.metro.tokyo.lg.jp/"
+    "https://www.waterworks.metro.tokyo.lg.jp/",
+    "https://www.waterworks.metro.tokyo.lg.jp/kouhou/meisho/tamagawa",
+    "https://www.waterworks.metro.tokyo.lg.jp/documents/d/waterworks/seiryuu"
   ],
   "curated_highlights": [
     "玉川上水の水を沈砂池・除塵機で処理し地下の砂川線導水管経由で東村山浄水場へ送る要衝",
